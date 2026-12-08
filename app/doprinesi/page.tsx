@@ -1,0 +1,7 @@
+import { Mail, FileText } from 'lucide-react';
+import { Crumbs } from '@/components/archive-ui';import {contact} from '@/lib/arhiva';
+export const metadata={title:'Predloži dokument'};
+export default function Contribute(){
+ const url='mailto:'+contact+'?subject='+encodeURIComponent('Javni uvid – predlog dokumentacije')+'&body='+encodeURIComponent('Institucija i mesto:\nTema:\nDatum ili broj predmeta:\nLink ka javnoj objavi, ako postoji:\nDokumenti koje prilažem:\n');
+ return <main className="shell subpage reading" id="sadrzaj"><Crumbs current="Predloži dokument"/><div className="kicker"><span className="line"/>Dopuna arhive</div><h1>Predloži dokument</h1><p className="lead">Imate odgovor opštine, škole, ministarstva ili druge javne institucije? Pošaljite dokumentaciju uredništvu da je poveže sa odgovarajućim predmetom.</p><div className="submission-box"><span className="file-art"><FileText size={23}/></span><div><h2>Šta poslati</h2><ul><li>Naziv i sedište institucije, temu i datum ili broj predmeta.</li><li>Vezu ka javno objavljenoj građi ili elektronske kopije zahteva, odgovora i priloga koje imate.</li></ul><p>Za javnu objavu pošaljite kopije u kojima su uklonjeni privatni kontakti, podaci o deci i identitet poverljivih izvora.</p></div></div><a href={url} className="primary"><Mail size={18}/>Otvori mejl za uredništvo</a><p className="data-note">Poruku šaljete iz svog mejla na <a href={'mailto:'+contact}>{contact}</a>. Predlog se prvo pregleda.</p></main>;
+}
