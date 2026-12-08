@@ -10,7 +10,7 @@ export default async function Home({searchParams}:{searchParams:Promise<Params>}
   return <main id="sadrzaj"><section className="hero"><div className="shell hero-layout">
     <div><div className="kicker"><span className="line"/>Informacije od javnog značaja <span className="kicker-sep">/</span> Srbija</div>
       <h1>Zahtevi i odgovori<br/><em>javnih institucija.</em></h1>
-      <p>Pronađite šta je traženo od institucija u Srbiji, pročitajte odgovore i preuzmite dokumente.</p><Stats items={records}/>
+      <p>Pronađite šta je traženo od institucija u Srbiji, pročitajte odgovore i preuzmite dokumente.</p><Stats items={records}/><a className="project-entry" href={publicPath('/projekat/')}>Pratite zahteve poslate institucijama</a>
     </div>
     <div className="hero-media"><img src={publicPath('/slike/arhivske-fascikle.webp')} width="940" height="627" alt="" fetchPriority="high"/></div>
   </div></section>

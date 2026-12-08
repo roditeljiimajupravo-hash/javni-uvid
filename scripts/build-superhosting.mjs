@@ -1,5 +1,5 @@
 import { build } from 'esbuild';
-import { cp, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -20,6 +20,9 @@ try {
   const { csvIndex } = await import(pathToFileURL(modulePath).href);
   await writeFile(join(out, 'api/indeks/spisak.json'), JSON.stringify(csvIndex()));
   await cp(join(root, 'hosting/indeks.php'), join(out, 'api/indeks/index.php'));
+  await cp(join(root, 'hosting/projekat.php'), join(out, 'projekat/index.php'));
+  await mkdir(join(out, 'api/projekat-evidencija'), { recursive: true });
+  await writeFile(join(out, 'api/projekat-evidencija/index.php'), "<?php define('JAVNI_UVID_PODACI', true); require __DIR__.'/../../projekat/index.php';\n");
   await cp(join(root, 'hosting/site.htaccess'), join(out, '.htaccess'));
 } finally {
   await rm(temp, { recursive: true, force: true });
