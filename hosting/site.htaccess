@@ -1,0 +1,10 @@
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^\.well-known/(acme-challenge|pki-validation)/ - [L]
+    RewriteCond %{HTTP_HOST} ^www\.javniuvid\.rs$ [NC]
+    RewriteRule ^ https://javniuvid.rs%{REQUEST_URI} [R=301,L]
+    RewriteRule ^api/indeks/?$ api/indeks/index.php [END]
+    RewriteRule ^dokumenti/laplje-selo-ekskurzije/pristina-2024-25-ugovor-izvod\.pdf$ /dokumenti/laplje-selo-ekskurzije/pristina-2024-25-cena-i-placanje-javni-izvod.pdf [R=301,L]
+</IfModule>
