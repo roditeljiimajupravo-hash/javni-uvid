@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:07:11.400Z",
+  "updated_at": "2026-12-09T14:23:46.351Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -232,6 +232,24 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-09T14:07:11.400Z",
       "published_at": "2026-12-09T14:07:11.400Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07137745-2873-20261208",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07137745",
+        "name": "Gimnazija Leskovac",
+        "place": "Leskovac",
+        "maticni_broj": "07137745"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Elektronski odgovor na zahtev 2873",
+      "summary": "Gimnazija je 8. decembra 2026. dostavila odgovor i dokumentaciju o fiskulturnoj sali, nabavci sapuna, ekskurzijama i donacijama. Prema odgovoru škole, nije nabavljala toalet-papir, nije imala novčane donacije i nije bila angažovana privatna agencija za fizičko-tehničko obezbeđenje. Dokumentacija uključuje donacije u robi, opremi i radovima. Za postupke nabavke ekskurzija odgovor upućuje na Portal javnih nabavki bez pojedinačnih brojeva. Potpunost dostave nije potvrđena. Ovo je pregledan sažetak; originali i privatne veze za dostavu nisu objavljeni.",
+      "received_on": "2026-12-08",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-09T14:23:46.351Z",
+      "published_at": "2026-12-09T14:23:46.351Z",
       "documents": []
     }
   ]
