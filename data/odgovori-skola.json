@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:40:31Z",
+  "updated_at": "2026-12-09T13:18:43.258266+00:00",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
       "title": "Školski odbori i zaposleni",
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
-      "sending_status": "pripremljeno",
-      "confirmed_sent": 0,
+      "sending_status": "u_toku",
+      "confirmed_sent": 22,
       "confirmed_responses": 0,
       "request_documents": [
         {
