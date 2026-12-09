@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:18:43.258Z",
+  "updated_at": "2026-12-09T13:23:48.292Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,7 +8,7 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 22,
+      "confirmed_sent": 138,
       "confirmed_responses": 0,
       "request_documents": [
         {
@@ -35,5 +35,24 @@
       ]
     }
   ],
-  "responses": []
+  "responses": [
+    {
+      "id": "ODG-2094643b3bb86a46caf3",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07138458",
+        "name": "Tehnička škola „Nikola Tesla“",
+        "place": "Medveđa",
+        "maticni_broj": "07138458"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje o pripremi dokumentacije po zahtevu od 30. oktobra 2026.",
+      "summary": "Škola je 9. decembra 2026. obavestila podnosioca da je pristupila prikupljanju i izdvajanju dokumentacije po zahtevu od 30. oktobra 2026, koji obuhvata sportske prostore, fizičko-tehničko obezbeđenje, sredstva za higijenu, ekskurzije i izlete i prihode od donacija. Navodi da su, zbog obima i dokumentacije u papirnom obliku, potrebni dodatno vreme i priprema elektronskih kopija uz zaštitu podataka o ličnosti. Škola traži saglasnost da dokumentaciju dostavlja sukcesivno, u više poruka, najkasnije do 14. decembra 2026. Najavljuje i dostavljanje obračuna stvarnih nužnih troškova pre eventualne izrade elektronskih kopija. Ovo je pregledan sažetak službenog obaveštenja bez priloga; potpunost ranijih dostava i izvršenje celog zahteva nisu ocenjeni ovom objavom.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T13:21:13Z",
+      "published_at": "2026-12-09T13:23:48.292Z",
+      "documents": []
+    }
+  ]
 }
