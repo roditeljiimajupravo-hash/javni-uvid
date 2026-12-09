@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-09T17:44:42Z",
+  "updated_at": "2026-12-09T18:21:42.000Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -2337,15 +2337,15 @@
       "coverage_group": "local",
       "contact_status": "verified",
       "sending_status": "sent",
-      "sent_at": "2026-12-09T17:35:41.000Z",
+      "sent_at": "2026-12-09T18:21:42.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71064.html",
       "id": "jls:71064",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://www.svrljig.rs/kontakt/",
       "documents": [],
-      "note": ""
+      "note": "Kontakt za dostavu ispravljen je 09.12.2026. Isti zahtev ponovo je poslat nadležnoj opštinskoj upravi. Prvobitno obaveštenje o pogrešnom kontaktu ne predstavlja odgovor institucije niti potvrdu prijema zahteva kod organa."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-79022",
