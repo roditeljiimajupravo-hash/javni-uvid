@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-09T17:40:02.350Z",
+  "updated_at": "2026-12-09T17:42:48Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -494,15 +494,15 @@
       "coverage_group": "local",
       "contact_status": "verified",
       "sending_status": "sent",
-      "sent_at": "2026-12-09T17:28:34.000Z",
+      "sent_at": "2026-12-09T17:42:45.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80306.html",
       "id": "jls:80306",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://odzaci.rs/",
       "documents": [],
-      "note": ""
+      "note": "Službena adresa za dostavu je ispravljena 09.12.2026. Isti zahtev ponovo je poslat nadležnom organu; broj jedinstvenih zahteva se ne uvećava."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80381",
@@ -1786,15 +1786,15 @@
       "coverage_group": "local",
       "contact_status": "verified",
       "sending_status": "sent",
-      "sent_at": "2026-12-09T17:34:05.000Z",
+      "sent_at": "2026-12-09T17:42:41.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70068.html",
       "id": "jls:70068",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://bajinabasta.rs/opstinska-uprava/",
       "documents": [],
-      "note": ""
+      "note": "Službena adresa za dostavu je ispravljena 09.12.2026. Isti zahtev ponovo je poslat nadležnom organu; broj jedinstvenih zahteva se ne uvećava."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70629",
