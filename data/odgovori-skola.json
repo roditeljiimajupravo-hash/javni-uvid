@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T17:00:00.069Z",
+  "updated_at": "2026-12-09T18:35:20.598Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -358,6 +358,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-09T17:00:00.069Z",
       "published_at": "2026-12-09T17:00:00.069Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-404bd2aeb35a6cafa87f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08215731",
+        "name": "Gimnazija i srednja stručna škola „Branko Radičević“",
+        "place": "Kovin",
+        "maticni_broj": "08215731"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Odgovor broj 589/2-2026 na zahtev od 30. oktobra 2026.",
+      "summary": "U dopisu od 9. decembra 2026. škola navodi da salu u večernjim terminima besplatno koristi Sportski savez opštine Kovin za lokalne klubove, bez pisanih ugovora ili odluka škole o ustupanju; troškove dežurstva i higijene snosi korisnik. Navodi da nema angažovano fizičko-tehničko obezbeđenje niti roditeljskih uplata za tu namenu, a sredstva za higijenu finansira iz opštinskog budžeta. Za maturske ekskurzije navodi realizacije 2023. i 2024. godine, dok ekskurzija planirana po postupku iz 2025. nije realizovana zbog nedovoljnog broja prijavljenih učenika. Roditeljske uplate za ekskurzije išle su preko namenskog podračuna škole. Navodi jednu nenovčanu donaciju klima-uređaja u 2026, bez posebne odluke školskog odbora, i da se dobrovoljni roditeljski dinar prikupljao zaključno sa 2023. godinom. Dopis od pet strana pregledan je i privatno arhiviran; prateći prilozi stižu sukcesivno i njihov sadržaj i potpunost još nisu provereni. Sažetak prenosi navode škole, ne predstavlja potvrdu zakonitosti ili potpunosti odgovora.",
+      "received_on": "2026-12-09",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-09T18:35:20.598Z",
+      "published_at": "2026-12-09T18:35:20.598Z",
       "documents": []
     }
   ]
