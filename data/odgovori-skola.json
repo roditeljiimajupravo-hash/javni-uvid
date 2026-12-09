@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:01:57.318Z",
+  "updated_at": "2026-12-09T16:07:14.868Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -286,6 +286,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-09T15:01:57.318Z",
       "published_at": "2026-12-09T15:01:57.318Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-48c2f8792730eb2139ea",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07314124",
+        "name": "Srednja škola",
+        "place": "Žitorađa",
+        "maticni_broj": "07314124"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Odgovor br. 1427 na zahtev od 30. oktobra 2026.",
+      "summary": "U dopisu br. 1427 od 9. decembra 2026. škola navodi da ne raspolaže fiskulturnim salama, sportskim terenima ili drugim sportskim prostorima i da od 1. septembra 2023. do dana postupanja po zahtevu nije organizovala fizičko-tehničko obezbeđenje. Navodi da je od 28. oktobra 2021. do 28. oktobra 2026. realizovana jedna ekskurzija. Za higijenu, ekskurzije i donacije upućuje na prateću dokumentaciju; za nabavke higijene navodi dve veze ka Portalu javnih nabavki. Dopis je pregledan, a prateća arhiva privatno sačuvana; sadržina arhive i potpunost odgovora još nisu utvrđene. Originali nisu javno postavljeni.",
+      "received_on": "2026-12-09",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-09T16:07:14.868Z",
+      "published_at": "2026-12-09T16:07:14.868Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-970c42113034742603b9",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08685240",
+        "name": "Gimnazija „Laza Kostić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08685240"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje o dostavi dokumentacije putem privremene veze",
+      "summary": "Škola je 9. decembra 2026. preko platforme za prenos datoteka dostavila obaveštenje povodom zahteva RIP-Z1-08685240-20261028. Najavila je dostavu odgovora i prateće dokumentacije u dve datoteke, ukupno oko 164 MB, sa rokom preuzimanja od tri dana (do 12. decembra 2026). Poruka je privatno sačuvana; datoteke nisu preuzete niti pregledane. Potpunost odgovora nije utvrđena.",
+      "received_on": "2026-12-09",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-09T16:07:14.868Z",
+      "published_at": "2026-12-09T16:07:14.868Z",
       "documents": []
     }
   ]
