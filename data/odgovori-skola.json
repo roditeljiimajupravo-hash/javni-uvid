@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:33:59.962Z",
+  "updated_at": "2026-12-09T14:03:49.439Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -52,6 +52,132 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-09T13:21:13Z",
       "published_at": "2026-12-09T13:23:48.292Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cb452eedf409480647bd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07177941",
+        "name": "Gimnazija „Takovski ustanak“",
+        "place": "Gornji Milanovac",
+        "maticni_broj": "07177941"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 981 od 9.12.2026. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-af76b51bee2c08f24e4d",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08114617",
+        "name": "Tehnička škola „Mihajlo Pupin“",
+        "place": "Kikinda",
+        "maticni_broj": "08114617"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-55bdcf071cf747be15f4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07103913",
+        "name": "OŠ „Stanimir Veljković Zele“",
+        "place": "Bojnik",
+        "maticni_broj": "07103913"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 4212 od 9.12.2026. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8a2c96fa10b33480f578",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07352719",
+        "name": "Politehnička škola „Milutin Milanković“",
+        "place": "Kruševac",
+        "maticni_broj": "07352719"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bfd7429ab9eef571be34",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08012539",
+        "name": "OŠ „Sava Maksimović“",
+        "place": "Mramorak",
+        "maticni_broj": "08012539"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 779 od 9.12.2026. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-fd59aa2409191916af5b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07130082",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Bor",
+        "maticni_broj": "07130082"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1251/1 od 9.12.2026. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-94a5bf45fa1f4913ccfe",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07126905",
+        "name": "Tehnička škola",
+        "place": "Despotovac",
+        "maticni_broj": "07126905"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T14:03:49.439Z",
+      "published_at": "2026-12-09T14:03:49.439Z",
       "documents": []
     }
   ]
