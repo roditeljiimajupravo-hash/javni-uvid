@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T16:07:14.868Z",
+  "updated_at": "2026-12-09T17:00:00.069Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -322,6 +322,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-09T16:07:14.868Z",
       "published_at": "2026-12-09T16:07:14.868Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-3f6b9dd0186e522cbadc",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17412604",
+        "name": "OŠ „Milan Đ. Milićević“",
+        "place": "Beograd",
+        "maticni_broj": "17412604"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Ponovljena dostava prvog dela i dostava drugog dela dokumentacije",
+      "summary": "Škola je 9. decembra 2026. obavestila podnosioca da ponovo dostavlja prvi deo dokumentacije zbog problema sa čitljivošću prethodne dostave, zajedno sa drugim delom. Za dokumentaciju o javnim nabavkama i ugovorima upućuje na Portal javnih nabavki (pretraga po nazivu ili PIB-u škole), a za godišnje planove na stranicu https://www.osmilandjmilicevic.edu.rs/gprs/. Arhiva od 111.975.648 bajtova privatno je sačuvana. Sadržaj arhive, čitljivost i potpunost odgovora još nisu provereni. Ovo je sažetak navoda škole, a ne potvrda da je zahtev u celosti izvršen.",
+      "received_on": "2026-12-09",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-09T17:00:00.069Z",
+      "published_at": "2026-12-09T17:00:00.069Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1c44f6aeafb443e63aeb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07001932",
+        "name": "Gimnazija „Sveti Sava“",
+        "place": "Beograd",
+        "maticni_broj": "07001932"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Odgovor na zahtev o ekskurzijama i donacijama za period 2021–2026.",
+      "summary": "U dopisu od 9. decembra 2026, povodom zahteva zavedenog 30. oktobra pod brojem 6/156, škola navodi dostavu dokumentacije po tačkama A1–A11 i B1–B6, uključujući ugovore, nabavke, analitičke kartice, odluke o naknadama i donacijama. Navodi da ima više od 3.000 roditeljskih saglasnosti i preko 1.000 izvoda ili delova izvoda koji dokazuju plaćanja, pa za njih nudi uvid umesto potpune elektronske dostave. Navodi i da ne poseduje dokaze o uplatama roditelja neposredno agenciji, da nije bilo obustavljenih i ponovljenih postupaka, reklamacija ili inspekcijskih nadzora iz tačke A10, te da nakon školske 2021/22. nije prikupljan đački dinar. Uvid nudi 16. decembra 2026. od 12 do 15 časova. Dopis od četiri strane je pregledan, a dva ZIP paketa privatno su sačuvana; njihov pojedinačni sadržaj i potpunost odgovora još nisu provereni.",
+      "received_on": "2026-12-09",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-09T17:00:00.069Z",
+      "published_at": "2026-12-09T17:00:00.069Z",
       "documents": []
     }
   ]
