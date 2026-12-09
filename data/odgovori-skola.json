@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T18:35:20.598Z",
+  "updated_at": "2026-12-09T20:00:46.489Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -376,6 +376,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-09T18:35:20.598Z",
       "published_at": "2026-12-09T18:35:20.598Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-932a2f9217ffb3780851",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004443",
+        "name": "OŠ „Vlada Aksentijević“",
+        "place": "Beograd",
+        "maticni_broj": "07004443"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Dopuna dokumentacije po tački A8 – povraćaji",
+      "summary": "Škola je 9. decembra 2026. dostavila dopunu finansijske dokumentacije iz tačke A8 ranijeg zahteva za informacije o ekskurzijama, izletima i donacijama od 29. oktobra 2026. Poslato je pet PDF datoteka za školske godine 2021/22–2025/26, ukupno 42 strane. Preliminarnim pregledom uočeni su pregledi povraćaja, finansijski izvodi i rešenja, sa delovima koje je škola prekrila. Dokumenti su privatno sačuvani; detaljna finansijska analiza, provera zaštite podataka i potpunosti dostave još nisu završene. Originali nisu javno objavljeni.",
+      "received_on": "2026-12-09T13:43:31.000Z",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-09T20:00:46.489Z",
+      "published_at": "2026-12-09T20:00:46.489Z",
       "documents": []
     }
   ]
