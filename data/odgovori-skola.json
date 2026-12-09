@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09T12:40:31Z",
+  "campaigns": [
+    {
+      "id": "RIP-SO-ZAP-20261209",
+      "title": "Školski odbori i zaposleni",
+      "topic": "Upravljanje i stručne kvalifikacije",
+      "prepared_on": "2026-12-09",
+      "sending_status": "pripremljeno",
+      "confirmed_sent": 0,
+      "confirmed_responses": 0,
+      "request_documents": [
+        {
+          "id": "SO-ZAP-OBRAZAC-1",
+          "title": "Obrazac zahteva — čitanje na sajtu",
+          "url": "https://javniuvid.rs/obrasci/so-zaposleni/Zahtev_SO_i_zaposleni_za_sajt.html",
+          "mime_type": "text/html",
+          "content_kind": "obrazac"
+        },
+        {
+          "id": "SO-ZAP-OBRAZAC-2",
+          "title": "Obrazac zahteva — PDF",
+          "url": "https://javniuvid.rs/obrasci/so-zaposleni/Zahtev_SO_i_zaposleni_javna_verzija.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "obrazac"
+        },
+        {
+          "id": "SO-ZAP-OBRAZAC-3",
+          "title": "Obrazac zahteva — Word",
+          "url": "https://javniuvid.rs/obrasci/so-zaposleni/Zahtev_SO_i_zaposleni_javna_verzija.docx",
+          "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "content_kind": "obrazac"
+        }
+      ]
+    }
+  ],
+  "responses": []
+}
