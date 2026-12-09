@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:23:46.351Z",
+  "updated_at": "2026-12-09T15:01:57.318Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -250,6 +250,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-09T14:23:46.351Z",
       "published_at": "2026-12-09T14:23:46.351Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-a6f6cf04eddc3435fd5f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07035233",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Vrčin",
+        "maticni_broj": "07035233"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1060 od 9.12.2026. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T15:01:57.318Z",
+      "published_at": "2026-12-09T15:01:57.318Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-31f196236b023e39c3e9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07280645",
+        "name": "OŠ „Miloš Obrenović“",
+        "place": "Aranđelovac",
+        "maticni_broj": "07280645"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva od 9. decembra 2026.",
+      "summary": "Škola je 9. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1019 od 9.12.2026. Potvrda ne sadrži tražene podatke ili dokumentaciju.",
+      "received_on": "2026-12-09",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-09T15:01:57.318Z",
+      "published_at": "2026-12-09T15:01:57.318Z",
       "documents": []
     }
   ]
