@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:23:48.292Z",
+  "updated_at": "2026-12-09T13:29:26.281Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,7 +8,7 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 138,
+      "confirmed_sent": 280,
       "confirmed_responses": 0,
       "request_documents": [
         {
