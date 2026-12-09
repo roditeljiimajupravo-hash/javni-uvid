@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-09T17:42:48Z",
+  "updated_at": "2026-12-09T17:44:42Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -2577,7 +2577,7 @@
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70726",
-      "name": "Grad Leskovac ",
+      "name": "Grad Leskovac",
       "unit_type": "grad",
       "district": "Jablanički  upravni okrug",
       "parent_name": "",
@@ -3508,7 +3508,7 @@
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70203",
-      "name": "Gradska opština Palilula (Beograd) (Beograd)",
+      "name": "Gradska opština Palilula (Beograd)",
       "unit_type": "gradska_opstina",
       "district": "Grad Beograd",
       "parent_name": "Beograd",
@@ -3736,7 +3736,7 @@
     },
     {
       "request_id": "RIP-LSR-20261209-GO-71323",
-      "name": "Gradska opština Palilula (Niš) (Niš)",
+      "name": "Gradska opština Palilula (Niš)",
       "unit_type": "gradska_opstina",
       "district": "Nišavski  upravni okrug",
       "parent_name": "Niš",
