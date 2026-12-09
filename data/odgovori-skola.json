@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:06:47.076Z",
+  "updated_at": "2026-12-09T23:03:52.019Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -394,6 +394,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-09T20:00:46.489Z",
       "published_at": "2026-12-09T20:00:46.489Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ba4832b1a25928df213d",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08066710",
+        "name": "OŠ „Miloš Crnjanski“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066710"
+      },
+      "topic": "Sportski prostori; FTO; higijena; ekskurzije i izleti; donacije",
+      "title": "Odgovor broj 2457 na zahtev zaveden pod brojem 2296",
+      "summary": "U dopisu broj 2457 od 9. decembra 2026, povodom zahteva 2296 primljenog 4. novembra 2026, škola navodi da ima veliku salu od 633,32 m², malu salu od 288,83 m² i multifunkcionalni prostor od 560,30 m². Navodi da prihodi od izdavanja školskog prostora idu u budžet Grada Novog Sada, odnosno ranije AP Vojvodine, i da škola njima ne raspolaže. Prema dopisu, od 1. septembra 2023. do 31. marta 2025. roditelji su direktno ugovarali i plaćali agenciju za obezbeđenje; škola nema ugovore ni evidenciju isplata, a od 1. aprila 2025. nema fizičko-tehničkog obezbeđenja. Škola navodi da ne organizuje ekskurzije i izlete. Za higijenu i donacije navodi dostavu ugovora, računa i druge dokumentacije; navodi da su jedine novčane donacije bile namenjene plaćanju MTS-a i da nabavke nisu finansirane iz donacija. Ponuđen je uvid od 21. do 25. decembra 2026. Dopis od sedam strana je privatno sačuvan, ali prateći paket sa privremene veze još nije preuzet niti pregledan. Ovo su navodi škole, a ne potvrda potpunosti ili zakonitosti.",
+      "received_on": "2026-12-09T12:46:38.000Z",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-09T23:03:52.019Z",
+      "published_at": "2026-12-09T23:03:52.019Z",
       "documents": []
     }
   ]
