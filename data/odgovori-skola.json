@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:03:49.439Z",
+  "updated_at": "2026-12-09T14:07:11.400Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -178,6 +178,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-09T14:03:49.439Z",
       "published_at": "2026-12-09T14:03:49.439Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cd4a9180b4f3a0a0ccde",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08066728",
+        "name": "OŠ „Kosta Trifković“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066728"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje o dostavi dokumentacije putem privremene veze",
+      "summary": "Škola je 9. decembra 2026. obavestila podnosioca da odgovor na zahtev od 29. oktobra 2026. i pripadajuću dokumentaciju dostavlja putem privremene veze za preuzimanje, dostupne tri dana. Dokumentacija sa te veze nije još preuzeta niti sadržinski pregledana; potpunost odgovora nije utvrđena.",
+      "received_on": "2026-12-09",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-09T14:07:11.400Z",
+      "published_at": "2026-12-09T14:07:11.400Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-99d60420af4c759afb0c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07192002",
+        "name": "Ekonomsko-trgovinska škola",
+        "place": "Novi Pazar",
+        "maticni_broj": "07192002"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje o nužnim troškovima – 44.640 dinara",
+      "summary": "U dopisu broj 03-1498 od 9. decembra 2026. škola navodi da je 7. decembra dostavila 527 strana elektronske dokumentacije, dok 1.488 strana poseduje isključivo u fizičkom obliku. Obračunava pretvaranje po 30 dinara po strani: B 4.860, C 6.150, D 33.090 i E 540 dinara, ukupno 44.640 dinara. Traži depozit od 50% odnosno 22.320 dinara pre pripreme i dostave preostalih elektronskih kopija. Ovo je sažetak navoda škole povodom zahteva od 6. novembra 2026, a ne potvrda opravdanosti obračuna niti potpunosti dosadašnje dostave. Original dopisa nije javno postavljen.",
+      "received_on": "2026-12-09",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-09T14:07:11.400Z",
+      "published_at": "2026-12-09T14:07:11.400Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-4102cdcd8dc00efe28d4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17869396",
+        "name": "OŠ „Meša Selimović“",
+        "place": "Novi Pazar",
+        "maticni_broj": "17869396"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje o novom roku za dostavu",
+      "summary": "Škola je 9. decembra 2026. obavestila podnosioca da prethodno najavljeni rok 10. decembar pomera na 15. decembar 2026. za zahtev od 6. novembra. Kao razloge navodi obim redovnih poslova, druge zahteve i skeniranje dokumentacije. Navodi da je novi rok ukupno 40 dana od prijema zahteva. Ovo je obaveštenje škole, a ne ocena zakonitosti produženja; tražena dokumentacija nije dostavljena ovom porukom.",
+      "received_on": "2026-12-09",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-09T14:07:11.400Z",
+      "published_at": "2026-12-09T14:07:11.400Z",
       "documents": []
     }
   ]
