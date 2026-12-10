@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T14:02:28.441Z",
+  "updated_at": "2026-12-10T15:02:06.321Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -538,6 +538,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T14:02:28.441Z",
       "published_at": "2026-12-10T14:02:28.441Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ff1805a73aee5ff7dcc6",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08054126",
+        "name": "OŠ „Jan Amos Komenski“",
+        "place": "Kulpin",
+        "maticni_broj": "08054126"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 186/2026",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navodi da je zahtev zaveden pod brojem 186/2026 od 9. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T15:02:06.321Z",
+      "published_at": "2026-12-10T15:02:06.321Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-e27431ac4065f02fdd37",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137516",
+        "name": "OŠ „Vasa Pelagić“",
+        "place": "Leskovac",
+        "maticni_broj": "07137516"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1237",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navodi da je zahtev zaveden pod brojem 1237 od 10. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T15:02:06.321Z",
+      "published_at": "2026-12-10T15:02:06.321Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-0a370ce94bfce48f00f9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17106759",
+        "name": "OŠ „Mladost“",
+        "place": "Knjaževac",
+        "maticni_broj": "17106759"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 898-11",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navodi da je zahtev zaveden pod brojem 898-11 od 10. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T15:02:06.321Z",
+      "published_at": "2026-12-10T15:02:06.321Z",
       "documents": []
     }
   ]
