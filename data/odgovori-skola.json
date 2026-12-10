@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T13:04:57.448Z",
+  "updated_at": "2026-12-10T14:02:28.441Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -502,6 +502,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T13:04:57.448Z",
       "published_at": "2026-12-10T13:04:57.448Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-a971b5769369fe19fbb6",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07108311",
+        "name": "OŠ „Drinka Pavlović“",
+        "place": "Kuršumlija",
+        "maticni_broj": "07108311"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 04-117",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima, poslatog 9. decembra 2026. Navodi da je zahtev zaveden 10. decembra pod brojem 04-117. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T14:02:28.441Z",
+      "published_at": "2026-12-10T14:02:28.441Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c41510db47eb51aff41b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07207301",
+        "name": "Trgovinsko-ugostiteljska škola",
+        "place": "Leskovac",
+        "maticni_broj": "07207301"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 774",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela da je zaveden pod brojem 774 od 10. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T14:02:28.441Z",
+      "published_at": "2026-12-10T14:02:28.441Z",
       "documents": []
     }
   ]
