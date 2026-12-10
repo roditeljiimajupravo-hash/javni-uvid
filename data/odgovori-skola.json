@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T18:01:01.907Z",
+  "updated_at": "2026-12-10T19:04:15.323Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -736,6 +736,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-10T18:01:01.907Z",
       "published_at": "2026-12-10T18:01:01.907Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2a6cc14bc977cb16554a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137745",
+        "name": "Gimnazija",
+        "place": "Leskovac",
+        "maticni_broj": "07137745"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za potvrdu ranijeg odgovora",
+      "summary": "Škola je u odgovoru na novi zahtev 10. decembra 2026. zatražila da joj se najpre potvrdi prijem ranijeg odgovora poslatog 8. decembra 2026. Ovom porukom nisu dostavljene informacije ni dokumenti o školskom odboru i zaposlenima.",
+      "received_on": "2026-12-10",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-10T19:04:15.323Z",
+      "published_at": "2026-12-10T19:04:15.323Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-e8b87fe1fb599494242e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07210019",
+        "name": "OŠ „Major Ilić“",
+        "place": "Kušići",
+        "maticni_broj": "07210019"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema i molba za dodatno vreme – broj 310",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva, zavedenog pod brojem 310 od 9. decembra. Navodi da se već dva meseca suočava sa problemima u snabdevanju električnom energijom, da privodi kraju raniji zahtev i da joj je potrebno dodatno vreme za novi zahtev. Nije navela krajnji rok ni dostavila tražene dokumente.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T19:04:15.323Z",
+      "published_at": "2026-12-10T19:04:15.323Z",
       "documents": []
     }
   ]
