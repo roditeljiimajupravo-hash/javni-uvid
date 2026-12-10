@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:58:22.684Z",
+  "updated_at": "2026-12-10T21:00:06.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -790,6 +790,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T19:58:22.684Z",
       "published_at": "2026-12-10T19:58:22.684Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-db38eb059d574ac1c575",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174438",
+        "name": "OŠ „Radoje Domanović“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07174438"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema i najava dostave delovodnog broja",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i najavila da će narednog dana dostaviti delovodni broj. Traženi podaci i dokumentacija nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T21:00:06.000Z",
+      "published_at": "2026-12-10T21:00:06.000Z",
       "documents": []
     }
   ]
