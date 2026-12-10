@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:06:21.000Z",
+  "updated_at": "2026-12-10T23:07:47.551Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -844,6 +844,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T22:06:21.000Z",
       "published_at": "2026-12-10T22:06:21.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-18dc4444e2cbef6c16c0",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07020848",
+        "name": "OŠ „Milorad Labudović Labud“",
+        "place": "Baroševac",
+        "maticni_broj": "07020848"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 693",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 693 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T23:07:47.551Z",
+      "published_at": "2026-12-10T23:07:47.551Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c2851d3a7c9eb770dd27",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07102917",
+        "name": "OŠ „Žabare“",
+        "place": "Žabare",
+        "maticni_broj": "07102917"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 705",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 705 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T23:07:47.551Z",
+      "published_at": "2026-12-10T23:07:47.551Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-06cb30db6b3a768bc508",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137630",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Pečenjevce",
+        "maticni_broj": "07137630"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1040",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1040 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T23:07:47.551Z",
+      "published_at": "2026-12-10T23:07:47.551Z",
       "documents": []
     }
   ]
