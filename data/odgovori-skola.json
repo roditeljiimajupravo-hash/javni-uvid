@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:04:15.323Z",
+  "updated_at": "2026-12-10T19:58:22.684Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,7 +8,7 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 450,
+      "confirmed_sent": 500,
       "confirmed_responses": 0,
       "request_documents": [
         {
@@ -772,6 +772,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T19:04:15.323Z",
       "published_at": "2026-12-10T19:04:15.323Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2a70f36a6efb2973b2ea",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137656",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Brestovac",
+        "maticni_broj": "07137656"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1078",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva o školskom odboru i zaposlenima i navela da je zaveden pod delovodnim brojem 1078 od 10. decembra 2026. Tražena dokumentacija ovom porukom nije dostavljena.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T19:58:22.684Z",
+      "published_at": "2026-12-10T19:58:22.684Z",
       "documents": []
     }
   ]
