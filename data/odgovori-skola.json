@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:02:06.046Z",
+  "updated_at": "2026-12-10T12:08:08.295Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -466,6 +466,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T11:02:06.046Z",
       "published_at": "2026-12-10T11:02:06.046Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c6ec2f7b15cafc8645f72",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137753",
+        "name": "Hemijsko-tehnološka škola „Božidar Đorđević Kukar“",
+        "place": "Leskovac",
+        "maticni_broj": "07137753"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema i najava sukcesivne dostave",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Pozivajući se na član 16. Zakona o slobodnom pristupu informacijama od javnog značaja, navodi obim dokumentacije i vreme potrebno za pronalaženje, identifikovanje i izdvajanje informacija. Najavljuje sukcesivnu elektronsku dostavu u narednom periodu, bez navođenja konkretnog krajnjeg datuma. Tražena dokumentacija nije dostavljena ovom porukom. Ovo je sažetak navoda škole, bez ocene zakonitosti postupanja.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T12:08:08.295Z",
+      "published_at": "2026-12-10T12:08:08.295Z",
       "documents": []
     }
   ]
