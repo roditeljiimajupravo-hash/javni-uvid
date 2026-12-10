@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T05:57:18.000Z",
+  "updated_at": "2026-12-10T09:59:40.318Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -430,6 +430,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-10T05:57:18.000Z",
       "published_at": "2026-12-10T05:57:18.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-53e177decbd7efa08cece",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07168365",
+        "name": "OŠ „Mika Mitrović“",
+        "place": "Brezjak (Loznica)",
+        "maticni_broj": "07168365"
+      },
+      "topic": "Sapun i toalet papir",
+      "title": "Odgovor 1359 – nabavka sapuna i toalet papira, sukcesivna dostava",
+      "summary": "U aktu broj 1359 od 8. decembra 2026, dostavljenom 10. decembra, povodom zahteva od 6. novembra 2026, škola se izjašnjava o nabavci i potrošnji sapuna i toalet papira od 1. januara 2020. do 31. avgusta 2026. Navodi direktno plaćanje po fakturama, finansiranje iz budžeta Grada Loznice i primenu izuzetka od postupka javne nabavke od 1. jula 2020. zbog procenjene godišnje vrednosti ispod zakonskog praga. Navodi da ne poseduje magacinske kartice, posebne pisane evidencije ulaza i izlaza niti zbirne preglede nabavke i utroška. Najavljuje sukcesivnu dostavu računa, otpremnica i izvoda o plaćanjima. U dostavljenoj tabeli C8, broj učenika i zaposlenih na dan 30. septembra iznosi: 2020/21 – 263 i 45; 2021/22 – 235 i 49; 2022/23 – 230 i 45; 2023/24 – 216 i 44; 2024/25 – 215 i 46; 2025/26 – 201 i 45; 2026/27 – 188 i 44. Pregledani izvodi sedam godišnjih planova potvrđuju navedene ukupne brojeve učenika. To je smanjenje broja učenika za 75 (28,5%). Dopis i prilog od 15 strana su privatno sačuvani i pregledani; dodatne sukcesivne dostave čekaju obradu. Nije utvrđena potpunost dokumentacije niti zakonitost nabavki. Originali nisu javno objavljeni.",
+      "received_on": "2026-12-10",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-10T09:59:40.318Z",
+      "published_at": "2026-12-10T09:59:40.318Z",
       "documents": []
     }
   ]
