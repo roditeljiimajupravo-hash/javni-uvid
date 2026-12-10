@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T16:04:52.075Z",
+  "updated_at": "2026-12-10T17:02:47.610Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -646,6 +646,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T16:04:52.075Z",
       "published_at": "2026-12-10T16:04:52.075Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2b611e3764f32aa9ee4c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09023577",
+        "name": "OŠ „Veljko Banašević“",
+        "place": "Kosovska Mitrovica",
+        "maticni_broj": "09023577"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 156/2026",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela da je zahtev zavela pod brojem 156/2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T17:02:47.610Z",
+      "published_at": "2026-12-10T17:02:47.610Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f5726424c445e39b7d5f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07102313",
+        "name": "OŠ „Dimitrije Tucović“",
+        "place": "Kraljevo",
+        "maticni_broj": "07102313"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda evidentiranja zahteva – broj 986",
+      "summary": "U odgovoru primljenom 10. decembra 2026. na zahtev za podatke o školskom odboru i zaposlenima škola navodi broj 986 i datum 9. decembar 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T17:02:47.610Z",
+      "published_at": "2026-12-10T17:02:47.610Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-eb2886ed6eb9fdf6ee13",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08020817",
+        "name": "OŠ „Žarko Zrenjanin“",
+        "place": "Kikinda",
+        "maticni_broj": "08020817"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o naknadnom roku do 18. januara 2027. – akt 610-424/26",
+      "summary": "Škola je 10. decembra 2026. potvrdila da je zahtev zaveden pod brojem 610-423/26. U priloženom aktu broj 610-424/26 od 10. decembra navodi obim traženih informacija i raniji zahtev na kojem još radi, te određuje naknadni rok do 18. januara 2027. Traženi podaci i dokumenti nisu dostavljeni. Obaveštenje od dve strane je pregledano, a originalna poruka sa prilogom privatno sačuvana; javna kopija dokumenta još nije pripremljena. Sažetak ne predstavlja ocenu zakonitosti produženja.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T17:02:47.610Z",
+      "published_at": "2026-12-10T17:02:47.610Z",
       "documents": []
     }
   ]
