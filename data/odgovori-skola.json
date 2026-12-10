@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T15:02:06.321Z",
+  "updated_at": "2026-12-10T16:04:52.075Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -592,6 +592,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T15:02:06.321Z",
       "published_at": "2026-12-10T15:02:06.321Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cc6b8359ee4197c94b1c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07167156",
+        "name": "OŠ „Stevan Sinđelić“",
+        "place": "Veliki Popović",
+        "maticni_broj": "07167156"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1084",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navodi da je zahtev zaveden pod brojem 1084 od 10. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T16:04:52.075Z",
+      "published_at": "2026-12-10T16:04:52.075Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-db343ba045d338c29061",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07207328",
+        "name": "Ekonomska škola „Đuka Dinić“",
+        "place": "Leskovac",
+        "maticni_broj": "07207328"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1659",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navodi da je zahtev zaveden pod brojem 1659 od 10. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T16:04:52.075Z",
+      "published_at": "2026-12-10T16:04:52.075Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-807f47b1402a3d5bb606",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137729",
+        "name": "OŠ „Aca Sinadinović“",
+        "place": "Predejane (Varoš)",
+        "maticni_broj": "07137729"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 859",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navodi da je zahtev zaveden pod brojem 859 od 10. decembra 2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T16:04:52.075Z",
+      "published_at": "2026-12-10T16:04:52.075Z",
       "documents": []
     }
   ]
