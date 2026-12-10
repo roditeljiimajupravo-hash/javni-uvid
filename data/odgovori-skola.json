@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:03:52.019Z",
+  "updated_at": "2026-12-10T01:07:40.937Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -412,6 +412,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-09T23:03:52.019Z",
       "published_at": "2026-12-09T23:03:52.019Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-239f5048447cf300b628",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07047380",
+        "name": "Grafičko-medijska škola",
+        "place": "Beograd",
+        "maticni_broj": "07047380"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Odgovor broj 01-1151/1 na zahtev zaveden pod brojem 01-979/2",
+      "summary": "U dopisu od 8. decembra 2026, povodom zahteva podnetog 28. oktobra 2026. i zavedenog 29. oktobra 2026, škola navodi da dostavlja skeniranu dokumentaciju o ekskurzijama i studijskim putovanjima 2021–2026. Za 2020. navodi da postupak nabavke i realizacije putovanja nije sproveden zbog epidemije. Navodi i dostavu ugovora o donacijama 2020–2026, izvoda računa, otpremnica i zapisnika o prijemu robe. U pregledanom programu putovanja agencije Caravan Travel za Italiju u oktobru 2025. navedena je cena aranžmana od 48.000 dinara po učeniku; sam program ne potvrđuje realizaciju ili iznos stvarnih uplata. Dopis i program privatno su sačuvani i pregledani. Još devet PDF priloga i četiri dokumenta dostavljena vezama čekaju pregled; potpunost i zakonitost nisu utvrđene. Originali nisu javno objavljeni.",
+      "received_on": "2026-12-09T12:41:15.000Z",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-10T01:07:40.937Z",
+      "published_at": "2026-12-10T01:07:40.937Z",
       "documents": []
     }
   ]
