@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:57:27.357Z",
+  "updated_at": "2026-12-10T11:02:06.046Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -448,6 +448,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-10T09:59:40.318Z",
       "published_at": "2026-12-10T09:59:40.318Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-933af7d9ee38efeefda1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07102763",
+        "name": "OŠ „Stanislav Binički“",
+        "place": "Jasika",
+        "maticni_broj": "07102763"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema i obaveštenje o produženju roka do 18. januara 2027.",
+      "summary": "U aktu broj 689-1/26 od 10. decembra 2026. škola potvrđuje da je 9. decembra primila zahtev za podatke o organu upravljanja i svim zaposlenima, zaveden pod brojem 689/26. Navodi da samo jedan zaposleni može da postupa po zahtevu, da je potrebno pronaći i pregledati veliki broj različitih dokumenata i izdvojiti podatke čiji je pristup zakonski ograničen. Najavljuje elektronsku dostavu najkasnije 18. januara 2027, uz obaveštenje o dokumentima koje ne poseduje i razmatranje delimičnog pristupa nakon izdvajanja zaštićenih podataka. Traženi podaci i dokumenti nisu dostavljeni ovom porukom. Ovo je sažetak navoda škole, bez ocene zakonitosti produženja. Original obaveštenja je privatno sačuvan; javna kopija još nije pripremljena.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T11:02:06.046Z",
+      "published_at": "2026-12-10T11:02:06.046Z",
       "documents": []
     }
   ]
