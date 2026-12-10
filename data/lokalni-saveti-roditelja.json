@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-09T18:21:42.000Z",
+  "updated_at": "2026-12-10T08:27:16Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -1084,14 +1084,14 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:31:50.000Z",
-      "received_at": null,
-      "deadline": null,
+      "received_at": "2026-12-10T06:18:01Z",
+      "deadline": "2026-12-25",
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70769.html",
       "id": "jls:70769",
       "source_url": "https://ljig.rs/opstina/контакти/",
       "documents": [],
-      "note": ""
+      "note": "Pisarnica je 10.12.2026. dostavila formalnu potvrdu o prijemu podneska u 07:18. Redovni rok 25.12.2026, uz mogućnost zakonskog produženja; sadržinski odgovor još nije dostavljen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70831",
@@ -1298,9 +1298,9 @@
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70696.html",
       "id": "jls:70696",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://kucevo.rs/lokalna-samouprava/radno-vreme-adresa-kontakt/",
       "documents": [],
-      "note": ""
+      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa Skupštine opštine; ponovno slanje još nije izvršeno."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70807",
@@ -1692,14 +1692,14 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:33:50.000Z",
-      "received_at": null,
+      "received_at": "2026-12-10T06:24:33Z",
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70319.html",
       "id": "jls:70319",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Ovlašćeno lice je 10.12.2026. u 07:24 potvrdilo prijem mejla. Tačno vreme prvobitnog prijema nije navedeno; rok se dodatno proverava. Dokumentacija još nije dostavljena."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70556",
@@ -1887,9 +1887,9 @@
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70980.html",
       "id": "jls:70980",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://prijepolje.ls.gov.rs/servisi/pristup-informacijama-od-javnog-znacaja",
       "documents": [],
-      "note": ""
+      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa za pristup informacijama; ponovno slanje još nije izvršeno."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71072",
@@ -3554,14 +3554,14 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:38:53.000Z",
-      "received_at": null,
+      "received_at": "2026-12-10T08:17:11Z",
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70220.html",
       "id": "go:70220",
       "source_url": "https://www.savskivenac.rs/kontakt",
       "documents": [],
-      "note": ""
+      "note": "Gradska opština je 10.12.2026. u 09:17 potvrdila prijem, evidentiranje zahteva i prosleđivanje nadležnoj službi. Tačno vreme prvobitnog prijema nije navedeno; rok se dodatno proverava. Dokumentacija još nije dostavljena."
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70238",
