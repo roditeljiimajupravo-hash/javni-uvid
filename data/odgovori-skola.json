@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T17:02:47.610Z",
+  "updated_at": "2026-12-10T18:01:01.907Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -700,6 +700,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T17:02:47.610Z",
       "published_at": "2026-12-10T17:02:47.610Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-fbdd4464706e59212a6b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07100949",
+        "name": "OŠ „Dragan Đoković Uča“",
+        "place": "Lađevci",
+        "maticni_broj": "07100949"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1441",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela da je zahtev zaveden pod brojem 1441 od istog datuma. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T18:01:01.907Z",
+      "published_at": "2026-12-10T18:01:01.907Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-b8e67dabe3b1ed440e232",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07104294",
+        "name": "OŠ „Muharem Kadriju“",
+        "place": "Veliki Trnovac",
+        "maticni_broj": "07104294"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Završno obaveštenje po zahtevu od 28. oktobra 2026.",
+      "summary": "Škola je 10. decembra 2026. navela da je pripremila i anonimizovala dokumentaciju i da ponuđeni neposredni uvid 9. novembra nije održan jer se, prema navodu škole, podnosilac nije pojavio. Ponudila je novi termin neposrednog uvida i zatražila preciziranje dokumenata, perioda i oblika kopija. Navodi da se već elektronska i anonimizovana dokumenta mogu dostaviti elektronski bez troškova fotokopiranja. U izvornom zahtevu je već tražena elektronska dostava i navedeni su periodi i vrste dokumenata. Ovom porukom dokumentacija nije dostavljena; sažetak ne predstavlja ocenu zakonitosti postupanja.",
+      "received_on": "2026-12-10",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-10T18:01:01.907Z",
+      "published_at": "2026-12-10T18:01:01.907Z",
       "documents": []
     }
   ]
