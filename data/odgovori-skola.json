@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T21:00:06.000Z",
+  "updated_at": "2026-12-10T22:06:21.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -808,6 +808,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T21:00:06.000Z",
       "published_at": "2026-12-10T21:00:06.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-4bdac71aae1eb0a6ed8e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137796",
+        "name": "Škola za osnovno i srednje obrazovanje „11. oktobar“",
+        "place": "Leskovac",
+        "maticni_broj": "07137796"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 926",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 926 od 10. decembra 2026. Tražena dokumentacija ovom porukom nije dostavljena.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T22:06:21.000Z",
+      "published_at": "2026-12-10T22:06:21.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ae05cbfe200f775afaf8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17031775",
+        "name": "OŠ „Veljko Dugošević“",
+        "place": "Turija",
+        "maticni_broj": "17031775"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1075",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1075 od 9. decembra 2026. Tražena dokumentacija ovom porukom nije dostavljena.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T22:06:21.000Z",
+      "published_at": "2026-12-10T22:06:21.000Z",
       "documents": []
     }
   ]
