@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T12:08:08.295Z",
+  "updated_at": "2026-12-10T13:04:57.448Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -484,6 +484,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T12:08:08.295Z",
       "published_at": "2026-12-10T12:08:08.295Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2bf384fbf59b6a8ec42b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08018731",
+        "name": "OŠ „Čeh Karolj“",
+        "place": "Ada",
+        "maticni_broj": "08018731"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 611-1/2026",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za pristup informacijama o školskom odboru i zaposlenima, upućenog 9. decembra 2026. Navodi da je zahtev zaveden 9. decembra 2026. pod brojem 611-1/2026. Traženi podaci i dokumenti nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-10T13:04:57.448Z",
+      "published_at": "2026-12-10T13:04:57.448Z",
       "documents": []
     }
   ]
