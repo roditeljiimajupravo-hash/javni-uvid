@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:55:59Z",
+  "updated_at": "2026-12-11T04:04:55Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1006,6 +1006,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T02:55:59Z",
       "published_at": "2026-12-11T02:55:59Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cf2856c8265734023fdf",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08061815",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Krivaja",
+        "maticni_broj": "08061815"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 623",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod delovodnim brojem 623 od 9. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T04:04:55Z",
+      "published_at": "2026-12-11T04:04:55Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c077ebb302b9bd10a054",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08143293",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Crvenka",
+        "maticni_broj": "08143293"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1076/01-01",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod delovodnim brojem 1076/01-01 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T04:04:55Z",
+      "published_at": "2026-12-11T04:04:55Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-05d622cd410debafabd7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07196849",
+        "name": "Tehnička škola sa domom učenika „Milentije Popović“",
+        "place": "Crna Trava",
+        "maticni_broj": "07196849"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1235",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod delovodnim brojem 1235. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T04:04:55Z",
+      "published_at": "2026-12-11T04:04:55Z",
       "documents": []
     }
   ]
