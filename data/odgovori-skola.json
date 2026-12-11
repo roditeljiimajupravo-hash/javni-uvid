@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:04:26.149Z",
+  "updated_at": "2026-12-11T02:04:56.701Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -916,6 +916,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-11T00:04:26.149Z",
       "published_at": "2026-12-11T00:04:26.149Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-4a55d2adbc90a9802f21",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137583",
+        "name": "OŠ „Desanka Maksimović“",
+        "place": "Grdelica (Varoš)",
+        "maticni_broj": "07137583"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 819",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod delovodnim brojem 819 od 10. decembra 2026. Traženi podaci i dokumenti ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T02:04:56.701Z",
+      "published_at": "2026-12-11T02:04:56.701Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-a5d7e091a28d60167610",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08005192",
+        "name": "OŠ „Nikola Tesla“",
+        "place": "Lipar",
+        "maticni_broj": "08005192"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 579/26",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela da je zaveden pod rednim brojem 579/26. Traženi podaci i dokumenti ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T02:04:56.701Z",
+      "published_at": "2026-12-11T02:04:56.701Z",
       "documents": []
     }
   ]
