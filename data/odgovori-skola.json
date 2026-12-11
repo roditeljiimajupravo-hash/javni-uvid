@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:00:39.000Z",
+  "updated_at": "2026-12-11T20:56:17.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1618,6 +1618,78 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T19:00:39.000Z",
       "published_at": "2026-12-11T19:00:39.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-955aabad50c78162d1a7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17820796",
+        "name": "OŠ „Dr Zoran Đinđić“",
+        "place": "Brzi Brod",
+        "maticni_broj": "17820796"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Delovodni broj nije naveden. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T20:56:17.000Z",
+      "published_at": "2026-12-11T20:56:17.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-fb5aa688287355afc7cd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08020914",
+        "name": "OŠ „Bratstvo-jedinstvo“",
+        "place": "Banatska Topola",
+        "maticni_broj": "08020914"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 337/2026",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 337/2026 od 10.12.2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T20:56:17.000Z",
+      "published_at": "2026-12-11T20:56:17.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ad062fa6b1cb10740427",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07102879",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Kruševac",
+        "maticni_broj": "07102879"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1466/26",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1466/26 od 10.12.2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T20:56:17.000Z",
+      "published_at": "2026-12-11T20:56:17.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8169545c328e4c4788ab",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08003998",
+        "name": "OŠ „22. juli“",
+        "place": "Krčedin",
+        "maticni_broj": "08003998"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 607",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 607 od 10.12.2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T20:56:17.000Z",
+      "published_at": "2026-12-11T20:56:17.000Z",
       "documents": []
     }
   ]
