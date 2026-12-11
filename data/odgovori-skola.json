@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:13:24Z",
+  "updated_at": "2026-12-11T16:19:09Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1564,6 +1564,24 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-11T16:13:24Z",
       "published_at": "2026-12-11T16:13:24Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-80332a24d7e494472329",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07127413",
+        "name": "OŠ „9. srpska brigada“",
+        "place": "Boljevac",
+        "maticni_broj": "07127413"
+      },
+      "topic": "Higijenska sredstva",
+      "title": "Odgovor škole o nabavci sapuna i toalet papira",
+      "summary": "U odgovoru primljenom 11. decembra 2026. škola opisuje nabavku sapuna i toalet papira od 1. januara 2020. do 31. avgusta 2026. Navodi da se nabavka finansira iz sredstava opštine i da se materijal odmah raspodeljuje za upotrebu. Škola navodi da nema zalihe ni magacin za tu namenu i da ne poseduje zbirne preglede nabavke, potrošnje i vrednosti. Uz odgovor je dostavila dokumentaciju. Pojedinačne stavke, iznosi i uplate još se proveravaju.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T16:19:09Z",
+      "published_at": "2026-12-11T16:19:09Z",
       "documents": []
     }
   ]
