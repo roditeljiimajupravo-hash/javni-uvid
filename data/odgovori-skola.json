@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T12:10:42.288Z",
+  "updated_at": "2026-12-11T13:02:11.130Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1330,6 +1330,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T11:00:39.933Z",
       "published_at": "2026-12-11T11:00:39.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-57f5d38b8c3957b3b1b1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07138458",
+        "name": "Tehnička škola „Nikola Tesla“",
+        "place": "Medveđa",
+        "maticni_broj": "07138458"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 753",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 753 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T13:02:11.130Z",
+      "published_at": "2026-12-11T13:02:11.130Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-78a3d964b850f6d729eb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174608",
+        "name": "OŠ „Nadežda Petrović“",
+        "place": "Sićevo",
+        "maticni_broj": "07174608"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 2686",
+      "summary": "Škola je potvrdila da je 11. decembra 2026. primila zahtev za podatke o školskom odboru i zaposlenima i zavela ga pod brojem 2686. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T13:02:11.130Z",
+      "published_at": "2026-12-11T13:02:11.130Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-4d2106a21c17dd478c0b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07524285",
+        "name": "Tehnička škola",
+        "place": "Mladenovac (Varoš)",
+        "maticni_broj": "07524285"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 3281",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 3281 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T13:02:11.130Z",
+      "published_at": "2026-12-11T13:02:11.130Z",
       "documents": []
     }
   ]
