@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:05:15.891Z",
+  "updated_at": "2026-12-11T15:16:14.878Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1510,6 +1510,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T15:05:15.891Z",
       "published_at": "2026-12-11T15:05:15.891Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ad6d3ebd051e18e9362a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174438",
+        "name": "OŠ „Radoje Domanović“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07174438"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda delovodnog broja – 60-1502/26",
+      "summary": "Škola je 11. decembra 2026. saopštila da je zahtev za podatke o školskom odboru i zaposlenima zaveden pod delovodnim brojem 60-1502/26. Ovim je dopunjena prethodna potvrda prijema od 10. decembra. Traženi podaci i dokumentacija nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T15:16:14.878Z",
+      "published_at": "2026-12-11T15:16:14.878Z",
       "documents": []
     }
   ]
