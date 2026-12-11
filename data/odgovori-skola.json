@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:04:56.701Z",
+  "updated_at": "2026-12-11T02:55:59Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -952,6 +952,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T02:04:56.701Z",
       "published_at": "2026-12-11T02:04:56.701Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1faf023ae10677f5e7ae",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07130228",
+        "name": "Škola za osnovno i srednje obrazovanje „Vidovdan“",
+        "place": "Bor",
+        "maticni_broj": "07130228"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1565",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1565. Traženi podaci i dokumenti ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T02:55:59Z",
+      "published_at": "2026-12-11T02:55:59Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-40f1e3fc56e91bdfe85fb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07177135",
+        "name": "Tehnička škola „Jovan Žujović“",
+        "place": "Gornji Milanovac",
+        "maticni_broj": "07177135"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 601",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 601 od 10. decembra 2026. Traženi podaci i dokumenti ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T02:55:59Z",
+      "published_at": "2026-12-11T02:55:59Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d39ae68210d705722d17",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09021370",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Sočanica",
+        "maticni_broj": "09021370"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 644/26",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 644/26 od 10. decembra 2026. Traženi podaci i dokumenti ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T02:55:59Z",
+      "published_at": "2026-12-11T02:55:59Z",
       "documents": []
     }
   ]
