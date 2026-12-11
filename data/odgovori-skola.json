@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:05:00.279Z",
+  "updated_at": "2026-12-11T09:05:20.445Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1186,6 +1186,60 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-11T07:05:00.279Z",
       "published_at": "2026-12-11T07:05:00.279Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-762997700fcc0ce722ee",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17908278",
+        "name": "Srednja medicinska i IT gimnazija",
+        "place": "Kragujevac",
+        "maticni_broj": "17908278"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka na 40 dana – broj 746",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva, zavedenog pod brojem 746 od istog dana. Zatražila je produženje roka na 40 dana od prijema zahteva, navodeći obim dokumentacije, redovne poslove i ograničene administrativne kapacitete. Navodi da će nastojati da postupi što pre. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T09:05:20.445Z",
+      "published_at": "2026-12-11T09:05:20.445Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-577a965ce7d6db04a2c9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07120435",
+        "name": "OŠ „Anta Bogićević“",
+        "place": "Loznica",
+        "maticni_broj": "07120435"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka do 19. januara 2027.",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva zavedenog pod brojem 1502/26 od istog dana. Navela je da zbog obima dokumentacije i vremena potrebnog za prikupljanje, selekciju i proveru podataka ne može da odgovori u roku od 15 dana. Najavila je dostavu najkasnije do 19. januara 2027. Traženi podaci i dokumentacija još nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T09:05:20.445Z",
+      "published_at": "2026-12-11T09:05:20.445Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-010927a4351d61c2a14c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07350686",
+        "name": "Srednja škola „Sveti Sava“",
+        "place": "Loznica",
+        "maticni_broj": "07350686"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka – broj 749",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva zavedenog pod brojem 749 i zatražila produženje roka zbog obimne dokumentacije. Novi rok nije naveden, a traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T09:05:20.445Z",
+      "published_at": "2026-12-11T09:05:20.445Z",
       "documents": []
     }
   ]
