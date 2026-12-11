@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:19:09Z",
+  "updated_at": "2026-12-11T19:00:39.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1582,6 +1582,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-11T16:19:09Z",
       "published_at": "2026-12-11T16:19:09Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-3f996b878279108cdeeb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07171447",
+        "name": "Gimnazija „Vuk Karadžić“",
+        "place": "Loznica",
+        "maticni_broj": "07171447"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1342",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1342 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T19:00:39.000Z",
+      "published_at": "2026-12-11T19:00:39.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-0d7a8efde90fce3aaff2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17042173",
+        "name": "OŠ „Stevan Filipović“",
+        "place": "Radalj",
+        "maticni_broj": "17042173"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 585",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 585 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T19:00:39.000Z",
+      "published_at": "2026-12-11T19:00:39.000Z",
       "documents": []
     }
   ]
