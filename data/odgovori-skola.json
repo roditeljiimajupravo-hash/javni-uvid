@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:02:03.176Z",
+  "updated_at": "2026-12-11T15:05:15.891Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 550,
-      "confirmed_responses": 0,
+      "confirmed_responses": 1,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -1474,6 +1474,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T14:02:03.176Z",
       "published_at": "2026-12-11T14:02:03.176Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ab203b657fb7477fce99",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07116357",
+        "name": "OŠ „Cvetin Brkić“",
+        "place": "Glušci",
+        "maticni_broj": "07116357"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava dokumentacije – akt broj 1419",
+      "summary": "Škola je 11. decembra 2026. dostavila odgovor na zahtev zaveden pod brojem 1410 od 9. decembra 2026. Privatno je sačuvano 60 datoteka, uključujući tabele podataka o školskom odboru i zaposlenima, dokumente o imenovanju odbora i izboru predsednika, pravilnik o sistematizaciji i 53 PDF datoteke iz fascikle diploma. Pregledane su tekstualne verzije dve tabele. Škola navodi da je zaštitila privatne podatke. Potpunost odgovora, sve pojedinačne isprave i zaštita podataka još se proveravaju; javne kopije nisu objavljene.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-11T15:05:15.891Z",
+      "published_at": "2026-12-11T15:05:15.891Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-5442cfbdb8ddeb85188b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08025398",
+        "name": "OŠ „Karolina Karas“",
+        "place": "Horgoš",
+        "maticni_broj": "08025398"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 02-468/2026",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela da je zaveden pod brojem 02-468/2026 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T15:05:15.891Z",
+      "published_at": "2026-12-11T15:05:15.891Z",
       "documents": []
     }
   ]
