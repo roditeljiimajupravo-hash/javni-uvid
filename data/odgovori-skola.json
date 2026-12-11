@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:02:55Z",
+  "updated_at": "2026-12-11T11:00:39.933Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1276,6 +1276,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T10:02:55Z",
       "published_at": "2026-12-11T10:02:55Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2c5be4793b5b68a1f2b4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08003971",
+        "name": "OŠ „Dr Đorđe Natošević“",
+        "place": "Novi Slankamen",
+        "maticni_broj": "08003971"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1219",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1219 od 10. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T11:00:39.933Z",
+      "published_at": "2026-12-11T11:00:39.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-61e536e99300b7f57568",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17042165",
+        "name": "OŠ „Braća Ribar“",
+        "place": "Donja Borina",
+        "maticni_broj": "17042165"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 676",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 676 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T11:00:39.933Z",
+      "published_at": "2026-12-11T11:00:39.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2e340b0a531b99dda4d9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07130074",
+        "name": "OŠ „Petar Radovanović“",
+        "place": "Zlot",
+        "maticni_broj": "07130074"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1353",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1353 od 9. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T11:00:39.933Z",
+      "published_at": "2026-12-11T11:00:39.933Z",
       "documents": []
     }
   ]
