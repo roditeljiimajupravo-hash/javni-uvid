@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T13:02:11.130Z",
+  "updated_at": "2026-12-11T14:02:03.176Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1384,6 +1384,96 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T13:02:11.130Z",
       "published_at": "2026-12-11T13:02:11.130Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-905e2ae37adf299c5075",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08029202",
+        "name": "OŠ „Mlada pokolenja“",
+        "place": "Kovačica",
+        "maticni_broj": "08029202"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1337//2026",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1337//2026 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T14:02:03.176Z",
+      "published_at": "2026-12-11T14:02:03.176Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2062078bd6ac7a335bfd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07007191",
+        "name": "OŠ „Živomir Savković“",
+        "place": "Kovačevac",
+        "maticni_broj": "07007191"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1088",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1088 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T14:02:03.176Z",
+      "published_at": "2026-12-11T14:02:03.176Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9790c48877dd05e3d8ad",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07007205",
+        "name": "OŠ „Kosta Đukić“",
+        "place": "Mladenovac (Varoš)",
+        "maticni_broj": "07007205"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj P-535",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem P-535 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T14:02:03.176Z",
+      "published_at": "2026-12-11T14:02:03.176Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1091c07a9d71c54879e0",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07007183",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Mladenovac (Varoš)",
+        "maticni_broj": "07007183"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 2200",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 2200 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T14:02:03.176Z",
+      "published_at": "2026-12-11T14:02:03.176Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ee65e0bf537e34ea76f7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07129203",
+        "name": "OŠ „12. septembar“",
+        "place": "Negotin",
+        "maticni_broj": "07129203"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 904/2026",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 904/2026 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T14:02:03.176Z",
+      "published_at": "2026-12-11T14:02:03.176Z",
       "documents": []
     }
   ]
