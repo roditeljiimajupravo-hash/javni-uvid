@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:02:25.707Z",
+  "updated_at": "2026-12-11T16:13:24Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1546,6 +1546,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T16:02:25.707Z",
       "published_at": "2026-12-11T16:02:25.707Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-88e32ba7696bad203e71",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08020884",
+        "name": "OŠ „Ivo Lola Ribar“",
+        "place": "Novi Kozarci",
+        "maticni_broj": "08020884"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Odgovor škole 610-395/2026",
+      "summary": "Škola navodi da je 4. novembra 2026. primila zahtev i zavela ga pod brojem 610-364/2026. U odgovoru od 11. decembra navodi da tražene informacije i dokumenta čuva u finansijskoj dokumentaciji i arhivi škole. Dostava je stigla u više poruka. Odgovor obuhvata sportske prostore, fizičko-tehničko obezbeđenje, higijenu, ekskurzije i izlete, i donacije. Potpunost dostave po pojedinačnim tačkama još je u proveri.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T16:13:24Z",
+      "published_at": "2026-12-11T16:13:24Z",
       "documents": []
     }
   ]
