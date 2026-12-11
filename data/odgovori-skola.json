@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T04:04:55Z",
+  "updated_at": "2026-12-11T05:00:53.091Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1060,6 +1060,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T04:04:55Z",
       "published_at": "2026-12-11T04:04:55Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-92e075a2e593c98561f1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07067623",
+        "name": "Srednja škola",
+        "place": "Barajevo",
+        "maticni_broj": "07067623"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1848",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1848 od 9. decembra 2026.. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T05:00:53.091Z",
+      "published_at": "2026-12-11T05:00:53.091Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-366b6131319cd1cddbcd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07129696",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Kladovo",
+        "maticni_broj": "07129696"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 525/I",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 525/I. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T05:00:53.091Z",
+      "published_at": "2026-12-11T05:00:53.091Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-3b6c93f3d9b99020ac62",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08031908",
+        "name": "OŠ „Dušan Jerković“",
+        "place": "Banatski Karlovac",
+        "maticni_broj": "08031908"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 370/2026",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 370/2026 od 10. decembra 2026.. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T05:00:53.091Z",
+      "published_at": "2026-12-11T05:00:53.091Z",
       "documents": []
     }
   ]
