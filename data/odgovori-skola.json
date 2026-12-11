@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:07:47.551Z",
+  "updated_at": "2026-12-11T00:04:26.149Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -898,6 +898,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-10T23:07:47.551Z",
       "published_at": "2026-12-10T23:07:47.551Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-baefd04df7910617a6c1",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07138946",
+        "name": "Gimnazija „Bora Stanković“",
+        "place": "Vranje",
+        "maticni_broj": "07138946"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Dostava dokumentacije po zahtevu od 30. oktobra 2026.",
+      "summary": "Škola je 10. decembra 2026. dostavila vezu za preuzimanje dokumentacije po zahtevu od 30. oktobra 2026. i navela produženje roka od 5. novembra, zavodni broj 1494. Paket je privatno arhiviran uz proveru veličine i kontrolnih suma. Sadržaj pojedinačnih dokumenata, potpunost odgovora i javne kopije još čekaju pregled. Navod škole o kompletnoj dokumentaciji nije nezavisno potvrđen.",
+      "received_on": "2026-12-10",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T00:04:26.149Z",
+      "published_at": "2026-12-11T00:04:26.149Z",
       "documents": []
     }
   ]
