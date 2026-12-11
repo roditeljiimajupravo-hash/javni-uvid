@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T06:07:30.954Z",
+  "updated_at": "2026-12-11T07:05:00.279Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1150,6 +1150,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T06:07:30.954Z",
       "published_at": "2026-12-11T06:07:30.954Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-57c17d947028ca4c8302",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07114893",
+        "name": "OŠ „Boško Đuričić“",
+        "place": "Jagodina",
+        "maticni_broj": "07114893"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1327",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je delovodni broj 1327 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T07:05:00.279Z",
+      "published_at": "2026-12-11T07:05:00.279Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-5072ee1e544095af1f1e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08018499",
+        "name": "Tehnička škola Ada",
+        "place": "Ada",
+        "maticni_broj": "08018499"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka do 15. januara 2027.",
+      "summary": "Škola je aktom broj 3-244/2026-1 od 11. decembra 2026. navela da je zahtev primila 9. decembra u 14.17 i zavela 10. decembra pod brojem 1257/2026. Pozivajući se na član 16. stav 4. Zakona o slobodnom pristupu informacijama od javnog značaja, najavila je dostavu do 15. januara 2027. zbog obima zahteva, prikupljanja i pregleda dokumentacije, zaštite podataka, skeniranja i ograničenih kadrovskih kapaciteta. Tražena dokumentacija još nije dostavljena. Javna kopija obaveštenja nije objavljena.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-11T07:05:00.279Z",
+      "published_at": "2026-12-11T07:05:00.279Z",
       "documents": []
     }
   ]
