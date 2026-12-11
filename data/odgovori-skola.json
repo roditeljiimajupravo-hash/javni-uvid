@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T20:56:17.000Z",
+  "updated_at": "2026-12-11T22:04:44.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,7 +8,7 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 550,
+      "confirmed_sent": 600,
       "confirmed_responses": 1,
       "request_documents": [
         {
@@ -1690,6 +1690,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T20:56:17.000Z",
       "published_at": "2026-12-11T20:56:17.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1f9ee2fbee159fab94d1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07007175",
+        "name": "OŠ „Bisa Simić“",
+        "place": "Velika Krsna",
+        "maticni_broj": "07007175"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva",
+      "summary": "Škola je 11. decembra 2026. potvrdila da je primila i evidentirala zahtev za podatke o školskom odboru i zaposlenima. Najavila je obaveštenje o postupanju po zahtevu u zakonskom roku. Delovodni broj nije naveden; traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T22:04:44.000Z",
+      "published_at": "2026-12-11T22:04:44.000Z",
       "documents": []
     }
   ]
