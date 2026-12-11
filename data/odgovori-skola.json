@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:01:21.418Z",
+  "updated_at": "2026-12-11T06:07:30.954Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1114,6 +1114,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T05:00:53.091Z",
       "published_at": "2026-12-11T05:00:53.091Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d214abe29732ff61ca96",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17663542",
+        "name": "Osnovna muzička škola „Vladimir Đorđević“",
+        "place": "Aleksinac",
+        "maticni_broj": "17663542"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 756/26",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 756/26 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T06:07:30.954Z",
+      "published_at": "2026-12-11T06:07:30.954Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cc34f327ebcc43707ecb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07089104",
+        "name": "OŠ „Aleksa Šantić“",
+        "place": "Kaluđerica",
+        "maticni_broj": "07089104"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1967",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Zahtev je zaveden pod brojem 1967 od 10. decembra 2026. Traženi podaci i dokumentacija ovom porukom nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T06:07:30.954Z",
+      "published_at": "2026-12-11T06:07:30.954Z",
       "documents": []
     }
   ]
