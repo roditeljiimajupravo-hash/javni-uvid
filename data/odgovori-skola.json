@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:05:20.445Z",
+  "updated_at": "2026-12-11T10:02:55Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1240,6 +1240,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-11T09:05:20.445Z",
       "published_at": "2026-12-11T09:05:20.445Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-354b19f492a13f012456",
+      "school": {
+        "id": "MB-17918079",
+        "name": "Saobraćajno-tehnička škola „12. februar“",
+        "place": "Niš (Crveni Krst)",
+        "maticni_broj": "17918079"
+      },
+      "title": "Potvrda prijema zahteva – broj 01-2423",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela zavodni broj 01-2423 od 10. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T10:02:55Z",
+      "published_at": "2026-12-11T10:02:55Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-18ab68a0c0dcb917bccf",
+      "school": {
+        "id": "MB-08126852",
+        "name": "OŠ „Aranj Janoš“",
+        "place": "Trešnjevac",
+        "maticni_broj": "08126852"
+      },
+      "title": "Potvrda prijema zahteva – broj 536/2026-2",
+      "summary": "Škola je aktom 536/2026-2 od 11. decembra 2026. potvrdila prijem zahteva 10. decembra i zavođenje pod brojem 536/2026-1. Najavila je postupanje u zakonskom roku. Traženi podaci i dokumentacija još nisu dostavljeni.",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T10:02:55Z",
+      "published_at": "2026-12-11T10:02:55Z",
       "documents": []
     }
   ]
