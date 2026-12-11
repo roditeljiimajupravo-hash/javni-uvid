@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:16:14.878Z",
+  "updated_at": "2026-12-11T16:02:25.707Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1528,6 +1528,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T15:16:14.878Z",
       "published_at": "2026-12-11T15:16:14.878Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-3b7270ed9eb5544c0d41",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17918010",
+        "name": "Srednja škola",
+        "place": "Nova Varoš",
+        "maticni_broj": "17918010"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 2278",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima i navela da je zaveden pod brojem 2278 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-11T16:02:25.707Z",
+      "published_at": "2026-12-11T16:02:25.707Z",
       "documents": []
     }
   ]
