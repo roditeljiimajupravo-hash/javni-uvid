@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:04:38.928Z",
+  "updated_at": "2026-12-12T21:58:09.082Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 700,
-      "confirmed_responses": 1,
+      "confirmed_responses": 2,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -5613,6 +5613,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-12T20:04:38.928Z",
       "published_at": "2026-12-12T20:04:38.928Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d02a810f2f306e845973",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07047916",
+        "name": "OŠ „14. oktobar“",
+        "place": "Barič",
+        "maticni_broj": "07047916"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o trenutnoj nedostupnosti dokumentacije",
+      "summary": "Škola je 12. decembra 2026. saopštila da je usled katastrofe koja je pogodila Barič ostala bez školskog objekta i da trenutno ne raspolaže dokumentacijom i podacima traženim u zahtevu o školskom odboru i zaposlenima. Škola moli za razumevanje. Uz poruku nisu dostavljeni dokumenti. Ovo je sažetak navoda škole o trenutnim okolnostima, a ne nezavisna potvrda stanja objekta ili dokumentacije.",
+      "received_on": "2026-12-12",
+      "status": "ne_poseduje",
+      "reviewed_at": "2026-12-12T21:58:09.082Z",
+      "published_at": "2026-12-12T21:58:09.082Z",
       "documents": []
     }
   ]
