@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T01:06:25.133Z",
+  "updated_at": "2026-12-12T02:02:09.902Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1834,6 +1834,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T01:06:25.133Z",
       "published_at": "2026-12-12T01:06:25.133Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c3967225d4776cbe759b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07274360",
+        "name": "Elektrotehnička škola „Nikola Tesla“",
+        "place": "Niš (Crveni Krst)",
+        "maticni_broj": "07274360"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka – broj 01-1250",
+      "summary": "Škola je 11. decembra 2026. obavestila podnosioca da je zahtev primila i zavela 10. decembra 2026. pod brojem 01-1250. Zatražila je produženje roka zbog obima tražene dokumentacije i tekućih poslova; navodi da ima 123 zaposlena. Konkretan novi rok nije naveden. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T02:02:09.902Z",
+      "published_at": "2026-12-12T02:02:09.902Z",
       "documents": []
     }
   ]
