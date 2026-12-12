@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:13:26Z",
+  "updated_at": "2026-12-12T16:16:32Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5450,6 +5450,42 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-12T16:13:26Z",
       "published_at": "2026-12-12T16:13:26Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-0a87ded307404427d8dc",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08677301",
+        "name": "OŠ „Desanka Maksimović“",
+        "place": "Kovin",
+        "maticni_broj": "08677301"
+      },
+      "topic": "Sportski prostori i obezbeđenje",
+      "title": "Odgovor škole 504/3-2026",
+      "summary": "U aktu 504/3-2026 od 30. novembra, dostavljenom 11. decembra, škola navodi da ima fiskulturnu salu i sportski teren koje ne izdaje trećim licima. Škola navodi da nije angažovala fizičko-tehničko obezbeđenje. U okviru iste dostave škola je uputila i na drugu dokumentaciju, čiji je pregled u toku.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T16:16:32Z",
+      "published_at": "2026-12-12T16:16:32Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9c1ba5d4ef44b7298795",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004052",
+        "name": "MŠ „Davorin Jenko“",
+        "place": "Beograd (Rakovica)",
+        "maticni_broj": "07004052"
+      },
+      "topic": "Roditeljske uplate i donacije",
+      "title": "Dopuna pregleda predmeta 01-171/2026 – stavke u kartici prihoda",
+      "summary": "U aktu 197 od 4. decembra 2026, u predmetu 01-171/2026, škola navodi da od 28. oktobra 2021. do 28. oktobra 2026. nije organizovala ekskurzije i izlete. U dostavljenoj kartici prihoda za 2026. nalaze se tri knjiženja od 28. oktobra sa opisom studijskog putovanja u Italiju. Iz opisa knjiženja nisu utvrđeni organizator, realizacija i klasifikacija putovanja. Za to su potrebni program i odgovarajuća prateća dokumentacija.",
+      "received_on": "2026-12-04",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T16:16:32Z",
+      "published_at": "2026-12-12T16:16:32Z",
       "documents": []
     }
   ]
