@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T21:58:09.082Z",
+  "updated_at": "2026-12-12T22:59:06.226Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5631,6 +5631,24 @@
       "status": "ne_poseduje",
       "reviewed_at": "2026-12-12T21:58:09.082Z",
       "published_at": "2026-12-12T21:58:09.082Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-fca2d4cabbf2cd761e601",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07038739",
+        "name": "OŠ „Nikola Tesla“",
+        "place": "Skela",
+        "maticni_broj": "07038739"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Izjašnjenje o vremenu slanja zahteva i najava odgovora",
+      "summary": "Škola je 12. decembra 2026. izrazila nezadovoljstvo zbog vremena slanja zahteva u okolnostima tragedije na području Obrenovca i navela da će na zahtev odgovoriti u skladu sa zakonom. Tražena dokumentacija nije dostavljena; rok i delovodni broj nisu navedeni.",
+      "received_on": "2026-12-12",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T22:59:06.226Z",
+      "published_at": "2026-12-12T22:59:06.226Z",
       "documents": []
     }
   ]
