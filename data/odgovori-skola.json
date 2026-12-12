@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:19:46.000Z",
+  "updated_at": "2026-12-12T16:13:26Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5414,6 +5414,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T14:18:03.103Z",
       "published_at": "2026-12-12T14:19:46.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f892370536ac68a96858",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07127804",
+        "name": "Tehnička škola",
+        "place": "Knjaževac",
+        "maticni_broj": "07127804"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Odgovor škole, akt 463/1",
+      "summary": "Tehnička škola u Knjaževcu navodi da je zahtev primila i zavela 6. novembra 2026. U aktu 463/1 od 11. decembra izjasnila se o sportskim prostorima, obezbeđenju, nabavci higijenskih sredstava, ekskurzijama i donacijama. Uz propratni akt škola je uputila na odvojenu elektronsku dostavu dokumentacije. Pregled potpunosti je otvoren.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T16:13:26Z",
+      "published_at": "2026-12-12T16:13:26Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-94dad2046644b325367a",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09023569",
+        "name": "OŠ „Desanka Maksimović“",
+        "place": "Kosovska Mitrovica",
+        "maticni_broj": "09023569"
+      },
+      "topic": "Higijenska sredstva",
+      "title": "Dostava dopune odgovora o nabavci higijenskih sredstava",
+      "summary": "Škola je 11. decembra dostavila dopis, popunjenu kontrolnu tabelu i skenirane račune o nabavci higijenskih sredstava za period od 2021. do 2026. U dopisu navodi da radi u prostorijama druge škole i da joj deo ranije dokumentacije nije dostupan. Potpunost dostave, pojedinačne stavke i iznosi još su u proveri.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T16:13:26Z",
+      "published_at": "2026-12-12T16:13:26Z",
       "documents": []
     }
   ]
