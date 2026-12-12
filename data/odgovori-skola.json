@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:04:44.000Z",
+  "updated_at": "2026-12-12T00:07:58.500Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1708,6 +1708,78 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-11T22:04:44.000Z",
       "published_at": "2026-12-11T22:04:44.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-08f5b22d152404c45dc2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07352689",
+        "name": "Ekonomsko-trgovinska škola",
+        "place": "Kruševac",
+        "maticni_broj": "07352689"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 953",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 953 od 9. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T00:07:58.500Z",
+      "published_at": "2026-12-12T00:07:58.500Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-6d02b76627d6909a9bef",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07151225",
+        "name": "OŠ „Stanislav Sremčević“",
+        "place": "Kragujevac",
+        "maticni_broj": "07151225"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 01-1683",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 01-1683 od 9. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T00:07:58.500Z",
+      "published_at": "2026-12-12T00:07:58.500Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-35ef25185242cdefec5b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07146434",
+        "name": "OŠ „Milan Blagojević“",
+        "place": "Lučani (Varošica)",
+        "maticni_broj": "07146434"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 966",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 966 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T00:07:58.500Z",
+      "published_at": "2026-12-12T00:07:58.500Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7059f44467a39c314969",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08005249",
+        "name": "Srednja tehnička škola „Mihajlo Pupin“",
+        "place": "Kula",
+        "maticni_broj": "08005249"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 6-611-686",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 6-611-686. Datum zavođenja nije naveden. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T00:07:58.500Z",
+      "published_at": "2026-12-12T00:07:58.500Z",
       "documents": []
     }
   ]
