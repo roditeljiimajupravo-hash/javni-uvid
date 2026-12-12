@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:05:33.983Z",
+  "updated_at": "2026-12-12T10:56:25.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1960,6 +1960,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T10:05:33.983Z",
       "published_at": "2026-12-12T10:05:33.983Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-804fdf553e7fca14f344",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07120435",
+        "name": "OŠ „Anta Bogićević“",
+        "place": "Loznica",
+        "maticni_broj": "07120435"
+      },
+      "topic": "Donacije",
+      "title": "Odgovor o prihodima od donacija – tačka E",
+      "summary": "Škola je 7. decembra 2026. navela da ne poseduje tražene informacije za tačke E1–E6 o prihodima od donacija u periodu od 28.10.2021. do 28.10.2026. To obuhvata dokumente o primljenim davanjima, osnovu prihvatanja, knjigovodstvenoj evidenciji, nameni i korišćenju donacija, planovima i izveštajima i prikupljanju roditeljskih uplata. Škola navodi da je odgovore na druge tačke dostavljala sukcesivno i da je postupila u produženom roku do 7. decembra. Uz ovu poruku nema priloga. Sažetak se odnosi samo na tačku E; ne predstavlja nezavisnu potvrdu da donacija nije bilo niti ocenu potpunosti ostalih tačaka.",
+      "received_on": "2026-12-07",
+      "status": "ne_poseduje",
+      "reviewed_at": "2026-12-12T10:56:25.000Z",
+      "published_at": "2026-12-12T10:56:25.000Z",
       "documents": []
     }
   ]
