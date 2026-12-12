@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:16:32Z",
+  "updated_at": "2026-12-12T19:20:03.507Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5487,6 +5487,61 @@
       "reviewed_at": "2026-12-12T16:16:32Z",
       "published_at": "2026-12-12T16:16:32Z",
       "documents": []
+    },
+    {
+      "id": "ODG-a7169aaa0fd1c108b03a",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08220646",
+        "name": "OŠ „Đura Jakšić“",
+        "place": "Perlez",
+        "maticni_broj": "08220646"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Perlez – odgovor 674/26 o sali, obezbeđenju, higijeni, ekskurzijama i donacijama",
+      "summary": "Škola je 10. decembra 2026. dostavila akt 674/26 na 16 strana i dve arhive uz zahtev od 5. novembra. Odlukom 7-45/26 od 9. septembra sala je data na besplatno korišćenje sportskim klubovima. Ugovor sa društvom Polar Security od 1. oktobra 2024. navodi cenu radnog sata od 700 dinara bez PDV-a, odnosno 840 dinara sa PDV-om. Škola navodi da roditelji ne finansiraju obezbeđenje i da između 28. oktobra 2021. i 28. oktobra 2026. nije organizovala ekskurzije i izlete. Dostavljene isprave beleže donaciju 23 školske stolice i prijem nastavnog robota vrednog 22.200 dinara. Ugovor o donaciji predviđa i seminar od 8.000 dinara po nastavniku. Javno su dostupni akt, izvodi iz pet pratećih isprava, stavke sa 36 fotografija računa za higijenu i popis svih 425 stavki u arhivama. Pregled potpunosti dostave je u toku.",
+      "received_on": "2026-12-10",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T19:19:43.972Z",
+      "published_at": "2026-12-12T19:19:43.972Z",
+      "documents": [
+        {
+          "id": "DOK-08220646-674-26-AKT",
+          "title": "Akt škole 674/26 od 10. decembra 2026. – javna kopija svih 16 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-akt.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "ecd336eff93e371fd09a8e9ad512775f4ff649928f144c1acb8175abc17000b5",
+          "size_bytes": 680447
+        },
+        {
+          "id": "DOK-08220646-674-26-ISPRAVE",
+          "title": "Odluka o sali, ugovorena cena obezbeđenja i isprave o donacijama – pet izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-isprave.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "6321a0f4b21077444e4978f714023ee23de528b732e45a21c378312989df057c",
+          "size_bytes": 581341
+        },
+        {
+          "id": "DOK-08220646-674-26-POPIS",
+          "title": "Popis svih 425 stavki u dve arhive, sa označenim ponavljanjima",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-popis.csv",
+          "mime_type": "text/csv",
+          "content_kind": "izvod",
+          "sha256": "b9747ce5d9a766f5154ac72e41f4f7b694365207ea0b0f1790d8aaec85475fab",
+          "size_bytes": 27807
+        },
+        {
+          "id": "DOK-08220646-674-26-RACUNI",
+          "title": "Sapun i toalet papir – stavke sa 36 fotografija računa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-racuni.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "3479c12e1c3b6e822321721b54e04c2e0f057aa56dd938288f90ef1cee75db40",
+          "size_bytes": 818990
+        }
+      ]
     }
   ]
 }
