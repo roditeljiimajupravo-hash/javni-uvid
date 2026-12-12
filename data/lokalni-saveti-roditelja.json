@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-10T08:27:16Z",
+  "updated_at": "2026-12-12T08:29:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -96,14 +96,14 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:27:03.000Z",
-      "received_at": null,
-      "deadline": null,
+      "received_at": "2026-12-09",
+      "deadline": "2026-12-24",
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80144.html",
       "id": "jls:80144",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Prijem potvrđen 11.12.2026; iz prosleđene poruke Skupštine vidi se da je zahtev bio kod organa najkasnije 09.12.2026. u 18:31. Najavljena dostava i zatraženo produženje zbog obima posla, bez konkretnog naknadnog roka; produženje nije potvrđeno. Dokumenata nema."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80152",
@@ -307,12 +307,12 @@
       "sent_at": "2026-12-09T17:27:41.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80039.html",
       "id": "jls:80039",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Odgovor sekretara Skupštine 11.12.2026: od školske 2024/25. opštinski savet roditelja nije formiran ni za jedan nivo obrazovanja; saveti postoje na nivou pojedinačnih ustanova. Dokumenti i izjašnjenje po preostalim tačkama nisu dostavljeni. Tačan datum prijema zahteva nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80098",
@@ -1637,12 +1637,23 @@
       "sent_at": "2026-12-09T17:33:34.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70572.html",
       "id": "jls:70572",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Rešenje 022-53/2025-I — javna tekstualna kopija",
+          "url": "https://github.com/roditeljiimajupravo-hash/javni-uvid/blob/efdc5dc27fcde814d11067ac4677fd695dd9438f/obrasci/lsr/odgovori/kladovo-2025-2026.html",
+          "received_on": "2026-12-10"
+        },
+        {
+          "title": "Rešenje 020-52/2026-I — javna tekstualna kopija",
+          "url": "https://github.com/roditeljiimajupravo-hash/javni-uvid/blob/f5540f3551431551b98d320649724eefbbc62179/obrasci/lsr/odgovori/kladovo-2026-2027.html",
+          "received_on": "2026-12-10"
+        }
+      ],
+      "note": "Dana 10.12.2026. primljena dva rešenja o imenovanju saveta, za 2025/26. i 2026/27. U aktu iz 2025. naslov i tačka II navode 2025/26, a tačka I 2024/25. Za obe godine navedeno osam ustanova. Nisu dostavljeni ostali traženi dokumenti niti je potvrđen tačan datum prijema zahteva."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70785",
@@ -3402,14 +3413,14 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:38:08.000Z",
-      "received_at": null,
-      "deadline": null,
+      "received_at": "2026-12-09",
+      "deadline": "2026-12-24",
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70149.html",
       "id": "go:70149",
       "source_url": "https://zvezdara.rs/javnost-rada/informator-o-radu/",
       "documents": [],
-      "note": ""
+      "note": "Potvrda 10.12.2026: zahtev zaveden 09.12.2026. kod Uprave i Skupštine GO, prosleđen nadležnim odeljenjima. Redovni rok 24.12.2026. uz proveru eventualnog produženja; sadržinski odgovor nije dostavljen."
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70157",
