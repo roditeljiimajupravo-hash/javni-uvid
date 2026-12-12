@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:12:50.000Z",
+  "updated_at": "2026-12-12T14:13:15.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -4824,6 +4824,168 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-12T14:12:27Z",
       "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-79da060e2a2e37bdcceb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07158815",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Velika Plana",
+        "maticni_broj": "07158815"
+      },
+      "topic": "Zapisnici i školski akti",
+      "title": "Zahtev zaveden pod brojem 2153, škola primila i ispravku",
+      "summary": "Škola je 4. decembra 2026. potvrdila da je zavela zahtev za elektronske kopije školskih akata i zapisnika. Istog dana potvrdila je i da će predmetu pridružiti ispravku koja se odnosi na školsku 2025/26. godinu. U tim porukama nije dostavila tražene kopije.",
+      "received_on": "2026-12-04",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1e583ac6cda97eeb6d22",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004052",
+        "name": "Muzička škola „Davorin Jenko“",
+        "place": "Beograd",
+        "maticni_broj": "07004052"
+      },
+      "topic": "Propozicije muzičkog takmičenja",
+      "title": "Škola potvrdila prijem pitanja o dostupnosti propozicija",
+      "summary": "Muzička škola „Davorin Jenko“ potvrdila je prijem dopisa od 3. decembra o važećim adresama propozicija međunarodnog takmičenja i evidenciji promena na sajtu škole. Najavila je odgovor nakon provere činjenica. U ovoj poruci nije poslala tražene adrese ili dokumente.",
+      "received_on": "2026-12-04",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-366664dc9be002a86e93",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004486",
+        "name": "OŠ „Stevan Dukić“",
+        "place": "Beograd",
+        "maticni_broj": "07004486"
+      },
+      "topic": "Ekskurzije, izleti i donacije",
+      "title": "Škola poslala privremenu vezu za preuzimanje dokumentacije",
+      "summary": "Škola je 3. decembra saopštila da je pripremila dokumentaciju po zahtevu primljenom 29. oktobra i poslala vezu za preuzimanje sa rokom važenja od tri dana. Ponudila je drugi način dostave u slučaju tehničkih poteškoća. Potpunost paketa proverava se odvojeno.",
+      "received_on": "2026-12-03",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bf321b68137701b34149",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029691",
+        "name": "OŠ „Radoje Domanović“",
+        "place": "Novi Beograd",
+        "maticni_broj": "07029691"
+      },
+      "topic": "Prokišnjavanje i stanje školske zgrade",
+      "title": "Škola na Novom Beogradu o prokišnjavanju i inspekcijskim pregledima",
+      "summary": "U odgovoru na dopis od 2. decembra škola navodi da problem prokišnjavanja traje više od deset godina. Prema njenim navodima, otklonjen je kvar na električnim instalacijama u svečanoj sali i zatraženi su dodatni radovi. U trenutku odgovora čekala je stručni izveštaj i zapisnike sanitarne inspekcije, inspekcije rada i građevinske inspekcije. Ti izveštaji nisu priloženi uz poruku.",
+      "received_on": "2026-12-03",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8ca7ecb32450f4dc8cbf",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07175027",
+        "name": "OŠ „Vojvoda Prijezda“",
+        "place": "Stalać",
+        "maticni_broj": "07175027"
+      },
+      "topic": "Higijena, ekskurzije i donacije",
+      "title": "Škola u Stalaću o redosledu elektronske dostave",
+      "summary": "Škola je 2. decembra najavila da će dokumentaciju o ekskurzijama dostavljati mejlom u PDF formatu. Kasnije je navela da je poslala raspoloživu dokumentaciju o sapunu i toalet papiru i da joj za ekskurzije preostaje građa za jednu školsku godinu. U zasebnoj poruci najavila je i slanje dokumenata o donacijama u istoj prepisci. Potpunost priloga nije utvrđena.",
+      "received_on": "2026-12-02",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-919ee093d5982abdabf7",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029659",
+        "name": "OŠ „Marko Orešković“",
+        "place": "Novi Beograd",
+        "maticni_broj": "07029659"
+      },
+      "topic": "Nastava u prirodi i javne nabavke",
+      "title": "Škola objasnila promenu termina za Gostilje i Sokobanju",
+      "summary": "Škola navodi da roditeljima nije odgovarao prvobitni termin za Gostilje, a da su za Sokobanju zbog slabog interesovanja i vremena u oktobru tražili prolećni termin. Prema odgovoru škole, za drugi i četvrti razred priprema se nova nabavka za maj ili jun 2027. Škola je navela da je komisija procenila kapacitet smeštaja na osnovu ponude i tada dostupnih zvaničnih podataka i da nema poseban dokument o toj proceni.",
+      "received_on": "2026-12-02",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-5df050c67dfbb0609732",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08029199",
+        "name": "OŠ „Mihajlo Pupin“",
+        "place": "Idvor",
+        "maticni_broj": "08029199"
+      },
+      "topic": "Bezbednost učenika i nadzori",
+      "title": "Škola u Idvoru najavila odgovor po predmetu 676 do 6. januara",
+      "summary": "Škola je kao razloge za produženje roka navela obim dokumentacije i vreme potrebno za zaštitu ličnih podataka. Na molbu da precizira predmet i datum, potvrdila je da se obaveštenje odnosi na zahtev broj 676 i da će po njemu postupiti najkasnije 6. januara 2027. godine.",
+      "received_on": "2026-12-02",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9a71a5ef7ec8caa00253",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08066922",
+        "name": "Muzička škola „Isidor Bajić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066922"
+      },
+      "topic": "Članarine i finansiranje muzičkih takmičenja",
+      "title": "Škola u Novom Sadu zavela dopunu pod brojem 909",
+      "summary": "Škola je potvrdila da je dopunu u vezi sa predmetima 843/2026 i 886/2026 zavela 1. decembra pod brojem 909 i prosledila ovlašćenom licu. Dopuna se odnosi na finansiranje kotizacija i članarine. Ova poruka potvrđuje prijem i ne sadrži tražene finansijske podatke.",
+      "received_on": "2026-12-02",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8ac7ea08f55d5aa9cfbc",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09021345",
+        "name": "OŠ „Stana Bačanin“",
+        "place": "Lešak",
+        "maticni_broj": "09021345"
+      },
+      "topic": "Elektronske kopije dokumenata o higijeni",
+      "title": "Škola u Lešku potvrdila prijem molbe za elektronske kopije",
+      "summary": "Škola je pod brojem 792 od 1. decembra zavela molbu za elektronske kopije dokumentacije o sapunu i toalet papiru iz predmeta 742. Najavila je slanje 2. decembra. Dve potvrde istog dana odnose se na isti predmet. Naknadna dostava se proverava odvojeno.",
+      "received_on": "2026-12-01",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T14:12:51.000Z",
+      "published_at": "2026-12-12T14:13:15.000Z",
       "documents": []
     }
   ]
