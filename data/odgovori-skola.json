@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T04:59:47.679Z",
+  "updated_at": "2026-12-12T09:03:09.417Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1906,6 +1906,42 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T04:59:47.679Z",
       "published_at": "2026-12-12T04:59:47.679Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ae8442f5d1d8152431fb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07570678",
+        "name": "Tehnička škola",
+        "place": "Bajina Bašta",
+        "maticni_broj": "07570678"
+      },
+      "topic": "Donacije",
+      "title": "Dopuna dokumentacije i objašnjenje prihoda od donacija",
+      "summary": "Škola je 7. decembra 2026. dostavila dva PDF priloga sa izvodima i knjigovodstvenim evidencijama za 2025. i 2026. godinu, kao dopunu ranijeg odgovora. Navodi prilive donacija od 58.690 i 40.000 dinara, potvrđuje da je 105 dinara iz donacije za 2026. ostalo neutrošeno do 28.10.2026. i objašnjava evidentiranje sportske opreme na klasifikaciji 426631. Škola navodi da za 2025. rashodi nisu zasebno iskazani po izvoru finansiranja u Obrascu 5, kao i da ne poseduje dokumente o organizovanom prikupljanju roditeljskih uplata u traženom periodu. Ovo je pregledan sažetak dopune, a ne ocena celog zahteva. Javne kopije priloga još nisu pripremljene.",
+      "received_on": "2026-12-07",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T09:03:09.417Z",
+      "published_at": "2026-12-12T09:03:09.417Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-072f75cdb2767e4f14e4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08066922",
+        "name": "Muzička škola „Isidor Bajić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066922"
+      },
+      "topic": "Članarine i finansiranje ZMBŠS",
+      "title": "Odgovor na dopunu zahteva – predmet 931-1/2026",
+      "summary": "Škola je 7. decembra 2026. odgovorila na dopunu zahteva od 4. decembra, zavedenu pod brojem 931-1/2026. Dostavila je jednu ranije izostavljenu stranicu ugovora o poslovno-tehničkoj saradnji iz 2024. godine i objasnila da je stranica greškom izostavljena pri skeniranju. Navodi da račun za članarinu za četvrti kvartal 2020. nije izdat školi i da njime ne raspolaže. Škola smatra da je time postupila po dopuni. Ovaj sažetak ne predstavlja ocenu potpunosti prvobitnog zahteva; prilog nije javno objavljen.",
+      "received_on": "2026-12-07",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T09:03:09.417Z",
+      "published_at": "2026-12-12T09:03:09.417Z",
       "documents": []
     }
   ]
