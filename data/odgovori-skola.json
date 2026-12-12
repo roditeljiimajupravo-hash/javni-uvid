@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T02:02:09.902Z",
+  "updated_at": "2026-12-12T04:03:22.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1852,6 +1852,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T02:02:09.902Z",
       "published_at": "2026-12-12T02:02:09.902Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-01a4d29665ef9ebd077a",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08020221",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Bočar",
+        "maticni_broj": "08020221"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Najava dopune dokumentacije o izletima i školi u prirodi",
+      "summary": "Škola je 11. decembra 2026. saopštila da je ponovnim pregledom utvrdila da ranije nije dostavila podatke o izletima i školi u prirodi učenika. Najavila je dostavu te dokumentacije do 18. decembra 2026. Ovom porukom dokumentacija nije dostavljena; potpunost prethodnih dostava ostaje otvorena.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T04:03:22.000Z",
+      "published_at": "2026-12-12T04:03:22.000Z",
       "documents": []
     }
   ]
