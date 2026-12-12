@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:03:25.522Z",
+  "updated_at": "2026-12-12T20:04:38.928Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5596,6 +5596,24 @@
           "size_bytes": 28077
         }
       ]
+    },
+    {
+      "id": "ODG-044ffa66615bf66ab2ba",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-06952461",
+        "name": "Srednja škola",
+        "place": "Lapovo (Varošica)",
+        "maticni_broj": "06952461"
+      },
+      "topic": "Fizičko-tehničko obezbeđenje",
+      "title": "Dopunske fakture za obezbeđenje za 2025. i 2026. godinu",
+      "summary": "U dopuni od 10. decembra 2026. na zahtev zaveden pod 01-818, nakon ranijeg izveštaja 01-929, škola je dostavila dva skenirana PDF-a sa fakturama za obezbeđenje za 2025. i 2026. godinu (ukupno 17 strana). Škola navodi da fakture iz ranijih godina nema. Na pregledanim prvim stranama oba dokumenta nalaze se fakture društva Watchout Security DOO Kragujevac za usluge tehničkog obezbeđenja. Potpunost dokumentacije i dokaz o plaćanju nisu utvrđeni; javne kopije čekaju pojedinačni pregled i redakciju.",
+      "received_on": "2026-12-10",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T20:04:38.928Z",
+      "published_at": "2026-12-12T20:04:38.928Z",
+      "documents": []
     }
   ]
 }
