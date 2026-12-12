@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:04:00.000Z",
+  "updated_at": "2026-12-12T13:07:39.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1978,6 +1978,24 @@
       "status": "ne_poseduje",
       "reviewed_at": "2026-12-12T10:56:25.000Z",
       "published_at": "2026-12-12T10:56:25.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-63fe338852875f54e180",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07356374",
+        "name": "Tehnička škola „Izudin Šušević“",
+        "place": "Novi Pazar",
+        "maticni_broj": "07356374"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka do 20.01.2027.",
+      "summary": "Škola je 12. decembra 2026. potvrdila da je zahtev primila elektronski 11. decembra. Navodi da je zbog obima i složenosti traženih podataka, pregleda kadrovskih dosijea, zaštite podataka o ličnosti i postupanja po još tri zahteva potrebno produžiti rok. Odredila je naknadni rok do 20. januara 2027. i navela da će nastojati da odgovori ranije. Delovodni broj nije naveden. Traženi podaci i dokumentacija nisu dostavljeni; sažetak ne predstavlja ocenu zakonitosti produženja.",
+      "received_on": "2026-12-12",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T13:07:39.000Z",
+      "published_at": "2026-12-12T13:07:39.000Z",
       "documents": []
     }
   ]
