@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:35:45.878Z",
+  "updated_at": "2026-12-12T19:37:30.882Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5499,10 +5499,10 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Perlez – odgovor 674/26 o sali, obezbeđenju, higijeni, ekskurzijama i donacijama",
-      "summary": "Škola je 10. decembra 2026. dostavila akt 674/26 na 16 strana i dve arhive uz zahtev od 5. novembra. Odlukom 7-45/26 od 9. septembra sala je data na besplatno korišćenje sportskim klubovima. Ugovor sa društvom Polar Security od 1. oktobra 2024. navodi cenu radnog sata od 700 dinara bez PDV-a, odnosno 840 dinara sa PDV-om. Škola navodi da roditelji ne finansiraju obezbeđenje i da između 28. oktobra 2021. i 28. oktobra 2026. nije organizovala ekskurzije i izlete. Dostavljene isprave beleže donaciju 23 školske stolice i prijem nastavnog robota vrednog 22.200 dinara. Ugovor o donaciji predviđa i seminar od 8.000 dinara po nastavniku. Javno su dostupni akt, izvodi iz pet pratećih isprava, stavke sa 36 fotografija računa za higijenu i popis svih 425 stavki u arhivama. Pregled potpunosti dostave je u toku.",
+      "summary": "Škola je 10. decembra 2026. dostavila akt 674/26 na 16 strana i dve arhive uz zahtev od 5. novembra. Odlukom 7-45/26 od 9. septembra sala je data na besplatno korišćenje sportskim klubovima. Ugovor sa društvom Polar Security od 1. oktobra 2024. navodi cenu radnog sata od 700 dinara bez PDV-a, odnosno 840 dinara sa PDV-om. Škola navodi da roditelji ne finansiraju obezbeđenje i da između 28. oktobra 2021. i 28. oktobra 2026. nije organizovala ekskurzije i izlete. Dostavljene isprave beleže donaciju 23 školske stolice i prijem nastavnog robota vrednog 22.200 dinara. Ugovor o donaciji predviđa i seminar od 8.000 dinara po nastavniku. Na fakturi 1276/2025 sa datumom prometa 30. septembra 2025. školi je obračunato 214 sati obezbeđenja po 700 dinara, ukupno 149.800 dinara bez PDV-a, odnosno 179.760 dinara sa PDV-om. Škola nije zatražila naknadu za izdavanje kopija. Objavljeni su redigovani akt, izvodi iz pet isprava, stavke sa 47 fotografija računa za higijenu, zaglavlja sa 38 fotografija izvoda i redigovani video sa kojeg je pročitana faktura. Popis obuhvata svih 425 stavki, uključujući ponavljanja. Pregled potpunosti odgovora i ostalih priloga je u toku.",
       "received_on": "2026-12-10",
       "status": "primljeno",
-      "reviewed_at": "2026-12-12T19:19:43.972Z",
+      "reviewed_at": "2026-12-12T19:36:59.046Z",
       "published_at": "2026-12-12T19:19:43.972Z",
       "documents": [
         {
@@ -5524,15 +5524,6 @@
           "size_bytes": 581341
         },
         {
-          "id": "DOK-08220646-674-26-POPIS",
-          "title": "Popis svih 425 stavki u dve arhive, sa označenim ponavljanjima",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-popis.csv",
-          "mime_type": "text/csv",
-          "content_kind": "izvod",
-          "sha256": "b9747ce5d9a766f5154ac72e41f4f7b694365207ea0b0f1790d8aaec85475fab",
-          "size_bytes": 27807
-        },
-        {
           "id": "DOK-08220646-674-26-RACUNI",
           "title": "Sapun i toalet papir – stavke sa 36 fotografija računa",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-racuni.pdf",
@@ -5540,6 +5531,69 @@
           "content_kind": "izvod",
           "sha256": "3479c12e1c3b6e822321721b54e04c2e0f057aa56dd938288f90ef1cee75db40",
           "size_bytes": 818990
+        },
+        {
+          "id": "DOK-08220646-674-26-FIN-1",
+          "title": "Finansijska dokumentacija, deo 1 od 4 – stavke računa i zaglavlja izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-finansije-1.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "c862b897e702de2b74ee134a34b538e0811c014a0bc02d2666d37acaad2438ff",
+          "size_bytes": 1289820
+        },
+        {
+          "id": "DOK-08220646-674-26-FIN-2",
+          "title": "Finansijska dokumentacija, deo 2 od 4 – stavke računa i zaglavlja izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-finansije-2.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "84adc850f979968d335f7c8a2a8ef6cee6b4e012074d3a1ffeab52343c094e09",
+          "size_bytes": 1206558
+        },
+        {
+          "id": "DOK-08220646-674-26-FIN-3",
+          "title": "Finansijska dokumentacija, deo 3 od 4 – stavke računa i zaglavlja izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-finansije-3.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "3b685499571889f5dd28c30f8bbecb2710104eb584a9be5f8dceb35defcfa29f",
+          "size_bytes": 1414637
+        },
+        {
+          "id": "DOK-08220646-674-26-FIN-4",
+          "title": "Finansijska dokumentacija, deo 4 od 4 – stavke računa i zaglavlja izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-finansije-4.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "955f9d3b0b2bed957c4a8517b7c9f290c1080958fb2bb5b4066e0c150c916695",
+          "size_bytes": 1272795
+        },
+        {
+          "id": "DOK-08220646-674-26-FAKTURA-1276",
+          "title": "Faktura 1276/2025 za 214 sati obezbeđenja – izvod za čitanje",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-faktura-1276.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "izvod",
+          "sha256": "4740eba86cfbece682c9ead9e6d7cacf553a741838f0a8f156502b287d8891dc",
+          "size_bytes": 156203
+        },
+        {
+          "id": "DOK-08220646-674-26-SNIMAK-1276",
+          "title": "Redigovani video-snimak fakture 1276/2025 (MP4 u ZIP paketu)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-faktura-1276.zip",
+          "mime_type": "application/zip",
+          "content_kind": "izvod",
+          "sha256": "cf7675ee3644fd093fe41ee08095b56ede0f4f5317881a729c8b0575fafc6206",
+          "size_bytes": 229250
+        },
+        {
+          "id": "DOK-08220646-674-26-POPIS",
+          "title": "Popis svih 425 stavki iz obe arhive sa oznakama ponavljanja i javnih izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08220646-perlez-674-26-popis-v2.csv",
+          "mime_type": "text/csv",
+          "content_kind": "izvod",
+          "sha256": "5a20bf8e786149de9bff8e239bdfedb7d4e3252d8995a5510484cdf0d0c8851e",
+          "size_bytes": 28077
         }
       ]
     }
