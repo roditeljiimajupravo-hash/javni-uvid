@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:07:58.500Z",
+  "updated_at": "2026-12-12T01:06:25.133Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1780,6 +1780,60 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T00:07:58.500Z",
       "published_at": "2026-12-12T00:07:58.500Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-95b76bd727089aa7169d",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07709048",
+        "name": "OŠ „Vasa Pelagić“",
+        "place": "Padež",
+        "maticni_broj": "07709048"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 700/26",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 700/26 od 10. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T01:06:25.133Z",
+      "published_at": "2026-12-12T01:06:25.133Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-96cd294ac73f7d074d31",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07169728",
+        "name": "OŠ „Borivoje Ž. Milojević“",
+        "place": "Krupanj",
+        "maticni_broj": "07169728"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 1712-1/26",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 1712-1/26 od 10. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T01:06:25.133Z",
+      "published_at": "2026-12-12T01:06:25.133Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d7a1198aa956e6253688",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07151942",
+        "name": "OŠ „Akademik Milenko Šušić“",
+        "place": "Guča (Varošica)",
+        "maticni_broj": "07151942"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 612",
+      "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 612 od 11. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T01:06:25.133Z",
+      "published_at": "2026-12-12T01:06:25.133Z",
       "documents": []
     }
   ]
