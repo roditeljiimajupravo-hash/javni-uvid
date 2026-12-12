@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T14:12:04.000Z",
+  "updated_at": "2026-12-12T14:12:50.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -4698,6 +4698,132 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T14:11:11.407Z",
       "published_at": "2026-12-12T14:12:04.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cb831fd9842c5a2c9db4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07588488",
+        "name": "Medicinska škola",
+        "place": "Kraljevo",
+        "maticni_broj": "07588488"
+      },
+      "topic": "Pristup dokumentaciji škole",
+      "title": "Odgovor broj 01-225 i termin za dodatna pojašnjenja",
+      "summary": "U dopisu od 7. decembra 2026. škola navodi da poseduje tražene informacije po zahtevu broj 01-177 od 30. oktobra. Poslala je vezu za pristup skeniranoj dokumentaciji i ponudila dodatna pojašnjenja u prostorijama škole 11. decembra od 9 do 11 časova. Pregledan je dopis, dok se obim dokumentacije sa veze proverava odvojeno.",
+      "received_on": "2026-12-07",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f78654b90e26d6f471c6",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07002998",
+        "name": "Vazduhoplovna akademija",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07002998"
+      },
+      "topic": "Ekskurzije, izleti i donacije",
+      "title": "Akademija navodi osam donacija i nudi uvid u dokumenta",
+      "summary": "U obaveštenju broj 2838-04/9 od 4. decembra 2026. Akademija navodi da od 28. oktobra 2021. do 28. oktobra 2026. nije organizovala ekskurzije ni izlete. Navodi osam donacija, među kojima su avion van upotrebe, publikacije za obuku, motor, vozila, meteorološka oprema, 3D štampač i prečišćivači vazduha. Pozivajući se na poslovnu tajnu i poslovne interese ugovornih strana, Akademija nije dostavila kopije dokumenata o donacijama. Ponudila je uvid 10. decembra 2026. od 11 do 14 časova.",
+      "received_on": "2026-12-07",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9a1c41c02525689842b9",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07075189",
+        "name": "Osnovna muzička škola „Petar Konjović“",
+        "place": "Beograd (Voždovac)",
+        "maticni_broj": "07075189"
+      },
+      "topic": "Ekskurzije, donacije i troškovi kopiranja",
+      "title": "Škola navodi donacije za opremu i traži 2.610 dinara za skeniranje",
+      "summary": "U odgovoru broj 546 od 4. decembra 2026. škola navodi da ne organizuje ekskurzije i izlete. Među donacijama navodi 31 prečišćivač vazduha i 156.126,76 dinara od kompanije NIS za kupovinu digitalnog klavira Clavinova uz doplatu od 30.774 dinara. Roditeljske uplate opisuje kao dobrovoljne i navodi da ih koristi za instrumente, opremu i učešće učenika na takmičenjima. U obaveštenju broj 547 traži 2.610 dinara za skeniranje 87 strana po 30 dinara. Pregledani su odgovor, obračun i specifikacija. Potpunost ostale dokumentacije i osnovanost obračuna nisu ocenjene.",
+      "received_on": "2026-12-08",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-051fbfe60fa15ca768c4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07035217",
+        "name": "OŠ „Ivo Lola Ribar“",
+        "place": "Begaljica",
+        "maticni_broj": "07035217"
+      },
+      "topic": "Ekskurzije, izleti i donacije",
+      "title": "Odgovor broj 1582 o plaćanju ekskurzija, dnevnicama i donacijama",
+      "summary": "Prema odgovoru škole od 8. decembra 2026, roditelji su ekskurzije plaćali na račun škole, a škola je novac prenosila agencijama. Visinu dnevnica nastavnika određivao je savet roditelja, a agencije su ih isplaćivale. Škola navodi da 2021. i 2025. nije sprovodila nabavke za ekskurzije i izlete. U dopisu je navedeno šest novčanih donacija iz perioda 2022–2024. čiji je zbir 72.500 dinara. Škola navodi da ta sredstva nije trošila i da nije prikupljala roditeljske uplate za donacije. Pregledan je odgovor od šest strana, a prateća dokumentacija proverava se odvojeno.",
+      "received_on": "2026-12-08",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-6c98573d04c52dedfbbb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08117136",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Šid",
+        "maticni_broj": "08117136"
+      },
+      "topic": "Dostava dokumentacije po zahtevu",
+      "title": "Osam veza do PDF dokumenata u predmetu 01-303/2026",
+      "summary": "Škola je 9. decembra 2026. u prepisci po zahtevu koji je zavela 24. novembra pod brojem 01-303/2026 dostavila osam veza do PDF dokumenata. Iz same poruke se ne može utvrditi koje su pojedinačne tačke zahteva obuhvaćene. Pregled dokumenata se nastavlja.",
+      "received_on": "2026-12-09",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7ad16f8f5af70863afe8",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17848747",
+        "name": "Srednja škola „Ušće“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "17848747"
+      },
+      "topic": "Dopuna dokumentacije",
+      "title": "Škola traži potvrdu prijema skeniranih dokumenata i dopune",
+      "summary": "Posle zahteva za elektronske kopije dokumenata za koje je ponuđen neposredan uvid, škola je 8. decembra 2026. javila da dostavlja skenirane dokumente i dopunu. Sledećeg dana zatražila je potvrdu prijema svih dokumenata. Potpunost dopune nije utvrđena ovim pregledom.",
+      "received_on": "2026-12-09",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-0adb8eded60c284ce65d",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08013268",
+        "name": "OŠ „Momčilo Tapavica“",
+        "place": "Nadalj",
+        "maticni_broj": "08013268"
+      },
+      "topic": "Sapun, toalet papir i sportski prostori",
+      "title": "Nabavke sredstava za higijenu iz lokalnog budžeta",
+      "summary": "Škola je 7. decembra 2026. za period od januara 2020. do avgusta 2026. navela da je sapun i toalet papir nabavljala prema tekućim potrebama, iz budžeta lokalne samouprave. Navodi da ne vodi posebne magacinske kartice ni mesečne evidencije potrošnje i da nema izrađene mesečne ili godišnje zbirne preglede ovih artikala. Škola je uz odgovor poslala 23 priloga. Škola je zatražila i potvrdu prijema ranijeg odgovora o sportskim prostorima. Pregled priloga po pojedinačnim stavkama još traje.",
+      "received_on": "2026-12-07",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-12T14:12:27Z",
+      "published_at": "2026-12-12T14:12:50.000Z",
       "documents": []
     }
   ]
