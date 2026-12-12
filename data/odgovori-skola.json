@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:03:09.417Z",
+  "updated_at": "2026-12-12T10:05:33.983Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1942,6 +1942,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-12T09:03:09.417Z",
       "published_at": "2026-12-12T09:03:09.417Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-013d517373e0658f1673",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08006423",
+        "name": "Muzička škola „Jovan Bandur“",
+        "place": "Pančevo",
+        "maticni_broj": "08006423"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Potvrda prijema i molba za produženje roka – broj 689",
+      "summary": "Škola je 8. decembra 2026. potvrdila prijem mejla zavedenog pod brojem 689 od 4. decembra 2026. Zatražila je produženje roka zbog obima traženih informacija, računovodstva i dela dokumentacije na drugoj lokaciji, kao i povećanog obima posla na kraju polugodišta i godine. Najavila je dostavu celokupne postojeće dokumentacije najkasnije do 12. januara 2027. U ovoj poruci nisu dostavljeni traženi dokumenti. Zakonitost najavljenog roka nije ocenjena ovim sažetkom.",
+      "received_on": "2026-12-08",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T10:05:33.983Z",
+      "published_at": "2026-12-12T10:05:33.983Z",
       "documents": []
     }
   ]
