@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T04:03:22.000Z",
+  "updated_at": "2026-12-12T04:59:47.679Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1870,6 +1870,42 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-12T04:03:22.000Z",
       "published_at": "2026-12-12T04:03:22.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-6947b1e0d86e57c0d983",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07100957",
+        "name": "Šumarska škola",
+        "place": "Kraljevo",
+        "maticni_broj": "07100957"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 2675",
+      "summary": "Škola je 10. decembra 2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima. Navela je da je zahtev zaveden pod brojem 2675 od 10. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T04:59:47.679Z",
+      "published_at": "2026-12-12T04:59:47.679Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-13db8b123c630c194942",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07607202",
+        "name": "Elektro-saobraćajna tehnička škola „Nikola Tesla“",
+        "place": "Kraljevo",
+        "maticni_broj": "07607202"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva – broj 2974/01",
+      "summary": "Škola je 10. decembra 2026. potvrdila da je zahtev za podatke o školskom odboru i zaposlenima primljen i zaveden 9. decembra 2026. pod brojem 2974/01. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-10",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-12T04:59:47.679Z",
+      "published_at": "2026-12-12T04:59:47.679Z",
       "documents": []
     }
   ]
