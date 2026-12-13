@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T15:59:36.450Z",
+  "updated_at": "2026-12-13T16:05:02.599Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -321,7 +321,7 @@
       },
       "topic": "Dežurstva, higijena, ekskurzije i donacije",
       "title": "Evidencija potrošnje sapuna i papira, putovanje na Taru i dve donacije",
-      "summary": "Od 8. do 11. decembra 2026. škola je u 14 poruka dostavila 16 priloga, uključujući raspored dežurstava i dokumentaciju o nabavci sapuna i toalet papira za period od 2020. do 2026. Navodi da nabavke evidentira preko računa dobavljača i da nema posebne mesečne ni godišnje preglede potrošnje. Ugovor za putovanje na Taru 2025. predviđa 18.850 dinara po putniku. Ugovori o donacijama predviđaju 30.000 dinara za kupovinu laptopa 2021. i 36.000 dinara za uređenje škole 2022. godine.",
+      "summary": "Od 8. do 11. decembra 2026. škola je u 14 poruka dostavila 16 priloga, uključujući raspored dežurstava i dokumentaciju o nabavci sapuna i toalet papira za period od 2020. do 2026. Navodi da nabavke evidentira preko računa dobavljača i da nema posebne mesečne ni godišnje preglede potrošnje. Ugovor za putovanje na Taru 2025. predviđa 18.850 dinara po putniku. Ugovori o donacijama predviđaju 30.000 dinara za kupovinu laptopa 2021. i 36.000 dinara za uređenje škole 2022. godine. Dodat je izvod iz pet faktura i prikaza CRF za 2026. godinu; ne predstavlja zbir svih nabavki.",
       "received_on": "2026-12-11",
       "status": "delimicno",
       "documents": [
@@ -333,9 +333,18 @@
           "content_kind": "izvod",
           "sha256": "f49e34906b95508d955e89dcdb78658a1d6da7227547e5d081e5efb7bc3ca859",
           "size_bytes": 663
+        },
+        {
+          "id": "IZV-GUDURICA-HIGIJENA-2026",
+          "title": "Pet računa za higijenu i prikaz CRF za 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/gudurica-higijena-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "973baa5d24d1cb3e0ca65a23bd99e8a3bdfff54a27bc3226b0ec1fce7a193006",
+          "size_bytes": 810
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T16:05:02.599Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -2218,7 +2227,7 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Donacija za letnju učionicu, dežurstva i nabavka sredstava za higijenu",
-      "summary": "U odgovoru broj 148-II/2026 od 10. decembra škola navodi da od početka 2023. nije ustupala sportske prostore trećim licima i da ulazak u školu kontrolišu dežurni zaposleni. Navodi i da za ekskurzije u traženom periodu nije bilo reklamacija. Ugovor o donaciji za obnovu letnje učionice predviđa 50.000 dinara, a izvod Uprave za trezor potvrđuje uplatu 23. juna 2023. Škola je 10. i 11. decembra 2026. poslala šest poruka sa 32 direktna priloga i dodatnim vezama za preuzimanje. Poslednja dopuna odnosi se na nabavku sredstava za higijenu.",
+      "summary": "U odgovoru broj 148-II/2026 od 10. decembra škola navodi da od početka 2023. nije ustupala sportske prostore trećim licima i da ulazak u školu kontrolišu dežurni zaposleni. Navodi i da za ekskurzije u traženom periodu nije bilo reklamacija. Ugovor o donaciji za obnovu letnje učionice predviđa 50.000 dinara, a izvod Uprave za trezor potvrđuje uplatu 23. juna 2023. Škola je 10. i 11. decembra 2026. poslala šest poruka sa 32 direktna priloga i dodatnim vezama za preuzimanje. Poslednja dopuna odnosi se na nabavku sredstava za higijenu. Odluka od 13. marta 2026. beleži tri blagovremene i ispravne ponude za materijal za higijenu i izbor po kriterijumu najniže cene.",
       "received_on": "2026-12-10",
       "status": "primljeno",
       "documents": [
@@ -2230,9 +2239,18 @@
           "content_kind": "izvod",
           "sha256": "eaa8456061aca5aa0c446969b238e6657091ad1c5f196a0c87669785a9cfef0b",
           "size_bytes": 1244
+        },
+        {
+          "id": "IZV-STUBIK-HIGIJENA-ODLUKA-2026",
+          "title": "Odluka o dodeli ugovora za materijal za higijenu",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stubik-higijena-odluka-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d69a5f4fc8ddeea420e05899e75adcf456f8f159dccd3700118432e21796f455",
+          "size_bytes": 504
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T16:05:02.599Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -2246,7 +2264,7 @@
       },
       "topic": "Roditeljski dinar, zapisnici i putovanja",
       "title": "Dopuna o roditeljskom dinaru i vannastavnim aktivnostima",
-      "summary": "Medicinska škola „7. april“ je 10. decembra 2026. u osam poruka poslala 20 priloga. Prema nazivima priloga, dostava obuhvata zapisnike, dokumentaciju o roditeljskom dinaru za vannastavne aktivnosti za 2021–2026. i putovanju u Smederevo 2023. Iznosi i potpunost dostave još nisu provereni.",
+      "summary": "Medicinska škola „7. april“ je 10. decembra 2026. u osam poruka poslala 20 priloga. Prema nazivima priloga, dostava obuhvata zapisnike, dokumentaciju o roditeljskom dinaru za vannastavne aktivnosti za 2021–2026. i putovanju u Smederevo 2023. Iznosi i potpunost dostave još nisu provereni. Pregledana kartica za 2021. u zbirnom zaglavlju prikazuje potražnu stranu od 1.207.500 dinara; potpuni promet i namena sredstava nisu utvrđeni.",
       "received_on": "2026-12-10",
       "status": "delimicno",
       "documents": [
@@ -2258,9 +2276,18 @@
           "content_kind": "izvod",
           "sha256": "0968ae6ee354ea73fc488a1f34cbe2a5e5273243d2a1da4db2be7c2ea7c61e22",
           "size_bytes": 1403
+        },
+        {
+          "id": "IZV-7APRIL-KARTICA-2021",
+          "title": "Analitička kartica roditeljskog dinara za 2021.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/7april-kartica-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8133862c455cb4f493816f480269050cbc7a3d274a90202dcfbe5a81a2c84dd6",
+          "size_bytes": 549
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T16:05:02.599Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -4869,12 +4896,22 @@
       },
       "topic": "Dostava dokumentacije po zahtevu",
       "title": "Osam veza do PDF dokumenata u predmetu 01-303/2026",
-      "summary": "Škola je 9. decembra 2026. u prepisci po zahtevu koji je zavela 24. novembra pod brojem 01-303/2026 dostavila osam veza do PDF dokumenata. Iz same poruke se ne može utvrditi koje su pojedinačne tačke zahteva obuhvaćene. Pregled dokumenata se nastavlja.",
+      "summary": "Škola je 9. decembra 2026. u prepisci po zahtevu koji je zavela 24. novembra pod brojem 01-303/2026 dostavila osam veza do PDF dokumenata. Iz same poruke se ne može utvrditi koje su pojedinačne tačke zahteva obuhvaćene. Pregled dokumenata se nastavlja. Pregled jedne dostavljene strane potvrđuje da odgovor obuhvata tačke C, D i E; škola navodi da ne organizuje ekskurzije i da u navedenom petogodišnjem periodu nije imala prihod od donacija.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-12T14:12:27Z",
+      "reviewed_at": "2026-12-13T16:05:02.599Z",
       "published_at": "2026-12-12T14:12:50.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-SID-ZMAJ-ODG-CDE",
+          "title": "Izvod odgovora o higijeni, ekskurzijama i donacijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/sid-zmaj-odgovor-cde.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9d61bc427c9da1131e1b3024e677ac5d01869be07eb5e7026cc9ce7779f0bf1d",
+          "size_bytes": 735
+        }
+      ]
     },
     {
       "id": "ODG-7ad16f8f5af70863afe8",
@@ -4941,12 +4978,22 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Škola traži potvrdu prijema dokumenata o ekskurzijama",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno.",
+      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-12T14:10:39Z",
+      "reviewed_at": "2026-12-13T16:05:02.599Z",
       "published_at": "2026-12-12T14:11:04.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-LOZNICA-CVIJIC-FAKTURA-2025",
+          "title": "Faktura za ekskurziju prvog razreda 2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-faktura-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3bb6a372af7f375ba9e23389031bead16a3195a6617a8c8d6bd2588f42a7f2c5",
+          "size_bytes": 558
+        }
+      ]
     },
     {
       "id": "ODG-def732351b0cd7734d16",
