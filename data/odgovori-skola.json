@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T18:01:51.000Z",
+  "updated_at": "2026-12-13T19:00:05.462Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -321,7 +321,7 @@
       },
       "topic": "Dežurstva, higijena, ekskurzije i donacije",
       "title": "Evidencija potrošnje sapuna i papira, putovanje na Taru i dve donacije",
-      "summary": "Od 8. do 11. decembra 2026. škola je u 14 poruka dostavila 16 priloga, uključujući raspored dežurstava i dokumentaciju o nabavci sapuna i toalet papira za period od 2020. do 2026. Navodi da nabavke evidentira preko računa dobavljača i da nema posebne mesečne ni godišnje preglede potrošnje. Ugovor za putovanje na Taru 2025. predviđa 18.850 dinara po putniku. Ugovori o donacijama predviđaju 30.000 dinara za kupovinu laptopa 2021. i 36.000 dinara za uređenje škole 2022. godine. Dodat je izvod iz pet faktura i prikaza CRF za 2026. godinu; ne predstavlja zbir svih nabavki.",
+      "summary": "Od 8. do 11. decembra 2026. škola je u 14 poruka dostavila 16 priloga, uključujući raspored dežurstava i dokumentaciju o nabavci sapuna i toalet papira za period od 2020. do 2026. Navodi da nabavke evidentira preko računa dobavljača i da nema posebne mesečne ni godišnje preglede potrošnje. Ugovor za putovanje na Taru 2025. predviđa 18.850 dinara po putniku. Ugovori o donacijama predviđaju 30.000 dinara za kupovinu laptopa 2021. i 36.000 dinara za uređenje škole 2022. godine. Dodat je izvod iz pet faktura i prikaza CRF za 2026. godinu; ne predstavlja zbir svih nabavki. Dva izveštaja Trezora za 2025. prikazuju plaćanja za matursku ekskurziju od 48.000 i 55.675 dinara; ne predstavljaju celogodišnji promet.",
       "received_on": "2026-12-11",
       "status": "delimicno",
       "documents": [
@@ -342,10 +342,19 @@
           "content_kind": "izvod",
           "sha256": "973baa5d24d1cb3e0ca65a23bd99e8a3bdfff54a27bc3226b0ec1fce7a193006",
           "size_bytes": 810
+        },
+        {
+          "id": "IZV-GUDURICA-TREZOR-2025",
+          "title": "Dva izveštaja Trezora o izvršenim plaćanjima 2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/gudurica-trezor-ekskurzije-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8526f48f53710056785d8ac48d8a409cc074dd5b88bb181d456132774055a541",
+          "size_bytes": 603
         }
       ],
-      "reviewed_at": "2026-12-13T16:05:02.599Z",
-      "published_at": "2026-12-13T12:08:45.000Z"
+      "reviewed_at": "2026-12-13T19:00:05.462Z",
+      "published_at": "2026-12-13T19:00:05.462Z"
     },
     {
       "id": "ODG-9ba636ea7dfd7486e627",
@@ -4784,7 +4793,7 @@
       },
       "topic": "Ekskurzije i higijena",
       "title": "Ugovorene cene ekskurzija 2022/23. i računi za sapun i toalet papir",
-      "summary": "Škola je 8. i 9. decembra 2026. u dve poruke dostavila 19 PDF priloga. Prema ugovorima za školsku 2022/23, cena jednodnevne ekskurzije za učenike od prvog do četvrtog razreda iznosila je 3.690 dinara po učeniku, a dvodnevne za učenike od petog do osmog razreda 8.590 dinara. Za obe ekskurzije ugovoreno je plaćanje u sedam mesečnih rata. Druga poruka odnosi se na sapun i toalet papir i sadrži kartice i račune za 2021–2026, podatke o broju učenika i zaposlenih i dokumentaciju o nabavci.",
+      "summary": "Škola je 8. i 9. decembra 2026. u dve poruke dostavila 19 PDF priloga. Prema ugovorima za školsku 2022/23, cena jednodnevne ekskurzije za učenike od prvog do četvrtog razreda iznosila je 3.690 dinara po učeniku, a dvodnevne za učenike od petog do osmog razreda 8.590 dinara. Za obe ekskurzije ugovoreno je plaćanje u sedam mesečnih rata. Druga poruka odnosi se na sapun i toalet papir i sadrži kartice i račune za 2021–2026, podatke o broju učenika i zaposlenih i dokumentaciju o nabavci. Dodat je izvod ankete od 30. novembra 2022: od 73 učenika, 50 izjašnjenja za dvodnevnu, 14 za jednodnevnu, 4 protiv i 5 bez izjašnjenja. Anketa ne dokazuje broj putnika.",
       "received_on": "2026-12-09",
       "status": "delimicno",
       "documents": [
@@ -4796,10 +4805,19 @@
           "content_kind": "izvod",
           "sha256": "195202ba1853ecf1fe9a5821c314af2799632d0a34808dfe3985f300cb2e78e5",
           "size_bytes": 1197
+        },
+        {
+          "id": "IZV-MRAMORAK-ANKETA-2022",
+          "title": "Rezultati anketiranja roditelja za ekskurziju 2022.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/mramorak-anketa-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0b24f68b1ab17857b45f299bdd6815ff357695dc7f45d56fba337177d4bbe6ed",
+          "size_bytes": 510
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
-      "published_at": "2026-12-13T12:08:45.000Z"
+      "reviewed_at": "2026-12-13T19:00:05.462Z",
+      "published_at": "2026-12-13T19:00:05.462Z"
     },
     {
       "id": "ODG-3fab9a09e071b84d2be3",
@@ -5014,11 +5032,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Škola traži potvrdu prijema dokumenata o ekskurzijama",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja.",
+      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja. Iz prve tri strane dokumentacije za 2026. izdvojena je faktura 2172-2026 za prvi razred od 339.878,28 dinara, umanjena za avans od 100.000 dinara. Preostale strane nisu pregledane; plaćanje nije potvrđeno.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T18:01:51.000Z",
-      "published_at": "2026-12-12T14:11:04.000Z",
+      "reviewed_at": "2026-12-13T19:00:05.462Z",
+      "published_at": "2026-12-13T19:00:05.462Z",
       "documents": [
         {
           "id": "IZV-LOZNICA-CVIJIC-FAKTURA-2025",
@@ -5046,6 +5064,15 @@
           "content_kind": "izvod",
           "sha256": "3a2561bd7d23150d029356c9f37d83760bc1113dbb79d30b073f7ba61af06a12",
           "size_bytes": 1012
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-FAKTURE-2026-1",
+          "title": "Avansna i konačna faktura za izlet 2026. — strane 1–3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-fakture-2026-deo1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "31f0917d096ab5df601d869840494466cc040bbf036bb46b1e3fc234deea29c4",
+          "size_bytes": 588
         }
       ]
     },
