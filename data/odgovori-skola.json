@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T22:00:02.257Z",
+  "updated_at": "2026-12-13T22:13:27.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,24 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-cd52ac61651ee56de3da",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08893098",
+        "name": "Privatna gimnazija „E-gimnazija“",
+        "place": "Novi Sad",
+        "maticni_broj": "08893098"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Škola navela novi rok za postupanje i najavila dostavu u delovima",
+      "summary": "U poruci od 13. decembra 2026. škola je potvrdila da je zahtev primila 12. decembra. Pozvala se na obaveštenje 623/26 i kao novi rok za postupanje navela 21. januar 2027. Zbog obima dokumentacije, pojedinačne provere i zaštite podataka, škola je najavila da će dostupna dokumenta slati elektronski u više navrata. Uz ovu poruku nisu dostavljeni traženi podaci o školskom odboru i zaposlenima.",
+      "received_on": "2026-12-13",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
+      "published_at": "2026-12-13T22:13:27.000Z",
+      "documents": []
+    },
     {
       "id": "ODG-30ee589c929c3f0ef890",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -249,9 +267,18 @@
           "content_kind": "izvod",
           "sha256": "bd709d972250143408325007bfa70af2963a22595223e329468fcb1f9d1bf574",
           "size_bytes": 859
+        },
+        {
+          "id": "KOP-SREMSKA-MITROVICA-POPOVIC-ODGOVOR",
+          "title": "Odgovor o sportskim terenima, higijeni, ekskurzijama i donacijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/sremska-mitrovica-popovic-odgovor.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "d87a467fd39c819eb20e8aa89c908b40ca9b1d9e3303ecc08bce9679eb959454",
+          "size_bytes": 181353
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -277,9 +304,18 @@
           "content_kind": "izvod",
           "sha256": "6cb12bcab5ce4aea49f649b0cc9ba7076206b57d768dc55b2387d9c531d584e5",
           "size_bytes": 709
+        },
+        {
+          "id": "KOP-DELIBLATO-PAJA-BELESKA-783",
+          "title": "Službena beleška 783 o postupanju po zahtevu",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/deliblato-paja-beleska-783.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "928fa9f72aaef5f8a7607eb2598c2a36195bb0e7a834054a14c1530429d79945",
+          "size_bytes": 97126
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -323,9 +359,18 @@
           "content_kind": "izvod",
           "sha256": "21b68f96e010752d9fb9b722a0a60bf72772b28d425b094e5075454c29e0ac2d",
           "size_bytes": 690
+        },
+        {
+          "id": "KOP-SAMOS-LUKRECIJA-ODGOVOR-434",
+          "title": "Odgovor 434/2 sa spiskovima raspoloživih dokumenata po tačkama zahteva",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/samos-lukrecija-odgovor-434.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "c450fa483bc43ac83e9b6ffcb57ea5d67c8e9173b47c8e4f3950daf99d858ea7",
+          "size_bytes": 929070
         }
       ],
-      "reviewed_at": "2026-12-13T22:00:02.257Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T22:00:02.257Z"
     },
     {
@@ -378,9 +423,18 @@
           "content_kind": "izvod",
           "sha256": "96152d8f6c0e49e4389e1c5cdfef1303578d9904280c9e4983e3da83c4f79803",
           "size_bytes": 840
+        },
+        {
+          "id": "KOP-GUDURICA-MOSA-PIJADE-DONACIJA-2021",
+          "title": "Ugovor o donatorstvu od 15. decembra 2021. za kupovinu laptopa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/gudurica-mosa-pijade-donacija-2021.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "7f3ac12b910c8f098d83c919f9a57f1289985c93d03d688f38c417c6942c6ea4",
+          "size_bytes": 220111
         }
       ],
-      "reviewed_at": "2026-12-13T20:05:57.712Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T20:05:57.712Z"
     },
     {
@@ -406,9 +460,18 @@
           "content_kind": "izvod",
           "sha256": "fea18d0742f369918a515244fd69a8d4a6b64094d090a2781b892fe6b7b44643",
           "size_bytes": 873
+        },
+        {
+          "id": "KOP-KRAGUJEVAC-DIVAC-1209",
+          "title": "Obračun troškova za 1.213 strana i zahtevanog depozita",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/kragujevac-divac-1209.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "ccff6a65c63802de0c2491f61775016617a1c0e589c61b0925013bce11d7818c",
+          "size_bytes": 134277
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -626,8 +689,8 @@
         "maticni_broj": "07109709"
       },
       "topic": "Sportski prostori",
-      "title": "Tri sportska terena i sala bez ustupanja trećim licima",
-      "summary": "U odgovoru broj 619-26 od 11. decembra 2026. škola navodi da ima jednu fiskulturnu salu i tri sportska terena u Sirogojnu, Ljubišu i Rožanstvu. Prema odgovoru škole, u periodu od početka 2023. do dana odgovora ove prostore nije ustupala trećim licima. Uz dopis su u dve poruke poslate četiri arhive. Sažetak obuhvata prvu stranu dopisa.",
+      "title": "Sportski prostori, izleti i ekskurzije",
+      "summary": "U odgovoru broj 619-26 od 11. decembra 2026. škola navodi da ima jednu fiskulturnu salu i tri sportska terena u Sirogojnu, Ljubišu i Rožanstvu. Prema odgovoru škole, u periodu od početka 2023. do dana odgovora ove prostore nije ustupala trećim licima. Uz dopis su u dve poruke poslate četiri arhive. Na stranama 3–6 škola opisuje izlete i ekskurzije za šest školskih godina. Tokom 2024/25. putovanja su izostala jer se nijedna agencija nije odazvala pozivu. Za 2026/27. škola je završila nabavku, a putovanja su u vreme odgovora bila u planu.",
       "received_on": "2026-12-11",
       "status": "delimicno",
       "documents": [
@@ -639,9 +702,18 @@
           "content_kind": "izvod",
           "sha256": "1fd5b58e18f3bd0bac38fa24b67662238da0b874288f48480f9dd6027c9be8a3",
           "size_bytes": 927
+        },
+        {
+          "id": "IZV-SIROGOJNO-IZLETI-2021-2027",
+          "title": "Izleti i ekskurzije od 2021/22. do 2026/27.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/sirogojno-izleti-2021-2027.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e49c97eee3955b678776c88495f62c3574c1e0d55851a39b2927d3bb817db291",
+          "size_bytes": 1529
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -2274,9 +2346,18 @@
           "content_kind": "izvod",
           "sha256": "e1b795cc517963ffed24dbfa7604eae69767f1b985b86ad5bff194e1ed579901",
           "size_bytes": 1148
+        },
+        {
+          "id": "KOP-KOSOVSKA-MITROVICA-ALAS-439",
+          "title": "Odgovor 439 o sali, higijeni, putovanjima i donacijama, obe strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/kosovska-mitrovica-alas-439.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "ad8faed0989f5a1c530964301ad9018021bec37151c241ec2cb4a8d27574417e",
+          "size_bytes": 304269
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -2338,9 +2419,18 @@
           "content_kind": "izvod",
           "sha256": "b8076a815298b68aaed0c8f7bbe0151fcbb417fc760f1c1861a148544be18d8d",
           "size_bytes": 574
+        },
+        {
+          "id": "KOP-STUBIK-HAJDUK-VELJKO-ODGOVOR",
+          "title": "Odgovor o sportskim prostorima, nabavci higijenskih sredstava, ekskurzijama i donacijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stubik-hajduk-veljko-odgovor.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "78ace056f33eb0d9b3d3f82a163139bea0b31701fed239b7e20e00e56b984276",
+          "size_bytes": 816511
         }
       ],
-      "reviewed_at": "2026-12-13T21:15:05.395Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -4914,9 +5004,18 @@
           "content_kind": "izvod",
           "sha256": "a36d4054eb93346d86a01f1765bac9c74e190b3ada401e8d311fa3fb2e1e428a",
           "size_bytes": 683
+        },
+        {
+          "id": "KOP-SMEDEREVO-TEHNICKA-DOSTAVA",
+          "title": "Dopis Tehničke škole od 8. decembra 2026. o dostavi i uvidu",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/smederevo-tehnicka-dostava.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "d956a5b0c6b05e6e2b6c3808bdf2987422f50f5411394aa437997a7e96e82531",
+          "size_bytes": 86010
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5021,11 +5120,11 @@
         "maticni_broj": "08117136"
       },
       "topic": "Dostava dokumentacije po zahtevu",
-      "title": "Osam veza do PDF dokumenata u predmetu 01-303/2026",
-      "summary": "Škola je 9. decembra 2026. u prepisci po zahtevu koji je zavela 24. novembra pod brojem 01-303/2026 dostavila osam veza do PDF dokumenata. Iz same poruke se ne može utvrditi koje su pojedinačne tačke zahteva obuhvaćene. Pregled dokumenata se nastavlja. Pregled jedne dostavljene strane potvrđuje da odgovor obuhvata tačke C, D i E; škola navodi da ne organizuje ekskurzije i da u navedenom petogodišnjem periodu nije imala prihod od donacija. Dve dodatne strane obaveštenja 01-326/2026 potvrđuju navode škole o neustupanju sale trećim licima, neangažovanju spoljnog FTO i nabavkama higijene bez magacinskih kartica.",
+      "title": "Sportski prostori, higijena, ekskurzije i donacije u Šidu",
+      "summary": "Škola je 9. decembra 2026. u odgovoru na zahtev 01-303/2026 dostavila osam veza do PDF dokumenata. U obaveštenju 01-326/2026 navodi da salu nije ustupala trećim licima, da nije angažovala spoljno fizičko-tehničko obezbeđenje i da za higijenska sredstva ne vodi magacinske kartice. Škola navodi da ne organizuje ekskurzije i da u traženom petogodišnjem periodu nije imala prihode od donacija. U izvodu iz pet faktura od 2023. do 2025. prikazane su pojedinačne stavke za sapun i toaletni papir. Godišnja potrošnja i izvršena plaćanja nisu utvrđeni.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T17:00:40.859Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-12T14:12:50.000Z",
       "documents": [
         {
@@ -5045,6 +5144,15 @@
           "content_kind": "izvod",
           "sha256": "fc53dec87ad0bddafffb18f5f17bdb247dabb6f5cb77d2dcd759ce9d068b9168",
           "size_bytes": 1118
+        },
+        {
+          "id": "IZV-SID-ZMAJ-HIGIJENA-2023-2025",
+          "title": "Sapun i toaletni papir na pet faktura od 2023. do 2025. godine",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/sid-zmaj-higijena-2023-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5291378684c5748b360e347db1724d4346a27c7591cc5ae1fcf4eab356b0b025",
+          "size_bytes": 1145
         }
       ]
     },
@@ -5122,11 +5230,11 @@
         "maticni_broj": "07120354"
       },
       "topic": "Sportski prostori, higijena, ekskurzije i izleti",
-      "title": "Dostava dokumentacije o ekskurzijama i sportskim prostorima",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja. Iz prve tri strane dokumentacije za 2026. izdvojena je faktura 2172-2026 za prvi razred od 339.878,28 dinara, umanjena za avans od 100.000 dinara. Preostale strane nisu pregledane; plaćanje nije potvrđeno. U povezanoj dostavi za sportske prostore i higijenu od 9. decembra pregledane su četiri strane katastarskog rešenja i izvoda: kompleks ima 14.484 m², a površina pod objektom 1 je 464 m²; namena objekta kao fiskulturne sale i njena površina nisu utvrđene. Ostali dokumenti o higijeni čekaju pregled. Na prvoj strani dopisa 899 od 9. decembra škola navodi da je stara sala od 182 m² srušena, a nova čeka upotrebnu dozvolu i nije u upotrebi; navodi i da nema fizičko-tehničko obezbeđenje. Ovo je navod škole, ne nezavisna potvrda.",
+      "title": "Dokumentacija o ekskurzijama, sportskim prostorima, higijeni i donacijama",
+      "summary": "Škola je 9. decembra 2026. u više poruka poslala dokumentaciju i obavestila podnosioca da je završila slanje. Potpunost dostave još se proverava. U prilozima za ekskurzije izdvojene su tri različite fakture iz 2023. na ukupno 2.789.900 dinara i četiri iz 2024. na ukupno 2.924.000 dinara. Uz njih su dostavljeni nalozi za prenos. Za prvi razred izdvojene su faktura 40-2025 na 160.200 dinara i faktura 2172-2026 na 339.878,28 dinara uz umanjenje za avans od 100.000 dinara. Ostale fakture i avanse treba usaglasiti. Izvršenje plaćanja nije potvrđeno. Prema katastarskim dokumentima, kompleks ima 14.484 m², a površina pod objektom 1 je 464 m². Ti podaci ne utvrđuju površinu sale. U dopisu 899 škola navodi da je stara sala od 182 m² srušena, da nova čeka upotrebnu dozvolu i nije u upotrebi, da škola nema fizičko-tehničko obezbeđenje i da od 28. oktobra 2021. do 28. oktobra 2026. nije imala prihode od donacija. Izvodi o higijeni obuhvataju nabavku 12 litara sapuna i tri pakovanja toaletnog papira iz septembra 2023. i stavku za pet litara sapuna iz aprila 2025. Pregled preostalih strana se nastavlja.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T22:00:02.257Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T22:00:02.257Z",
       "documents": [
         {
@@ -5182,6 +5290,33 @@
           "content_kind": "izvod",
           "sha256": "1fd2305ec5362dc279ab4ac1cb953b6cac4180b4ed7f84a3bf2e5ac711119831",
           "size_bytes": 941
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-HIGIJENA-SEPTEMBAR-2023",
+          "title": "Narudžbenica 50 i računi za sapun i toaletni papir iz septembra 2023.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-higijena-septembar-2023.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1406df3f4f94d0416439a6b3ff8175936146123eb6cde1d3e9d66b2dc4107f4b",
+          "size_bytes": 989
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-HIGIJENA-APRIL-2025",
+          "title": "Pet litara tečnog sapuna na fakturi iz aprila 2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-higijena-april-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0714a49368c1b234250739ca903d06a4c6df9d4023b81d01e4cf404a330a0f4d",
+          "size_bytes": 658
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-ODGOVOR-899-DRUGA-STRANA",
+          "title": "Dopis 899 — prihodi od donacija i dostava dokumentacije (druga strana)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-odgovor-899-druga-strana.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a1597be97e04da0b5364bf35a365cccd39e76c02888dd120a279e6fa4218bdcd",
+          "size_bytes": 581
         }
       ]
     },
@@ -5700,9 +5835,18 @@
           "content_kind": "izvod",
           "sha256": "1387be73aba370f0c6cd556518afe42f09df9b09512fefd75de907c5b1065784",
           "size_bytes": 1264
+        },
+        {
+          "id": "KOP-JABUKOVAC-ZMAJ-DOPIS",
+          "title": "Odgovor OŠ „Jovan Jovanović Zmaj“ od 8. decembra sa spiskovima priloga",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/jabukovac-zmaj-dopis.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "ea32539c0ba7d52e451b45306cac98fc7bf4aaf94c06bebc064e1c7cb72c65b6",
+          "size_bytes": 333492
         }
       ],
-      "reviewed_at": "2026-12-13T13:54:22.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5728,9 +5872,18 @@
           "content_kind": "izvod",
           "sha256": "46e0d9b9fc300add4343e01b9149ea8a196cb517ce29e3f3b8d4566e16c97e06",
           "size_bytes": 1054
+        },
+        {
+          "id": "KOP-NOVI-SAD-IVO-LOLA-RIBAR-467",
+          "title": "Dopuna i specifikacija troškova za 467 strana dokumentacije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/novi-sad-ivo-lola-ribar-467.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "3bf8273f616e43cd65423b4f2a20dd2dd4ee61aa007bacad335f6489fe5b691f",
+          "size_bytes": 620742
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -6976,11 +7129,11 @@
         "maticni_broj": "08050490"
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
-      "title": "Škola u Titelu koristi salu i terene druge škole",
-      "summary": "U obaveštenju 950/2026 škola navodi da nema sopstvenu salu i terene, već koristi sportske prostore OŠ „Svetozar Miletić“ u Titelu. Navodi da nije angažovala fizičko obezbeđenje. U poruci je dostavila tri veze do dokumentacije o higijeni, ekskurzijama i donacijama. Potpunost tih dokumenata proverava se zasebno.",
+      "title": "Sportski prostori, troškovi higijene i donacije u Titelu",
+      "summary": "U obaveštenju 950/2026 škola navodi da nema sopstvenu salu i terene, već koristi sportske prostore OŠ „Svetozar Miletić“ u Titelu. Navodi da nije angažovala fizičko obezbeđenje. U poruci je dostavila tri veze do dokumentacije o higijeni, ekskurzijama i donacijama. Na tri izdvojena računa iz 2021. godine škola je za 50 rolni toaletnog papira imala obračun od 2.099,85 dinara. Prema izveštajima škole, roditelji su uplatili ukupno 605.500 dinara u 2022. i 570.000 dinara u 2023. godini. Pregled priloga je delimičan. Dokumentacija o ekskurzijama još nije proverena.",
       "received_on": "2026-12-04",
       "status": "delimicno",
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T22:13:27.000Z",
       "published_at": "2026-12-12T14:12:04.000Z",
       "documents": [
         {
@@ -6991,6 +7144,24 @@
           "content_kind": "javna_kopija",
           "sha256": "0f92ebb87ca79ab0abf6d032ae0f31f18243356a66283a79a80dd03800df7156",
           "size_bytes": 211934
+        },
+        {
+          "id": "IZV-TITEL-HIGIJENA-2021",
+          "title": "Toalet papir i tečni sapun na tri računa iz 2021. godine",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/titel-higijena-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9798fb098d4ce888ee776c5a66ac8c773f2cb84a6098d9c070641e498014d19b",
+          "size_bytes": 829
+        },
+        {
+          "id": "IZV-TITEL-DONACIJE-2022-2023",
+          "title": "Uplate roditelja i donacije za „Svetosavske dane znanja i veština“ 2022. i 2023. godine",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/titel-donacije-2022-2023.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b159b602ed94bb1fec67067434ee482c2485a5784ee2f70b1cb0bca40e846bf8",
+          "size_bytes": 1366
         }
       ]
     },
