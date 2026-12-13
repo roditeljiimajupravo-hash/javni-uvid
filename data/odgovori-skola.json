@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T06:04:23.728Z",
+  "updated_at": "2026-12-13T07:02:11.908Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5685,6 +5685,24 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-13T06:04:23.728Z",
       "published_at": "2026-12-13T06:04:23.728Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-638d3c73e638b184af0f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07570678",
+        "name": "Tehnička škola",
+        "place": "Bajina Bašta",
+        "maticni_broj": "07570678"
+      },
+      "topic": "Sportski prostori",
+      "title": "Korišćenje zajedničke fiskulturne sale – 12 protokola o saradnji",
+      "summary": "U odgovoru od 6. decembra 2026. škola navodi da sa Gimnazijom „Josif Pančić“ koristi fiskulturnu salu površine 803,26 m² i da za korišćenje sale od strane klubova nije naplaćivala naknadu niti ostvarivala prihod. Pregledana su četiri PDF-a (24 strane) sa ukupno 12 potpisanih protokola za školske 2023/24, 2024/25, 2025/26. i 2026/27. godinu, po tri godišnje za KK Student, OK Drina i OK Tara, kao i tabelarni pregled objekata koji potvrđuje površinu sale. Član 4 svakog protokola određuje privremeno korišćenje od 1. septembra do okončanja postupka prikupljanja pisanih ponuda putem javnog oglasa; protokol ne zamenjuje postupak niti potrebne saglasnosti za korišćenje ili zakup prostora. Škole se obavezuju na obezbeđivanje osnovnih prostornih i tehničkih uslova, a klubovi na treninge, pomoć školskim sportskim sekcijama i čuvanje prostora. Ovim dokumentima nije utvrđeno da li je javni oglas sproveden niti da li su pribavljene sve potrebne saglasnosti. Nije utvrđena potpunost odgovora na svih 17 stavki dela A. Javne kopije priloga čekaju redakciju.",
+      "received_on": "2026-12-06",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-13T07:02:11.908Z",
+      "published_at": "2026-12-13T07:02:11.908Z",
       "documents": []
     }
   ]
