@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T17:04:17.537Z",
+  "updated_at": "2026-12-13T18:01:51.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5014,10 +5014,10 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Škola traži potvrdu prijema dokumenata o ekskurzijama",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno.",
+      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T17:00:40.859Z",
+      "reviewed_at": "2026-12-13T18:01:51.000Z",
       "published_at": "2026-12-12T14:11:04.000Z",
       "documents": [
         {
@@ -5037,6 +5037,15 @@
           "content_kind": "izvod",
           "sha256": "745a6d7fe538476b2ff6128f44506dd675f4b36a333082877e7ae2037cd8929f",
           "size_bytes": 894
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-FAKTURE-2024",
+          "title": "Četiri fakture za ekskurzije 2024. i nalozi za prenos",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-fakture-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3a2561bd7d23150d029356c9f37d83760bc1113dbb79d30b073f7ba61af06a12",
+          "size_bytes": 1012
         }
       ]
     },
