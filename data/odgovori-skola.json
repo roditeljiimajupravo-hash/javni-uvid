@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:01:55.815Z",
+  "updated_at": "2026-12-13T02:59:21.581Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5649,6 +5649,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-12T22:59:06.226Z",
       "published_at": "2026-12-12T22:59:06.226Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-4d86e4be354a33c70c20",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17412604",
+        "name": "OŠ „Milan Đ. Milićević“",
+        "place": "Beograd",
+        "maticni_broj": "17412604"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Obaveštenja o nemogućnosti dostave do 7. decembra",
+      "summary": "U dve poruke od 6. decembra 2026. škola je navela da zbog vanrednih vremenskih uslova i nemogućnosti pristupa školskom objektu ne može da dostavi dokumentaciju o ekskurzijama, izletima i donacijama do prethodno određenog roka 7. decembra 2026. Prema navodima škole, dokumentacija u papirnom i elektronskom obliku nalazi se u objektu. Škola navodi da zahtev ne smatra povučenim i najavljuje dostavu po ponovnom uspostavljanju pristupa objektu, bez novog tačnog roka. Uz ove dve poruke dokumentacija nije dostavljena. Ovaj zapis odnosi se na stanje 6. decembra, pre naknadne dostave od 9. decembra.",
+      "received_on": "2026-12-06",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-13T02:59:21.581Z",
+      "published_at": "2026-12-13T02:59:21.581Z",
       "documents": []
     }
   ]
