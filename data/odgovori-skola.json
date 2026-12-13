@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:02:11.908Z",
+  "updated_at": "2026-12-13T09:00:29.481Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5703,6 +5703,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-13T07:02:11.908Z",
       "published_at": "2026-12-13T07:02:11.908Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-5db80e5d46b9fc524a57",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07570678",
+        "name": "Tehnička škola",
+        "place": "Bajina Bašta",
+        "maticni_broj": "07570678"
+      },
+      "topic": "Donacije",
+      "title": "Dva ugovora o donacijama i dokumentacija o nabavci sportske opreme",
+      "summary": "U odgovoru primljenom 6. decembra 2026. škola je dostavila dva potpisana ugovora o namenskim novčanim donacijama londonske dobrotvorne organizacije Sydney E. Deceased's New Second Charity: od 15. avgusta 2025. na 58.690 RSD i od 4. avgusta 2026. na 40.000 RSD, ukupno 98.690 RSD. Oba ugovora predviđaju nabavku sportske opreme za nastavu fizičkog vaspitanja, bez obaveze vraćanja ili protivusluge. Pregledani su i izvodi Uprave za trezor i računi: za 2025. dva računa ukupno 58.690 RSD i evidentirana plaćanja 5. septembra 2025; za 2026. račun 39.895 RSD i evidentirano plaćanje 25. avgusta 2026, sa preostalim iznosom 105 RSD prema izvodu. Škola navodi da u pregledanoj dokumentaciji nije identifikovala organizovano prikupljanje dobrovoljnih roditeljskih uplata u vidu donacija. Pregledano je svih sedam strana tri PDF priloga. Naknadni odgovor od 7. decembra vodi se zasebno. Potpunost odgovora na svih šest stavki dela E nije utvrđena. Originalni prilozi ostaju privatni; ranije pripremljeni javni izvodi čekaju ponovnu proveru dostupnosti.",
+      "received_on": "2026-12-06",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-13T09:00:29.481Z",
+      "published_at": "2026-12-13T09:00:29.481Z",
       "documents": []
     }
   ]
