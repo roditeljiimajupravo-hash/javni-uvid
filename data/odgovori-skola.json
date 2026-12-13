@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T22:59:06.226Z",
+  "updated_at": "2026-12-13T00:01:55.815Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5608,10 +5608,10 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Dopunske fakture za obezbeđenje za 2025. i 2026. godinu",
-      "summary": "U dopuni od 10. decembra 2026. na zahtev zaveden pod 01-818, nakon ranijeg izveštaja 01-929, škola je dostavila dva skenirana PDF-a sa fakturama za obezbeđenje za 2025. i 2026. godinu (ukupno 17 strana). Škola navodi da fakture iz ranijih godina nema. Na pregledanim prvim stranama oba dokumenta nalaze se fakture društva Watchout Security DOO Kragujevac za usluge tehničkog obezbeđenja. Potpunost dokumentacije i dokaz o plaćanju nisu utvrđeni; javne kopije čekaju pojedinačni pregled i redakciju.",
+      "summary": "U dopuni od 10. decembra 2026. na zahtev zaveden pod 01-818, nakon ranijeg izveštaja 01-929, škola je dostavila dva skenirana PDF-a sa fakturama za obezbeđenje (17 strana) i navela da fakture iz ranijih godina nema. Pregled svih 17 strana pokazuje fakture društva Watchout Security DOO Kragujevac za održavanje sistema video-obezbeđenja, a od aprila 2026. i za bezbednosno izveštavanje. Prema periodima prometa na dostavljenim fakturama, osam faktura za 2025. (april–oktobar i decembar, uključujući decembarsku fakturu u PDF-u označenom kao 2026) iznosi 77.313,60 RSD sa PDV-om; devet faktura za januar–avgust 2026. iznosi 84.734,44 RSD sa PDV-om. Ukupno 162.048,04 RSD po dostavljenim fakturama. To nisu potvrđeni iznosi plaćanja niti dokaz da je dostava potpuna. Javne kopije čekaju redakciju.",
       "received_on": "2026-12-10",
       "status": "delimicno",
-      "reviewed_at": "2026-12-12T20:04:38.928Z",
+      "reviewed_at": "2026-12-13T00:01:55.815Z",
       "published_at": "2026-12-12T20:04:38.928Z",
       "documents": []
     },
