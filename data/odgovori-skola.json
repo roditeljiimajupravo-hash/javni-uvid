@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:54:22.000Z",
+  "updated_at": "2026-12-13T14:07:14.977Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -4635,8 +4635,18 @@
       "summary": "U rešenju od 9. decembra 2026. škola je odbila dostavljanje kopija plana obezbeđenja, projekta tehničke zaštite i procene rizika. Delimično je odobrila pristup ugovoru i aneksima o instaliranju i održavanju video-nadzora i alarmnog sistema. Sažetak prenosi odluku iz izreke rešenja.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-ADA-RESENJE-3-277-2026-2",
+          "title": "Rešenje 3-277/2026-2 — obezbeđenje i delimičan pristup ugovoru",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/ada-resenje-3-277-2026-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "842a6ff8b0ded04f05d5dc44ad99922d165757dda299e0a3b077740ae8b9c5bc",
+          "size_bytes": 1574
+        }
+      ],
+      "reviewed_at": "2026-12-13T14:07:14.977Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5241,8 +5251,18 @@
       "summary": "Škola je 8. decembra 2026. dostavila tri skenirane strane zapisnika Saveta roditelja. U zapisnicima od 14. novembra 2023. i 5. novembra 2024. zabeleženi su predlozi za sastav komisije za izbor agencije. Savet je 3. februara 2026. dao saglasnost na program ekskurzije za školsku 2025/26. godinu.",
       "received_on": "2026-12-08",
       "status": "delimicno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-DELIBLATO-SR-ZAPISNICI",
+          "title": "Tri zapisnika Saveta roditelja o programu i komisiji za ekskurzije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/deliblato-sr-zapisnici-2023-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "896c044cd2fa315da62f441b7b8f165cbb3994610969dfe66268b25dc9b5f7d6",
+          "size_bytes": 1640
+        }
+      ],
+      "reviewed_at": "2026-12-13T14:07:14.977Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5259,8 +5279,18 @@
       "summary": "Škola je 8. decembra 2026. u jednoj poruci dostavila šest PDF priloga sa ukupno 63 strane kao dopunu dokumentacije o ekskurziji iz 2025. Među njima su potvrde o tehničkoj ispravnosti tri autobusa, dokumenta o licenci i registraciji agencije Litas iz Požarevca, opšti uslovi putovanja i potvrda o članstvu u udruženju YUTA.",
       "received_on": "2026-12-08",
       "status": "delimicno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-PLOCICA-LITAS-APR-2122",
+          "title": "APR BT 2122/2025 — registracija promene garancije putovanja",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/plocica-litas-apr-bt-2122-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9f1eadf6f512e943ff5edba146ff87b5bb45552080f85ac3b9850680fabe176c",
+          "size_bytes": 1378
+        }
+      ],
+      "reviewed_at": "2026-12-13T14:07:14.977Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5277,8 +5307,18 @@
       "summary": "Rešenjem broj 172 od 7. decembra 2026. škola je odbila deo zahteva o nabavci sapuna i toalet papira iz tačaka C1–C7 i C9. Obrazložila je da kao privatna škola te nabavke finansira iz sopstvenih sredstava i da ih ne smatra delom svojih javnih ovlašćenja. U obaveštenju broj 171 navodi da za fizičko vaspitanje zakupljuje salu Gimnazije „Živorad Janković“ i da u traženom periodu nije organizovala ekskurzije ni primala donacije.",
       "received_on": "2026-12-08",
       "status": "delimicno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-ELITNA-RESENJE-172",
+          "title": "Rešenje 172 — odbijene tačke C1–C7 i C9 i obrazloženje škole",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/novi-sad-elitna-resenje-172.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d45290c4002971d91d916f2dc1c970e0e98b42dc4c4320be2e98c4fbadd9dcf0",
+          "size_bytes": 1567
+        }
+      ],
+      "reviewed_at": "2026-12-13T14:07:14.977Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
