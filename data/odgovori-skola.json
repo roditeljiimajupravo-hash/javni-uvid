@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:08:31.000Z",
+  "updated_at": "2026-12-13T15:08:27.311Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -2274,10 +2274,10 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Produženje roka i predlog dostave u delovima",
-      "summary": "Škola je 10. decembra 2026. zavela zahtev pod brojem 691. U dopisu broj 692 navodi da joj je potrebno dodatno vreme za prikupljanje i proveru obimne dokumentacije i traži saglasnost za dostavu u delovima. Kao rok naveden je 19. januar 2026, datum koji prethodi prijemu zahteva. Ispravka je zatražena 13. decembra. Novi rok još nije potvrđen.",
+      "summary": "Škola je 10. decembra 2026. zavela zahtev pod brojem 691. U dopisu broj 692 navodi da joj je potrebno dodatno vreme za prikupljanje i proveru obimne dokumentacije i traži saglasnost za dostavu u delovima. U prvobitnom aktu greškom je naveden 19. januar 2026. Škola je 13. decembra 2026. mejlom izričito potvrdila da će tražene informacije dostaviti najkasnije do 19. januara 2027. Izvod iz prvobitnog akta dokumentuje ranije stanje; ispravljeni akt nije dostavljen.",
       "received_on": "2026-12-10",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "reviewed_at": "2026-12-13T15:08:27.311Z",
       "published_at": "2026-12-13T12:08:45.000Z",
       "documents": [
         {
