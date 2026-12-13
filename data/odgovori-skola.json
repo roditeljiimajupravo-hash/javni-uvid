@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T20:09:34.983Z",
+  "updated_at": "2026-12-13T21:15:05.395Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -293,7 +293,7 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Korišćenje sale, finansiranje obezbeđenja i osam ugovora o donacijama",
-      "summary": "U obaveštenju broj 434/2 od 11. decembra 2026. škola navodi da salu od 308 m² ne ustupa trećim licima. Od septembra 2023. angažuje fizičko obezbeđenje koje se finansira iz budžeta opštine Kovačica. U dopisu navodi i osam ugovora o donacijama od 2022. do 2026. Škola je istog dana u 28 poruka poslala ukupno 230 priloga, među kojima su i dokumenti o nabavci sredstava za higijenu i projektu „Svi zajedno na izletu“. Uvid u dokumentaciju ponudila je za 21. decembar od 8 do 14 časova.",
+      "summary": "U obaveštenju broj 434/2 od 11. decembra 2026. škola navodi da salu od 308 m² ne ustupa trećim licima. Od septembra 2023. angažuje fizičko obezbeđenje koje se finansira iz budžeta opštine Kovačica. U dopisu navodi i osam ugovora o donacijama od 2022. do 2026. Škola je istog dana u 28 poruka poslala ukupno 230 priloga, među kojima su i dokumenti o nabavci sredstava za higijenu i projektu „Svi zajedno na izletu“. Uvid u dokumentaciju ponudila je za 21. decembar od 8 do 14 časova. Dodat je izvod odluke 299 od 28. avgusta 2026. o pokretanju nabavke fizičkog obezbeđenja, sa kriterijumom najniže cene i rokom za ponude 31. avgusta; odluka ne potvrđuje dodelu ugovora ili plaćanje.",
       "received_on": "2026-12-11",
       "status": "primljeno",
       "documents": [
@@ -305,9 +305,18 @@
           "content_kind": "izvod",
           "sha256": "5f2b2f2c2c13a9a64381a60b8901d260ef0ad37982559f457c04a998ab7d4b85",
           "size_bytes": 898
+        },
+        {
+          "id": "IZV-SAMOS-ODLUKA-299",
+          "title": "Odluka 299 o pokretanju nabavke fizičkog obezbeđenja",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/samos-odluka-299-obezbedjenje.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1a4133b1008f325a9ecd0680111724e93746863e2634b7b635f22d0393f8ff64",
+          "size_bytes": 685
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T21:15:05.395Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -2263,7 +2272,7 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Donacija za letnju učionicu, dežurstva i nabavka sredstava za higijenu",
-      "summary": "U odgovoru broj 148-II/2026 od 10. decembra škola navodi da od početka 2023. nije ustupala sportske prostore trećim licima i da ulazak u školu kontrolišu dežurni zaposleni. Navodi i da za ekskurzije u traženom periodu nije bilo reklamacija. Ugovor o donaciji za obnovu letnje učionice predviđa 50.000 dinara, a izvod Uprave za trezor potvrđuje uplatu 23. juna 2023. Škola je 10. i 11. decembra 2026. poslala šest poruka sa 32 direktna priloga i dodatnim vezama za preuzimanje. Poslednja dopuna odnosi se na nabavku sredstava za higijenu. Odluka od 13. marta 2026. beleži tri blagovremene i ispravne ponude za materijal za higijenu i izbor po kriterijumu najniže cene. Dodat je i izvod odluke 117-II/2026-1 o izdavanju narudžbenice za higijenu, procenjene vrednosti 50.000 dinara sa PDV-om. Izveštaj, tri popunjena cenovnika i ugovor 142-II/2026 od 18. marta potvrđuju izbor MIŠKOM i ugovoreni maksimum 50.000 dinara sa PDV-om. Ponuđena cena tečnog sapuna od 5 l iznosi 399 dinara, a 60 rolni troslojnog toalet papira 1.079,10 dinara sa PDV-om. Izvod obuhvata sedam dokumenata, ne dokazuje izvršene isporuke ili plaćanja.",
+      "summary": "U odgovoru broj 148-II/2026 od 10. decembra škola navodi da od početka 2023. nije ustupala sportske prostore trećim licima i da ulazak u školu kontrolišu dežurni zaposleni. Navodi i da za ekskurzije u traženom periodu nije bilo reklamacija. Ugovor o donaciji za obnovu letnje učionice predviđa 50.000 dinara, a izvod Uprave za trezor potvrđuje uplatu 23. juna 2023. Škola je 10. i 11. decembra 2026. poslala šest poruka sa 32 direktna priloga i dodatnim vezama za preuzimanje. Poslednja dopuna odnosi se na nabavku sredstava za higijenu. Odluka od 13. marta 2026. beleži tri blagovremene i ispravne ponude za materijal za higijenu i izbor po kriterijumu najniže cene. Dodat je i izvod odluke 117-II/2026-1 o izdavanju narudžbenice za higijenu, procenjene vrednosti 50.000 dinara sa PDV-om. Izveštaj, tri popunjena cenovnika i ugovor 142-II/2026 od 18. marta potvrđuju izbor MIŠKOM i ugovoreni maksimum 50.000 dinara sa PDV-om. Ponuđena cena tečnog sapuna od 5 l iznosi 399 dinara, a 60 rolni troslojnog toalet papira 1.079,10 dinara sa PDV-om. Izvod obuhvata sedam dokumenata, ne dokazuje izvršene isporuke ili plaćanja. Poseban izvod ugovora od 6. juna 2023. prikazuje obavezu izveštavanja o namenskom utrošku donacije i dostavljanja računa i foto/video dokumentacije.",
       "received_on": "2026-12-10",
       "status": "primljeno",
       "documents": [
@@ -2302,9 +2311,18 @@
           "content_kind": "izvod",
           "sha256": "82a34ebdda82a955707f34219f5743d42da882b60eda97bde83ccfe2a59b082e",
           "size_bytes": 1262
+        },
+        {
+          "id": "IZV-STUBIK-DONACIJA-UGOVOR-2023",
+          "title": "Ugovor o donaciji za letnju učionicu od 6. juna 2023.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stubik-donacija-ugovor-2023.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b8076a815298b68aaed0c8f7bbe0151fcbb417fc760f1c1861a148544be18d8d",
+          "size_bytes": 574
         }
       ],
-      "reviewed_at": "2026-12-13T20:09:34.983Z",
+      "reviewed_at": "2026-12-13T21:15:05.395Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -4931,7 +4949,7 @@
       },
       "topic": "Pristup dokumentaciji o obezbeđenju",
       "title": "Delimičan pristup dokumentaciji o obezbeđenju škole",
-      "summary": "U rešenju od 9. decembra 2026. škola je odbila dostavljanje kopija plana obezbeđenja, projekta tehničke zaštite i procene rizika. Delimično je odobrila pristup ugovoru i aneksima o instaliranju i održavanju video-nadzora i alarmnog sistema. Sažetak prenosi odluku iz izreke rešenja.",
+      "summary": "U rešenju od 9. decembra 2026. škola je odbila dostavljanje kopija plana obezbeđenja, projekta tehničke zaštite i procene rizika. Delimično je odobrila pristup ugovoru i aneksima o instaliranju i održavanju video-nadzora i alarmnog sistema. Sažetak prenosi odluku iz izreke rešenja. Dopunski izvod precizira obuhvat pet dostavljenih strana, izostanak strana 3–8 osnovnog ugovora i izmene člana 6 aneksom od 24. januara 2022; cena nije utvrđena.",
       "received_on": "2026-12-09",
       "status": "delimicno",
       "documents": [
@@ -4952,9 +4970,18 @@
           "content_kind": "izvod",
           "sha256": "d372b370f22c5cad063edc7c4c532dc549a5e667bf1d83f54e2a351bb5a408c8",
           "size_bytes": 891
+        },
+        {
+          "id": "IZV-ADA-ANEKS-2022",
+          "title": "Dostavljene strane ugovora o održavanju i aneks iz 2022.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/ada-aneks-2022-obuhvat.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "737a9e8eaa36f44d318fe061e649eb373a1e869fa60916f45fea6bfe87350590",
+          "size_bytes": 708
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T21:15:05.395Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5005,12 +5032,22 @@
       },
       "topic": "Dopuna dokumentacije",
       "title": "Škola traži potvrdu prijema skeniranih dokumenata i dopune",
-      "summary": "Posle zahteva za elektronske kopije dokumenata za koje je ponuđen neposredan uvid, škola je 8. decembra 2026. javila da dostavlja skenirane dokumente i dopunu. Sledećeg dana zatražila je potvrdu prijema svih dokumenata. Potpunost dopune nije utvrđena ovim pregledom.",
+      "summary": "Posle zahteva za elektronske kopije dokumenata za koje je ponuđen neposredan uvid, škola je 8. decembra 2026. javila da dostavlja skenirane dokumente i dopunu. Sledećeg dana zatražila je potvrdu prijema svih dokumenata. Potpunost dopune nije utvrđena ovim pregledom. U dopuni je pregledan plan ekskurzije u Prag i Beč i studijskog putovanja u Ohrid i Sveti Naum za 2025/26. Za drugo putovanje planirano je 150 učenika i 15 nastavnika; iz plana se ne može zaključiti da je realizovano.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-12T14:12:27Z",
+      "reviewed_at": "2026-12-13T21:15:05.395Z",
       "published_at": "2026-12-12T14:12:50.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-USCE-PLAN-PUTOVANJA-2025-26",
+          "title": "Plan ekskurzije i studijskog putovanja za 2025/26.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/usce-plan-putovanja-2025-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0719cc15a6a9cbe7caa833862f9c39c40e1784e53913c9a31da30df9da5ee667",
+          "size_bytes": 815
+        }
+      ]
     },
     {
       "id": "ODG-6accafd2d403dfaecf12",
@@ -5057,12 +5094,12 @@
         "place": "Loznica",
         "maticni_broj": "07120354"
       },
-      "topic": "Ekskurzije i izleti",
-      "title": "Škola traži potvrdu prijema dokumenata o ekskurzijama",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja. Iz prve tri strane dokumentacije za 2026. izdvojena je faktura 2172-2026 za prvi razred od 339.878,28 dinara, umanjena za avans od 100.000 dinara. Preostale strane nisu pregledane; plaćanje nije potvrđeno.",
+      "topic": "Sportski prostori, higijena, ekskurzije i izleti",
+      "title": "Dostava dokumentacije o ekskurzijama i sportskim prostorima",
+      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja. Iz prve tri strane dokumentacije za 2026. izdvojena je faktura 2172-2026 za prvi razred od 339.878,28 dinara, umanjena za avans od 100.000 dinara. Preostale strane nisu pregledane; plaćanje nije potvrđeno. U povezanoj dostavi za sportske prostore i higijenu od 9. decembra pregledane su četiri strane katastarskog rešenja i izvoda: kompleks ima 14.484 m², a površina pod objektom 1 je 464 m²; namena objekta kao fiskulturne sale i njena površina nisu utvrđene. Ostali dokumenti o higijeni čekaju pregled.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T19:00:05.462Z",
+      "reviewed_at": "2026-12-13T21:15:05.395Z",
       "published_at": "2026-12-13T19:00:05.462Z",
       "documents": [
         {
@@ -5100,6 +5137,15 @@
           "content_kind": "izvod",
           "sha256": "31f0917d096ab5df601d869840494466cc040bbf036bb46b1e3fc234deea29c4",
           "size_bytes": 588
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-KATASTAR",
+          "title": "Katastarsko rešenje i izvod za školski kompleks",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-katastar.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8ce68dca4251a3cb27e8c69990508b4969c0bb544aa62311f8121a1897b3e483",
+          "size_bytes": 814
         }
       ]
     },
@@ -7845,6 +7891,34 @@
           "content_kind": "javna_kopija",
           "sha256": "4c58d83aa996e1589d2d405fa970c0e3438278b65474d79b06b6416209eef381",
           "size_bytes": 1799
+        }
+      ]
+    },
+    {
+      "id": "ODG-9cd42428fd5f800d13ad",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07705590",
+        "name": "OŠ „Despot Stefan“",
+        "place": "Gornji Stepoš",
+        "maticni_broj": "07705590"
+      },
+      "topic": "Higijena",
+      "title": "Račun i evidentirano plaćanje sredstava za higijenu iz decembra 2024.",
+      "summary": "U dostavi od 11. decembra 2026. pregledana su tri dokumenta o higijeni: račun i otpremnica FOX 2024-10-1474 i odgovarajući trezorski izvod. Račun iznosi 15.498 dinara sa PDV-om, od čega 7.170 dinara za toalet-papir. Izvod od 20. decembra 2024. prikazuje odgovarajuće zaduženje. Ovo je delimičan pregled dostave; ne potvrđuje sve nabavke.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-13T21:15:05.395Z",
+      "published_at": "2026-12-13T21:15:05.395Z",
+      "documents": [
+        {
+          "id": "IZV-STEPOS-HIGIJENA-2024",
+          "title": "Račun za higijenu i trezorski izvod iz decembra 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stepos-higijena-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "59ac92d7e2ab9c3ea6dc44146eef3e6efa6210a2be5e88fbc3ac399a89989dc7",
+          "size_bytes": 739
         }
       ]
     }
