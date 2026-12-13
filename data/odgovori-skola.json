@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:05:23Z",
+  "updated_at": "2026-12-13T17:00:40.859Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -2236,7 +2236,7 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Donacija za letnju učionicu, dežurstva i nabavka sredstava za higijenu",
-      "summary": "U odgovoru broj 148-II/2026 od 10. decembra škola navodi da od početka 2023. nije ustupala sportske prostore trećim licima i da ulazak u školu kontrolišu dežurni zaposleni. Navodi i da za ekskurzije u traženom periodu nije bilo reklamacija. Ugovor o donaciji za obnovu letnje učionice predviđa 50.000 dinara, a izvod Uprave za trezor potvrđuje uplatu 23. juna 2023. Škola je 10. i 11. decembra 2026. poslala šest poruka sa 32 direktna priloga i dodatnim vezama za preuzimanje. Poslednja dopuna odnosi se na nabavku sredstava za higijenu. Odluka od 13. marta 2026. beleži tri blagovremene i ispravne ponude za materijal za higijenu i izbor po kriterijumu najniže cene.",
+      "summary": "U odgovoru broj 148-II/2026 od 10. decembra škola navodi da od početka 2023. nije ustupala sportske prostore trećim licima i da ulazak u školu kontrolišu dežurni zaposleni. Navodi i da za ekskurzije u traženom periodu nije bilo reklamacija. Ugovor o donaciji za obnovu letnje učionice predviđa 50.000 dinara, a izvod Uprave za trezor potvrđuje uplatu 23. juna 2023. Škola je 10. i 11. decembra 2026. poslala šest poruka sa 32 direktna priloga i dodatnim vezama za preuzimanje. Poslednja dopuna odnosi se na nabavku sredstava za higijenu. Odluka od 13. marta 2026. beleži tri blagovremene i ispravne ponude za materijal za higijenu i izbor po kriterijumu najniže cene. Dodat je i izvod odluke 117-II/2026-1 o izdavanju narudžbenice za higijenu, procenjene vrednosti 50.000 dinara sa PDV-om.",
       "received_on": "2026-12-10",
       "status": "primljeno",
       "documents": [
@@ -2257,9 +2257,18 @@
           "content_kind": "izvod",
           "sha256": "d69a5f4fc8ddeea420e05899e75adcf456f8f159dccd3700118432e21796f455",
           "size_bytes": 504
+        },
+        {
+          "id": "IZV-STUBIK-NARUDZBENICA-9-2026",
+          "title": "Odluka o izdavanju narudžbenice 9/2026 – higijena",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stubik-hajduk-veljko-narudzbenica-9-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "56b939ea8ae602ee59a03a4551376c155deeacccbe7e74f7e6c480128ead25b3",
+          "size_bytes": 794
         }
       ],
-      "reviewed_at": "2026-12-13T16:05:02.599Z",
+      "reviewed_at": "2026-12-13T17:00:40.859Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -4905,10 +4914,10 @@
       },
       "topic": "Dostava dokumentacije po zahtevu",
       "title": "Osam veza do PDF dokumenata u predmetu 01-303/2026",
-      "summary": "Škola je 9. decembra 2026. u prepisci po zahtevu koji je zavela 24. novembra pod brojem 01-303/2026 dostavila osam veza do PDF dokumenata. Iz same poruke se ne može utvrditi koje su pojedinačne tačke zahteva obuhvaćene. Pregled dokumenata se nastavlja. Pregled jedne dostavljene strane potvrđuje da odgovor obuhvata tačke C, D i E; škola navodi da ne organizuje ekskurzije i da u navedenom petogodišnjem periodu nije imala prihod od donacija.",
+      "summary": "Škola je 9. decembra 2026. u prepisci po zahtevu koji je zavela 24. novembra pod brojem 01-303/2026 dostavila osam veza do PDF dokumenata. Iz same poruke se ne može utvrditi koje su pojedinačne tačke zahteva obuhvaćene. Pregled dokumenata se nastavlja. Pregled jedne dostavljene strane potvrđuje da odgovor obuhvata tačke C, D i E; škola navodi da ne organizuje ekskurzije i da u navedenom petogodišnjem periodu nije imala prihod od donacija. Dve dodatne strane obaveštenja 01-326/2026 potvrđuju navode škole o neustupanju sale trećim licima, neangažovanju spoljnog FTO i nabavkama higijene bez magacinskih kartica.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T16:05:02.599Z",
+      "reviewed_at": "2026-12-13T17:00:40.859Z",
       "published_at": "2026-12-12T14:12:50.000Z",
       "documents": [
         {
@@ -4919,6 +4928,15 @@
           "content_kind": "izvod",
           "sha256": "9d61bc427c9da1131e1b3024e677ac5d01869be07eb5e7026cc9ce7779f0bf1d",
           "size_bytes": 735
+        },
+        {
+          "id": "IZV-SID-ZMAJ-ODG-ABC",
+          "title": "Obaveštenje 01-326/2026: sportski prostori, FTO i higijena",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/sid-zmaj-odgovor-abc.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fc53dec87ad0bddafffb18f5f17bdb247dabb6f5cb77d2dcd759ce9d068b9168",
+          "size_bytes": 1118
         }
       ]
     },
@@ -4987,10 +5005,10 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Škola traži potvrdu prijema dokumenata o ekskurzijama",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje.",
+      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T16:05:02.599Z",
+      "reviewed_at": "2026-12-13T17:00:40.859Z",
       "published_at": "2026-12-12T14:11:04.000Z",
       "documents": [
         {
@@ -5001,6 +5019,15 @@
           "content_kind": "izvod",
           "sha256": "3bb6a372af7f375ba9e23389031bead16a3195a6617a8c8d6bd2588f42a7f2c5",
           "size_bytes": 558
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-FAKTURE-2023",
+          "title": "Tri fakture za ekskurzije 2023. i nalozi za prenos",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-fakture-2023.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "745a6d7fe538476b2ff6128f44506dd675f4b36a333082877e7ae2037cd8929f",
+          "size_bytes": 894
         }
       ]
     },
