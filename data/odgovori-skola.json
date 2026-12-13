@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:05:02.599Z",
+  "updated_at": "2026-12-13T16:05:23Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1559,6 +1559,15 @@
           "content_kind": "izvod",
           "sha256": "228582fa06e32116ad781bef1941e274f16a59442f5d8fe83f2cff7efd3896b5",
           "size_bytes": 2599
+        },
+        {
+          "id": "KOP-07127413-C1-C9-20261211",
+          "title": "Redigovani prepis dopisa o nabavci sapuna i toalet papira",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/boljevac-higijena-dopis-20261211-prepis.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija",
+          "sha256": "5be272175991040c17ca8dfc50a68b82ad054dee4bfb65bc8482758319279291",
+          "size_bytes": 5562
         }
       ]
     },
@@ -7702,6 +7711,34 @@
       "reviewed_at": "2026-12-12T14:08:10.000Z",
       "published_at": "2026-12-12T14:11:04.000Z",
       "documents": []
+    },
+    {
+      "id": "ODG-5f38ef44c150bbb02396",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08003971",
+        "name": "OŠ „Dr Đorđe Natošević“",
+        "place": "Novi Slankamen",
+        "maticni_broj": "08003971"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dopis 1221 o produženju roka do 15. januara 2027.",
+      "summary": "U dopisu 1221 od 13. decembra 2026. škola je predložila da tražene informacije dostavi do 15. januara 2027. Kao razloge navela je poslove javnih nabavki, godišnji popis i pripremu izveštaja na kraju godine. Podnosilac je u odgovoru istog dana prihvatio predloženi datum i zatražio da škola dokumentaciju dostavlja sukcesivno, elektronski. Škola u ovom dopisu nije dostavila tražene podatke o školskom odboru i zaposlenima.",
+      "received_on": "2026-12-13",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-13T16:05:23Z",
+      "published_at": "2026-12-13T16:05:23Z",
+      "documents": [
+        {
+          "id": "KOP-08003971-1221",
+          "title": "Redigovani prepis dopisa 1221 o produženju roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/novi-slankamen-1221-redigovani-prepis.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija",
+          "sha256": "4c58d83aa996e1589d2d405fa970c0e3438278b65474d79b06b6416209eef381",
+          "size_bytes": 1799
+        }
+      ]
     }
   ]
 }
