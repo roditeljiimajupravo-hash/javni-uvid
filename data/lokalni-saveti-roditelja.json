@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-12T08:29:00Z",
+  "updated_at": "2026-12-13T08:31:21Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -75,16 +75,16 @@
       "parent_name": "",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "sent",
+      "sending_status": "pending_resend",
       "sent_at": "2026-12-09T17:26:59.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80438.html",
       "id": "jls:80438",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://subotica.ls.gov.rs/cat_team/predsednistvo/",
       "documents": [],
-      "note": ""
+      "note": "12.12.2026. potvrđena nedostava zbog nedostupnosti servera. Potvrđen alternativni službeni kontakt 13.12; čeka ponovno slanje. Prijem nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80144",
@@ -1664,15 +1664,15 @@
       "coverage_group": "local",
       "contact_status": "verified",
       "sending_status": "sent",
-      "sent_at": "2026-12-09T17:33:36.000Z",
+      "sent_at": "2026-12-12T13:02:20Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70785.html",
       "id": "jls:70785",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://majdanpek.rs/informacije_od_znacaja",
       "documents": [],
-      "note": ""
+      "note": "Prvobitni kontakt nije bio odgovarajući. Zahtev ponovo poslat na potvrđeni službeni kontakt 12.12.2026. Prijem nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70840",
@@ -1910,16 +1910,16 @@
       "parent_name": "",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "sent",
+      "sending_status": "pending_resend",
       "sent_at": "2026-12-09T17:34:25.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71072.html",
       "id": "jls:71072",
-      "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
+      "source_url": "https://sjenica.rs/informacije-od-javnog-znacaja/",
       "documents": [],
-      "note": ""
+      "note": "12.12.2026. potvrđena nedostava — nepostojeće sanduče. Potvrđen alternativni službeni kontakt 13.12; čeka ponovno slanje. Prijem nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71234",
@@ -3715,16 +3715,16 @@
       "parent_name": "Niš",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "sent",
+      "sending_status": "pending_resend",
       "sent_at": "2026-12-09T17:39:14.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-71307.html",
       "id": "go:71307",
-      "source_url": "https://www.ni.rs/gradske-opstine/",
+      "source_url": "https://www.pantelej.org.rs/kontakt/",
       "documents": [],
-      "note": ""
+      "note": "12.12.2026. potvrđena nedostava — puno sanduče. Potvrđen alternativni službeni kontakt 13.12; čeka ponovno slanje. Prijem nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-GO-71315",
