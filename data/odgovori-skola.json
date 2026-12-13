@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T17:00:40.859Z",
+  "updated_at": "2026-12-13T17:04:17.537Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -703,10 +703,10 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Odgovor škole, akt 463/1",
-      "summary": "Škola je zahtev zavela 6. novembra 2026. U dopisu 463/1 od 11. decembra 2026. škola navodi da ne naplaćuje korišćenje sportskog prostora i da nema organizovanu službu fizičko-tehničkog obezbeđenja niti angažuje druga lica za te poslove. Za sapun i toalet papir ne vodi magacinsku evidenciju ni zbirne preglede potrošnje. Navodi da ne prikuplja roditeljski dinar i da od roditelja ne prima donacije. Za ekskurzije i izlete upućuje na priloge. Uvid u školi moguć je radnim danima od 8 do 14 časova. Pregledan je dopis od tri strane. U odvojenoj dostavi navedeno je 126 datoteka. Sadržaj priloga i potpunost dostave još nisu provereni.",
+      "summary": "Škola je zahtev zavela 6. novembra 2026. U dopisu 463/1 od 11. decembra 2026. škola navodi da ne naplaćuje korišćenje sportskog prostora i da nema organizovanu službu fizičko-tehničkog obezbeđenja niti angažuje druga lica za te poslove. Za sapun i toalet papir ne vodi magacinsku evidenciju ni zbirne preglede potrošnje. Navodi da ne prikuplja roditeljski dinar i da od roditelja ne prima donacije. Za ekskurzije i izlete upućuje na priloge. Uvid u školi moguć je radnim danima od 8 do 14 časova. Pregledan je dopis od tri strane. U odvojenoj dostavi navedeno je 126 datoteka. Pregledan je i petostrani dokument A1: godišnji plan navodi salu sa tribinama od 626,89 m², aneks od 207 m² i sportski poligon od 2.100 m²; evidencija za salu navodi 626 m². Preostali prilozi i potpunost dostave još nisu provereni.",
       "received_on": "2026-12-11",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "reviewed_at": "2026-12-13T17:04:17.537Z",
       "published_at": "2026-12-13T12:08:45.000Z",
       "documents": [
         {
@@ -717,6 +717,15 @@
           "content_kind": "izvod",
           "sha256": "d6a567b37d90004f8fbb169a847a28e4dbe07977108d99dc9ee8edc2874e203f",
           "size_bytes": 1498
+        },
+        {
+          "id": "IZV-KNJAZEVAC-07127804-A1",
+          "title": "A1 — površina fiskulturne sale, aneksa i poligona",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/knjazevac-07127804-a1-povrsina-sale.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "afb531306cc16b35f5f11aefea70547f510945e458b9693ccc568d13d4eeee98",
+          "size_bytes": 1113
         }
       ]
     },
@@ -5882,10 +5891,10 @@
       },
       "topic": "Dostava dokumentacije i uvid u školi",
       "title": "Ponuđen uvid u dokumenta 14. i 15. decembra",
-      "summary": "Škola je 8. decembra prosledila vezu sa razjašnjenjem odgovora i ponudila i neposredan uvid u poslata dokumenta. Navela je da je uvid moguć u prostorijama škole 14. i 15. decembra 2026. od 10 do 13 časova. Dostupna su tri dopisa od 8. decembra o obezbeđenju, higijeni i donacijama.",
+      "summary": "Škola je 8. decembra prosledila vezu sa razjašnjenjem odgovora i ponudila i neposredan uvid u poslata dokumenta. Navela je da je uvid moguć u prostorijama škole 14. i 15. decembra 2026. od 10 do 13 časova. Dostupna su tri dopisa od 8. decembra o obezbeđenju, higijeni i donacijama. Dodatno je pregledan raniji dopis 721 od 18. novembra iz istog predmeta: škola navodi da nema fiskulturnu salu, za fizičko koristi uređenu učionicu od 80 m², a za sport teren preko puta škole. Navodi da učionicu nikada nije ustupala trećim licima.",
       "received_on": "2026-12-08",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-13T17:04:17.537Z",
       "published_at": "2026-12-12T14:11:04.000Z",
       "documents": [
         {
@@ -5914,6 +5923,15 @@
           "content_kind": "javna_kopija",
           "sha256": "9349f771e8defcee11fd4c16515fe09e0a53862e4d31094daa6a485ac12a639f",
           "size_bytes": 163481
+        },
+        {
+          "id": "IZV-SVETOZAR-MILETIC-721",
+          "title": "Sportski prostori — izvod iz dopisa 721",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/svetozar-miletic-721-sportski-prostori.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5676931667d7049a99a56edf5965bd9523d4702dba8f85ffed387ae9ea61deb3",
+          "size_bytes": 666
         }
       ]
     },
