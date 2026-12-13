@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T21:57:27.306Z",
+  "updated_at": "2026-12-13T22:00:02.257Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -293,7 +293,7 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Korišćenje sale, finansiranje obezbeđenja i osam ugovora o donacijama",
-      "summary": "U obaveštenju broj 434/2 od 11. decembra 2026. škola navodi da salu od 308 m² ne ustupa trećim licima. Od septembra 2023. angažuje fizičko obezbeđenje koje se finansira iz budžeta opštine Kovačica. U dopisu navodi i osam ugovora o donacijama od 2022. do 2026. Škola je istog dana u 28 poruka poslala ukupno 230 priloga, među kojima su i dokumenti o nabavci sredstava za higijenu i projektu „Svi zajedno na izletu“. Uvid u dokumentaciju ponudila je za 21. decembar od 8 do 14 časova. Dodat je izvod odluke 299 od 28. avgusta 2026. o pokretanju nabavke fizičkog obezbeđenja, sa kriterijumom najniže cene i rokom za ponude 31. avgusta; odluka ne potvrđuje dodelu ugovora ili plaćanje.",
+      "summary": "U obaveštenju broj 434/2 od 11. decembra 2026. škola navodi da salu od 308 m² ne ustupa trećim licima. Od septembra 2023. angažuje fizičko obezbeđenje koje se finansira iz budžeta opštine Kovačica. U dopisu navodi i osam ugovora o donacijama od 2022. do 2026. Škola je istog dana u 28 poruka poslala ukupno 230 priloga, među kojima su i dokumenti o nabavci sredstava za higijenu i projektu „Svi zajedno na izletu“. Uvid u dokumentaciju ponudila je za 21. decembar od 8 do 14 časova. Dodat je izvod odluke 299 od 28. avgusta 2026. o pokretanju nabavke fizičkog obezbeđenja, sa kriterijumom najniže cene i rokom za ponude 31. avgusta; odluka ne potvrđuje dodelu ugovora ili plaćanje. Ugovor o donatorstvu od 3. aprila 2025. sa DDOR Novi Sad predviđa 3.000 dinara za nastavna učila, bez protivnaknade; ne dokazuje uplatu ili utrošak.",
       "received_on": "2026-12-11",
       "status": "primljeno",
       "documents": [
@@ -314,10 +314,19 @@
           "content_kind": "izvod",
           "sha256": "1a4133b1008f325a9ecd0680111724e93746863e2634b7b635f22d0393f8ff64",
           "size_bytes": 685
+        },
+        {
+          "id": "IZV-SAMOS-DONATORSTVO-1429-2025",
+          "title": "Ugovor o donatorstvu 1429 — 3.000 dinara za nastavna učila",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/samos-donatorstvo-1429-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "21b68f96e010752d9fb9b722a0a60bf72772b28d425b094e5075454c29e0ac2d",
+          "size_bytes": 690
         }
       ],
-      "reviewed_at": "2026-12-13T21:15:05.395Z",
-      "published_at": "2026-12-13T12:08:45.000Z"
+      "reviewed_at": "2026-12-13T22:00:02.257Z",
+      "published_at": "2026-12-13T22:00:02.257Z"
     },
     {
       "id": "ODG-0b6928cdced7b5b1ef08",
@@ -525,7 +534,7 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Škola zbog pandemije nije organizovala ekskurziju školske 2021/2022. godine",
-      "summary": "Škola navodi da u školskoj 2021/2022. godini zbog pandemije nije realizovala ekskurziju. Za ostale godine poslala je 14 PDF priloga i veze ka arhivama. Potpunost dokumentacije po školskim godinama još nije proverena.",
+      "summary": "Škola navodi da u školskoj 2021/2022. godini zbog pandemije nije realizovala ekskurziju. Za ostale godine poslala je 14 PDF priloga i veze ka arhivama. Potpunost dokumentacije po školskim godinama još nije proverena. Zapisnik od 19. septembra 2022. navodi procenjenu vrednost 850.000 dinara bez PDV-a i dve blagovremene ponude. Dve dostavljene strane sadrže cene Blue Travel za tri partije; ne dokazuju dodelu ugovora.",
       "received_on": "2026-12-11",
       "status": "delimicno",
       "documents": [
@@ -537,10 +546,19 @@
           "content_kind": "izvod",
           "sha256": "44218d69c202bb41b88e87c6c54795f9aedef938372f041df1a56d6ac0a4aae8",
           "size_bytes": 1237
+        },
+        {
+          "id": "IZV-STEPOS-ZAPISNIK-PONUDE-2022",
+          "title": "Zapisnik sa otvaranja ponuda za ekskurzije 19.09.2022.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stepos-zapisnik-ponude-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "80bcad17cb1ea89788191c0d8a8b168e939b4e0224bb2b2d6b5f204837fbd2f3",
+          "size_bytes": 828
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
-      "published_at": "2026-12-13T12:08:45.000Z"
+      "reviewed_at": "2026-12-13T22:00:02.257Z",
+      "published_at": "2026-12-13T22:00:02.257Z"
     },
     {
       "id": "ODG-c0be1c7bb2dfcc9bb2a0",
@@ -5105,11 +5123,11 @@
       },
       "topic": "Sportski prostori, higijena, ekskurzije i izleti",
       "title": "Dostava dokumentacije o ekskurzijama i sportskim prostorima",
-      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja. Iz prve tri strane dokumentacije za 2026. izdvojena je faktura 2172-2026 za prvi razred od 339.878,28 dinara, umanjena za avans od 100.000 dinara. Preostale strane nisu pregledane; plaćanje nije potvrđeno. U povezanoj dostavi za sportske prostore i higijenu od 9. decembra pregledane su četiri strane katastarskog rešenja i izvoda: kompleks ima 14.484 m², a površina pod objektom 1 je 464 m²; namena objekta kao fiskulturne sale i njena površina nisu utvrđene. Ostali dokumenti o higijeni čekaju pregled.",
+      "summary": "U više poruka od 9. decembra 2026. škola je navela da šalje fakture i ugovore u okviru dela D zahteva, koji se odnosi na ekskurzije i izlete. Na kraju je saopštila da je završila slanje i zatražila potvrdu prijema svih poruka. Potpunost dokumentacije proverava se odvojeno. Dodat je izvod iz fakture 40-2025 za ekskurziju prvog razreda u iznosu 160.200 dinara. Ostale fakture i avansi ostaju za usaglašavanje. Dodat je izvod iz svih šest strana faktura za 2023: tri različite fakture ukupno 2.789.900 dinara, uz tri naloga za prenos. Izvršenje plaćanja nije utvrđeno. Dodat je izvod iz svih deset strana dokumentacije za 2024: četiri različite fakture ukupno 2.924.000 dinara, uz četiri naloga za prenos bez upisanog datuma izvršenja. Iz prve tri strane dokumentacije za 2026. izdvojena je faktura 2172-2026 za prvi razred od 339.878,28 dinara, umanjena za avans od 100.000 dinara. Preostale strane nisu pregledane; plaćanje nije potvrđeno. U povezanoj dostavi za sportske prostore i higijenu od 9. decembra pregledane su četiri strane katastarskog rešenja i izvoda: kompleks ima 14.484 m², a površina pod objektom 1 je 464 m²; namena objekta kao fiskulturne sale i njena površina nisu utvrđene. Ostali dokumenti o higijeni čekaju pregled. Na prvoj strani dopisa 899 od 9. decembra škola navodi da je stara sala od 182 m² srušena, a nova čeka upotrebnu dozvolu i nije u upotrebi; navodi i da nema fizičko-tehničko obezbeđenje. Ovo je navod škole, ne nezavisna potvrda.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T21:15:05.395Z",
-      "published_at": "2026-12-13T19:00:05.462Z",
+      "reviewed_at": "2026-12-13T22:00:02.257Z",
+      "published_at": "2026-12-13T22:00:02.257Z",
       "documents": [
         {
           "id": "IZV-LOZNICA-CVIJIC-FAKTURA-2025",
@@ -5155,6 +5173,15 @@
           "content_kind": "izvod",
           "sha256": "8ce68dca4251a3cb27e8c69990508b4969c0bb544aa62311f8121a1897b3e483",
           "size_bytes": 814
+        },
+        {
+          "id": "IZV-LOZNICA-CVIJIC-ODGOVOR-899-1",
+          "title": "Dopis 899 — nova sala čeka upotrebnu dozvolu (prva strana)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/loznica-cvijic-odgovor-899-prva-strana.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1fd2305ec5362dc279ab4ac1cb953b6cac4180b4ed7f84a3bf2e5ac711119831",
+          "size_bytes": 941
         }
       ]
     },
