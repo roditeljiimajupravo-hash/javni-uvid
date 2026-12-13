@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T22:13:27.000Z",
+  "updated_at": "2026-12-13T23:58:26.097Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -4937,7 +4937,7 @@
       },
       "topic": "Ekskurzije i higijena",
       "title": "Ugovorene cene ekskurzija 2022/23. i računi za sapun i toalet papir",
-      "summary": "Škola je 8. i 9. decembra 2026. u dve poruke dostavila 19 PDF priloga. Prema ugovorima za školsku 2022/23, cena jednodnevne ekskurzije za učenike od prvog do četvrtog razreda iznosila je 3.690 dinara po učeniku, a dvodnevne za učenike od petog do osmog razreda 8.590 dinara. Za obe ekskurzije ugovoreno je plaćanje u sedam mesečnih rata. Druga poruka odnosi se na sapun i toalet papir i sadrži kartice i račune za 2021–2026, podatke o broju učenika i zaposlenih i dokumentaciju o nabavci. Dodat je izvod ankete od 30. novembra 2022: od 73 učenika, 50 izjašnjenja za dvodnevnu, 14 za jednodnevnu, 4 protiv i 5 bez izjašnjenja. Anketa ne dokazuje broj putnika. Oglas za prikupljanje ponuda navodi planirana 63 učenika za jednodnevnu i 61 za dvodnevnu ekskurziju. Plan nije dokaz stvarnog broja putnika. Dva ugovora predviđaju ukupno 206.640 i 472.450 dinara za 56 i 55 učenika koji plaćaju. Zapisnik Saveta roditelja od 28. decembra 2022. beleži jednoglasno usvojenu dnevnicu od 500 dinara po danu po učeniku. Ugovori i odluka ne dokazuju realizaciju, plaćanje ili isplatu dnevnica.",
+      "summary": "Škola je 8. i 9. decembra 2026. u dve poruke dostavila 19 PDF priloga. Prema ugovorima za školsku 2022/23, cena jednodnevne ekskurzije za učenike od prvog do četvrtog razreda iznosila je 3.690 dinara po učeniku, a dvodnevne za učenike od petog do osmog razreda 8.590 dinara. Za obe ekskurzije ugovoreno je plaćanje u sedam mesečnih rata. Druga poruka odnosi se na sapun i toalet papir i sadrži kartice i račune za 2021–2026, podatke o broju učenika i zaposlenih i dokumentaciju o nabavci. Dodat je izvod ankete od 30. novembra 2022: od 73 učenika, 50 izjašnjenja za dvodnevnu, 14 za jednodnevnu, 4 protiv i 5 bez izjašnjenja. Anketa ne dokazuje broj putnika. Oglas za prikupljanje ponuda navodi planirana 63 učenika za jednodnevnu i 61 za dvodnevnu ekskurziju. Plan nije dokaz stvarnog broja putnika. Dva ugovora predviđaju ukupno 206.640 i 472.450 dinara za 56 i 55 učenika koji plaćaju. Zapisnik Saveta roditelja od 28. decembra 2022. beleži jednoglasno usvojenu dnevnicu od 500 dinara po danu po učeniku. Ugovori i odluka ne dokazuju realizaciju, plaćanje ili isplatu dnevnica. Potvrda 604 od 24.11.2023. navodi realizaciju dve ekskurzije u maju 2023. u iznosima 206.640 i 455.270 dinara (ukupno 661.910 dinara), što nije potvrda plaćanja. Rešenje 633/1 navodi tročlanu komisiju sa dva predstavnika roditelja.",
       "received_on": "2026-12-09",
       "status": "delimicno",
       "documents": [
@@ -4976,9 +4976,18 @@
           "content_kind": "izvod",
           "sha256": "f4266d997497be2803e4bfda5a92f4ab3c244c89d6d50e0f772fd7a34a88881c",
           "size_bytes": 1237
+        },
+        {
+          "id": "IZV-MRAMORAK-KOMISIJA-REALIZACIJA-2022-23",
+          "title": "Rešenje o komisiji i potvrda realizacije dve ekskurzije 2023.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/mramorak-komisija-realizacija-2022-23.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "53a42ef8503750f9d4caefa7185a32226281694fbfa834a9e5ddfb715a2c9a9e",
+          "size_bytes": 943
         }
       ],
-      "reviewed_at": "2026-12-13T21:57:27.306Z",
+      "reviewed_at": "2026-12-13T23:58:26.097Z",
       "published_at": "2026-12-13T21:57:27.306Z"
     },
     {
@@ -5167,10 +5176,10 @@
       },
       "topic": "Dopuna dokumentacije",
       "title": "Škola traži potvrdu prijema skeniranih dokumenata i dopune",
-      "summary": "Posle zahteva za elektronske kopije dokumenata za koje je ponuđen neposredan uvid, škola je 8. decembra 2026. javila da dostavlja skenirane dokumente i dopunu. Sledećeg dana zatražila je potvrdu prijema svih dokumenata. Potpunost dopune nije utvrđena ovim pregledom. U dopuni je pregledan plan ekskurzije u Prag i Beč i studijskog putovanja u Ohrid i Sveti Naum za 2025/26. Za drugo putovanje planirano je 150 učenika i 15 nastavnika; iz plana se ne može zaključiti da je realizovano.",
+      "summary": "Posle zahteva za elektronske kopije dokumenata za koje je ponuđen neposredan uvid, škola je 8. decembra 2026. javila da dostavlja skenirane dokumente i dopunu. Sledećeg dana zatražila je potvrdu prijema svih dokumenata. Potpunost dopune nije utvrđena ovim pregledom. U dopuni je pregledan plan ekskurzije u Prag i Beč i studijskog putovanja u Ohrid i Sveti Naum za 2025/26. Za drugo putovanje planirano je 150 učenika i 15 nastavnika; iz plana se ne može zaključiti da je realizovano. Aneks 246/24 od 20. marta 2024. predviđa studijsko putovanje u Severnu Makedoniju za deset učenika i četiri nastavnika u okviru projekta Erasmus+; ne potvrđuje realizaciju ni troškove.",
       "received_on": "2026-12-09",
       "status": "primljeno",
-      "reviewed_at": "2026-12-13T21:15:05.395Z",
+      "reviewed_at": "2026-12-13T23:58:26.097Z",
       "published_at": "2026-12-12T14:12:50.000Z",
       "documents": [
         {
@@ -5181,6 +5190,15 @@
           "content_kind": "izvod",
           "sha256": "0719cc15a6a9cbe7caa833862f9c39c40e1784e53913c9a31da30df9da5ee667",
           "size_bytes": 815
+        },
+        {
+          "id": "IZV-USCE-ANEKS-2023-24",
+          "title": "Aneks 246/24 — plan studijskog putovanja u Severnu Makedoniju",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/usce-aneks-2023-24.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ec6beb3e95ef52f0be836058b1ab197020d3d8d6ad6630572b84156ce8e8fdfa",
+          "size_bytes": 696
         }
       ]
     },
