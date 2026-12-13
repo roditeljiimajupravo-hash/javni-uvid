@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T12:08:58.000Z",
+  "updated_at": "2026-12-13T13:54:22.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -240,8 +240,18 @@
       "summary": "U dopisu od 11. decembra 2026. škola navodi da ne izdaje sportske prostore i da koristi video-nadzor bez angažovanog fizičkog obezbeđenja. Od 28. oktobra 2021. do 28. oktobra 2026. nije organizovala ekskurzije ni izlete i primila je jednu donaciju. Škola je poslala i vezu ka arhivi prateće dokumentacije. Ovaj sažetak obuhvata dopis od dve strane.",
       "received_on": "2026-12-11",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-SREMSKA-MITROVICA-POPOVIC",
+          "title": "Korišćenje školskog prostora, ekskurzije i donacije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/sremska-mitrovica-popovic.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "bd709d972250143408325007bfa70af2963a22595223e329468fcb1f9d1bf574",
+          "size_bytes": 859
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -258,8 +268,18 @@
       "summary": "U službenoj belešci broj 783 od 10. decembra 2026. škola navodi da je dokumentaciju o sportskim prostorima i ekskurzijama dostavljala u više navrata, da nema fizičko-tehničko obezbeđenje i da nije imala prihode od donacija. O nabavci higijenskih sredstava za decu piše „не набављамо сапун и тоалет за потребе деце“. U belešci nije objašnjeno kako se ta sredstva obezbeđuju učenicima.",
       "received_on": "2026-12-11",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-DELIBLATO-BELESKA-783",
+          "title": "Službena beleška o sredstvima za higijenu i donacijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/deliblato-beleska-783.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6cb12bcab5ce4aea49f649b0cc9ba7076206b57d768dc55b2387d9c531d584e5",
+          "size_bytes": 709
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -294,8 +314,18 @@
       "summary": "Od 8. do 11. decembra 2026. škola je u 14 poruka dostavila 16 priloga, uključujući raspored dežurstava i dokumentaciju o nabavci sapuna i toalet papira za period od 2020. do 2026. Navodi da nabavke evidentira preko računa dobavljača i da nema posebne mesečne ni godišnje preglede potrošnje. Ugovor za putovanje na Taru 2025. predviđa 18.850 dinara po putniku. Ugovori o donacijama predviđaju 30.000 dinara za kupovinu laptopa 2021. i 36.000 dinara za uređenje škole 2022. godine.",
       "received_on": "2026-12-11",
       "status": "delimicno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-GUDURICA-UGOVOR-DONACIJA",
+          "title": "Ugovorena donacija od 30.000 dinara za laptop",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/gudurica-ugovor-donacija.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f49e34906b95508d955e89dcdb78658a1d6da7227547e5d081e5efb7bc3ca859",
+          "size_bytes": 663
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -312,8 +342,18 @@
       "summary": "U obaveštenju broj 1209 od 7. decembra 2026. škola navodi cenu skeniranja od 30 dinara po strani i traži depozit od 18.195 dinara, odnosno polovinu ukupnog obračuna. Besplatan uvid u dokumente nudi radnim danima od 9 do 13 časova.",
       "received_on": "2026-12-11",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-KRAGUJEVAC-DIVAC-1209",
+          "title": "Obračun troškova skeniranja 1.213 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/kragujevac-divac-1209.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fea18d0742f369918a515244fd69a8d4a6b64094d090a2781b892fe6b7b44643",
+          "size_bytes": 873
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -1055,9 +1095,19 @@
       "summary": "Škola je zahtev zavela pod brojem 3674. U obaveštenju broj 01-3693 od 11. decembra 2026. navodi da su joj zbog obima dokumentacije potrebni dodatno vreme i angažovanje zaposlenih. Odredila je rok od 40 dana od prijema urednog zahteva. Uz ovo obaveštenje nisu dostavljeni traženi podaci.",
       "received_on": "2026-12-11",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-12T14:11:11.407Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-12T14:12:04.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-JAGODINA-11-MAJ-3693",
+          "title": "Obaveštenje 01-3693 o naknadnom roku za postupanje",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/jagodina-11-maj-3693.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "eb356f84f507d0ac854258c74c77e482af8ae7021e95dd3a642551f282d60f90",
+          "size_bytes": 162509
+        }
+      ]
     },
     {
       "id": "ODG-2288ade13523c973e223",
@@ -1790,12 +1840,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Obaveštenje o produženju roka do 15. januara 2027.",
-      "summary": "Škola je aktom broj 3-244/2026-1 od 11. decembra 2026. navela da je zahtev primila 9. decembra u 14.17 i zavela 10. decembra pod brojem 1257/2026. Pozivajući se na član 16. stav 4. Zakona o slobodnom pristupu informacijama od javnog značaja, najavila je dostavu do 15. januara 2027. zbog obima zahteva, prikupljanja i pregleda dokumentacije, zaštite podataka, skeniranja i ograničenih kadrovskih kapaciteta. Tražena dokumentacija još nije dostavljena. Javna kopija obaveštenja nije objavljena.",
+      "summary": "Škola je aktom broj 3-244/2026-1 od 11. decembra 2026. navela da je zahtev primila 9. decembra u 14.17 i zavela 10. decembra pod brojem 1257/2026. Pozivajući se na član 16. stav 4. Zakona o slobodnom pristupu informacijama od javnog značaja, najavila je dostavu do 15. januara 2027. zbog obima zahteva, prikupljanja i pregleda dokumentacije, zaštite podataka, skeniranja i ograničenih kadrovskih kapaciteta. Tražena dokumentacija još nije dostavljena.",
       "received_on": "2026-12-11",
       "status": "primljeno",
-      "reviewed_at": "2026-12-11T07:05:00.279Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-11T07:05:00.279Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-ADA-3-244",
+          "title": "Obaveštenje 3-244/2026-1 o razlozima za produženje roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/ada-3-244.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "8c900e8377a7518286d47e2524046a573e40bc8ba3e99b78d59e58824e3089e7",
+          "size_bytes": 285943
+        }
+      ]
     },
     {
       "id": "ODG-22f32b5624c73b718869",
@@ -1965,8 +2025,18 @@
       "summary": "U odgovoru broj 01-3477/1 od 10. decembra 2026. škola navodi da nije bilo zakupa sportskog prostora i da nema fizičko-tehničko obezbeđenje. Prema navodima škole, naknade nastavnicima za ekskurzije 2026. isplaćivala je turistička agencija i škola nema podatke o tim isplatama. Škola navodi da za sapun i toalet papir nema magacinske kartice ni zbirni pregled. Sažetak obuhvata dopis, a škola je prateću dokumentaciju ponudila i putem veze za preuzimanje.",
       "received_on": "2026-12-10",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-POZAREVAC-ODGOVOR",
+          "title": "Ekskurzije, školski prostor i evidencija nabavki",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/pozarevac-odgovor.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "608ed30e87e5b33678a552febcdcece7d8150c04ce6209fc69792f8d62649dcf",
+          "size_bytes": 1055
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -1983,8 +2053,18 @@
       "summary": "U odgovoru broj 439 od 10. decembra 2026. škola navodi da je salu od 314 m² izdavala u zakup 2020. i 2022. godine i da nema angažovanu spoljnu službu obezbeđenja. Sapun i toalet papir nabavlja prema potrebama, a na delu računa prikazani su zbirno kao higijenski materijal. Škola navodi donacije računarske opreme i da u traženom periodu nije bilo dobrovoljnih uplata roditelja. Uz odgovor je u odvojenim porukama dostavljeno deset PDF dokumenata o računima, zakupu sale, ekskurzijama i donacijama.",
       "received_on": "2026-12-10",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-MITROVICA-ALAS-439",
+          "title": "Zakup sale, higijenska sredstva i donacije računarske opreme",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/mitrovica-alas-439.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e1b795cc517963ffed24dbfa7604eae69767f1b985b86ad5bff194e1ed579901",
+          "size_bytes": 1148
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -4170,12 +4250,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Obaveštenje o naknadnom roku do 18. januara 2027. – akt 610-424/26",
-      "summary": "Škola je 10. decembra 2026. potvrdila da je zahtev zaveden pod brojem 610-423/26. U priloženom aktu broj 610-424/26 od 10. decembra navodi obim traženih informacija i raniji zahtev na kojem još radi, te određuje naknadni rok do 18. januara 2027. Traženi podaci i dokumenti nisu dostavljeni. Obaveštenje od dve strane je pregledano, a originalna poruka sa prilogom privatno sačuvana; javna kopija dokumenta još nije pripremljena. Sažetak ne predstavlja ocenu zakonitosti produženja.",
+      "summary": "Škola je 10. decembra 2026. potvrdila da je zahtev zaveden pod brojem 610-423/26. U priloženom aktu broj 610-424/26 od 10. decembra navodi obim traženih informacija i raniji zahtev na kojem još radi, te određuje naknadni rok do 18. januara 2027. Traženi podaci i dokumenti nisu dostavljeni. Sažetak ne predstavlja ocenu zakonitosti produženja.",
       "received_on": "2026-12-10",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-10T17:02:47.610Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-10T17:02:47.610Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-KIKINDA-ZARKO-610-424",
+          "title": "Obaveštenje 610-424/26 o naknadnom roku za odgovor",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/kikinda-zarko-610-424.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "05c4a61d504f494f5dc36dc3563328e0d7c9b97ffca62db6bb72f3b5335f23b7",
+          "size_bytes": 242202
+        }
+      ]
     },
     {
       "id": "ODG-cc6b8359ee4197c94b1c",
@@ -4368,12 +4458,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Potvrda prijema i obaveštenje o produženju roka do 18. januara 2027.",
-      "summary": "U aktu broj 689-1/26 od 10. decembra 2026. škola potvrđuje da je 9. decembra primila zahtev za podatke o organu upravljanja i svim zaposlenima, zaveden pod brojem 689/26. Navodi da samo jedan zaposleni može da postupa po zahtevu, da je potrebno pronaći i pregledati veliki broj različitih dokumenata i izdvojiti podatke čiji je pristup zakonski ograničen. Najavljuje elektronsku dostavu najkasnije 18. januara 2027, uz obaveštenje o dokumentima koje ne poseduje i razmatranje delimičnog pristupa nakon izdvajanja zaštićenih podataka. Traženi podaci i dokumenti nisu dostavljeni ovom porukom. Ovo je sažetak navoda škole, bez ocene zakonitosti produženja. Original obaveštenja je privatno sačuvan; javna kopija još nije pripremljena.",
+      "summary": "U aktu broj 689-1/26 od 10. decembra 2026. škola potvrđuje da je 9. decembra primila zahtev za podatke o organu upravljanja i svim zaposlenima, zaveden pod brojem 689/26. Navodi da samo jedan zaposleni može da postupa po zahtevu, da je potrebno pronaći i pregledati veliki broj različitih dokumenata i izdvojiti podatke čiji je pristup zakonski ograničen. Najavljuje elektronsku dostavu najkasnije 18. januara 2027, uz obaveštenje o dokumentima koje ne poseduje i razmatranje delimičnog pristupa nakon izdvajanja zaštićenih podataka. Traženi podaci i dokumenti nisu dostavljeni ovom porukom. Ovo je sažetak navoda škole, bez ocene zakonitosti produženja.",
       "received_on": "2026-12-10",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-10T11:02:06.046Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-10T11:02:06.046Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-JASIKA-689-1",
+          "title": "Obaveštenje 689-1/26 o roku za odgovor i delimičnom pristupu",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/jasika-689-1.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "320bdd4e7f2c8e0251a0eed546a09e942408bb3b05b69e98ee3909491de2a364",
+          "size_bytes": 182193
+        }
+      ]
     },
     {
       "id": "ODG-53e177decbd7efa08cece",
@@ -4471,8 +4571,18 @@
       "summary": "U dopisu broj 1398/2 od 8. decembra 2026. škola upućuje na vezu za preuzimanje koju je poslala 9. decembra. Navela je rok od tri dana za preuzimanje i ponudila uvid u dokumentaciju radnim danima od 9 do 13 časova. Sažetak obuhvata dopis škole, a sadržaj paketa nije potvrđen.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-SMEDEREVO-OBAVESTENJE",
+          "title": "Preuzimanje elektronskih dokumenata i neposredan uvid",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/smederevo-obavestenje.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a36d4054eb93346d86a01f1765bac9c74e190b3ada401e8d311fa3fb2e1e428a",
+          "size_bytes": 683
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -4802,12 +4912,22 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Odgovor br. 1427 na zahtev od 30. oktobra 2026.",
-      "summary": "U dopisu br. 1427 od 9. decembra 2026. škola navodi da ne raspolaže fiskulturnim salama, sportskim terenima ili drugim sportskim prostorima i da od 1. septembra 2023. do dana postupanja po zahtevu nije organizovala fizičko-tehničko obezbeđenje. Navodi da je od 28. oktobra 2021. do 28. oktobra 2026. realizovana jedna ekskurzija. Za higijenu, ekskurzije i donacije upućuje na prateću dokumentaciju; za nabavke higijene navodi dve veze ka Portalu javnih nabavki. Dopis je pregledan, a prateća arhiva privatno sačuvana; sadržina arhive i potpunost odgovora još nisu utvrđene. Originali nisu javno postavljeni.",
+      "summary": "U dopisu br. 1427 od 9. decembra 2026. škola navodi da ne raspolaže fiskulturnim salama, sportskim terenima ili drugim sportskim prostorima i da od 1. septembra 2023. do dana postupanja po zahtevu nije organizovala fizičko-tehničko obezbeđenje. Navodi da je od 28. oktobra 2021. do 28. oktobra 2026. realizovana jedna ekskurzija. Za higijenu, ekskurzije i donacije upućuje na prateću dokumentaciju; za nabavke higijene navodi dve veze ka Portalu javnih nabavki. Prateća arhiva čuva se odvojeno. Pregled njenog sadržaja je u toku.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "reviewed_at": "2026-12-09T16:07:14.868Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-09T16:07:14.868Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-ZITORADJA-1427",
+          "title": "Odgovor 1427 o prostorima, obezbeđenju, higijeni i ekskurzijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/zitoradja-1427.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "b62b34c0b348748a52c9abb9f2c38602df084c92054950de5b63d5b9d1b72fcd",
+          "size_bytes": 154688
+        }
+      ]
     },
     {
       "id": "ODG-970c42113034742603b9",
@@ -5075,8 +5195,18 @@
       "summary": "U odgovoru broj 01-1/53 od 8. decembra 2026. škola navodi da salu od 180 m² koristi samo za nastavu i da je ne izdaje. Organizovala je ekskurzije svake godine od 2022. do 2026. Prema navodima škole, nastavnici su se 2022. odrekli dnevnica. Škola je prijavila jednu donaciju, pametnu vagu vrednu 30 evra za nastavu fizičkog vaspitanja. Sažetak se zasniva na dopisu od tri strane.",
       "received_on": "2026-12-08",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-13T12:08:45.000Z",
+      "documents": [
+        {
+          "id": "IZV-JABUKOVAC-ODGOVOR",
+          "title": "Pet godina ekskurzija, jedna robna donacija i broj korisnika škole",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/jabukovac-odgovor.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1387be73aba370f0c6cd556518afe42f09df9b09512fefd75de907c5b1065784",
+          "size_bytes": 1264
+        }
+      ],
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -5615,9 +5745,19 @@
       "summary": "U dopisu od 7. decembra 2026. škola navodi da poseduje tražene informacije po zahtevu broj 01-177 od 30. oktobra. Poslala je vezu za pristup skeniranoj dokumentaciji i ponudila dodatna pojašnjenja u prostorijama škole 11. decembra od 9 do 11 časova. Pregledan je dopis, dok se obim dokumentacije sa veze proverava odvojeno.",
       "received_on": "2026-12-07",
       "status": "primljeno",
-      "reviewed_at": "2026-12-12T14:12:27Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-12T14:12:50.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-KRALJEVO-MEDICINSKA-01-225",
+          "title": "Obaveštenje 01-225 o dokumentaciji i terminu za pojašnjenja",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/kraljevo-medicinska-01-225.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "1f9044d99b7012ce9b6f44fc0ea81234000044a8535a244da3a96a2d89aab89e",
+          "size_bytes": 141477
+        }
+      ]
     },
     {
       "id": "ODG-f78654b90e26d6f471c6",
@@ -6057,9 +6197,19 @@
       "summary": "U obaveštenju 1540 od 4. decembra 2026. škola je uputila na dokumentaciju za dve tačke zahteva o ekskurzijama i izletima. Najavila je da će elektronske kopije slati u više delova do 7. decembra. Ovaj sažetak prenosi sadržaj obaveštenja, a obim dostavljene dokumentacije proverava se zasebno.",
       "received_on": "2026-12-04",
       "status": "delimicno",
-      "reviewed_at": "2026-12-12T14:11:19.000Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-12T14:12:04.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "KOP-LESKOVAC-VUK-1540",
+          "title": "Obaveštenje 1540 o dostavi za tačke D4 i D9",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/leskovac-vuk-1540.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "28741f2287c2e50a12815e1f7a86c1d9d856c924ea14ad5b1c63aedf08db80da",
+          "size_bytes": 157648
+        }
+      ]
     },
     {
       "id": "ODG-2b3d6fdf344960e458e3",
@@ -6238,12 +6388,76 @@
       },
       "topic": "Donacije i roditeljske uplate",
       "title": "Gimnazija u Nišu o iznosu i nameni đačkog dinara",
-      "summary": "Škola navodi da zapisnici saveta roditelja i školskog odbora sadrže odluke o visini đačkog dinara. Ponovo je uputila na zapisnike i odluke o nameni sredstava i poslala vezu do zbirnih računovodstvenih kartica o uplatama i trošenju novca. Iznosi nisu navedeni u tekstu poruke.",
+      "summary": "Škola navodi da zapisnici saveta roditelja i školskog odbora sadrže odluke o visini đačkog dinara. Ponovo je uputila na zapisnike i odluke o nameni sredstava i poslala vezu do zbirnih računovodstvenih kartica o uplatama i trošenju novca. Iznosi nisu navedeni u tekstu poruke. Objavljeni izvodi obuhvataju i odabrane priloge o donacijama, nabavkama, higijeni i ekskurzijama.",
       "received_on": "2026-12-04",
       "status": "delimicno",
-      "reviewed_at": "2026-12-12T14:11:19.000Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-12T14:12:04.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-NIS-BORA-SKOLSKI-ODBOR-I-SAVET-2026",
+          "title": "Donacije i naknade na ekskurzijama · odluke od 3. septembra 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-skolski-odbor-i-savet-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c3e0073c663c61f8e0b15e531edaa5841e04b69c9947ba472534a8b8d6ae7eb5",
+          "size_bytes": 1242
+        },
+        {
+          "id": "IZV-NIS-BORA-IZVOR-16-2025-2026",
+          "title": "Prihodi i izvršenje rashoda iz izvora 16 za 2025. i deo 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-izvor-16-2025-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e0aa890101655e085f8b577703f4bb4e56e486be993b0714bcd1018d9a4cbf2d",
+          "size_bytes": 1481
+        },
+        {
+          "id": "IZV-NIS-BORA-PLANOVI-EKSKURZIJA",
+          "title": "Planovi nabavki za ekskurzije i studijska putovanja, 2022–2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-planovi-ekskurzija.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a40fbea8c99d37bfe341a6cc8c46dd8f70527024d6c0b9c07d1c605c90b933e4",
+          "size_bytes": 1620
+        },
+        {
+          "id": "IZV-NIS-BORA-KARTICE",
+          "title": "Higijena i ekskurzije · rashodi na karticama konta od 2024. do 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-kartice.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c764fd17e422dabf173fa6adbbc41d1bc8156ae11815bde67994421024541817",
+          "size_bytes": 1698
+        },
+        {
+          "id": "IZV-NIS-BORA-TREZOR-DOBROVOLJNI",
+          "title": "Dobrovoljni transferi · dnevni izveštaji Uprave za trezor",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-trezor-dobrovoljni.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fe460de309c02f6af3c223ce1cbdfd8e5b4752abbe1a5c2a31430513afed7ff4",
+          "size_bytes": 1415
+        },
+        {
+          "id": "IZV-NIS-BORA-TREZOR-PUTOVANJA",
+          "title": "Ekskurzije · dnevni izveštaji Uprave za trezor",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-trezor-putovanja.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "625d643e94b0b5a8654f6feb654258df3c596430a89749245070783974c73fae",
+          "size_bytes": 3493
+        },
+        {
+          "id": "IZV-NIS-BORA-TREZOR-OSTALO",
+          "title": "Vannastavne aktivnosti i transferi od drugih nivoa vlasti · dnevni izveštaji Uprave za trezor",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/nis-bora-trezor-ostalo.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c8f9efa20922b7cf4aeb776927851264c8e4d92c21269ba4441993839c3861a7",
+          "size_bytes": 1825
+        }
+      ]
     },
     {
       "id": "ODG-da3778f8b7ee69becb70",
@@ -6413,9 +6627,46 @@
       "summary": "U odgovoru na zahtev 436/26 škola navodi da nema sportsku salu ni fizičko-tehničko obezbeđenje i da u traženom periodu nije primala donacije. Navodi da nabavku sapuna i toalet papira finansira Opština Ub, da dobavljača bira nakon istraživanja tržišta i da ne vodi mesečnu evidenciju potrošnje. Poslala je vezu do dokumentacije o higijeni i ekskurzijama. Potpunost tih dokumenata još se proverava.",
       "received_on": "2026-12-03",
       "status": "delimicno",
-      "reviewed_at": "2026-12-12T14:08:10.000Z",
+      "reviewed_at": "2026-12-13T13:54:22.000Z",
       "published_at": "2026-12-12T14:11:04.000Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-PAMBUKOVICA-EKSKURZIJE-PLANOVI-IZVESTAJI",
+          "title": "Planovi i izveštaji o ekskurzijama od 2020/21. do 2025/26.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/pambukovica-ekskurzije-planovi-izvestaji.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "2c8f7e3b193a3184509188538241449be6fa02f47227ff6941de4541e1e4e6be",
+          "size_bytes": 2602
+        },
+        {
+          "id": "IZV-PAMBUKOVICA-EKSKURZIJE-RACUNI-KARTICE",
+          "title": "Ekskurzije od 2022. do 2026. godine – 12 računa i pet kartica analitike",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/pambukovica-ekskurzije-racuni-kartice.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e96601faf589b2ed07590a2594f570c3dca7044b30519dcc68b1a0b51176c738",
+          "size_bytes": 2419
+        },
+        {
+          "id": "IZV-PAMBUKOVICA-HIGIJENA-2024-2026",
+          "title": "Sapun i toalet papir na računima iz 2024, 2025. i 2026. godine",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/pambukovica-higijena-2024-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c71d469f74fd85436b99bf92fd8aaf4a70adda237b1a53110fcc7ee747e06a47",
+          "size_bytes": 2025
+        },
+        {
+          "id": "IZV-PAMBUKOVICA-UCENICI-ODELJENJA",
+          "title": "Broj učenika i odeljenja prema školskim tabelama od 2021. do 2026. godine",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/pambukovica-ucenici-odeljenja.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "dc85e3579589823ae8abcec10875973291807ff8f70187ca506d46f48071eed1",
+          "size_bytes": 1170
+        }
+      ]
     },
     {
       "id": "ODG-1a6ae42562aa3a0966ee",
