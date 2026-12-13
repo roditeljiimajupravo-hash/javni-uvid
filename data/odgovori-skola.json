@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:59:21.581Z",
+  "updated_at": "2026-12-13T06:04:23.728Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5667,6 +5667,24 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-13T02:59:21.581Z",
       "published_at": "2026-12-13T02:59:21.581Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-557ac9ecca41782370a9",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07146434",
+        "name": "OŠ „Milan Blagojević“",
+        "place": "Lučani (Varošica)",
+        "maticni_broj": "07146434"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Objedinjeni odgovor škole, akt 949",
+      "summary": "U potpisanom aktu broj 949 od 4. decembra 2026, dostavljenom 6. decembra kao završna poruka 23/23, škola navodi da je zahtev primila 4. novembra pod brojem 871. Navodi da sportske klubove pušta u sale bez naknade i pisanih ugovora (prihod 0 RSD), na osnovu akta opštinskog veća od 7. jula 2025; da nema spoljnu službu obezbeđenja niti roditeljske uplate za tu namenu; da od 2021. higijenska sredstva nabavlja od GT Hemija i da nema zbirne mesečne ili godišnje preglede sapuna i toalet papira. Za ekskurzije navodi dostavu planova, nabavki, ugovora, računa, izveštaja i odluka o naknadama, ali ne poseduje posebne zbirne preglede po putovanju, godini i dobavljaču. Navodi tri nenovčana davanja ukupne vrednosti 3.788.060,30 RSD: oprema Ministarstva 2021. (2.205.384,00 RSD), laptopovi MB-Namenska 2025. (658.800,00 RSD) i ugovorena oprema i gorivo za grejanje 2026. (923.876,30 RSD). Uvid u školi ponuđen je od 14. do 18. decembra, od 7 do 15 časova. Pregledan je potpisani objedinjeni akt; potpunost celog paketa nije utvrđena, a javne kopije priloga čekaju pojedinačnu redakciju.",
+      "received_on": "2026-12-06",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-13T06:04:23.728Z",
+      "published_at": "2026-12-13T06:04:23.728Z",
       "documents": []
     }
   ]
