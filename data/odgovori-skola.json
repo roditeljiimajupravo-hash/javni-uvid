@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T09:00:29.481Z",
+  "updated_at": "2026-12-13T12:02:01.343Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5721,6 +5721,24 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-13T09:00:29.481Z",
       "published_at": "2026-12-13T09:00:29.481Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-30ee589c929c3f0ef890",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07053657",
+        "name": "OŠ „Vlada Obradović Kameni“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07053657"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva i najava dostave",
+      "summary": "Škola je 13. decembra 2026. potvrdila prijem zahteva o školskom odboru i zaposlenima i navela da će nastojati da dostavi tražene informacije u što kraćem roku. Nije navela tačan rok ni delovodni broj; uz poruku nisu dostavljene tražene informacije ili dokumentacija.",
+      "received_on": "2026-12-13",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-13T12:02:01.343Z",
+      "published_at": "2026-12-13T12:02:01.343Z",
       "documents": []
     }
   ]
