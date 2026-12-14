@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T21:01:16.634Z",
+  "updated_at": "2026-12-14T21:58:49.796Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,7 +8,7 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 750,
+      "confirmed_sent": 800,
       "confirmed_responses": 6,
       "request_documents": [
         {
@@ -36,6 +36,62 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-585272d565ae221d0366",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07096895",
+        "name": "OŠ „Sestre Ilić“",
+        "place": "Valjevo",
+        "maticni_broj": "07096895"
+      },
+      "topic": "Sportski prostori",
+      "title": "Odgovor škole o zakupu fiskulturne sale od 2024.",
+      "summary": "Akt 1184/26 od 11.12.2026, dostavljen 14.12.2026, navodi da je škola počela sa izdavanjem sale 2024. godine. Početna cena prema gradskom rešenju objavljenom 30.11.2022. iznosila je 1.000 dinara po satu. Škola navodi da su sve fakture plaćene i da se uplate sa podračuna kod Uprave za trezor automatski prenose na račun opštine, bez prava škole da raspolaže tim sredstvima. Pregledane su prve tri od devet strana odgovora; preostale strane i navedeni prilozi nisu provereni.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T21:58:49.796Z",
+      "published_at": "2026-12-14T21:58:49.796Z",
+      "documents": [
+        {
+          "id": "IZV-07096895-1184-26-A1-A15",
+          "title": "Akt 1184/26 — sportski prostori, tačke A1–A15 (str. 1–3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/valjevo-sestre-ilic-1184-26-a1-a15.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ca181c40682ebc19a2fd96dfdc85a3983ebae30380ec915424e1fe7ebcb55a35",
+          "size_bytes": 1409
+        }
+      ]
+    },
+    {
+      "id": "ODG-3b4fddec8c6e5d5ba6ca",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08574740",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Žitište",
+        "maticni_broj": "08574740"
+      },
+      "topic": "Sportski prostori",
+      "title": "Evidencija fiskulturne sale u Banatskom Dvoru",
+      "summary": "U službenom odgovoru od 14.12.2026. škola navodi četiri lokacije zatvorenih sportskih objekata. Prilog za Banatski Dvor potvrđuje da je u nacionalnoj evidenciji sportskih objekata 22.11.2018. evidentiran zatvoren multifunkcionalni školski sportski centar od 482 m², namenjen nastavi fizičkog vaspitanja. Kao vlasnik navedena je Republika Srbija, a kao korisnik škola. Ostali prilozi i aktuelno stanje nisu provereni ovim izvodom.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T21:58:49.796Z",
+      "published_at": "2026-12-14T21:58:49.796Z",
+      "documents": [
+        {
+          "id": "IZV-08574740-BANATSKI-DVOR-20181122",
+          "title": "Upis sportskog objekta u Banatskom Dvoru — 22.11.2018.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/zitiste-banatski-dvor-sportski-objekat.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "eca6320d1b1e6b3d862dbc05d658128e99f33a2f3de67f9373b5c9db5c44e59e",
+          "size_bytes": 748
+        }
+      ]
+    },
     {
       "id": "ODG-919617f0f71df4a352c3",
       "campaign_id": null,
@@ -11551,10 +11607,10 @@
       },
       "topic": "Nastava u prirodi",
       "title": "Dopis o nerealizaciji nastave u prirodi za partije 2 i 3",
-      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju.",
+      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju. Dostavljeni izvod iz zapisnika Saveta roditelja od 24.6.2026. beleži 13 prisutnih i devet odsutnih članova, te 13 glasova za saglasnost na plan ekskurzija, nastave u prirodi i izleta za 2026/27.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T21:01:16.634Z",
+      "reviewed_at": "2026-12-14T21:58:49.796Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11574,6 +11630,15 @@
           "content_kind": "izvod",
           "sha256": "a6626507f08f7b61fcc64f68c9ce0297919a5e8719099694a81b02e1b6b2dd30",
           "size_bytes": 761
+        },
+        {
+          "id": "IZV-07029659-SR-20260624",
+          "title": "Zapisnik Saveta roditelja — 24.06.2026, tačke 11 i 12",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-beograd-marko-oreskovic-sr-20260624.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "550b527edcb703ad9940880393c64cc950cf6d8c577a0b00e020436d3191660d",
+          "size_bytes": 908
         }
       ]
     },
@@ -11588,10 +11653,10 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
-      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava.",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T21:01:16.634Z",
+      "reviewed_at": "2026-12-14T21:58:49.796Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11611,6 +11676,15 @@
           "content_kind": "izvod",
           "sha256": "1ec9ae75b8cb90fa65bbee24d656cb118a2d2a66689023db03ea627e30e5dd16",
           "size_bytes": 975
+        },
+        {
+          "id": "IZV-07174390-FTO-UGOVOR-20251006",
+          "title": "Ugovor o obezbeđenju — 06.10.2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/nis-vozd-karadjordje-fto-ugovor-20251006.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "42e2599cdfdcaec687665b86dd51ec35dca619b62d509857ca10b9c1beb0fec3",
+          "size_bytes": 1057
         }
       ]
     }
