@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T07:14:39.322Z",
+  "updated_at": "2026-12-14T07:17:57.477Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9021,6 +9021,34 @@
           "content_kind": "izvod",
           "sha256": "89a8ee2d8a84fd6c2e3c59becb3700a89574ebc62dd1192ccd42c8df1d6e2e8c",
           "size_bytes": 865
+        }
+      ]
+    },
+    {
+      "id": "ODG-bab3fe6e71c7f766fc2e",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09230408",
+        "name": "Gimnazija i Tehnička škola Vučitrn",
+        "place": "Kosovska Mitrovica",
+        "maticni_broj": "09230408"
+      },
+      "topic": "Sportski prostori; FTO; higijena; ekskurzije i izleti; donacije",
+      "title": "Odgovor 01-455 o pet oblasti zahteva",
+      "summary": "U aktu 01-455 od 11. decembra 2026, primljenom 14. decembra, škola navodi da koristi sportski prostor zajednički sa drugim školama, da nema fizičko-tehničko obezbeđenje i da nabavlja higijenski materijal sukcesivno bez zbirne evidencije zaliha. Dostavlja broj zaposlenih i učenika po godinama 2020–2025. Za maturske ekskurzije navodi zajedničku organizaciju sa drugim školama, a za donacije prijem računarske opreme 2021, 2022. i 2023. Pregledan je trostrani odgovor; prateća dokumentacija i potpunost dostave ostaju za proveru. Škola najavljuje slanje u više poruka.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T07:17:57.477Z",
+      "published_at": "2026-12-14T07:17:57.477Z",
+      "documents": [
+        {
+          "id": "IZV-09230408-01-455",
+          "title": "Izvod iz odgovora 01-455 – pet oblasti zahteva",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/vucitrn-01-455.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9688de18b7f7d53207f9ad2333171d8bc8006ddde9120949630a651dc14f05a3",
+          "size_bytes": 1472
         }
       ]
     }
