@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T18:11:48.234Z",
+  "updated_at": "2026-12-14T19:04:00Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,43 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-ba81fe7e39144a741443",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08065489",
+        "name": "OŠ „Bosa Milićević“",
+        "place": "Novi Žednik",
+        "maticni_broj": "08065489"
+      },
+      "topic": "Sportski prostori",
+      "title": "Ustupanje sportskih terena bez naknade — ugovori i katastar",
+      "summary": "U odgovoru primljenom 8. decembra 2026. na zahtev koji škola navodi kao primljen 6. novembra, škola navodi da nije naplaćivala ustupanje terena i sale i da nije imala štetu, incidente ili pritužbe u vezi sa korišćenjem. Dostavila je tri ugovora i jedan aneks za turnire 2021, 2022. i 2024. godine. Ugovori predviđaju korišćenje terena bez naknade i obavezu korisnika da obezbedi fizičko obezbeđenje, prijavu skupa, čišćenje i eventualnu naknadu štete. Katastarski izvod iz marta 2024. pokazuje pravo korišćenja škole i državnu svojinu Republike Srbije; školska zgrada ima odobrenje za upotrebu. Dva anonimizovana izvoda obuhvataju svih 11 strana. Ovo je odgovor o sportskim prostorima, ne potvrda potpunosti svih pet oblasti zahteva.",
+      "received_on": "2026-12-08",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T19:04:00Z",
+      "published_at": "2026-12-14T19:04:00Z",
+      "documents": [
+        {
+          "id": "IZV-08065489-SPORTSKI-TEREN",
+          "title": "Ugovori o korišćenju školskih sportskih terena 2021, 2022. i 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-zednik-ugovori-sportski-teren.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d510d371e730a1c3b88f9c88682487c19b1d981dba737550edd46fd9ea523c74",
+          "size_bytes": 884
+        },
+        {
+          "id": "IZV-08065489-KATASTAR-1584",
+          "title": "Katastarski izvod 1584 KO Žednik — stanje iz marta 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-zednik-katastar-1584.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "64e91489afee1db5ee62d6a4494ec557edbb1114673f8b31b1d6940f503b42c4",
+          "size_bytes": 733
+        }
+      ]
+    },
     {
       "id": "ODG-06eeb0c8108b7003d505",
       "campaign_id": null,
