@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T03:02:15.325Z",
+  "updated_at": "2026-12-14T04:08:35.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -1934,11 +1934,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava dokumentacije – akt broj 1419",
-      "summary": "Škola je 11. decembra 2026. dostavila odgovor na zahtev zaveden pod brojem 1410 od 9. decembra 2026. Privatno je sačuvano 60 datoteka, uključujući tabele podataka o školskom odboru i zaposlenima, dokumente o imenovanju odbora i izboru predsednika, pravilnik o sistematizaciji i 53 PDF datoteke iz fascikle diploma. Pregledane su tekstualne verzije dve tabele. Škola navodi da je zaštitila privatne podatke. Izvod prikazuje zbirne podatke o devet članova odbora i 48 redova tabele zaposlenih. Pojedinačne isprave i diplome ostaju izvan javnog prikaza.",
+      "summary": "Škola je 11. decembra 2026. dostavila odgovor na zahtev zaveden pod brojem 1410 od 9. decembra 2026. Privatno je sačuvano 60 datoteka, uključujući tabele podataka o školskom odboru i zaposlenima, dokumente o imenovanju odbora i izboru predsednika, pravilnik o sistematizaciji i 53 PDF datoteke iz fascikle diploma. Pregledane su tekstualne verzije dve tabele. Škola navodi da je zaštitila privatne podatke. Izvod prikazuje zbirne podatke o devet članova odbora i 48 redova tabele zaposlenih. Pojedinačne isprave i diplome ostaju izvan javnog prikaza. Dodatno je pregledan sken tabele školskog odbora na dve strane; novi izvod prikazuje podatke o mandatima i vrsti navedenih dokaza o obrazovanju, bez pojedinačnih ličnih podataka.",
       "received_on": "2026-12-11",
       "status": "delimicno",
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
-      "published_at": "2026-12-11T15:05:15.891Z",
+      "reviewed_at": "2026-12-14T04:08:35.000Z",
+      "published_at": "2026-12-14T04:08:35.000Z",
       "documents": [
         {
           "id": "IZV-GLUSCI-ODBOR-ZAPOSLENI",
@@ -1948,6 +1948,15 @@
           "content_kind": "izvod",
           "sha256": "5a67dfe751893328410633dbd4b193b9609443347c553ffdc0f3776ff336d822",
           "size_bytes": 1024
+        },
+        {
+          "id": "IZV-07116357-ODBOR-SKEN-20261214",
+          "title": "Dodatni izvod iz skenirane tabele školskog odbora — mandati i dokazi",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/glusci-odbor-provera-skena.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "48adf0c48c53c131258dff8f7aef732a5c06a300fbd1b946aa851c2e00f6668b",
+          "size_bytes": 1299
         }
       ]
     },
