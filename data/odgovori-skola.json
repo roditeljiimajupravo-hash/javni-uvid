@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T10:47:26Z",
+  "updated_at": "2026-12-14T11:10:18.003Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10062,9 +10062,19 @@
       "summary": "U aktu 407/2026 za zahtev od 6. novembra škola navodi da odgovor obuhvata 530 strana, od kojih je 515 skenirano. Navela je iznos od 15.450 dinara i depozit od 7.725 dinara. Tražena dokumentacija se čeka.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T11:10:18.003Z",
+      "published_at": "2026-12-14T11:10:18.003Z",
+      "documents": [
+        {
+          "id": "IZV-08023522-407-2026-troskovnik",
+          "title": "Akt 407/2026 — obračun troškova kopiranja, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sremski-karlovci-407-2026-troskovnik.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3a57c676e15f7e69c2f10a64bcff1ef9a188b98f239411bdd027be2baffc732c",
+          "size_bytes": 628
+        }
+      ]
     },
     {
       "id": "ODG-036dac048912932e8bb1",
@@ -10077,12 +10087,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Najavljeno postupanje do 15. januara 2027.",
-      "summary": "Prva tehnička škola je u aktu 02-3022 potvrdila da je 9. decembra primila zahtev zaveden pod brojem 02-2984. Kao datum do kojeg će postupiti navela je 15. januar 2027. Pomenula je moguće troškove, bez iznosa.",
+      "summary": "Prva tehnička škola je u aktu 02-3022 potvrdila da je 9. decembra primila zahtev zaveden pod brojem 02-2984. Kao datum do kojeg će postupiti navela je 15. januar 2027. Pomenula je moguće troškove, bez iznosa. U aktu izričito navodi da ne traži avans, ali najavljuje naknadni obračun.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T11:10:18.003Z",
+      "published_at": "2026-12-14T11:10:18.003Z",
+      "documents": [
+        {
+          "id": "IZV-07127197-02-3022",
+          "title": "Akt 02-3022 — razlozi produženja i najava troškova, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/jagodina-pts-02-3022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a0b2b79271e724475b3936de3267084fc52c638ac9438f5ab064022190d24cb1",
+          "size_bytes": 604
+        }
+      ]
     },
     {
       "id": "ODG-b4538465798100c883f7",
@@ -10116,9 +10136,19 @@
       "summary": "U aktu 1262/1 od 14. decembra škola je navela da će postupiti do 17. januara 2027. Obaveštenje se odnosi na zahtev 1245/1 od 9. decembra.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T11:10:18.003Z",
+      "published_at": "2026-12-14T11:10:18.003Z",
+      "documents": [
+        {
+          "id": "IZV-08012199-1262-1",
+          "title": "Akt 1262/1 — razlozi za produženje roka, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/kovin-zmaj-1262-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1bda96c42cd4e6d6545d8cc229974777fce9e85d9ae30851777713018ee64adc",
+          "size_bytes": 667
+        }
+      ]
     },
     {
       "id": "ODG-f0420551ef3a09fcf5c2",
@@ -10131,12 +10161,31 @@
       },
       "topic": "Ekskurzije, nastava u prirodi i donacije",
       "title": "Dokumentacija o ekskurzijama, nastavi u prirodi i donacijama",
-      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku.",
+      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T11:10:18.003Z",
+      "published_at": "2026-12-14T11:10:18.003Z",
+      "documents": [
+        {
+          "id": "IZV-09022023-priluzje-426811",
+          "title": "Konto 426811 — kartice hemijskih sredstava za čišćenje, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/priluzje-426811-kartice.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e81173f305c79d33ea2d12f2edda7124e7ddc51d79db8686761f2323df20350b",
+          "size_bytes": 1005
+        },
+        {
+          "id": "IZV-09022023-priluzje-150-26",
+          "title": "Akt 150/26 — sportska sala, higijena, broj učenika i donacije, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/priluzje-150-26-odgovor.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d291acdc99237d79c270d386599d931ce08191b40e19c36ecd5cd449d928f397",
+          "size_bytes": 1328
+        }
+      ]
     },
     {
       "id": "ODG-bb75314efb62cf69420f",
@@ -10170,9 +10219,19 @@
       "summary": "U aktu 04-131 od 14. decembra škola se pozvala na zahtev primljen 9. decembra. Kao krajnji datum za postupanje navela je 18. januar 2027.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T11:10:18.003Z",
+      "published_at": "2026-12-14T11:10:18.003Z",
+      "documents": [
+        {
+          "id": "IZV-07108311-04-131",
+          "title": "Akt 04-131 — obim dokumentacije i razlozi produženja, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/kursumlija-drinka-04-131.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e859a3d60f5df47a2af7eb6dd075dbdb234e56d6980ce432ec3a240a0d3a386f",
+          "size_bytes": 666
+        }
+      ]
     },
     {
       "id": "ODG-d9d6ae435c4397f26634",
