@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:55:41Z",
+  "updated_at": "2026-12-14T10:00:23.107Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5302,11 +5302,11 @@
       },
       "topic": "Sapun i toalet papir",
       "title": "Odgovor 1359 – nabavka sapuna i toalet papira, sukcesivna dostava",
-      "summary": "U aktu broj 1359 od 8. decembra 2026, dostavljenom 10. decembra, povodom zahteva od 6. novembra 2026, škola se izjašnjava o nabavci i potrošnji sapuna i toalet papira od 1. januara 2020. do 31. avgusta 2026. Navodi direktno plaćanje po fakturama, finansiranje iz budžeta Grada Loznice i primenu izuzetka od postupka javne nabavke od 1. jula 2020. zbog procenjene godišnje vrednosti ispod zakonskog praga. Navodi da ne poseduje magacinske kartice, posebne pisane evidencije ulaza i izlaza niti zbirne preglede nabavke i utroška. Najavljuje sukcesivnu dostavu računa, otpremnica i izvoda o plaćanjima. U dostavljenoj tabeli C8, broj učenika i zaposlenih na dan 30. septembra iznosi: 2020/21 – 263 i 45; 2021/22 – 235 i 49; 2022/23 – 230 i 45; 2023/24 – 216 i 44; 2024/25 – 215 i 46; 2025/26 – 201 i 45; 2026/27 – 188 i 44. Pregledani izvodi sedam godišnjih planova potvrđuju navedene ukupne brojeve učenika. To je smanjenje broja učenika za 75 (28,5%). Dopis i prilog od 15 strana su privatno sačuvani i pregledani; dodatne sukcesivne dostave čekaju obradu. Nije utvrđena potpunost dokumentacije niti zakonitost nabavki. Originali nisu javno objavljeni.",
+      "summary": "U aktu broj 1359 od 8. decembra 2026, dostavljenom 10. decembra, povodom zahteva od 6. novembra 2026, škola se izjašnjava o nabavci i potrošnji sapuna i toalet papira od 1. januara 2020. do 31. avgusta 2026. Navodi direktno plaćanje po fakturama, finansiranje iz budžeta Grada Loznice i primenu izuzetka od postupka javne nabavke od 1. jula 2020. zbog procenjene godišnje vrednosti ispod zakonskog praga. Navodi da ne poseduje magacinske kartice, posebne pisane evidencije ulaza i izlaza niti zbirne preglede nabavke i utroška. Najavljuje sukcesivnu dostavu računa, otpremnica i izvoda o plaćanjima. U dostavljenoj tabeli C8, broj učenika i zaposlenih na dan 30. septembra iznosi: 2020/21 – 263 i 45; 2021/22 – 235 i 49; 2022/23 – 230 i 45; 2023/24 – 216 i 44; 2024/25 – 215 i 46; 2025/26 – 201 i 45; 2026/27 – 188 i 44. Pregledani izvodi sedam godišnjih planova potvrđuju navedene ukupne brojeve učenika. To je smanjenje broja učenika za 75 (28,5%). Dopis i prilog od 15 strana su privatno sačuvani i pregledani; dodatne sukcesivne dostave čekaju obradu. Nije utvrđena potpunost dokumentacije niti zakonitost nabavki. Originali nisu javno objavljeni. Dopunski javni izvod obuhvata raspodelu učenika po matičnoj školi i dva izdvojena odeljenja iz dostavljenih izvoda godišnjih planova.",
       "received_on": "2026-12-10",
       "status": "delimicno",
-      "reviewed_at": "2026-12-12T14:11:04.000Z",
-      "published_at": "2026-12-10T09:59:40.318Z",
+      "reviewed_at": "2026-12-14T10:00:23.107Z",
+      "published_at": "2026-12-14T10:00:23.107Z",
       "documents": [
         {
           "id": "IZV-07168365-1359-c8",
@@ -5316,6 +5316,15 @@
           "content_kind": "izvod",
           "sha256": "f9fbc47c4afad1b6282c85dc2c4ec57f96c206971250f7be3410aa26dfbfe2ee",
           "size_bytes": 772
+        },
+        {
+          "id": "IZV-07168365-1359-C8-PLANOVI",
+          "title": "Broj učenika po školskim lokacijama – sedam godišnjih planova",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/brezjak-c8-godisnji-planovi.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "22c72655f4eca4a46088461f5d0c873c3f16fadd3f093fe2c789f070bd3b714f",
+          "size_bytes": 826
         }
       ]
     },
@@ -5997,11 +6006,11 @@
       },
       "topic": "Ekskurzije i izleti; donacije",
       "title": "Odgovor broj 01-1151/1 na zahtev zaveden pod brojem 01-979/2",
-      "summary": "U dopisu od 8. decembra 2026, povodom zahteva podnetog 28. oktobra 2026. i zavedenog 29. oktobra 2026, škola navodi da dostavlja skeniranu dokumentaciju o ekskurzijama i studijskim putovanjima 2021–2026. Za 2020. navodi da postupak nabavke i realizacije putovanja nije sproveden zbog epidemije. Navodi i dostavu ugovora o donacijama 2020–2026, izvoda računa, otpremnica i zapisnika o prijemu robe. U pregledanom programu putovanja agencije Caravan Travel za Italiju u oktobru 2025. navedena je cena aranžmana od 48.000 dinara po učeniku; sam program ne potvrđuje realizaciju ili iznos stvarnih uplata. Dodatno, zapisnik o otvaranju ponuda od 22. februara 2024. (oglas 2024/S F02-0003317) navodi jednog ponuđača za obe partije, Fantast Travel & Service d.o.o. Novi Sad, sa ponudama od 791.000 i 3.728.400 dinara bez PDV-a, ukupno 4.519.400 dinara bez PDV-a (4.661.000 sa PDV-om). Procenjena vrednost nabavke iznosila je 4.817.390 dinara. Zapisnik ne dokazuje zaključenje ugovora ni plaćanje. Saglasnost Školske uprave Beograd broj 611-00-12/2023-11 odnosi se na studijsko putovanje učenika trećeg razreda u Severnu Makedoniju u maju 2023. i ne potvrđuje njegovu realizaciju. Dopis, program, zapisnik i saglasnost privatno su sačuvani i pregledani. Dodatno pregledani finansijski prilog od četiri strane sadrži dva izvoda Uprave za trezor i ugovor o donaciji. Izvod od 19. marta 2026. potvrđuje priliv 175.000 dinara za adaptaciju škole, u iznosu navedenom i u ugovoru od 18. marta 2026. To ne dokazuje izvršenje radova ili namensko trošenje. Drugi akt je označen kao poslovno poverljiv i njegov sadržaj čeka dodatnu proveru uslova za javno objavljivanje. Finansijski prilog privatno je sačuvan. Pregledana odluka broj 02-452/1 od 31. maja 2022. o pokretanju otvorenog postupka 7/2022 za organizaciju ekskurzije učenika navodi procenjenu vrednost od 11.198.650 dinara bez PDV-a. Odluka ne potvrđuje dodelu ugovora, realizaciju putovanja niti stvarnu isplatu. U dodatno pregledanim programima za 2022. godinu navedene su cene od 15.900 dinara sa PDV-om po učeniku za trodnevni aranžman u Bosni i Hercegovini (25–27. oktobar) i do 21.000 dinara sa PDV-om za četvorodnevni aranžman u Severnoj Makedoniji (19–22. septembar). Treća strana navodi okvirnu cenu oko 20.000 dinara za putovanje u Srbiji, ali sadrži podnožje sa nazivom druge škole i ponudom iz 2021, pa se ne može pouzdano pripisati ovoj školi. Programi ne dokazuju realizaciju ili izvršene uplate. Izveštaj sa sednice Saveta roditelja od 28. decembra 2023. navodi da je na ekskurziju u Italiju putovao 131 učenik, a na studijsko putovanje u Severnu Makedoniju 120 učenika. Izveštaj navodi da je za 2024. ostala naknada od 800 dinara po učeniku dnevno za odeljenjskog starešinu, uz porez, te 100 dinara po učeniku za administrativne i računovodstvene troškove. Tehnička specifikacija za prvu partiju javne nabavke 1/24 navodi 1.250 dinara bruto odnosno 800 dinara neto po učeniku dnevno za naknadu nastavnika i 1% troškova platnog prometa. Ovo su navodi iz izveštaja i uslovi nabavke, ne dokaz stvarno obračunatih i isplaćenih naknada. Još tri PDF priloga i četiri dokumenta dostavljena vezama čekaju pregled; potpunost i zakonitost nisu utvrđene. Originali nisu javno objavljeni. Pojedinačni izvod iz jedne dostavljene strane programa za Italiju 2025. sada je povezan; nastavak opisa smeštaja nije na toj strani. Poseban javni izvod iz pregledane jednostrane saglasnosti sada je povezan; dokument se odnosi na zahtev 02-1112/1 od 28. decembra 2022. i nosi prijemni pečat 10. januara 2023.",
+      "summary": "U dopisu od 8. decembra 2026, povodom zahteva podnetog 28. oktobra 2026. i zavedenog 29. oktobra 2026, škola navodi da dostavlja skeniranu dokumentaciju o ekskurzijama i studijskim putovanjima 2021–2026. Za 2020. navodi da postupak nabavke i realizacije putovanja nije sproveden zbog epidemije. Navodi i dostavu ugovora o donacijama 2020–2026, izvoda računa, otpremnica i zapisnika o prijemu robe. U pregledanom programu putovanja agencije Caravan Travel za Italiju u oktobru 2025. navedena je cena aranžmana od 48.000 dinara po učeniku; sam program ne potvrđuje realizaciju ili iznos stvarnih uplata. Dodatno, zapisnik o otvaranju ponuda od 22. februara 2024. (oglas 2024/S F02-0003317) navodi jednog ponuđača za obe partije, Fantast Travel & Service d.o.o. Novi Sad, sa ponudama od 791.000 i 3.728.400 dinara bez PDV-a, ukupno 4.519.400 dinara bez PDV-a (4.661.000 sa PDV-om). Procenjena vrednost nabavke iznosila je 4.817.390 dinara. Zapisnik ne dokazuje zaključenje ugovora ni plaćanje. Saglasnost Školske uprave Beograd broj 611-00-12/2023-11 odnosi se na studijsko putovanje učenika trećeg razreda u Severnu Makedoniju u maju 2023. i ne potvrđuje njegovu realizaciju. Dopis, program, zapisnik i saglasnost privatno su sačuvani i pregledani. Dodatno pregledani finansijski prilog od četiri strane sadrži dva izvoda Uprave za trezor i ugovor o donaciji. Izvod od 19. marta 2026. potvrđuje priliv 175.000 dinara za adaptaciju škole, u iznosu navedenom i u ugovoru od 18. marta 2026. To ne dokazuje izvršenje radova ili namensko trošenje. Drugi akt je označen kao poslovno poverljiv i njegov sadržaj čeka dodatnu proveru uslova za javno objavljivanje. Finansijski prilog privatno je sačuvan. Pregledana odluka broj 02-452/1 od 31. maja 2022. o pokretanju otvorenog postupka 7/2022 za organizaciju ekskurzije učenika navodi procenjenu vrednost od 11.198.650 dinara bez PDV-a. Odluka ne potvrđuje dodelu ugovora, realizaciju putovanja niti stvarnu isplatu. U dodatno pregledanim programima za 2022. godinu navedene su cene od 15.900 dinara sa PDV-om po učeniku za trodnevni aranžman u Bosni i Hercegovini (25–27. oktobar) i do 21.000 dinara sa PDV-om za četvorodnevni aranžman u Severnoj Makedoniji (19–22. septembar). Treća strana navodi okvirnu cenu oko 20.000 dinara za putovanje u Srbiji, ali sadrži podnožje sa nazivom druge škole i ponudom iz 2021, pa se ne može pouzdano pripisati ovoj školi. Programi ne dokazuju realizaciju ili izvršene uplate. Izveštaj sa sednice Saveta roditelja od 28. decembra 2023. navodi da je na ekskurziju u Italiju putovao 131 učenik, a na studijsko putovanje u Severnu Makedoniju 120 učenika. Izveštaj navodi da je za 2024. ostala naknada od 800 dinara po učeniku dnevno za odeljenjskog starešinu, uz porez, te 100 dinara po učeniku za administrativne i računovodstvene troškove. Tehnička specifikacija za prvu partiju javne nabavke 1/24 navodi 1.250 dinara bruto odnosno 800 dinara neto po učeniku dnevno za naknadu nastavnika i 1% troškova platnog prometa. Ovo su navodi iz izveštaja i uslovi nabavke, ne dokaz stvarno obračunatih i isplaćenih naknada. Još tri PDF priloga i četiri dokumenta dostavljena vezama čekaju pregled; potpunost i zakonitost nisu utvrđene. Originali nisu javno objavljeni. Pojedinačni izvod iz jedne dostavljene strane programa za Italiju 2025. sada je povezan; nastavak opisa smeštaja nije na toj strani. Poseban javni izvod iz pregledane jednostrane saglasnosti sada je povezan; dokument se odnosi na zahtev 02-1112/1 od 28. decembra 2022. i nosi prijemni pečat 10. januara 2023. Povezan je i dopunski izvod druge strane odluke 02-452/1 o okvirnim rokovima postupka; obe strane sada su obuhvaćene javnim izvodima.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T07:14:39.322Z",
-      "published_at": "2026-12-14T07:14:39.322Z",
+      "reviewed_at": "2026-12-14T10:00:23.107Z",
+      "published_at": "2026-12-14T10:00:23.107Z",
       "documents": [
         {
           "id": "IZV-07047380-7-2022",
@@ -6047,6 +6056,15 @@
           "content_kind": "izvod",
           "sha256": "d4d56ee2c8a23c6fd775204b0e455a88cedbc2ef6f743ec2d02d01f075d3c1a2",
           "size_bytes": 675
+        },
+        {
+          "id": "IZV-07047380-7-2022-ROKOVI",
+          "title": "Planirani rokovi javne nabavke 7/2022 – druga strana odluke",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/graficko-medijska-7-2022-rokovi.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f67e001bb4f31f610c23cdce48808cd8effdf9d81b4b5dbc217db58d6ea1fbae",
+          "size_bytes": 540
         }
       ]
     },
@@ -8179,11 +8197,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Dopuna odgovora 930-1/26 – ekskurzije i izleti",
-      "summary": "Škola je 4. decembra 2026. dostavila dopunu za oblast D i navela da time završava sukcesivnu dostavu za svih pet oblasti zahteva 869-1/26. U aktu navodi da je ekskurzije realizovala 2023, 2024. i 2026, a 2025. samo izlet; procenjena vrednost nabavke u godinama u kojima je sprovedena navedena je kao 990.000 dinara bez PDV-a. Roditeljske uplate vršene su na račun škole. Škola navodi da nema posebne zbirne preglede. Pregledan je trostrani akt; zasebni prilozi i potpunost odgovora ostaju na proveri. Dodatno su pregledane tri strane priloga D6, izvodi Trezora 76, 99 i 104 za april–jun 2024, sa šest vidljivih zaduženja prema MobiLitas d.o.o. Samo dve stavke imaju izričit opis ekskurzije. Ostali prilozi ostaju na proveri. Pregledan je i zaseban jednostrani izvod Trezora 83 za 15. jun 2023. sa četiri zaduženja prema Arriva Litas d.o.o. Požarevac, ukupno 670.288 dinara. Opis je opšti, pa izvod sam ne potvrđuje da su svi izdaci troškovi ekskurzije.",
+      "summary": "Škola je 4. decembra 2026. dostavila dopunu za oblast D i navela da time završava sukcesivnu dostavu za svih pet oblasti zahteva 869-1/26. U aktu navodi da je ekskurzije realizovala 2023, 2024. i 2026, a 2025. samo izlet; procenjena vrednost nabavke u godinama u kojima je sprovedena navedena je kao 990.000 dinara bez PDV-a. Roditeljske uplate vršene su na račun škole. Škola navodi da nema posebne zbirne preglede. Pregledan je trostrani akt; zasebni prilozi i potpunost odgovora ostaju na proveri. Dodatno su pregledane tri strane priloga D6, izvodi Trezora 76, 99 i 104 za april–jun 2024, sa šest vidljivih zaduženja prema MobiLitas d.o.o. Samo dve stavke imaju izričit opis ekskurzije. Ostali prilozi ostaju na proveri. Pregledan je i zaseban jednostrani izvod Trezora 83 za 15. jun 2023. sa četiri zaduženja prema Arriva Litas d.o.o. Požarevac, ukupno 670.288 dinara. Opis je opšti, pa izvod sam ne potvrđuje da su svi izdaci troškovi ekskurzije. Dva dodatno pregledana izvoda D6 za jun 2025. prikazuju zaduženja od 115.000 i 230.150,01 dinara na evidencionom računu roditeljskog dinara za vannastavne aktivnosti. Namena svakog zaduženja nije utvrđena.",
       "received_on": "2026-12-04",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T07:14:39.322Z",
-      "published_at": "2026-12-14T07:14:39.322Z",
+      "reviewed_at": "2026-12-14T10:00:23.107Z",
+      "published_at": "2026-12-14T10:00:23.107Z",
       "documents": [
         {
           "id": "IZV-07142129-20261204",
@@ -8211,6 +8229,15 @@
           "content_kind": "izvod",
           "sha256": "0d706e9b594664710eb0730ec510164badd699e4f4ab0612aae4f8304bdb915f",
           "size_bytes": 716
+        },
+        {
+          "id": "IZV-07142129-D6-2025",
+          "title": "Izvodi Trezora D6 – plaćanja u junu 2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/malo-crnice-d6-trezor-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "793eade8df180c1fdf672e38d1904b40459cf04f3714bc15c4d737422fcfb703",
+          "size_bytes": 759
         }
       ]
     },
@@ -9007,11 +9034,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Dostava dokumentacije o javnoj nabavci ekskurzija 2023/24",
-      "summary": "U poruci od 4. decembra 2026. sa predmetom ekskurzija 2023/24 škola je dostavila tri dokumenta. Pregledana odluka 02-18/21 od 3. aprila 2023. navodi otvoreni postupak javne nabavke 01/23, procenjene vrednosti 25.000.000 dinara, raspoređene na četiri partije: 3, 5, 7 i 10 miliona dinara. Komisija ima četiri nastavnika, četiri roditelja i službenika za javne nabavke. Odluka ne potvrđuje realizaciju niti isplatu. Preostala dva priloga čekaju zaseban pregled.",
+      "summary": "U poruci od 4. decembra 2026. sa predmetom ekskurzija 2023/24 škola je dostavila tri dokumenta. Pregledana odluka 02-18/21 od 3. aprila 2023. navodi otvoreni postupak javne nabavke 01/23, procenjene vrednosti 25.000.000 dinara, raspoređene na četiri partije: 3, 5, 7 i 10 miliona dinara. Komisija ima četiri nastavnika, četiri roditelja i službenika za javne nabavke. Odluka ne potvrđuje realizaciju niti isplatu. Pregledana je i jednostrana izjava komisije o odsustvu sukoba interesa od 24. aprila 2023. za postupak 01/23. Treći prilog čeka zaseban pregled.",
       "received_on": "2026-12-04",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T07:14:39.322Z",
-      "published_at": "2026-12-14T07:14:39.322Z",
+      "reviewed_at": "2026-12-14T10:00:23.107Z",
+      "published_at": "2026-12-14T10:00:23.107Z",
       "documents": [
         {
           "id": "IZV-07014392-01-23-ODLUKA",
@@ -9021,6 +9048,15 @@
           "content_kind": "izvod",
           "sha256": "89a8ee2d8a84fd6c2e3c59becb3700a89574ebc62dd1192ccd42c8df1d6e2e8c",
           "size_bytes": 865
+        },
+        {
+          "id": "IZV-07014392-01-23-SUKOB",
+          "title": "Izjava komisije o odsustvu sukoba interesa – 24.04.2023.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/xiii-gimnazija-izjava-01-23.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8d27ce8ae6b43a2d3207ef73559a327496e1fc0a1643453cf5d74699cc556e37",
+          "size_bytes": 710
         }
       ]
     },
