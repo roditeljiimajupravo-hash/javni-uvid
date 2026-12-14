@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T11:49:13Z",
+  "updated_at": "2026-12-14T12:04:20.556Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -2290,9 +2290,19 @@
       "summary": "Škola je 11. decembra 2026. potvrdila prijem zahteva zavedenog pod brojem 1502/26 od istog dana. Navela je da zbog obima dokumentacije i vremena potrebnog za prikupljanje, selekciju i proveru podataka ne može da odgovori u roku od 15 dana. Najavila je dostavu najkasnije do 19. januara 2027. Traženi podaci i dokumentacija još nisu dostavljeni.",
       "received_on": "2026-12-11",
       "status": "primljeno",
-      "reviewed_at": "2026-12-11T09:05:20.445Z",
-      "published_at": "2026-12-11T09:05:20.445Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T12:04:20.556Z",
+      "published_at": "2026-12-14T12:04:20.556Z",
+      "documents": [
+        {
+          "id": "IZV-07120435-1503-26",
+          "title": "Akt 1503/26: obaveštenje o produženju roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/loznica-anta-1503-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e230ab617cc0656d4d46fb35a2c5b1fd851dbd78bd2685776f0edc034bb2590d",
+          "size_bytes": 689
+        }
+      ]
     },
     {
       "id": "ODG-010927a4351d61c2a14c",
@@ -10201,9 +10211,19 @@
       "summary": "Škola je dostavila kopiju zahteva o školskom odboru i zaposlenima sa prijemnim pečatom od 14. decembra i brojem 530/2026.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T12:04:20.556Z",
+      "published_at": "2026-12-14T12:04:20.556Z",
+      "documents": [
+        {
+          "id": "IZV-08120706-530-2026",
+          "title": "Izvod sa prijemnim pečatom 530/2026",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/vojvoda-stepa-530-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a79bb37c64c6fad5a2a32e595be2bc0c79d2a299c300a7de35339d0d3434882c",
+          "size_bytes": 715
+        }
+      ]
     },
     {
       "id": "ODG-cad765b26adcb2786dc9",
@@ -10262,12 +10282,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Obaveštenje 1683 o roku za dostavu",
-      "summary": "Škola je u aktu 1683 od 10. decembra potvrdila prijem zahteva 1682 od istog dana. Navela je da će postupiti u roku do 40 dana od prijema urednog zahteva.",
+      "summary": "Škola je u aktu 1683 od 10. decembra potvrdila prijem zahteva 1682 od istog dana. Navela je da će postupiti u roku do 40 dana od prijema urednog zahteva. Kao obrazloženje navodi pretraživanje arhive i personalnih dosijea, obim dokaza i anonimizaciju podataka.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T12:04:20.556Z",
+      "published_at": "2026-12-14T12:04:20.556Z",
+      "documents": [
+        {
+          "id": "IZV-07154046-1683",
+          "title": "Akt 1683: obrazloženje produženja roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/samaila-1683.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "52ed3ca1f9b335d0658a23e177ec515d4e5bda40792ac2759bcb7d94b50ba1c9",
+          "size_bytes": 927
+        }
+      ]
     },
     {
       "id": "ODG-0c3d31569e7ed77b9947",
@@ -10388,12 +10418,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Obaveštenje 1274 o roku za dostavu",
-      "summary": "Za zahtev 1273, primljen 14. decembra, škola je u aktu 1274 navela 23. januar 2027. kao datum isteka roka, a 25. januar kao prvi naredni radni dan.",
+      "summary": "Za zahtev 1273, primljen 14. decembra, škola je u aktu 1274 navela 23. januar 2027. kao datum isteka roka, a 25. januar kao prvi naredni radni dan. Škola navodi obim dokumentacije i potrebu za anonimizacijom velikog broja ličnih podataka.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T12:04:20.556Z",
+      "published_at": "2026-12-14T12:04:20.556Z",
+      "documents": [
+        {
+          "id": "IZV-08043370-1274",
+          "title": "Akt 1274: obaveštenje o produženju roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-sad-mileva-1274.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "842d8c828fa6b7e76e12a32c79f06c41badc40330b91a24264ea3f8f0fa3d9d9",
+          "size_bytes": 769
+        }
+      ]
     },
     {
       "id": "ODG-bafd80c0218385f109ad",
