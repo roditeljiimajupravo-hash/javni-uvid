@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T05:10:07.912Z",
+  "updated_at": "2026-12-14T05:12:22.006Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -71,6 +71,34 @@
       "reviewed_at": "2026-12-13T12:02:01.343Z",
       "published_at": "2026-12-13T12:02:01.343Z",
       "documents": []
+    },
+    {
+      "id": "ODG-5f38ef44c150bbb02396",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08003971",
+        "name": "OŠ „Dr Đorđe Natošević“",
+        "place": "Novi Slankamen",
+        "maticni_broj": "08003971"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dopis 1221 o produženju roka do 15. januara 2027.",
+      "summary": "U dopisu 1221 od 13. decembra 2026. škola je predložila da tražene informacije dostavi do 15. januara 2027. Kao razloge navela je poslove javnih nabavki, godišnji popis i pripremu izveštaja na kraju godine. Podnosilac je u odgovoru istog dana prihvatio predloženi datum i zatražio da škola dokumentaciju dostavlja sukcesivno, elektronski. Škola u ovom dopisu nije dostavila tražene podatke o školskom odboru i zaposlenima.",
+      "received_on": "2026-12-13",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-13T16:05:23Z",
+      "published_at": "2026-12-13T16:05:23Z",
+      "documents": [
+        {
+          "id": "KOP-08003971-1221",
+          "title": "Redigovani prepis dopisa 1221 o produženju roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/novi-slankamen-1221-redigovani-prepis.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija",
+          "sha256": "4c58d83aa996e1589d2d405fa970c0e3438278b65474d79b06b6416209eef381",
+          "size_bytes": 1799
+        }
+      ]
     },
     {
       "id": "ODG-fca2d4cabbf2cd761e601",
@@ -2311,6 +2339,229 @@
           "size_bytes": 285943
         }
       ]
+    },
+    {
+      "id": "ODG-9cd42428fd5f800d13ad",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07705590",
+        "name": "OŠ „Despot Stefan“",
+        "place": "Gornji Stepoš",
+        "maticni_broj": "07705590"
+      },
+      "topic": "Higijena",
+      "title": "Računi za higijenu i evidentirana plaćanja iz 2024. i 2025.",
+      "summary": "U dostavi od 11. decembra 2026. pregledana su tri dokumenta o higijeni: račun i otpremnica FOX 2024-10-1474 i odgovarajući trezorski izvod. Račun iznosi 15.498 dinara sa PDV-om, od čega 7.170 dinara za toalet-papir. Izvod od 20. decembra 2024. prikazuje odgovarajuće zaduženje. Ovo je delimičan pregled dostave; ne potvrđuje sve nabavke. Dodatni izvod obuhvata račune i trezorska knjiženja iz 2024. i 2025. Račun FOX 2024-10-600 od 3.156 dinara povezan je sa zaduženjem od 20. juna 2024, a račun 2025-10-1159 od 13.339 dinara sa zaduženjem od 1. decembra 2025. Objavljen je i račun 2025-10-213 od 5.037 dinara, uz druge pregledane stavke izvoda. Budžetski prilivi izdvojeni su od plaćanja dobavljaču; računi i plaćanja nisu dvostruko sabrani. Pregled ove grupe ne utvrđuje ukupnu godišnju nabavku.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T01:36:01.000Z",
+      "published_at": "2026-12-13T21:15:05.395Z",
+      "documents": [
+        {
+          "id": "IZV-STEPOS-HIGIJENA-2024",
+          "title": "Račun za higijenu i trezorski izvod iz decembra 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stepos-higijena-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "59ac92d7e2ab9c3ea6dc44146eef3e6efa6210a2be5e88fbc3ac399a89989dc7",
+          "size_bytes": 739
+        },
+        {
+          "id": "IZV-STEPOS-HIGIJENA-RACUNI-IZVODI-2024-2025",
+          "title": "Dodatni računi za higijenu i trezorski izvodi iz 2024. i 2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/stepos-higijena-racuni-izvodi-2024-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5f3c8fa27b32578a4dd867c65cd3786f93205fce8b76e5ef801653a1d5af347c",
+          "size_bytes": 3689
+        }
+      ]
+    },
+    {
+      "id": "ODG-e0d0a7f7e0e54f09d6e0",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07100841",
+        "name": "OŠ \"Čibukovački partizani\"",
+        "place": "Kraljevo",
+        "maticni_broj": "07100841"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Odgovor 1447 o sali, obezbeđenju, higijeni i ekskurzijama",
+      "summary": "U aktu 1447 od 11. decembra 2026. škola navodi da izdaje sportski prostor van redovne nastave i da o tome dostavlja dokumente koje poseduje. U školi ne postoji fizičko-tehničko obezbeđenje. Za sapun, toalet papir, ekskurzije i izlete navodi dostavljanje dokumentacije. U pregledanom propratnom aktu nema zasebnog odgovora o donacijama. Objavljena je javna kopija tog akta; prateći veliki skup priloga i dokumenata preko linkova nije u celini pregledan, pa potpunost dostave ostaje otvorena.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "KOP-07100841-0f85af3a8b24",
+          "title": "Javna kopija odgovora 1447 od 11. decembra 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07100841-1447-javna-kopija.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "e1dbb4f0cfb5e64671056593d9777c8fdd8818254e2efc7a21ecaba3815c83b4",
+          "size_bytes": 281062
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
+    },
+    {
+      "id": "ODG-c35cb2f2f7db401d847e",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07593040",
+        "name": "Gimnazija \"Branislav Petronijević\"",
+        "place": "Ub",
+        "maticni_broj": "07593040"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Dostavljen izveštaj o poslovanju za 2024. i podaci o donacijama",
+      "summary": "Gimnazija je 11. decembra 2026. dostavila dopunu o donacijama i Izveštaj o poslovanju za 2024, akt 117/2025 od 25. marta 2025. U izveštaju su iskazani prihodi i primanja od 44.107.127,21 dinara, uključujući 335.000 dinara donacija. Škola u pratećoj poruci navodi da je od donacija utrošeno 237.433 dinara, a 97.567 dinara preneto u narednu godinu. Objavljena je javna kopija kompletnog izveštaja na dve strane. Prateći izvodi i računi nisu u ovom pregledu obrađeni; potpunost šireg zahteva ostaje otvorena.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "KOP-07593040-d9cfcf65911b",
+          "title": "Javna kopija izveštaja o poslovanju za 2024, akt 117/2025",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07593040-izvestaj-2024-javna-kopija.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "3374ee04c1da6819a3622362f0635b5ce34a189e1bf8c6a4e49ffb5f1324f603",
+          "size_bytes": 2386183
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
+    },
+    {
+      "id": "ODG-582127cb890bce263869",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07151349",
+        "name": "Škola sa domom za učenike oštećenog sluha",
+        "place": "Kragujevac",
+        "maticni_broj": "07151349"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Odgovor 1925-01 o sportskim prostorima i školskim finansijama",
+      "summary": "U odgovoru 1925-01 od 11. decembra 2026, po zahtevu zavedenom 6. novembra pod brojem 1725-01, škola navodi da ne izdaje fiskulturnu salu površine 187,68 m² i da nema fizičko-tehničko obezbeđenje. U vezi sa higijenom, ekskurzijama i donacijama označava dokumente koje šalje i za pojedine podatke upućuje na godišnje planove na sajtu škole. Navodi da su u traženom periodu realizovana dva jednodnevna izleta, po jedan 2022. i 2023. godine, kroz postupke nabavki izuzetih od primene Zakona o javnim nabavkama. Objavljena je redigovana javna kopija odgovora na sedam strana. Obiman prateći skup dokumenata nije u celini pregledan; potpunost dostave nije potvrđena.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "KOP-07151349-eb91894b4b1d",
+          "title": "Javna kopija odgovora 1925-01 od 11. decembra 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07151349-1925-01-javna-kopija.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "d36a869db9f1739e9d5ee229820ae97749a61375ba4c54f0b39e0f0baf41f3fb",
+          "size_bytes": 6358564
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
+    },
+    {
+      "id": "ODG-8d91bce180b84e940a3c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08574731",
+        "name": "OŠ \"Miloš Crnjanski\"",
+        "place": "Srpski Itebej",
+        "maticni_broj": "08574731"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Besplatno korišćenje sale i odgovor o školskim finansijama",
+      "summary": "Škola u poruci od 11. decembra 2026. navodi da fiskulturnu salu u Srpskom Itebeju bez naknade koriste KK „Juko“, SD „1. oktobar“ i FK „Bega“, posle redovne nastave. Nema fizičko-tehničko obezbeđenje. Za higijenu navodi da ne vodi magacinsku evidenciju i da nema tražene zbirne preglede. Ekskurzije su, prema odgovoru, realizovane u školskim 2021/2022. i 2023/2024. godinama kroz nabavke na koje Zakon o javnim nabavkama nije primenjen. U nizu od 23 poruke dostavila je arhivske priloge po temama zahteva. Objavljen je izvod iz sadržinskog odgovora u telu prve poruke; arhivski prilozi nisu pregledani i potpunost nije potvrđena.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08574731-91f9d8e1e180",
+          "title": "Izvod iz sadržinskog odgovora od 11. decembra 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08574731-odgovor-20261211-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ea8ad6d76ff29ca1020894d945cc7d37c04689a9198d0ac1fa82c7ef284c99ef",
+          "size_bytes": 11738
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
+    },
+    {
+      "id": "ODG-b7784af26cbd03a8a522",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07127138",
+        "name": "OŠ \"Radislav Nikčević\"",
+        "place": "Majur",
+        "maticni_broj": "07127138"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Odgovor o sali, obezbeđenju, ekskurzijama i donacijama",
+      "summary": "Škola u prepisci od 11. decembra 2026, po zahtevu primljenom 5. novembra, navodi da ne izdaje fiskulturnu salu i da nema fizičko-tehničko obezbeđenje. Navodi da 2021/2022. nije realizovana ekskurzija zbog epidemiološke situacije i da je prihode od donacija u traženom periodu imala 2022. i 2024. godine. Dokumentaciju o higijeni, ekskurzijama i donacijama poslala je u više poruka. Javni izvod obuhvata proverene navode iz tela tih poruka; sadržaj priloga i potpunost dostave nisu potvrđeni.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-07127138-c148fb42d6bd",
+          "title": "Izvod iz prepiske o ranijem zahtevu, 11. decembar 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07127138-odgovor-20261211-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "159540d820092d730ca15cb8e72b982dfdc21188b1bd32e2664e0ffed5512894",
+          "size_bytes": 1638
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
+    },
+    {
+      "id": "ODG-97171c18edd9a177341b",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07215835",
+        "name": "OŠ \"Mitropolit Mihailo\"",
+        "place": "Sokobanja",
+        "maticni_broj": "07215835"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Primljena dostava dokumentacije uz obaveštenje 04-1382/3-26",
+      "summary": "Škola je 11. decembra 2026. poslala niz poruka sa arhivskim prilozima. U početnoj poruci navodi da dostavlja obaveštenje direktora 04-1382/3-26 od 9. decembra, po zahtevu od 5. novembra zavedenom pod brojem 04-1382/2-26, i deo dokumentacije. Najavila je slanje u više mejlova. Tela poruka su pregledana; sadržaj arhiva i potpunost dostave nisu potvrđeni.",
+      "received_on": "2026-12-11",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
+    },
+    {
+      "id": "ODG-023f7ae339c56d98c12f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07156570",
+        "name": "OŠ \"Slobodan Sekulić\"",
+        "place": "Užice",
+        "maticni_broj": "07156570"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Delimičan odgovor 989 i ponuda uvida u dokumentaciju",
+      "summary": "U aktu 989 od 9. decembra 2026, primljenom 11. decembra, škola navodi da zbog obima dokumentacije i tehničkih teškoća dostavlja deo kopija, a za ostalo nudi neposredan uvid. Poseduje dokumentaciju o fiskulturnim salama i šalje kartice, konta i fakture za njihovo korišćenje. Navodi da nije angažovala privatnu agenciju za FTO. Tečni sapun i toalet papir finansiraju se iz budžeta Grada Užica; roditelji za te nabavke ne izdvajaju sredstva kroz đački dinar. Ne vodi magacinsku evidenciju zaliha. Za ekskurzije šalje deo dokumenata i upućuje na portal javnih nabavki; za donacije navodi dostavu dokumentacije. Objavljena je javna kopija trostranog akta. Prateći dokumenti nisu u celini pregledani i odgovor ostaje delimičan.",
+      "received_on": "2026-12-11",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "KOP-07156570-4b7980afe91f",
+          "title": "Javna kopija delimičnog odgovora 989 od 9. decembra 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07156570-989-javna-kopija.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "848233dfce9cd4fdd089646594aefd21c5406303bea135ec47cd8faffaffb850",
+          "size_bytes": 3946777
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
     },
     {
       "id": "ODG-22f32b5624c73b718869",
@@ -5049,6 +5300,34 @@
           "size_bytes": 772
         }
       ]
+    },
+    {
+      "id": "ODG-c862517b90b07c56df39",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08004056",
+        "name": "Tehnička škola \"Mihajlo Pupin\"",
+        "place": "Inđija",
+        "maticni_broj": "08004056"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
+      "title": "Škola ne izdaje fiskulturnu salu i nema FTO",
+      "summary": "U dva pregledana priloga primljena 10. decembra 2026. škola navodi da ne izdaje fiskulturnu salu i da nema fizičko-tehničko obezbeđenje. Izjašnjenje o sali obuhvata period od 1. januara 2023, a o obezbeđenju od 1. septembra 2023. do postupanja po zahtevu. Uz početnu poruku i naredne poruke dostavljeni su dodatni dokumenti po temama zahteva. Javna kopija obuhvata samo ova dva izjašnjenja; ostali prilozi i potpunost dostave još nisu potvrđeni.",
+      "received_on": "2026-12-10",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "KOP-08004056-a5c98d2a8321",
+          "title": "Javne kopije dva izjašnjenja o fiskulturnoj sali i FTO",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08004056-sala-fto-javne-kopije.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "3e0cfc0c37241d6f4d6e70db29c12bd70ca6ad0b33b58dd1ac945016b6815d5e",
+          "size_bytes": 291295
+        }
+      ],
+      "reviewed_at": "2026-12-14T01:30:26.103Z",
+      "published_at": "2026-12-14T01:34:11.000Z"
     },
     {
       "id": "ODG-d772f8eb4675e8c3512d",
@@ -7836,6 +8115,90 @@
       "documents": []
     },
     {
+      "id": "ODG-9e92caf54cb5945e13d6",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07142129",
+        "name": "OŠ „Moša Pijade“",
+        "place": "Malo Crniće",
+        "maticni_broj": "07142129"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Dopuna odgovora 930-1/26 – ekskurzije i izleti",
+      "summary": "Škola je 4. decembra 2026. dostavila dopunu za oblast D i navela da time završava sukcesivnu dostavu za svih pet oblasti zahteva 869-1/26. U aktu navodi da je ekskurzije realizovala 2023, 2024. i 2026, a 2025. samo izlet; procenjena vrednost nabavke u godinama u kojima je sprovedena navedena je kao 990.000 dinara bez PDV-a. Roditeljske uplate vršene su na račun škole. Škola navodi da nema posebne zbirne preglede. Pregledan je trostrani akt; zasebni prilozi i potpunost odgovora ostaju na proveri.",
+      "received_on": "2026-12-04",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T05:12:22.006Z",
+      "published_at": "2026-12-14T05:12:22.006Z",
+      "documents": [
+        {
+          "id": "IZV-07142129-20261204",
+          "title": "Izvod iz akta 930-1/26 – tačke D1–D11",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/malo-crnice-930-1-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "42e0f7b80c720ca94619d81cb5f7c457f6b1cacc5d3c4f5104babbdfbdf9790a",
+          "size_bytes": 1276
+        }
+      ]
+    },
+    {
+      "id": "ODG-0bc9bd2aafd5a0224b1c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08905908",
+        "name": "Srednja stručna škola „Borislav Mihajlović Mihiz“",
+        "place": "Irig",
+        "maticni_broj": "08905908"
+      },
+      "topic": "Ekskurzije i studijska putovanja",
+      "title": "Pojašnjenje posete Galeriji Matice srpske i putovanja u Sloveniju",
+      "summary": "U dopuni od 4. decembra 2026. škola navodi da je poseta Galeriji Matice srpske 4. novembra 2022. bila kulturno-obrazovna aktivnost bez organizovanog prevoza. Potvrđuje da je termin putovanja u ugovoru 161/2024-05 pogrešno naveden i da je studijsko putovanje u Sloveniju realizovano 4–6. aprila 2025. Dostavljena je saglasnost Školske uprave Novi Sad; u njenom zaglavlju naveden je datum 28.02.2024, dok broj predmeta i datumi zahteva pripadaju 2025. godini. Škola navodi da drugu traženu dokumentaciju ne poseduje. Saglasnost je pregledana na dve strane; ne dokazuje sama po sebi realizaciju ili konačan obračun.",
+      "received_on": "2026-12-04",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T05:12:22.006Z",
+      "published_at": "2026-12-14T05:12:22.006Z",
+      "documents": [
+        {
+          "id": "IZV-08905908-20261204",
+          "title": "Izvod iz saglasnosti za studijsko putovanje u Sloveniju",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/irig-saglasnost-slovenija.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "cc0698075a446826f4f9500fb09d42ce9bc1b536144a1e8cbd3fa1fdc25ee5f5",
+          "size_bytes": 896
+        }
+      ]
+    },
+    {
+      "id": "ODG-e8fd17ea6aaaf4b03142",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07020805",
+        "name": "OŠ „Diša Đurđević“",
+        "place": "Šopić",
+        "maticni_broj": "07020805"
+      },
+      "topic": "Školska dokumentacija i zapisnici školskog odbora",
+      "title": "Dostava zapisnika školskog odbora od 13. septembra 2024.",
+      "summary": "Škola je 4. decembra 2026. dostavila PDF i vezu za pristup dokumentaciji. Iako naziv PDF-a upućuje na odgovor na zahtev, sadržaj je zapisnik 15. sednice školskog odbora broj 812 od 13.09.2024, sa odlukama o godišnjem i akcionom planu rada, izveštajima i pravilniku o sistematizaciji. U izvorniku je zabeleženo šest prisutnih i troje odsutnih članova. Pregledane su tri sadržajne strane i jedna prazna. Dokumenti na koje zapisnik upućuje i sadržaj zasebne veze nisu ovim pregledom potvrđeni.",
+      "received_on": "2026-12-04",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T05:12:22.006Z",
+      "published_at": "2026-12-14T05:12:22.006Z",
+      "documents": [
+        {
+          "id": "IZV-07020805-20261204",
+          "title": "Izvod iz zapisnika 15. sednice školskog odbora – akt 812",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/disa-djordjevic-zapisnik-812.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7e8b1c432173dc1ee3b23f6c0ce5efaec5230179bb5ffda10c214a9d5a9ff1a6",
+          "size_bytes": 1005
+        }
+      ]
+    },
+    {
       "id": "ODG-366664dc9be002a86e93",
       "campaign_id": null,
       "school": {
@@ -8424,285 +8787,6 @@
       "reviewed_at": "2026-12-12T14:08:10.000Z",
       "published_at": "2026-12-12T14:11:04.000Z",
       "documents": []
-    },
-    {
-      "id": "ODG-5f38ef44c150bbb02396",
-      "campaign_id": "RIP-SO-ZAP-20261209",
-      "school": {
-        "id": "MB-08003971",
-        "name": "OŠ „Dr Đorđe Natošević“",
-        "place": "Novi Slankamen",
-        "maticni_broj": "08003971"
-      },
-      "topic": "Školski odbori i zaposleni",
-      "title": "Dopis 1221 o produženju roka do 15. januara 2027.",
-      "summary": "U dopisu 1221 od 13. decembra 2026. škola je predložila da tražene informacije dostavi do 15. januara 2027. Kao razloge navela je poslove javnih nabavki, godišnji popis i pripremu izveštaja na kraju godine. Podnosilac je u odgovoru istog dana prihvatio predloženi datum i zatražio da škola dokumentaciju dostavlja sukcesivno, elektronski. Škola u ovom dopisu nije dostavila tražene podatke o školskom odboru i zaposlenima.",
-      "received_on": "2026-12-13",
-      "status": "primljeno",
-      "reviewed_at": "2026-12-13T16:05:23Z",
-      "published_at": "2026-12-13T16:05:23Z",
-      "documents": [
-        {
-          "id": "KOP-08003971-1221",
-          "title": "Redigovani prepis dopisa 1221 o produženju roka",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/novi-slankamen-1221-redigovani-prepis.txt",
-          "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
-          "sha256": "4c58d83aa996e1589d2d405fa970c0e3438278b65474d79b06b6416209eef381",
-          "size_bytes": 1799
-        }
-      ]
-    },
-    {
-      "id": "ODG-9cd42428fd5f800d13ad",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07705590",
-        "name": "OŠ „Despot Stefan“",
-        "place": "Gornji Stepoš",
-        "maticni_broj": "07705590"
-      },
-      "topic": "Higijena",
-      "title": "Računi za higijenu i evidentirana plaćanja iz 2024. i 2025.",
-      "summary": "U dostavi od 11. decembra 2026. pregledana su tri dokumenta o higijeni: račun i otpremnica FOX 2024-10-1474 i odgovarajući trezorski izvod. Račun iznosi 15.498 dinara sa PDV-om, od čega 7.170 dinara za toalet-papir. Izvod od 20. decembra 2024. prikazuje odgovarajuće zaduženje. Ovo je delimičan pregled dostave; ne potvrđuje sve nabavke. Dodatni izvod obuhvata račune i trezorska knjiženja iz 2024. i 2025. Račun FOX 2024-10-600 od 3.156 dinara povezan je sa zaduženjem od 20. juna 2024, a račun 2025-10-1159 od 13.339 dinara sa zaduženjem od 1. decembra 2025. Objavljen je i račun 2025-10-213 od 5.037 dinara, uz druge pregledane stavke izvoda. Budžetski prilivi izdvojeni su od plaćanja dobavljaču; računi i plaćanja nisu dvostruko sabrani. Pregled ove grupe ne utvrđuje ukupnu godišnju nabavku.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "reviewed_at": "2026-12-14T01:36:01.000Z",
-      "published_at": "2026-12-13T21:15:05.395Z",
-      "documents": [
-        {
-          "id": "IZV-STEPOS-HIGIJENA-2024",
-          "title": "Račun za higijenu i trezorski izvod iz decembra 2024.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-13/stepos-higijena-2024.txt",
-          "mime_type": "text/plain",
-          "content_kind": "izvod",
-          "sha256": "59ac92d7e2ab9c3ea6dc44146eef3e6efa6210a2be5e88fbc3ac399a89989dc7",
-          "size_bytes": 739
-        },
-        {
-          "id": "IZV-STEPOS-HIGIJENA-RACUNI-IZVODI-2024-2025",
-          "title": "Dodatni računi za higijenu i trezorski izvodi iz 2024. i 2025.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/stepos-higijena-racuni-izvodi-2024-2025.txt",
-          "mime_type": "text/plain",
-          "content_kind": "izvod",
-          "sha256": "5f3c8fa27b32578a4dd867c65cd3786f93205fce8b76e5ef801653a1d5af347c",
-          "size_bytes": 3689
-        }
-      ]
-    },
-    {
-      "id": "ODG-e0d0a7f7e0e54f09d6e0",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07100841",
-        "name": "OŠ \"Čibukovački partizani\"",
-        "place": "Kraljevo",
-        "maticni_broj": "07100841"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Odgovor 1447 o sali, obezbeđenju, higijeni i ekskurzijama",
-      "summary": "U aktu 1447 od 11. decembra 2026. škola navodi da izdaje sportski prostor van redovne nastave i da o tome dostavlja dokumente koje poseduje. U školi ne postoji fizičko-tehničko obezbeđenje. Za sapun, toalet papir, ekskurzije i izlete navodi dostavljanje dokumentacije. U pregledanom propratnom aktu nema zasebnog odgovora o donacijama. Objavljena je javna kopija tog akta; prateći veliki skup priloga i dokumenata preko linkova nije u celini pregledan, pa potpunost dostave ostaje otvorena.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "KOP-07100841-0f85af3a8b24",
-          "title": "Javna kopija odgovora 1447 od 11. decembra 2026.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07100841-1447-javna-kopija.pdf",
-          "mime_type": "application/pdf",
-          "content_kind": "javna_kopija",
-          "sha256": "e1dbb4f0cfb5e64671056593d9777c8fdd8818254e2efc7a21ecaba3815c83b4",
-          "size_bytes": 281062
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-c862517b90b07c56df39",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-08004056",
-        "name": "Tehnička škola \"Mihajlo Pupin\"",
-        "place": "Inđija",
-        "maticni_broj": "08004056"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Škola ne izdaje fiskulturnu salu i nema FTO",
-      "summary": "U dva pregledana priloga primljena 10. decembra 2026. škola navodi da ne izdaje fiskulturnu salu i da nema fizičko-tehničko obezbeđenje. Izjašnjenje o sali obuhvata period od 1. januara 2023, a o obezbeđenju od 1. septembra 2023. do postupanja po zahtevu. Uz početnu poruku i naredne poruke dostavljeni su dodatni dokumenti po temama zahteva. Javna kopija obuhvata samo ova dva izjašnjenja; ostali prilozi i potpunost dostave još nisu potvrđeni.",
-      "received_on": "2026-12-10",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "KOP-08004056-a5c98d2a8321",
-          "title": "Javne kopije dva izjašnjenja o fiskulturnoj sali i FTO",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08004056-sala-fto-javne-kopije.pdf",
-          "mime_type": "application/pdf",
-          "content_kind": "javna_kopija",
-          "sha256": "3e0cfc0c37241d6f4d6e70db29c12bd70ca6ad0b33b58dd1ac945016b6815d5e",
-          "size_bytes": 291295
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-c35cb2f2f7db401d847e",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07593040",
-        "name": "Gimnazija \"Branislav Petronijević\"",
-        "place": "Ub",
-        "maticni_broj": "07593040"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Dostavljen izveštaj o poslovanju za 2024. i podaci o donacijama",
-      "summary": "Gimnazija je 11. decembra 2026. dostavila dopunu o donacijama i Izveštaj o poslovanju za 2024, akt 117/2025 od 25. marta 2025. U izveštaju su iskazani prihodi i primanja od 44.107.127,21 dinara, uključujući 335.000 dinara donacija. Škola u pratećoj poruci navodi da je od donacija utrošeno 237.433 dinara, a 97.567 dinara preneto u narednu godinu. Objavljena je javna kopija kompletnog izveštaja na dve strane. Prateći izvodi i računi nisu u ovom pregledu obrađeni; potpunost šireg zahteva ostaje otvorena.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "KOP-07593040-d9cfcf65911b",
-          "title": "Javna kopija izveštaja o poslovanju za 2024, akt 117/2025",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07593040-izvestaj-2024-javna-kopija.pdf",
-          "mime_type": "application/pdf",
-          "content_kind": "javna_kopija",
-          "sha256": "3374ee04c1da6819a3622362f0635b5ce34a189e1bf8c6a4e49ffb5f1324f603",
-          "size_bytes": 2386183
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-582127cb890bce263869",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07151349",
-        "name": "Škola sa domom za učenike oštećenog sluha",
-        "place": "Kragujevac",
-        "maticni_broj": "07151349"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Odgovor 1925-01 o sportskim prostorima i školskim finansijama",
-      "summary": "U odgovoru 1925-01 od 11. decembra 2026, po zahtevu zavedenom 6. novembra pod brojem 1725-01, škola navodi da ne izdaje fiskulturnu salu površine 187,68 m² i da nema fizičko-tehničko obezbeđenje. U vezi sa higijenom, ekskurzijama i donacijama označava dokumente koje šalje i za pojedine podatke upućuje na godišnje planove na sajtu škole. Navodi da su u traženom periodu realizovana dva jednodnevna izleta, po jedan 2022. i 2023. godine, kroz postupke nabavki izuzetih od primene Zakona o javnim nabavkama. Objavljena je redigovana javna kopija odgovora na sedam strana. Obiman prateći skup dokumenata nije u celini pregledan; potpunost dostave nije potvrđena.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "KOP-07151349-eb91894b4b1d",
-          "title": "Javna kopija odgovora 1925-01 od 11. decembra 2026.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07151349-1925-01-javna-kopija.pdf",
-          "mime_type": "application/pdf",
-          "content_kind": "javna_kopija",
-          "sha256": "d36a869db9f1739e9d5ee229820ae97749a61375ba4c54f0b39e0f0baf41f3fb",
-          "size_bytes": 6358564
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-8d91bce180b84e940a3c",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-08574731",
-        "name": "OŠ \"Miloš Crnjanski\"",
-        "place": "Srpski Itebej",
-        "maticni_broj": "08574731"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Besplatno korišćenje sale i odgovor o školskim finansijama",
-      "summary": "Škola u poruci od 11. decembra 2026. navodi da fiskulturnu salu u Srpskom Itebeju bez naknade koriste KK „Juko“, SD „1. oktobar“ i FK „Bega“, posle redovne nastave. Nema fizičko-tehničko obezbeđenje. Za higijenu navodi da ne vodi magacinsku evidenciju i da nema tražene zbirne preglede. Ekskurzije su, prema odgovoru, realizovane u školskim 2021/2022. i 2023/2024. godinama kroz nabavke na koje Zakon o javnim nabavkama nije primenjen. U nizu od 23 poruke dostavila je arhivske priloge po temama zahteva. Objavljen je izvod iz sadržinskog odgovora u telu prve poruke; arhivski prilozi nisu pregledani i potpunost nije potvrđena.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "IZV-08574731-91f9d8e1e180",
-          "title": "Izvod iz sadržinskog odgovora od 11. decembra 2026.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/08574731-odgovor-20261211-izvod.txt",
-          "mime_type": "text/plain",
-          "content_kind": "izvod",
-          "sha256": "ea8ad6d76ff29ca1020894d945cc7d37c04689a9198d0ac1fa82c7ef284c99ef",
-          "size_bytes": 11738
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-b7784af26cbd03a8a522",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07127138",
-        "name": "OŠ \"Radislav Nikčević\"",
-        "place": "Majur",
-        "maticni_broj": "07127138"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Odgovor o sali, obezbeđenju, ekskurzijama i donacijama",
-      "summary": "Škola u prepisci od 11. decembra 2026, po zahtevu primljenom 5. novembra, navodi da ne izdaje fiskulturnu salu i da nema fizičko-tehničko obezbeđenje. Navodi da 2021/2022. nije realizovana ekskurzija zbog epidemiološke situacije i da je prihode od donacija u traženom periodu imala 2022. i 2024. godine. Dokumentaciju o higijeni, ekskurzijama i donacijama poslala je u više poruka. Javni izvod obuhvata proverene navode iz tela tih poruka; sadržaj priloga i potpunost dostave nisu potvrđeni.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "IZV-07127138-c148fb42d6bd",
-          "title": "Izvod iz prepiske o ranijem zahtevu, 11. decembar 2026.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07127138-odgovor-20261211-izvod.txt",
-          "mime_type": "text/plain",
-          "content_kind": "izvod",
-          "sha256": "159540d820092d730ca15cb8e72b982dfdc21188b1bd32e2664e0ffed5512894",
-          "size_bytes": 1638
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-97171c18edd9a177341b",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07215835",
-        "name": "OŠ \"Mitropolit Mihailo\"",
-        "place": "Sokobanja",
-        "maticni_broj": "07215835"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Primljena dostava dokumentacije uz obaveštenje 04-1382/3-26",
-      "summary": "Škola je 11. decembra 2026. poslala niz poruka sa arhivskim prilozima. U početnoj poruci navodi da dostavlja obaveštenje direktora 04-1382/3-26 od 9. decembra, po zahtevu od 5. novembra zavedenom pod brojem 04-1382/2-26, i deo dokumentacije. Najavila je slanje u više mejlova. Tela poruka su pregledana; sadržaj arhiva i potpunost dostave nisu potvrđeni.",
-      "received_on": "2026-12-11",
-      "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
-    },
-    {
-      "id": "ODG-023f7ae339c56d98c12f",
-      "campaign_id": null,
-      "school": {
-        "id": "MB-07156570",
-        "name": "OŠ \"Slobodan Sekulić\"",
-        "place": "Užice",
-        "maticni_broj": "07156570"
-      },
-      "topic": "Sportski prostori, FTO, higijena, ekskurzije i izleti, donacije",
-      "title": "Delimičan odgovor 989 i ponuda uvida u dokumentaciju",
-      "summary": "U aktu 989 od 9. decembra 2026, primljenom 11. decembra, škola navodi da zbog obima dokumentacije i tehničkih teškoća dostavlja deo kopija, a za ostalo nudi neposredan uvid. Poseduje dokumentaciju o fiskulturnim salama i šalje kartice, konta i fakture za njihovo korišćenje. Navodi da nije angažovala privatnu agenciju za FTO. Tečni sapun i toalet papir finansiraju se iz budžeta Grada Užica; roditelji za te nabavke ne izdvajaju sredstva kroz đački dinar. Ne vodi magacinsku evidenciju zaliha. Za ekskurzije šalje deo dokumenata i upućuje na portal javnih nabavki; za donacije navodi dostavu dokumentacije. Objavljena je javna kopija trostranog akta. Prateći dokumenti nisu u celini pregledani i odgovor ostaje delimičan.",
-      "received_on": "2026-12-11",
-      "status": "delimicno",
-      "documents": [
-        {
-          "id": "KOP-07156570-4b7980afe91f",
-          "title": "Javna kopija delimičnog odgovora 989 od 9. decembra 2026.",
-          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/07156570-989-javna-kopija.pdf",
-          "mime_type": "application/pdf",
-          "content_kind": "javna_kopija",
-          "sha256": "848233dfce9cd4fdd089646594aefd21c5406303bea135ec47cd8faffaffb850",
-          "size_bytes": 3946777
-        }
-      ],
-      "reviewed_at": "2026-12-14T01:30:26.103Z",
-      "published_at": "2026-12-14T01:34:11.000Z"
     }
   ]
 }
