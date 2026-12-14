@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T11:32:14Z",
+  "updated_at": "2026-12-14T11:49:13Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10663,6 +10663,24 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-14T11:32:14Z",
       "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cbe5c279ac15f10da3f1",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17686518",
+        "name": "Medicinska škola „Dva heroja“",
+        "place": "Novi Pazar",
+        "maticni_broj": "17686518"
+      },
+      "topic": "Dokumentacija o savetodavnim uslugama",
+      "title": "Potvrda prijema zahteva o ugovoru 2019",
+      "summary": "Medicinska škola „Dva heroja“ potvrdila je 11. decembra da je zahtev za dokumentaciju o ugovoru 2019 od 26. juna 2026. zavela 10. decembra pod brojem 4587.",
+      "received_on": "2026-12-11",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T11:49:13Z",
+      "published_at": "2026-12-14T11:49:13Z",
       "documents": []
     }
   ]
