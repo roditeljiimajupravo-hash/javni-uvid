@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T20:08:51.543Z",
+  "updated_at": "2026-12-14T20:31:20.991Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,187 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-d893effb0078b813b302",
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Ekskurzije, godišnji planovi i broj učenika",
+      "title": "Surdulica — odgovor škole o ekskurzijama i dokumenti iz predmeta 1755",
+      "summary": "Škola navodi da ekskurzije 2021/22. nisu održane zbog tada prisutnog kovida 19 i odluke roditelja. U zapisniku iz septembra 2021. stoji da je Savet roditelja dao saglasnost na program, a u martu 2022. podržao predlog da se ekskurzije te godine ne izvedu. Za narednu školsku godinu škola je dostavila odluku 1550 od 7. oktobra 2022. o obustavi svih devet partija zbog izostanka ponuda. Zaseban zapisnik od 18. oktobra beleži primljene ponude. U tabeli škole za 30. septembar 2026. upisano je ukupno 628 učenika.",
+      "documents": [
+        {
+          "id": "DOK-d893effb0078b813b302-01",
+          "title": "Tekst dopisa od 19. novembra 2026. — spisak dostavljenih dokumenata",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-dopis.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija",
+          "sha256": "54373dff5226fc97b59d4ef9e7ced86196e2b2b4dc08501ddbcd9bed363052f1",
+          "size_bytes": 533
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-02",
+          "title": "Produženi boravak — izvod iz dopisa škole od 3. jula 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-produzeni-boravak.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ed7caac99f5a8ee5b699685681b1fae091e458cb0729ab475d0c5a366a6474c4",
+          "size_bytes": 367
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-03",
+          "title": "Tabela C8 za 2021. — zbir učenika i predškolskog programa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-c8-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "cee5f6a4f26bd091611c5bd8b621d663125061c52375e8dc8e7c317003e7f564",
+          "size_bytes": 371
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-04",
+          "title": "Tabela C8 za 2022. — zbir učenika i predškolskog programa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-c8-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b31bb49906cec00525a4e8629c1b121e75658c3d1975cdc8c6efb164c45532cc",
+          "size_bytes": 371
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-05",
+          "title": "Tabela C8 za 2023. — kadrovska struktura",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-c8-2023.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "610462a2f0bb3db30cc543dd6261e249357a0d87ead90b73072b1d9fe0d0665c",
+          "size_bytes": 370
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-06",
+          "title": "Tabela C8 za 2025. — ukupan broj učenika",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-c8-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "963c2888b777aa4e223d60dda1183460371c716eeb017ef073f8abbfc5af7c1f",
+          "size_bytes": 308
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-07",
+          "title": "Tabela C8 za 2026. — ukupan broj učenika",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-c8-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c801e4dd04f0813ae9be8122d216dbedd950457ff3ed80032a1471f8e3ce3f35",
+          "size_bytes": 308
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-08",
+          "title": "Tabela C8 za 2020. — zbir učenika i predškolskog programa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-c8-2020.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f53e6587492f12a09dc16b8eaa486547fb4deba051ead5c441179c02dc474892",
+          "size_bytes": 371
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-09",
+          "title": "Savet roditelja, 14. septembar 2021. — saglasnost na program",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-savet-septembar-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "101ff5dbd9b5f7ff2b78d8e77b9166608c31e6ee96dfd566d50b72b58be14dbe",
+          "size_bytes": 366
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-10",
+          "title": "Izjašnjenje škole o ekskurzijama 2021/22. — tekst priloga",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-ekskurzije-2021-22.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija",
+          "sha256": "a82640fd25c11b8d3790d59fb576da73926bff9f6d9eba8a51c0ce8f980cb5a6",
+          "size_bytes": 533
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-11",
+          "title": "Savet roditelja, 25. mart 2022. — rasprava o ekskurzijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-savet-mart-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "00a0d8590b537a34d68f32d384e48b0ba6780af26bb187d191d18919ecc21d3c",
+          "size_bytes": 390
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-12",
+          "title": "Školski odbor, 14. septembar 2021. — godišnji plan rada",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-skolski-odbor-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ed00642208837d8c3d4ea2297b00e7e50941e1071fceb603545df4764dbab070",
+          "size_bytes": 350
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-13",
+          "title": "Savet roditelja, 15. septembar 2022. — program za 2022/23.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-savet-septembar-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a58673ad4c722d12eeda38831c9800dbcd48165596133c5dabe7d6631248b846",
+          "size_bytes": 340
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-14",
+          "title": "Školski odbor, 15. septembar 2022. — godišnji plan rada",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-skolski-odbor-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b0fdfaf2429e1bb6ca8669a85abe44b4997a620354d4556597e86794a2411d0b",
+          "size_bytes": 343
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-15",
+          "title": "Odluka 1550 od 7. oktobra 2022. — obustava devet partija",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-obustava-1550.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a3efc2b02c706bfd8fddc030f440d899fab8cf1c0d0bbc95e1145b953a29347e",
+          "size_bytes": 348
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-16",
+          "title": "Nabavka 4/2022 — opšti deo dokumentacije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-opsti-deo-nabavke.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a2a001c9811fe1d1ce54f39d86f120a9c5071bb27d72addabbb8275c66c5b70a",
+          "size_bytes": 322
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-17",
+          "title": "Zapisnik od 18. oktobra 2022. — otvaranje ponuda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-otvaranje-18-oktobar.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "89b6c974f04083bc846136e533cdd4010ccbd7d552f7f6a897bd871311ff14d8",
+          "size_bytes": 350
+        },
+        {
+          "id": "DOK-d893effb0078b813b302-18",
+          "title": "Zapisnik od 4. oktobra 2022. — otvaranje ponuda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/sur-1755-otvaranje-4-oktobar.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5aba9381dea871c0fa855e5c1c68a98f5f156260468a2ed0517a53b5d0cb5bf5",
+          "size_bytes": 325
+        }
+      ],
+      "campaign_id": null,
+      "received_on": "2026-11-19",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T20:31:20.991Z",
+      "published_at": "2026-12-14T20:31:20.991Z"
+    },
     {
       "id": "ODG-ba81fe7e39144a741443",
       "campaign_id": null,
