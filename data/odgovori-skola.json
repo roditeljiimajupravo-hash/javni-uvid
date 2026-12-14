@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T12:04:20.556Z",
+  "updated_at": "2026-12-14T13:05:52.411Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9997,12 +9997,22 @@
       },
       "topic": "Donacije",
       "title": "Dostavljen dokument o ugovorima o donaciji",
-      "summary": "Za tačku E2 škola je dostavila dokument od 12 strana o ugovorima o donaciji. Preostale tačke zahteva još se proveravaju.",
+      "summary": "Za tačku E2 škola je dostavila dokument od 12 strana o ugovorima o donaciji. Preostale tačke zahteva još se proveravaju. Izvod iz svih 12 strana obuhvata sedam ugovora o nenovčanim donacijama 2023–2026, uključujući sportsku opremu, klima-uređaje i računare. U pet ugovora navedene su vrednosti u ukupnom iznosu od 374.038,20 dinara; dva ugovora ne navode cenu. Ugovorene vrednosti nisu dokaz knjigovodstvenog evidentiranja niti izvršenja svih donacija.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T13:05:40.475Z",
+      "published_at": "2026-12-14T13:05:40.475Z",
+      "documents": [
+        {
+          "id": "IZV-08002118-E2-DONACIJE-1",
+          "title": "Ugovori o donacijama — vrste opreme i ugovorene vrednosti",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/zrenjanin-dositej-donacije-e2-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fcc8e3aad2e9a41f088a34e318b9985f8d586d4e7c033034e5231d593fc225b7",
+          "size_bytes": 1507
+        }
+      ]
     },
     {
       "id": "ODG-a8408641acaa62b9b911",
@@ -10015,12 +10025,22 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Prvi deo odgovora na zahtev broj 848",
-      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak.",
+      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak. Škola navodi da sportske prostore koristi isključivo za nastavu i školske aktivnosti, bez ustupanja trećim licima, i da obezbeđenje obavlja pripadnik MUP-a, bez angažovanja spoljnog FTO pružaoca. Izvod iz akta je dostupan; tri prateća PDF-a ostaju za zaseban pregled.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T13:05:40.475Z",
+      "published_at": "2026-12-14T13:05:40.475Z",
+      "documents": [
+        {
+          "id": "IZV-07138431-891",
+          "title": "Akt 891 — odgovor na oblasti A i B, javni izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/medvedja-gornja-jablanica-891.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "97e1f5d8518d68f158f84c99c9d2b07e8506430f797c85d7bbc5a665d688b4b2",
+          "size_bytes": 830
+        }
+      ]
     },
     {
       "id": "ODG-51e699058baf41274ce2",
@@ -10033,12 +10053,22 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Delimičan odgovor na zahtev broj 943/1",
-      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak.",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T13:05:40.475Z",
+      "published_at": "2026-12-14T13:05:40.475Z",
+      "documents": [
+        {
+          "id": "IZV-07096984-01-943-2",
+          "title": "Akt 01-943/2 — zakup sale i fizičko-tehničko obezbeđenje",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/valjevo-andra-savcic-943-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "58d1c088580c4243e690bde5b4a5216d14627dc8039bea961a9250a1654aedb1",
+          "size_bytes": 1478
+        }
+      ]
     },
     {
       "id": "ODG-40a2216ad9d4d225dcbc",
@@ -10310,12 +10340,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Zahtev 1595 i obaveštenje o roku",
-      "summary": "Aktom 1609 od 14. decembra škola je potvrdila da je 9. decembra primila zahtev zaveden pod brojem 1595. Za dostavu podataka navela je rok do 40 dana od prijema.",
+      "summary": "Aktom 1609 od 14. decembra škola je potvrdila da je 9. decembra primila zahtev zaveden pod brojem 1595. Za dostavu podataka navela je rok do 40 dana od prijema. U obrazloženju se poziva na obim dokumenata, kraj prvog polugodišta i kalendarske godine; navodi naknadni rok od 40 dana od prijema. Izvod iz akta je dodat. Nije dostavljena sadržinska dokumentacija o školskom odboru i zaposlenima.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T13:05:40.475Z",
+      "published_at": "2026-12-14T13:05:40.475Z",
+      "documents": [
+        {
+          "id": "IZV-07035217-1609",
+          "title": "Akt 1609 — razlozi i naknadni rok za postupanje",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/begaljica-ivo-lola-ribar-1609.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0c1df23c73194fb560c40d5b0ea889893e2be6db268c3354bbabb7419bad36a2",
+          "size_bytes": 953
+        }
+      ]
     },
     {
       "id": "ODG-52b7f01e2b55ee858a02",
