@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T16:10:43.823Z",
+  "updated_at": "2026-12-14T17:09:14.411Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -6957,12 +6957,22 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Šest veza za preuzimanje priloga uz dopis broj 702",
-      "summary": "Posle molbe da se velika arhiva podeli na manje delove škola je 8. decembra 2026. poslala šest veza za preuzimanje dokumenata uz dopis broj 702 od 4. decembra. Prema njenom obaveštenju, pojedinačne arhive imaju do 200 MB i za pristup nije potrebna dodatna saglasnost. Potpunost njihove sadržine nije potvrđena ovom objavom.",
+      "summary": "Posle molbe da se velika arhiva podeli na manje delove škola je 8. decembra 2026. poslala šest veza za preuzimanje dokumenata uz dopis broj 702 od 4. decembra. Prema njenom obaveštenju, pojedinačne arhive imaju do 200 MB i za pristup nije potrebna dodatna saglasnost. Potpunost njihove sadržine nije potvrđena ovom objavom. Dodat je izvod isključivo sa prve strane akta 702: škola navodi da 2021. nije organizovala ekskurzije, izlete ni rekreativnu nastavu, za 2022. ima delimičnu dokumentaciju, a za 2023–2026. navodi da poseduje dokumentaciju o nabavkama. Preostalih 20 strana akta i prateći paketi nisu obuhvaćeni ovim izvodom.",
       "received_on": "2026-12-08",
       "status": "primljeno",
-      "reviewed_at": "2026-12-12T14:08:31Z",
-      "published_at": "2026-12-12T14:11:04.000Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T17:09:14.411Z",
+      "published_at": "2026-12-14T17:09:14.411Z",
+      "documents": [
+        {
+          "id": "IZV-07021160-702-STR1",
+          "title": "Akt 702 — izvod sa prve strane (ekskurzije)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/ugrinovci-stanko-maric-702-str1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6d933ae4d2ccf79b81900e897a389c26a010489c6d2e595c165c4a3b46b60853",
+          "size_bytes": 1056
+        }
+      ]
     },
     {
       "id": "ODG-1af399a2465f7f18cd55",
@@ -10606,12 +10616,22 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Akt 1258 i dokumentacija o radu škole",
-      "summary": "Škola je 14. decembra odgovorila na zahtev od 5. novembra. Uz akt 1258 od pet strana dostavila je elektronsku dokumentaciju. Popisano je 85 datoteka. Provera koje su tačke zahteva time pokrivene još traje.",
+      "summary": "Škola je 14. decembra odgovorila na zahtev od 5. novembra. Uz akt 1258 od pet strana dostavila je elektronsku dokumentaciju. Popisano je 85 datoteka. Provera koje su tačke zahteva time pokrivene još traje. Dodat je izvod iz svih pet strana akta 1258, sa brojevima odluka o nabavkama higijene za 2020–2026, navodima o tehničkoj zaštiti, ekskurzijama i popisom pet ugovora o donacijama. Pregled pratećih datoteka ostaje otvoren.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T17:09:14.411Z",
+      "published_at": "2026-12-14T17:09:14.411Z",
+      "documents": [
+        {
+          "id": "IZV-08012504-1258",
+          "title": "Akt 1258 — pregled odgovora za pet oblasti",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/kovin-djura-jaksic-1258.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6a7bc8955db1efa0af101b958fb273be2d2c5550161b905c97e3ec33e33c7f0e",
+          "size_bytes": 1527
+        }
+      ]
     },
     {
       "id": "ODG-8609fcc2c5489e542d1b",
