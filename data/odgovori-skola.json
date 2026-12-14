@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T14:08:15.139Z",
+  "updated_at": "2026-12-14T15:16:19.728Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10062,11 +10062,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Delimičan odgovor na zahtev broj 943/1",
-      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno.",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T14:08:15.139Z",
-      "published_at": "2026-12-14T14:08:15.139Z",
+      "reviewed_at": "2026-12-14T15:16:19.728Z",
+      "published_at": "2026-12-14T15:16:19.728Z",
       "documents": [
         {
           "id": "IZV-07096984-01-943-2",
@@ -10085,6 +10085,15 @@
           "content_kind": "izvod",
           "sha256": "f0d40d8f523ca517b3d3ac526c7d90447431bb01878b52c84160d0524b2cf582",
           "size_bytes": 691
+        },
+        {
+          "id": "IZV-07096984-361-22-CENA",
+          "title": "Rešenje 361-22/2022-08 — početne cene zakupa sala",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/valjevo-361-22-cene.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "148803b87a3d2ca92a39e80011e560ab5d4aa0699b0bcda4eb09e0b89c36ba9f",
+          "size_bytes": 730
         }
       ]
     },
@@ -10432,12 +10441,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Naknadni rok za zahtev 1329",
-      "summary": "U aktu 1341 od 14. decembra škola navodi da je zahtev 1329 primila i zavela 9. decembra. Najavila je da će postupiti najkasnije do 18. januara 2027.",
+      "summary": "U aktu 1341 od 14. decembra škola navodi da je zahtev 1329 primila i zavela 9. decembra. Najavila je da će postupiti najkasnije do 18. januara 2027. Dodat je izvod iz celog akta sa obrazloženjem obima personalnih dosijea, anonimizacije i poslova na kraju polugodišta i budžetske godine.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T15:16:19.728Z",
+      "published_at": "2026-12-14T15:16:19.728Z",
+      "documents": [
+        {
+          "id": "IZV-07130066-1341",
+          "title": "Akt 1341 — naknadni rok i razlozi produženja",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/brestovac-stanoje-1341.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "595080cf3bf857ebade0dbf4f9c96346afbac7447074b8b828448fb7d8969ed5",
+          "size_bytes": 818
+        }
+      ]
     },
     {
       "id": "ODG-34a54b3411a340f6a806",
@@ -10624,12 +10643,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Najavljena dostava dokumentacije u delovima",
-      "summary": "U aktu 812/1 od 11. decembra škola se pozvala na zahtev 812 od istog dana. Najavila je da će dokumentaciju dostavljati u delovima u roku do 40 dana od prijema urednog zahteva.",
+      "summary": "U aktu 812/1 od 11. decembra škola se pozvala na zahtev 812 od istog dana. Najavila je da će dokumentaciju dostavljati u delovima u roku do 40 dana od prijema urednog zahteva. Dodat je izvod iz obe strane akta sa obrazloženjem produženja i najavom sukcesivne dostave; traženi dokazi nisu dostavljeni tim aktom.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T15:16:19.728Z",
+      "published_at": "2026-12-14T15:16:19.728Z",
+      "documents": [
+        {
+          "id": "IZV-07120427-812-1",
+          "title": "Akt 812/1 — produženje i sukcesivna dostava",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/loznica-vuk-812-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8e5eafa19d3a02faba9f715874990d3010d2b75ac468784aff76df6308f1c1a8",
+          "size_bytes": 815
+        }
+      ]
     },
     {
       "id": "ODG-98d17eece4edef3b432c",
@@ -10642,12 +10671,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Obaveštenje o roku za zahtev 209/2026",
-      "summary": "U obaveštenju 209-1/2026 od 14. decembra škola je potvrdila da je 12. decembra primila i zavela zahtev 209/2026. Navela je rok do 40 dana od prijema.",
+      "summary": "U obaveštenju 209-1/2026 od 14. decembra škola je potvrdila da je 12. decembra primila i zavela zahtev 209/2026. Navela je rok do 40 dana od prijema. Dodat je izvod sa obrazloženjem obima dokumentacije i najavom elektronske dostave, odnosno postupanja po članu 19. ako dokumente ne poseduje.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T15:16:19.728Z",
+      "published_at": "2026-12-14T15:16:19.728Z",
+      "documents": [
+        {
+          "id": "IZV-08007454-209-1",
+          "title": "Akt 209-1/2026 — obrazloženje naknadnog roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/odzaci-branko-209-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a7b84f68cb81a0947f246aef40745e6fe1f8dd1adda978c0bf07867184b6fa57",
+          "size_bytes": 807
+        }
+      ]
     },
     {
       "id": "ODG-23cd44ce848e24be504f",
@@ -10660,12 +10699,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Obaveštenje 2204 za zahtev P-535",
-      "summary": "Škola je potvrdila da je uredan zahtev primila 11. decembra i zavela ga pod brojem P-535. U aktu 2204 od 14. decembra navela je da će postupiti u roku do 40 dana od prijema.",
+      "summary": "Škola je potvrdila da je uredan zahtev primila 11. decembra i zavela ga pod brojem P-535. U aktu 2204 od 14. decembra navela je da će postupiti u roku do 40 dana od prijema. Na drugoj strani akta izričito je naveden rok 20. januara 2027. Dodat je izvod iz obe strane sa razlozima produženja, uključujući anonimizaciju, praznike i raspust.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T15:16:19.728Z",
+      "published_at": "2026-12-14T15:16:19.728Z",
+      "documents": [
+        {
+          "id": "IZV-07007205-2204",
+          "title": "Akt 2204 — produženje do 20. januara 2027.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/mladenovac-kosta-2204.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c9ea72c93a410ce2a2ba6aeb4a73cf9423815b0a75bc2327af7870a159b1ebf5",
+          "size_bytes": 781
+        }
+      ]
     },
     {
       "id": "ODG-c279273b9539a6a1a9bd",
