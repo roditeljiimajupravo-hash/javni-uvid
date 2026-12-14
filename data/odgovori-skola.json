@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T11:10:18.003Z",
+  "updated_at": "2026-12-14T11:32:14Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 750,
-      "confirmed_responses": 4,
+      "confirmed_responses": 6,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -10537,6 +10537,132 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-14T10:46:17Z",
       "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c279273b9539a6a1a9bd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08012172",
+        "name": "OŠ „Žarko Zrenjanin“",
+        "place": "Skorenovac",
+        "maticni_broj": "08012172"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Delimičan odgovor i termini za uvid u Skorenovcu",
+      "summary": "Škola je zahtev o školskom odboru i zaposlenima zavela 10. decembra pod brojem 646/26. Navodi da ima deo podataka o odboru i da nema podatke o obrazovanju članova iz reda roditelja i lokalne samouprave. Uvid je ponudila 15, 16. i 17. decembra od 7 do 13 časova. Odgovor o zaposlenima još se proverava.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-244810ad1eae50a9bafe",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17779575",
+        "name": "Srednja škola Mionica",
+        "place": "Mionica (Varošica)",
+        "maticni_broj": "17779575"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Potvrda prijema zahteva broj 764/26",
+      "summary": "Škola je potvrdila da je zahtev za podatke o školskom odboru i zaposlenima zavela 11. decembra 2026. pod brojem 764/26.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7086242d950ced1dbcad",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08020876",
+        "name": "OŠ „1. oktobar“",
+        "place": "Bašaid",
+        "maticni_broj": "08020876"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola u Bašaidu navela rok za odgovor",
+      "summary": "Škola je saopštila da je zahtev o školskom odboru i zaposlenima zavela 10. decembra pod brojem 171-2026. U obaveštenju od 14. decembra kao naknadni rok za odgovor navodi 19. januar 2027.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-a9f2bd763aeba7912aec",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07120303",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Klupci",
+        "maticni_broj": "07120303"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje o roku za zahtev 516/2026",
+      "summary": "Škola je u aktu 519/2026 potvrdila da je zahtev primila 10. decembra 2026. Kao budući rok u istom aktu navodi 30. januar 2026, datum pre prijema zahteva. Datum naknadnog odgovora ostaje otvoren.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-40def4b57d9a87b3b88c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08029237",
+        "name": "OŠ „Lukrecija Ankucić“",
+        "place": "Samoš",
+        "maticni_broj": "08029237"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 499/1 o roku za odgovor",
+      "summary": "Škola je potvrdila da je zahtev zavela 9. decembra 2026. pod brojem 499. U obaveštenju 499/1 od 14. decembra kao naknadni rok navodi 18. januar 2027.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d86cd0e2da9be9b4656e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07274351",
+        "name": "Elektrotehnička škola „Mija Stanimirović“ Niš",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07274351"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola u Nišu ponudila termin za uvid",
+      "summary": "U aktu 01/1351/2 škola je navela da je zahtev primila 11. decembra. Predložila je izjašnjenje do 18. decembra i uvid 21. decembra od 9 do 12 časova. Navodi da će postupati i bez izjašnjenja i da je naknadni rok za odgovor 20. januar 2027.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-dd051121a810094f56b1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08025398",
+        "name": "OŠ „Karolina Karas“",
+        "place": "Horgoš",
+        "maticni_broj": "08025398"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola u Horgošu dostavila odgovor i dokumentaciju",
+      "summary": "Škola je 14. decembra 2026. dostavila akt 02-469/2026 u vezi sa zahtevom 02-468/2026. Odgovor obuhvata podatke o školskom odboru, zaposlenima i pravilima sistematizacije. Potpunost dostave po pojedinačnim tačkama još se proverava.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T11:32:14Z",
+      "published_at": "2026-12-14T11:32:14Z",
       "documents": []
     }
   ]
