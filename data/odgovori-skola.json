@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T04:08:35.000Z",
+  "updated_at": "2026-12-14T05:10:07.912Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -5802,10 +5802,10 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Odgovor broj 589/2-2026 na zahtev od 30. oktobra 2026.",
-      "summary": "U dopisu od 9. decembra 2026. škola navodi da salu u večernjim terminima besplatno koristi Sportski savez opštine Kovin za lokalne klubove, bez pisanih ugovora ili odluka škole o ustupanju; troškove dežurstva i higijene snosi korisnik. Navodi da nema angažovano fizičko-tehničko obezbeđenje niti roditeljskih uplata za tu namenu, a sredstva za higijenu finansira iz opštinskog budžeta. Za maturske ekskurzije navodi realizacije 2023. i 2024. godine, dok ekskurzija planirana po postupku iz 2025. nije realizovana zbog nedovoljnog broja prijavljenih učenika. Roditeljske uplate za ekskurzije išle su preko namenskog podračuna škole. Navodi jednu nenovčanu donaciju klima-uređaja u 2026, bez posebne odluke školskog odbora, i da se dobrovoljni roditeljski dinar prikupljao zaključno sa 2023. godinom. Prateći prilozi stižu u delovima. Pregled potpunosti je u toku. Sažetak prenosi navode škole, ne predstavlja potvrdu zakonitosti ili potpunosti odgovora. Dostavljeni PDF od 22 strane sadrži kartice konta 742378 – roditeljski dinar za vannastavne aktivnosti. Na njima je evidentirano 94.320 dinara za 2020, 41.650 za 2021, 64.000 za 2022. i 35.000 za period od 1. januara do 21. septembra 2023, ukupno 234.970 dinara na potražnoj strani. Ovo nije potvrda namenskog utroška; detaljna provera pratećih izvoda i ostalih priloga još traje.",
+      "summary": "U dopisu od 9. decembra 2026. škola navodi da salu u večernjim terminima besplatno koristi Sportski savez opštine Kovin za lokalne klubove, bez pisanih ugovora ili odluka škole o ustupanju; troškove dežurstva i higijene snosi korisnik. Navodi da nema angažovano fizičko-tehničko obezbeđenje niti roditeljskih uplata za tu namenu, a sredstva za higijenu finansira iz opštinskog budžeta. Za maturske ekskurzije navodi realizacije 2023. i 2024. godine, dok ekskurzija planirana po postupku iz 2025. nije realizovana zbog nedovoljnog broja prijavljenih učenika. Roditeljske uplate za ekskurzije išle su preko namenskog podračuna škole. Navodi jednu nenovčanu donaciju klima-uređaja u 2026, bez posebne odluke školskog odbora, i da se dobrovoljni roditeljski dinar prikupljao zaključno sa 2023. godinom. Prateći prilozi stižu u delovima. Pregled potpunosti je u toku. Sažetak prenosi navode škole, ne predstavlja potvrdu zakonitosti ili potpunosti odgovora. Dostavljeni PDF od 22 strane sadrži kartice konta 742378 – roditeljski dinar za vannastavne aktivnosti. Na njima je evidentirano 94.320 dinara za 2020, 41.650 za 2021, 64.000 za 2022. i 35.000 za period od 1. januara do 21. septembra 2023, ukupno 234.970 dinara na potražnoj strani. Ovo nije potvrda namenskog utroška; detaljna provera pratećih izvoda i ostalih priloga još traje. Dodatni izvod iz petostranog dopisa 589/2-2026 prikazuje raspored korišćenja sale, brojeve akata, postupak JN 02/2025 i popis dokumentacije na koju se škola poziva; ne potvrđuje sadržaj tih zasebnih priloga.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-14T05:10:07.912Z",
       "published_at": "2026-12-09T18:35:20.598Z",
       "documents": [
         {
@@ -5816,6 +5816,15 @@
           "content_kind": "izvod",
           "sha256": "fe01ebbf508f5d541fbb7a6f2daafed0661498875c8beac31d4be0d14ade903d",
           "size_bytes": 970
+        },
+        {
+          "id": "IZV-KOVIN-589-2-2026",
+          "title": "Izvod iz dopisa 589/2-2026 – sala, nabavke i popis priloga",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/kovin-589-2-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3ac38ef28359c2d3fe7bf6a53357ced7c3772b89a3ad6128c8cd2962246ad43b",
+          "size_bytes": 1306
         }
       ]
     },
