@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T23:07:38.160Z",
+  "updated_at": "2026-12-14T23:59:06.996Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,10 +47,10 @@
       },
       "topic": "Sportski prostori",
       "title": "Odgovor škole o zakupu fiskulturne sale od 2024.",
-      "summary": "Akt 1184/26 od 11.12.2026, dostavljen 14.12.2026, navodi da je škola počela sa izdavanjem sale 2024. godine. Početna cena prema gradskom rešenju objavljenom 30.11.2022. iznosila je 1.000 dinara po satu. Škola navodi da su sve fakture plaćene i da se uplate sa podračuna kod Uprave za trezor automatski prenose na račun opštine, bez prava škole da raspolaže tim sredstvima. Pregledane su prve tri od devet strana odgovora; preostale strane i navedeni prilozi nisu provereni.",
+      "summary": "Akt 1184/26 od 11.12.2026, dostavljen 14.12.2026, navodi da je škola počela sa izdavanjem sale 2024. godine. Početna cena prema gradskom rešenju objavljenom 30.11.2022. iznosila je 1.000 dinara po satu. Škola navodi da su sve fakture plaćene i da se uplate sa podračuna kod Uprave za trezor automatski prenose na račun opštine, bez prava škole da raspolaže tim sredstvima. Pregledane su prve tri strane odgovora. Na stranama 4–6 škola navodi da nema roditeljskih uplata za fizičko obezbeđenje; sapun i toalet papir finansiraju se iz lokalnog budžeta, knjiže direktno na trošak i ne vode se magacinske kartice ni mesečna evidencija potrošnje. Za ekskurzije upućuje na pet postupaka javnih nabavki iz perioda 2023–2026. Strane 7–9 i navedeni prilozi još nisu provereni.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T21:58:49.796Z",
+      "reviewed_at": "2026-12-14T23:59:06.996Z",
       "published_at": "2026-12-14T21:58:49.796Z",
       "documents": [
         {
@@ -61,6 +61,15 @@
           "content_kind": "izvod",
           "sha256": "ca181c40682ebc19a2fd96dfdc85a3983ebae30380ec915424e1fe7ebcb55a35",
           "size_bytes": 1409
+        },
+        {
+          "id": "IZV-07096895-1184-26-STR4-6",
+          "title": "Akt 1184/26 — oblasti B, C i D1–D3 (str. 4–6)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/valjevo-sestre-ilic-1184-26-str4-6.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5b1f508ac7a51cc2ca904222b3bf014684e95e8cc14849bc3a86cedf4fae6d2c",
+          "size_bytes": 1187
         }
       ]
     },
@@ -75,10 +84,10 @@
       },
       "topic": "Sportski prostori",
       "title": "Evidencija fiskulturne sale u Banatskom Dvoru",
-      "summary": "U službenom odgovoru od 14.12.2026. škola navodi četiri lokacije zatvorenih sportskih objekata. Prilog za Banatski Dvor potvrđuje da je u nacionalnoj evidenciji sportskih objekata 22.11.2018. evidentiran zatvoren multifunkcionalni školski sportski centar od 482 m², namenjen nastavi fizičkog vaspitanja. Kao vlasnik navedena je Republika Srbija, a kao korisnik škola. Upis za Žitište od 26.10.2018. navodi 681 m², zatvoren multifunkcionalni objekat, državnu svojinu i školu kao korisnika. Upis za Ravni Topolovac od 22.11.2018. navodi 450 m², zatvoren multifunkcionalni objekat, Republiku Srbiju kao vlasnika i školu kao korisnika. Ostali prilozi i aktuelno stanje nisu utvrđeni.",
+      "summary": "U službenom odgovoru od 14.12.2026. škola navodi četiri lokacije zatvorenih sportskih objekata. Prilog za Banatski Dvor potvrđuje da je u nacionalnoj evidenciji sportskih objekata 22.11.2018. evidentiran zatvoren multifunkcionalni školski sportski centar od 482 m², namenjen nastavi fizičkog vaspitanja. Kao vlasnik navedena je Republika Srbija, a kao korisnik škola. Upis za Žitište od 26.10.2018. navodi 681 m², zatvoren multifunkcionalni objekat, državnu svojinu i školu kao korisnika. Upis za Ravni Topolovac od 22.11.2018. navodi 450 m², zatvoren multifunkcionalni objekat, Republiku Srbiju kao vlasnika i školu kao korisnika. Ostali prilozi i aktuelno stanje nisu utvrđeni. Upis za Torak broj 22756410-18/1 od 26.10.2018. navodi 428 m², zatvoren multifunkcionalni školski sportski centar, Republiku Srbiju kao vlasnika i školu kao korisnika. Upisi ne dokazuju današnje stanje.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T23:07:38.160Z",
+      "reviewed_at": "2026-12-14T23:59:06.996Z",
       "published_at": "2026-12-14T21:58:49.796Z",
       "documents": [
         {
@@ -107,6 +116,15 @@
           "content_kind": "izvod",
           "sha256": "0b935357fe80171aa99b20be3acc2b69c0f02020a42254f2e82e9f2c1af3de71",
           "size_bytes": 592
+        },
+        {
+          "id": "IZV-08574740-TORAK-20181026",
+          "title": "Upis sportskog objekta u Toraku — 26.10.2018.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-torak-sportski-objekat.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "cbb25a1d3ed71641e6da3c6b60d6a4db8750c03d67706c2f688d9f134b03c8c3",
+          "size_bytes": 642
         }
       ]
     },
@@ -121,10 +139,10 @@
       },
       "topic": "Sednice Saveta roditelja i ekskurzije",
       "title": "Dopuna dokumentacije — zapisnik Saveta roditelja iz 2021.",
-      "summary": "Dopuna od 14.12.2026. sadrži zapisnike Saveta roditelja i Nastavničkog veća. Na prve dve strane dostavljenog dokumenta, u zapisniku 733 od 14.9.2021, navode se saglasnost za plan ekskurzija za 2021/22, roditeljska članarina od 500 dinara i naknada odeljenjskim starešinama od 500 dinara dnevno po učeniku. Ostatak zapisnika Saveta roditelja čeka pregled. Zaseban zapisnik Nastavničkog veća 634 od 31.8.2021. navodi 66 prisutnih i jednoglasno usvojene predloge relacija ekskurzija, izleta i rekreativne nastave. Pregledane su prve dve od 12 strana tog dokumenta; ostalih deset čeka pregled.",
+      "summary": "Dopuna od 14.12.2026. sadrži zapisnike Saveta roditelja i Nastavničkog veća. Na prve dve strane dostavljenog dokumenta, u zapisniku 733 od 14.9.2021, navode se saglasnost za plan ekskurzija za 2021/22, roditeljska članarina od 500 dinara i naknada odeljenjskim starešinama od 500 dinara dnevno po učeniku.  Zaseban zapisnik Nastavničkog veća 634 od 31.8.2021. navodi 66 prisutnih i jednoglasno usvojene predloge relacija ekskurzija, izleta i rekreativne nastave. Pregledane su prve dve od 12 strana tog dokumenta; ostalih deset čeka pregled. U zapisniku Saveta roditelja 745 od 14.9.2022. na stranama 3–4 navode se saglasnost za plan ekskurzija za 2022/23, roditeljska članarina od 600 dinara i naknada odeljenjskim starešinama od 600 dinara dnevno po učeniku. Strane 5–12 ovog dokumenta još čekaju pregled.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T23:07:38.160Z",
+      "reviewed_at": "2026-12-14T23:59:06.996Z",
       "published_at": "2026-12-14T21:01:16.634Z",
       "documents": [
         {
@@ -144,6 +162,15 @@
           "content_kind": "izvod",
           "sha256": "a3def1ff5df607fde84a2aafef87c1057ea609221d02d15cd0a3d49065fd2181",
           "size_bytes": 791
+        },
+        {
+          "id": "IZV-07330162-SR-745-20220914",
+          "title": "Zapisnik Saveta roditelja 745 — 14.09.2022. (str. 3–4)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/vranje-svetozar-markovic-sr-745-20220914.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7da0719e58b23402eafdb03a1d94806077eadaaf266e2da8f2e15eb9b0b7a489",
+          "size_bytes": 881
         }
       ]
     },
@@ -11634,10 +11661,10 @@
       },
       "topic": "Nastava u prirodi",
       "title": "Dopis o nerealizaciji nastave u prirodi za partije 2 i 3",
-      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju. Dostavljeni izvod iz zapisnika Saveta roditelja od 24.6.2026. beleži 13 prisutnih i devet odsutnih članova, te 13 glasova za saglasnost na plan ekskurzija, nastave u prirodi i izleta za 2026/27. Zapisnik druge sednice Saveta roditelja 18.11.2026. beleži dve odluke o pomeranju nastave u prirodi za drugi i četvrti razred na maj/jun 2027, svaku sa 15 glasova za od 15 prisutnih.",
+      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju. Dostavljeni izvod iz zapisnika Saveta roditelja od 24.6.2026. beleži 13 prisutnih i devet odsutnih članova, te 13 glasova za saglasnost na plan ekskurzija, nastave u prirodi i izleta za 2026/27. Zapisnik druge sednice Saveta roditelja 18.11.2026. beleži dve odluke o pomeranju nastave u prirodi za drugi i četvrti razred na maj/jun 2027, svaku sa 15 glasova za od 15 prisutnih. Aneks plana na stranama 7–8 predviđa po sedam dana nastave u prirodi za drugi i četvrti razred; izbor agencije poveren je komisiji iz reda zaposlenih i Saveta roditelja, uz evaluaciju na kraju školske godine. Plan nije dokaz realizacije; ostale strane aneksa nisu pregledane ovim izvodom.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T23:06:56.063Z",
+      "reviewed_at": "2026-12-14T23:59:06.996Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11675,6 +11702,15 @@
           "content_kind": "izvod",
           "sha256": "aa5ede8a5de165f7463ddaca07860df9c6e96f239ffbfc1852a34503f498547a",
           "size_bytes": 771
+        },
+        {
+          "id": "IZV-07029659-ANEKS-2026-27",
+          "title": "Aneks plana nastave u prirodi 2026/27. (str. 7–8)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/novi-beograd-marko-oreskovic-aneks-nastava-2026-27.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7fac2054ca16c25e330823d518c2b11637ebc8cc51aa56d3c8c9545e47a91344",
+          "size_bytes": 900
         }
       ]
     },
@@ -11689,10 +11725,10 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
-      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY.",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T23:06:56.063Z",
+      "reviewed_at": "2026-12-14T23:59:06.996Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11730,6 +11766,15 @@
           "content_kind": "izvod",
           "sha256": "11341992a0ca9abab6cba160a70bbaf3cca827a9d27029aec1ef4d4cd2ddb112",
           "size_bytes": 719
+        },
+        {
+          "id": "IZV-07174390-FTO-UGOVOR-20261009",
+          "title": "Ugovor o obezbeđenju — 09.10.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/nis-vozd-karadjordje-fto-ugovor-20261009.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7b353a912328f3ac33fcac42b26e9de16a9198c0c0c86828c8e440caf14f185d",
+          "size_bytes": 800
         }
       ]
     }
