@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T19:04:00Z",
+  "updated_at": "2026-12-14T19:36:34.187Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -11072,6 +11072,62 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-14T16:07:31.994Z",
       "published_at": "2026-12-14T16:07:31.994Z"
+    },
+    {
+      "id": "ODG-7767abc8dcf1545ef6a1",
+      "school": {
+        "id": "MB-08728828",
+        "name": "OŠ „1. oktobar“",
+        "place": "Botoš",
+        "maticni_broj": "08728828"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Botoš delimično usvojio zahtev u predmetu 399-1",
+      "summary": "OŠ „1. oktobar“ u Botošu rešenjem 462 od 11. decembra 2026. delimično je usvojila zahtev od 51 tačke. Škola navodi da uz obaveštenje 461 dostavlja postojeće dokumente iz pet oblasti. Za deo traženih dokumenata navodi da ih ne poseduje, a u kopijama je zaštitila podatke o ličnosti. Pregled pojedinačnih priloga još traje.",
+      "documents": [
+        {
+          "id": "DOK-7767abc8dcf1545ef6a1-01",
+          "title": "Rešenje 462 od 11. decembra 2026. — redigovana kopija (3 strane)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/botos-resenje-462-redigovano.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "98536c4829e8569b12d1d1dedbdebea0853a633966ef9916f62dfd865888c77e",
+          "size_bytes": 148917
+        }
+      ],
+      "campaign_id": null,
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T19:36:34.187Z",
+      "published_at": "2026-12-14T19:36:34.187Z"
+    },
+    {
+      "id": "ODG-27c0fbb44d1c61b5bc13",
+      "school": {
+        "id": "MB-07330162",
+        "name": "OŠ „Svetozar Marković“",
+        "place": "Vranje",
+        "maticni_broj": "07330162"
+      },
+      "topic": "Korišćenje fiskulturne sale",
+      "title": "Vranje — korišćenje fiskulturne sale i naknada u radovima",
+      "summary": "U obaveštenju 976 od 14. decembra 2026. OŠ „Svetozar Marković“ u Vranju navodi da poseduje ugovore o korišćenju fiskulturne sale za školske 2023/24, 2024/25. i 2025/26. godinu. Prema odgovoru škole, u 2026/27. do dana dopisa sala nije izdavana. U odgovoru na pitanje o naplati škola navodi da korisnik nije plaćao u novcu i da je rekonstruisao osvetljenje u sali. Vrednost i izvršenje radova nisu nezavisno potvrđeni.",
+      "documents": [
+        {
+          "id": "DOK-27c0fbb44d1c61b5bc13-01",
+          "title": "Obaveštenje 976 — redigovani izvod o sali, tačke A2 i A10",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/vranje-obavestenje-976-izvod-a2-a10.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "78cf8d659557c27bd742efbf30ff3bf211cc7c8ecff3f8bbd9120f7481da2a0e",
+          "size_bytes": 18126
+        }
+      ],
+      "campaign_id": null,
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T19:36:34.187Z",
+      "published_at": "2026-12-14T19:36:34.187Z"
     }
   ]
 }
