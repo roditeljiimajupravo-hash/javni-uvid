@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T20:31:20.991Z",
+  "updated_at": "2026-12-14T21:01:16.634Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,62 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-919617f0f71df4a352c3",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07330162",
+        "name": "OŠ „Svetozar Marković“",
+        "place": "Vranje",
+        "maticni_broj": "07330162"
+      },
+      "topic": "Sednice Saveta roditelja i ekskurzije",
+      "title": "Dopuna dokumentacije — zapisnik Saveta roditelja iz 2021.",
+      "summary": "Dopuna od 14.12.2026. sadrži zapisnike Saveta roditelja i Nastavničkog veća. Na prve dve strane dostavljenog dokumenta, u zapisniku 733 od 14.9.2021, navode se saglasnost za plan ekskurzija za 2021/22, roditeljska članarina od 500 dinara i naknada odeljenjskim starešinama od 500 dinara dnevno po učeniku. Ostatak dokumenta i zapisnici Nastavničkog veća čekaju pregled.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T21:01:16.634Z",
+      "published_at": "2026-12-14T21:01:16.634Z",
+      "documents": [
+        {
+          "id": "IZV-07330162-SR-733-20210914",
+          "title": "Zapisnik Saveta roditelja 733 — izvod sa strana 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/vranje-svetozar-markovic-sr-733-20210914.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "faf05db728f0383c93ebcbb21dc5f330927f91adfaa08e07f9922e5a5b2e3508",
+          "size_bytes": 1144
+        }
+      ]
+    },
+    {
+      "id": "ODG-60b3bc250d930de627b0",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08066612",
+        "name": "OŠ „Đorđe Natošević“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066612"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Akt 1725/2026 — odgovor o ekskurzijama i izletima",
+      "summary": "U aktu 1725/2026 od 14.12.2026. škola odgovara na tačke D1–D11 zahteva 1531 od 5.11.2026. Navodi da dnevnice isplaćuje turistička agencija prema konkursnoj dokumentaciji, da saglasnosti prikupljaju odeljenjske starešine i da škola nema posebne obrasce saglasnosti, obaveštenja ili ugovore sa roditeljima. Rok za nastavak dostave je 15.12.2026. Prateća RAR arhiva nije pregledana.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T21:01:16.634Z",
+      "published_at": "2026-12-14T21:01:16.634Z",
+      "documents": [
+        {
+          "id": "IZV-08066612-1725-26-D",
+          "title": "Akt 1725/2026 — tačke D1–D11, ekskurzije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-sad-natosevic-1725-26-ekskurzije.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7affcf127cb5821590d94532eed3fa4c33f4371a217ead7da52259295cff444e",
+          "size_bytes": 1328
+        }
+      ]
+    },
     {
       "id": "ODG-d893effb0078b813b302",
       "school": {
@@ -11458,10 +11514,10 @@
       },
       "topic": "Prihodi od donacija",
       "title": "Donacije 2026 — trezorski izvodi i računi",
-      "summary": "U prilogu uz odgovor od 14.12.2026. evidentirani su trezorski transfer od 3.500.000 dinara na evidenciji neutrošenih sredstava NIS, plaćanje 3.256.350 dinara po fakturi ALU PLANNING i 23.650 dinara za komarnike. Pregledano je svih pet strana ovog priloga, ne i kompletna dokumentacija dostave.",
+      "summary": "U prilogu uz odgovor od 14.12.2026. evidentirani su trezorski transfer od 3.500.000 dinara na evidenciji neutrošenih sredstava NIS, plaćanje 3.256.350 dinara po fakturi ALU PLANNING i 23.650 dinara za komarnike. Pregledano je svih pet strana ovog priloga, ne i kompletna dokumentacija dostave. Dodatni trezorski izvod broj 5 evidentira uplatu po rešenju od 85.000 dinara na dan 2.7.2026. sa evidencije neutrošenih sredstava NIS.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "reviewed_at": "2026-12-14T21:01:16.634Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11472,6 +11528,15 @@
           "content_kind": "izvod",
           "sha256": "8efec695d4321b81e31c0b77ea7530485bb2294855f930b721de25f11cfeb3a7",
           "size_bytes": 860
+        },
+        {
+          "id": "IZV-08574740-TREZOR-5-20260702",
+          "title": "Trezorski izvod broj 5 — uplata po rešenju 02.07.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/zitiste-sveti-sava-izvod-5-20260702.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1d7373ccbcc03daa829f4d4676c6ff7ed0fea808f0979e0cb6589f2f720d8302",
+          "size_bytes": 635
         }
       ]
     },
@@ -11486,10 +11551,10 @@
       },
       "topic": "Nastava u prirodi",
       "title": "Dopis o nerealizaciji nastave u prirodi za partije 2 i 3",
-      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled.",
+      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "reviewed_at": "2026-12-14T21:01:16.634Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11500,6 +11565,15 @@
           "content_kind": "izvod",
           "sha256": "9b619a60a1ede515ca652347fc35bf4084763a5422208aa987c0b6f62461d72a",
           "size_bytes": 583
+        },
+        {
+          "id": "IZV-07029659-TERMINI-20261006",
+          "title": "Ponuda termina nastave u prirodi od 06.10.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-beograd-marko-oreskovic-termini-20261006.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a6626507f08f7b61fcc64f68c9ce0297919a5e8719099694a81b02e1b6b2dd30",
+          "size_bytes": 761
         }
       ]
     },
@@ -11514,10 +11588,10 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
-      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled.",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "reviewed_at": "2026-12-14T21:01:16.634Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11528,6 +11602,15 @@
           "content_kind": "izvod",
           "sha256": "59f57efaca5f713dab2c48b19ec5a4488c3c1410c1cf8029462407bbcb005dfb",
           "size_bytes": 640
+        },
+        {
+          "id": "IZV-07174390-FTO-2025-POKRETANJE",
+          "title": "Odluka o pokretanju nabavke FTO 2025/26 — 2.2.5",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/nis-vozd-karadjordje-fto-2025-pokretanje.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1ec9ae75b8cb90fa65bbee24d656cb118a2d2a66689023db03ea627e30e5dd16",
+          "size_bytes": 975
         }
       ]
     }
