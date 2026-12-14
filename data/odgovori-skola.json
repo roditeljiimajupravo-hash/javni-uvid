@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T01:34:11.000Z",
+  "updated_at": "2026-12-14T01:42:16.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -615,7 +615,7 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Škola zbog pandemije nije organizovala ekskurziju školske 2021/2022. godine",
-      "summary": "Škola navodi da u školskoj 2021/2022. godini zbog pandemije nije realizovala ekskurziju. Za ostale godine poslala je 14 PDF priloga i veze ka arhivama. Potpunost dokumentacije po školskim godinama još nije proverena. Zapisnik od 19. septembra 2022. navodi procenjenu vrednost 850.000 dinara bez PDV-a i dve blagovremene ponude. Dve dostavljene strane sadrže cene Blue Travel za tri partije; ne dokazuju dodelu ugovora.",
+      "summary": "Škola navodi da u školskoj 2021/2022. godini zbog pandemije nije realizovala ekskurziju. Za ostale godine poslala je 14 PDF priloga i veze ka arhivama. Potpunost dokumentacije po školskim godinama još nije proverena. Zapisnik od 19. septembra 2022. navodi procenjenu vrednost 850.000 dinara bez PDV-a i dve blagovremene ponude. Dve dostavljene strane sadrže cene Blue Travel za tri partije; ne dokazuju dodelu ugovora. Dodatno je pregledan račun Blue Travel 5388 od 19. novembra 2024. za ekskurziju VII i VIII razreda: ukupno 436.946,90 dinara, sa uračunatim avansom od 270.000 dinara i preostalih 166.946,90 dinara u trenutku izdavanja. Školski nalog za knjiženje od 4. decembra 2024. sadrži isti preostali iznos; nije zaseban bankarski dokaz izvršenog plaćanja. Sada su pregledane sve dostavljene strane zapisnika iz 2023. i 2024. i tri ugovora sa Blue Travel-om. Objavljene su cene tri ponuđača iz 2023. i upisane cene Blue Travel-a iz 2024. Dvostrani PDF-ovi ugovora iz 2022. i 2024. preskaču čl. 4–7. Trostrani ugovor za I–IV razred predviđa plaćanje u roku od 45 dana od fakture po izvedenoj ekskurziji i jedan gratis na 18 učenika koji plaćaju, ali sadrži neusaglašene godine i razrede. Izvodi prenose te razlike i ne potvrđuju realizaciju ili potpunost nabavke.",
       "received_on": "2026-12-11",
       "status": "delimicno",
       "documents": [
@@ -636,9 +636,36 @@
           "content_kind": "izvod",
           "sha256": "80bcad17cb1ea89788191c0d8a8b168e939b4e0224bb2b2d6b5f204837fbd2f3",
           "size_bytes": 828
+        },
+        {
+          "id": "IZV-STEPOS-EKSKURZIJA-2024-RACUN-5388",
+          "title": "Račun 5388 za ekskurziju VII i VIII razreda i nalog za knjiženje",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/stepos-ekskurzija-vii-viii-2024-racun-5388.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8191d86bd552a479ba5d62d96650a25efcc5c33dd33ba3c815b2f1079e2bda34",
+          "size_bytes": 1547
+        },
+        {
+          "id": "IZV-STEPOS-ZAPISNICI-PONUDE-2023-2024",
+          "title": "Cene ponuđača iz zapisnika o otvaranju 2023. i 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/stepos-zapisnici-ponude-2023-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "49bb4f903238ecad9f7b2ccdba61bb5336aaa675f859816f1024e48185e4b3bc",
+          "size_bytes": 2805
+        },
+        {
+          "id": "IZV-STEPOS-TRI-UGOVORA-2022-2024",
+          "title": "Cene, uslovi i obuhvat tri dostavljena ugovora sa Blue Travel-om",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/stepos-tri-ugovora-ekskurzije-2022-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "60167e91e2b76fcb7cbba3c13bd5c846960e382b0bb704207f043483297d2bb8",
+          "size_bytes": 4023
         }
       ],
-      "reviewed_at": "2026-12-13T22:00:02.257Z",
+      "reviewed_at": "2026-12-14T01:39:04.000Z",
       "published_at": "2026-12-13T22:00:02.257Z"
     },
     {
@@ -743,9 +770,9 @@
         "place": "Kragujevac",
         "maticni_broj": "07149115"
       },
-      "topic": "Sportski prostori i obezbeđenje",
-      "title": "Klubovi korišćenje sale plaćaju gradu Kragujevcu",
-      "summary": "U dopisu broj 832 od 11. decembra 2026. škola navodi da sala sa svlačionicom ima 614 m². Gradsko veće određuje raspored i cenu korišćenja, a klubovi uplaćuju novac na račun grada. Škola navodi da od 1. septembra 2023. nije imala fizičko-tehničko obezbeđenje niti je za njega predvidela sredstva iz finansijskog plana ili roditeljskih uplata. Sažetak se odnosi na prvu stranu dopisa.",
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Odgovor 832 i dokumentacija o salama i školskim finansijama",
+      "summary": "Pregledano je svih 11 direktno priloženih datoteka, ukupno 54 strane u PDF prikazu, uključujući ceo dopis broj 832 od 11. decembra 2026. Škola navodi da klubovi naknadu za salu uplaćuju Gradu Kragujevcu, da nema fizičko-tehničko obezbeđenje od 1. septembra 2023. i da u traženom periodu nije primala donacije ni dobrovoljne roditeljske uplate. Dostavljeni gradski zaključci za 2023/24, 2024/25. i 2025/26. određuju cenu termina od jednog sata na 500 dinara. Paket akata za 2026/27. ima nepopunjene brojeve i datume i objavljen je kao dostavljeni predlog. Priloženi su i rasporedi, katastarski izvod i rešenje o knjigovodstvenom evidentiranju osnovnih sredstava. Dodatni dokumenti iza Drive veza iz poruke nisu obuhvaćeni ovim pregledom.",
       "received_on": "2026-12-11",
       "status": "delimicno",
       "documents": [
@@ -757,9 +784,117 @@
           "content_kind": "izvod",
           "sha256": "0d0fcbdddfdbe1a2468073886c0ec19f2d9df4d1ff473adf6044badbab06e0f5",
           "size_bytes": 1086
+        },
+        {
+          "id": "JK-MOMA-ODGOVOR-832",
+          "title": "Dopis škole broj 832 od 11.12.2026. — četiri strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-odgovor-832.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "7681464c8d1089c7fd05d1b5b255949957d1293f033438ddf6bb3d79beff8383",
+          "size_bytes": 909609
+        },
+        {
+          "id": "JK-MOMA-ZAKLJUCAK-SALE-2025-26",
+          "title": "Zaključak Gradskog veća o salama za 2025/26.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-zakljucak-sale-2025-26.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "0facff4b9a527d35695087c509b17bfb1198e7b7b10951db767b8cbc6a909886",
+          "size_bytes": 1132528
+        },
+        {
+          "id": "JK-MOMA-ZAKLJUCAK-SALE-2023-24",
+          "title": "Zaključak Gradskog veća o salama za 2023/24.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-zakljucak-sale-2023-24.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "1897f6a705995319d3232b20014f638ac55e2e566182347159f96404a4cfccad",
+          "size_bytes": 660809
+        },
+        {
+          "id": "JK-MOMA-ZAKLJUCAK-SALE-2024-25",
+          "title": "Zaključak Gradskog veća o salama za 2024/25.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-zakljucak-sale-2024-25.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "5c2291c20498831b3ca487e32e08d7c0958e419109efb48bd408381d8220e7bd",
+          "size_bytes": 657694
+        },
+        {
+          "id": "JK-MOMA-PREDLOG-RASPOREDA-2024-25",
+          "title": "Dostavljeni predlog rasporeda sala za 2024/25.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-predlog-rasporeda-2024-25.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "00bce618a36269273c45397717c2ef622eb45d3a61d0925821eb8ad14e48fa3a",
+          "size_bytes": 1362610
+        },
+        {
+          "id": "JK-MOMA-KATASTARSKI-IZVOD",
+          "title": "Dostavljeni izvod iz lista nepokretnosti — osam strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-katastarski-izvod.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "ce1f606fff12e11ef1314a7020ef7050c718367c5caadcddb178a50db6023226",
+          "size_bytes": 1286275
+        },
+        {
+          "id": "JK-MOMA-RASPORED-SALE-2025-26",
+          "title": "Dostavljeni raspored korišćenja sala za 2025/26.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-raspored-sale-2025-26.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "5d1fdb9d72690a5d1157cca7354e7df4cdf2b16f51342eecae2686d3cc53b409",
+          "size_bytes": 1418638
+        },
+        {
+          "id": "JK-MOMA-PREDLOG-RASPOREDA-2026-27",
+          "title": "Dostavljeni predlog rasporeda sala za 2026/27.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-predlog-rasporeda-2026-27.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "2ecf57f5433b6f6a7e5710803a4b63ac10f76936a3d08940ee74c92b018515f5",
+          "size_bytes": 1421065
+        },
+        {
+          "id": "JK-MOMA-RASPORED-SALE-2023-24",
+          "title": "Dostavljeni raspored korišćenja sala za 2023/24.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-raspored-sale-2023-24.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "d7aa0e20ef7fe778155f96f44b725d7cd1c7ed4552e6bf488785c0c1b75f9b7b",
+          "size_bytes": 1367484
+        },
+        {
+          "id": "JK-MOMA-RESENJE-UKNJIZENJE-2023",
+          "title": "Rešenje o uknjiženju osnovnih sredstava od 30.06.2023.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-resenje-uknjizenje-2023.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "29b57e1e864b68f41359b7a77fd56f5d02b8429feaa5c61a4d51e687c6861997",
+          "size_bytes": 225631
+        },
+        {
+          "id": "JK-MOMA-PREDLOG-AKATA-2026-27",
+          "title": "Dostavljeni predlog akata i rasporeda za 2026/27. — nepopunjeni brojevi i datumi",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-predlog-akata-2026-27.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "caddd863a1e263fdf7a5bbc77a0fd13eefcf41892a3e2dd7573b553fdc5f57ea",
+          "size_bytes": 4483022
+        },
+        {
+          "id": "IZV-MOMA-DOKUMENTACIJA-832-PREGLED",
+          "title": "Pregled dopisa 832, gradskih akata, rasporeda i imovinske dokumentacije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/moma-dokumentacija-832-pregled.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "63275d4c20d0f81175a226f5765c4a7069f258fd7ceb83fc7badc61002b6c86b",
+          "size_bytes": 7219
         }
       ],
-      "reviewed_at": "2026-12-13T14:08:31.000Z",
+      "reviewed_at": "2026-12-14T01:36:42.459Z",
       "published_at": "2026-12-13T12:08:45.000Z"
     },
     {
@@ -8264,11 +8399,11 @@
         "maticni_broj": "07705590"
       },
       "topic": "Higijena",
-      "title": "Račun i evidentirano plaćanje sredstava za higijenu iz decembra 2024.",
-      "summary": "U dostavi od 11. decembra 2026. pregledana su tri dokumenta o higijeni: račun i otpremnica FOX 2024-10-1474 i odgovarajući trezorski izvod. Račun iznosi 15.498 dinara sa PDV-om, od čega 7.170 dinara za toalet-papir. Izvod od 20. decembra 2024. prikazuje odgovarajuće zaduženje. Ovo je delimičan pregled dostave; ne potvrđuje sve nabavke.",
+      "title": "Računi za higijenu i evidentirana plaćanja iz 2024. i 2025.",
+      "summary": "U dostavi od 11. decembra 2026. pregledana su tri dokumenta o higijeni: račun i otpremnica FOX 2024-10-1474 i odgovarajući trezorski izvod. Račun iznosi 15.498 dinara sa PDV-om, od čega 7.170 dinara za toalet-papir. Izvod od 20. decembra 2024. prikazuje odgovarajuće zaduženje. Ovo je delimičan pregled dostave; ne potvrđuje sve nabavke. Dodatni izvod obuhvata račune i trezorska knjiženja iz 2024. i 2025. Račun FOX 2024-10-600 od 3.156 dinara povezan je sa zaduženjem od 20. juna 2024, a račun 2025-10-1159 od 13.339 dinara sa zaduženjem od 1. decembra 2025. Objavljen je i račun 2025-10-213 od 5.037 dinara, uz druge pregledane stavke izvoda. Budžetski prilivi izdvojeni su od plaćanja dobavljaču; računi i plaćanja nisu dvostruko sabrani. Pregled ove grupe ne utvrđuje ukupnu godišnju nabavku.",
       "received_on": "2026-12-11",
       "status": "delimicno",
-      "reviewed_at": "2026-12-13T21:15:05.395Z",
+      "reviewed_at": "2026-12-14T01:36:01.000Z",
       "published_at": "2026-12-13T21:15:05.395Z",
       "documents": [
         {
@@ -8279,6 +8414,15 @@
           "content_kind": "izvod",
           "sha256": "59ac92d7e2ab9c3ea6dc44146eef3e6efa6210a2be5e88fbc3ac399a89989dc7",
           "size_bytes": 739
+        },
+        {
+          "id": "IZV-STEPOS-HIGIJENA-RACUNI-IZVODI-2024-2025",
+          "title": "Dodatni računi za higijenu i trezorski izvodi iz 2024. i 2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/stepos-higijena-racuni-izvodi-2024-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5f3c8fa27b32578a4dd867c65cd3786f93205fce8b76e5ef801653a1d5af347c",
+          "size_bytes": 3689
         }
       ]
     },
