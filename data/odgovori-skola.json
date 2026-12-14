@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T19:55:32.084Z",
+  "updated_at": "2026-12-14T19:55:58.042Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -11155,7 +11155,7 @@
           "title": "Raspored časova 2025/26, viša smena — redigovani izvod",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-raspored-2025-26-visa.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "2b1d7c93eed24d03997b5163d34903bdcb606a56835695f32fc1e49ff8115ac4",
           "size_bytes": 530
         },
@@ -11164,7 +11164,7 @@
           "title": "Raspored časova 2023/24, viša smena — redigovani izvod",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-raspored-2023-24-visa.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "7dc7d0767249ce10f5a7c4b75b23a52a9ab90110ee710d9bb8fdf097b6c38bca",
           "size_bytes": 514
         },
@@ -11173,7 +11173,7 @@
           "title": "Raspored časova 2024/25, niža smena — redigovani izvod",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-raspored-2024-25-niza.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "284b442e5d2bfcc1ecd6189463203a86c1e4abc281ab542f2250ed78d4479cb0",
           "size_bytes": 524
         },
@@ -11182,7 +11182,7 @@
           "title": "Raspored časova 2024/25, viša smena — redigovani izvod",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-raspored-2024-25-visa.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "64f724c48478ed5cbebb0393f26c60e9340a079897ffed606be85460dae31d9b",
           "size_bytes": 530
         },
@@ -11191,7 +11191,7 @@
           "title": "Raspored časova 2025/26, niža smena — redigovani izvod",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-raspored-2025-26-niza.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "3b2f8e894c391627758aefe02ba4b0a7bff17a2caf7549d727d6b3549ee5ebee",
           "size_bytes": 432
         },
@@ -11200,7 +11200,7 @@
           "title": "Broj učenika 2022/23. — zbir iz školske tabele",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-broj-ucenika-2022-23.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "79da411953c16bdc951a8b5844adfbc0c5ae55056b996ab43d59c88a8d598cae",
           "size_bytes": 472
         },
@@ -11209,7 +11209,7 @@
           "title": "Broj učenika 2023/24. — zbir iz školske tabele",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-broj-ucenika-2023-24.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "fed70f062114e1d3d1239f44e672f5a5e0c6cc4c4d7d654021effb99054c6615",
           "size_bytes": 472
         },
@@ -11218,7 +11218,7 @@
           "title": "Broj učenika 2024/25. — zbir iz školske tabele",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-broj-ucenika-2024-25.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "d12aa7ca4dda5ffe0f84a0497aea3bc8571d646db09029d3ed6bbfb6de2259e0",
           "size_bytes": 472
         },
@@ -11227,7 +11227,7 @@
           "title": "Broj učenika 2025/26. — zbir iz školske tabele",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/pancevo-broj-ucenika-2025-26.txt",
           "mime_type": "text/plain",
-          "content_kind": "javna_kopija",
+          "content_kind": "izvod",
           "sha256": "134e720de5bf48fdffb4acfb54912317a1e16696c4f8fa81b50a8d3e922411ad",
           "size_bytes": 472
         }
