@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:01:10.247Z",
+  "updated_at": "2026-12-14T08:08:58.316Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9231,6 +9231,174 @@
       "reviewed_at": "2026-12-14T08:01:10.247Z",
       "published_at": "2026-12-14T08:01:10.247Z",
       "documents": []
+    },
+    {
+      "id": "ODG-e1d82e0f5100501c5ef3",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07120346",
+        "name": "Srednja škola",
+        "place": "Krupanj",
+        "maticni_broj": "07120346"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1611-01 – naknadni rok 18.01.2027.",
+      "summary": "Škola navodi da je zahtev 1598-01 zaveden 9. decembra i zbog obima podataka određuje naknadni rok 18. januara 2027. Traženi podaci nisu dostavljeni.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T08:08:58.316Z",
+      "published_at": "2026-12-14T08:08:58.316Z",
+      "documents": [
+        {
+          "id": "IZV-07120346-krupanj-1611-01",
+          "title": "Obaveštenje 1611-01 – naknadni rok 18.01.2027. – anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/krupanj-1611-01.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a5e1c852aebb9a16a71af80f3b64e0a5e8526143c6c8f7e840fcc67b0b4b753f",
+          "size_bytes": 522
+        }
+      ]
+    },
+    {
+      "id": "ODG-16361f0106172551384a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07160038",
+        "name": "OŠ „Veljko Dugošević“",
+        "place": "Braničevo",
+        "maticni_broj": "07160038"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 388/26 – preciziranje i naknadni rok",
+      "summary": "Škola traži preciziranje zahteva 381/26 i navodi rok 18. januara 2027. Navodi da ne poseduje diplome članova odbora iz reda roditelja i lokalne samouprave; ostale informacije najavljuje. Navodi nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T08:08:58.316Z",
+      "published_at": "2026-12-14T08:08:58.316Z",
+      "documents": [
+        {
+          "id": "IZV-07160038-branicevo-388-26",
+          "title": "Obaveštenje 388/26 – preciziranje i naknadni rok – anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/branicevo-388-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "96d6231e4d37c9868f3de4551857d62e0f2243ba8c0bafcead0f118d4480b2c9",
+          "size_bytes": 624
+        }
+      ]
+    },
+    {
+      "id": "ODG-5b826ae0d67e83acb574",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07110146",
+        "name": "OŠ „Jordan Đukanović“",
+        "place": "Varda",
+        "maticni_broj": "07110146"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 501 – naknadni rok",
+      "summary": "Škola u aktu od 11. decembra 2026. povodom zahteva 492 navodi potrebu za prikupljanjem, skeniranjem i redakcijom podataka i rok 18. januara 2027. Tražene evidencije nisu dostavljene.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T08:08:58.316Z",
+      "published_at": "2026-12-14T08:08:58.316Z",
+      "documents": [
+        {
+          "id": "IZV-07110146-varda-501",
+          "title": "Obaveštenje 501 – naknadni rok – anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/varda-501.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b27da4a6606983291553f8ea288eebd75fe66db29aa66145871cb9059202ae6c",
+          "size_bytes": 616
+        }
+      ]
+    },
+    {
+      "id": "ODG-f02ce6ee07613b18d248",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08031908",
+        "name": "OŠ „Dušan Jerković“",
+        "place": "Banatski Karlovac",
+        "maticni_broj": "08031908"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 370-1/2026 – naknadni rok",
+      "summary": "Škola navodi da zbog obima, završetka polugodišta i pregleda personalnih dosijea određuje naknadni rok do 40 dana, najkasnije 18. januara 2027. Ovim aktom nije dostavljena tražena dokumentacija.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T08:08:58.316Z",
+      "published_at": "2026-12-14T08:08:58.316Z",
+      "documents": [
+        {
+          "id": "IZV-08031908-banatski-karlovac-370-1",
+          "title": "Obaveštenje 370-1/2026 – naknadni rok – anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/banatski-karlovac-370-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0e8f577759e7043d043f18e0d83aff58e4cdec51490653d4cdbb2056926dc403",
+          "size_bytes": 527
+        }
+      ]
+    },
+    {
+      "id": "ODG-7941d8b6a237cf0f93de",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09023526",
+        "name": "OŠ „Jovan Cvijić“",
+        "place": "Zubin Potok",
+        "maticni_broj": "09023526"
+      },
+      "topic": "Školske finansije i donacije",
+      "title": "Dokumentacija o električnom klaviru – 2025.",
+      "summary": "Dostavljena dokumentacija uključuje molbu za pomoć pri kupovini klavira, predračun na 95.880,02 dinara i nalog za uplatu. Pregledan je jedan PDF od pet strana; preostali prilozi čekaju obradu. Poreklo finansiranja nije konačno utvrđeno.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T08:08:58.316Z",
+      "published_at": "2026-12-14T08:08:58.316Z",
+      "documents": [
+        {
+          "id": "IZV-09023526-zubin-potok-klavir",
+          "title": "Dokumentacija o električnom klaviru – 2025. – anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/zubin-potok-klavir.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0cdc3c021a967a615db6b4df30d2ca64bf7fd4dc5319faedae86fb938f3986df",
+          "size_bytes": 793
+        }
+      ]
+    },
+    {
+      "id": "ODG-783dd8d345dfc65f3500",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09230408",
+        "name": "Gimnazija i Tehnička škola Vučitrn",
+        "place": "Kosovska Mitrovica",
+        "maticni_broj": "09230408"
+      },
+      "topic": "Higijena u školi",
+      "title": "Dopuna – računi i izvodi za higijenu 2026.",
+      "summary": "Pregledan je jedan PDF od šest strana sa računima i trezorskim izvodima. Dokumenti sadrže stavke za higijenu, kao i pojedine higijenske artikle na fakturama evidentiranim pod kancelarijskim materijalom. Preostalih šest godišnjih priloga čeka pregled; nije utvrđen zbir godišnjih rashoda.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T08:08:58.316Z",
+      "published_at": "2026-12-14T08:08:58.316Z",
+      "documents": [
+        {
+          "id": "IZV-09230408-vucitrn-higijena-2026",
+          "title": "Dopuna – računi i izvodi za higijenu 2026. – anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/vucitrn-higijena-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "2c262080cd919dc6f24a0c35c3368e7defc671d75fc7b0d556f198e3382b21ca",
+          "size_bytes": 883
+        }
+      ]
     }
   ]
 }
