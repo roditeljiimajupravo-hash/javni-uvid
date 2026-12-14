@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T15:16:19.728Z",
+  "updated_at": "2026-12-14T16:07:31.994Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10859,6 +10859,52 @@
       "reviewed_at": "2026-12-14T11:49:13Z",
       "published_at": "2026-12-14T11:49:13Z",
       "documents": []
+    },
+    {
+      "id": "ODG-ccd5a9aee80e042f233b",
+      "school": {
+        "id": "MB-07096941",
+        "name": "OŠ „Vladika Nikolaj Velimirović“",
+        "place": "Valjevo",
+        "maticni_broj": "07096941"
+      },
+      "topic": "Zakup sale, higijena, ekskurzije i roditeljske uplate",
+      "title": "Odgovor škole u Valjevu, akt 635/1",
+      "summary": "U aktu 635/1 od 14. decembra 2026. škola navodi da od 2024. izdaje fiskulturnu salu sportskim klubovima i da zakupci uplaćuju zakupninu u budžet Grada Valjeva. Škola navodi da ne poseduje godišnje zbirne preglede fakturisanih i naplaćenih iznosa za salu ni mesečne ili godišnje preglede nabavke, potrošnje i vrednosti sapuna i toalet papira. Za ekskurzije škola upućuje na dokumentaciju o javnim nabavkama i navodi da ugovori za školsku 2026/27. do dana odgovora nisu zaključeni. Škola navodi da u traženom periodu nije bilo drugih donacija osim dobrovoljnih roditeljskih uplata. Navodi prenose sadržaj akta škole. Dokumentacija koju škola navodi kao priloge pregledava se pojedinačno.",
+      "documents": [
+        {
+          "id": "DOK-ccd5a9aee80e042f233b-01",
+          "title": "Redigovana tekstualna kopija pratećeg dopisa uz akt 635/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/valjevo-vladika-nikolaj-velimirovic-prateci-dopis-635-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija",
+          "sha256": "e0b4c85fc2896f989659910b8fc928e661d5ec9e6d7e9116ef6d61860f269b15",
+          "size_bytes": 1239
+        }
+      ],
+      "campaign_id": null,
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T16:07:31.994Z",
+      "published_at": "2026-12-14T16:07:31.994Z"
+    },
+    {
+      "id": "ODG-c2afb17cd791ca95b145",
+      "school": {
+        "id": "MB-07004052",
+        "name": "MŠ „Davorin Jenko“",
+        "place": "Beograd (Rakovica)",
+        "maticni_broj": "07004052"
+      },
+      "topic": "Imenovanje i funkcije direktora",
+      "title": "Dopuna odgovora o imenovanju i funkcijama direktora",
+      "summary": "U odgovoru od 14. decembra 2026. škola navodi da je dostavila tri dokumenta koja se odnose na prijavu funkcije i na izveštavanje Agenciji za sprečavanje korupcije. Škola navodi da će, ako započne novi mandat direktora, prijaviti funkciju i po potrebi zatražiti saglasnost za istovremeno obavljanje više funkcija. U ovom odgovoru škola nije dostavila odluku Agencije o saglasnosti. Odgovor ostavlja otvorenim pitanje novog imenovanja.",
+      "documents": [],
+      "campaign_id": null,
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T16:07:31.994Z",
+      "published_at": "2026-12-14T16:07:31.994Z"
     }
   ]
 }
