@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T13:05:52.411Z",
+  "updated_at": "2026-12-14T14:08:15.139Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10025,11 +10025,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Prvi deo odgovora na zahtev broj 848",
-      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak. Škola navodi da sportske prostore koristi isključivo za nastavu i školske aktivnosti, bez ustupanja trećim licima, i da obezbeđenje obavlja pripadnik MUP-a, bez angažovanja spoljnog FTO pružaoca. Izvod iz akta je dostupan; tri prateća PDF-a ostaju za zaseban pregled.",
+      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak. Škola navodi da sportske prostore koristi isključivo za nastavu i školske aktivnosti, bez ustupanja trećim licima, i da obezbeđenje obavlja pripadnik MUP-a, bez angažovanja spoljnog FTO pružaoca. Izvod iz akta je dostupan. Pregledan je i dodat izvod iz redovnog rasporeda A8; preostala dva prateća PDF-a čekaju zaseban pregled.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T13:05:40.475Z",
-      "published_at": "2026-12-14T13:05:40.475Z",
+      "reviewed_at": "2026-12-14T14:08:15.139Z",
+      "published_at": "2026-12-14T14:08:15.139Z",
       "documents": [
         {
           "id": "IZV-07138431-891",
@@ -10039,6 +10039,15 @@
           "content_kind": "izvod",
           "sha256": "97e1f5d8518d68f158f84c99c9d2b07e8506430f797c85d7bbc5a665d688b4b2",
           "size_bytes": 830
+        },
+        {
+          "id": "IZV-07138431-A8-19102026",
+          "title": "A8 — redovan raspored časova od 19.10.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/medvedja-gornja-jablanica-a8-raspored.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "860fbf659d9b5bfcea928ef4bbfd66899a81f9742a81c59fadf8073d1cd9907e",
+          "size_bytes": 714
         }
       ]
     },
@@ -10053,11 +10062,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Delimičan odgovor na zahtev broj 943/1",
-      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno.",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T13:05:40.475Z",
-      "published_at": "2026-12-14T13:05:40.475Z",
+      "reviewed_at": "2026-12-14T14:08:15.139Z",
+      "published_at": "2026-12-14T14:08:15.139Z",
       "documents": [
         {
           "id": "IZV-07096984-01-943-2",
@@ -10067,6 +10076,15 @@
           "content_kind": "izvod",
           "sha256": "58d1c088580c4243e690bde5b4a5216d14627dc8039bea961a9250a1654aedb1",
           "size_bytes": 1478
+        },
+        {
+          "id": "IZV-07096984-DOSTAVA-361-22",
+          "title": "Dopis o dostavi rešenja o početnoj ceni zakupa fiskulturnih sala",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/valjevo-andra-savcic-dostava-resenja-361-22.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f0d40d8f523ca517b3d3ac526c7d90447431bb01878b52c84160d0524b2cf582",
+          "size_bytes": 691
         }
       ]
     },
@@ -10155,12 +10173,22 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Primljen akt 1345/26 uz najavu prateće dokumentacije",
-      "summary": "Škola je dostavila akt od 25. novembra koji ima 11 strana i odnosi se na školske brojeve 1280/26 i 1298/26. Najavila je zasebnu dostavu prateće dokumentacije. Provera potpunosti odgovora je otvorena.",
+      "summary": "Škola je dostavila akt od 25. novembra koji ima 11 strana i odnosi se na školske brojeve 1280/26 i 1298/26. Najavila je zasebnu dostavu prateće dokumentacije. Provera potpunosti odgovora je otvorena. Pregledan je celokupan akt od 11 strana; izvod sadrži navode škole za oblasti A–E i tabelu broja učenika i zaposlenih. Prateći paket nije obuhvaćen ovim pregledom.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T14:08:15.139Z",
+      "published_at": "2026-12-14T14:08:15.139Z",
+      "documents": [
+        {
+          "id": "IZV-07163584-AKT-1345-26",
+          "title": "Akt 1345/26 — izvod iz odgovora o sportskim prostorima, FTO, higijeni, ekskurzijama i donacijama",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/oreskovica-djura-jaksic-1345-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b9a8f7a6689c270a08f0d351207033481158cb5433f0ccf20ff537cd4df5a41f",
+          "size_bytes": 2436
+        }
+      ]
     },
     {
       "id": "ODG-213bce83d0ccf116c584",
@@ -10540,12 +10568,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Produženje roka za zahtev 186/2026",
-      "summary": "U aktu 374/2026 od 14. decembra škola se pozvala na zahtev 186/2026 od 9. decembra. Navela je dodatnih 25 dana, odnosno ukupno 40 dana od prijema zahteva.",
+      "summary": "U aktu 374/2026 od 14. decembra škola se pozvala na zahtev 186/2026 od 9. decembra. Navela je dodatnih 25 dana, odnosno ukupno 40 dana od prijema zahteva. Dostupan je izvod iz akta sa obrazloženjem produženja; tražena dokumentacija nije dostavljena ovim aktom.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T14:08:15.139Z",
+      "published_at": "2026-12-14T14:08:15.139Z",
+      "documents": [
+        {
+          "id": "IZV-08054126-374-2026",
+          "title": "Akt 374/2026 — obaveštenje o naknadnom roku",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/kulpin-jan-amos-komenski-374-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0e8574a8265d538e77f9c0e4e7180514c0a8cbb86260785ea5ffb9e79b4acc83",
+          "size_bytes": 765
+        }
+      ]
     },
     {
       "id": "ODG-60ff6de0363eb10d5138",
@@ -10558,12 +10596,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Škola najavila postupanje do 18. januara 2027.",
-      "summary": "U aktu 610-1404/2026 od 14. decembra škola je navela da je zahtev od 9. decembra zavela sledećeg dana pod brojem 1388/2026. Najavila je postupanje do 18. januara 2027.",
+      "summary": "U aktu 610-1404/2026 od 14. decembra škola je navela da je zahtev od 9. decembra zavela sledećeg dana pod brojem 1388/2026. Najavila je postupanje do 18. januara 2027. Izvod iz obe strane akta dostupan je; u njemu su i razlozi produženja i navod o organizaciji računovodstva i sekretarijata.",
       "received_on": "2026-12-14",
       "status": "potvrda_prijema",
-      "reviewed_at": "2026-12-14T10:46:17Z",
-      "published_at": "2026-12-14T10:46:17Z",
-      "documents": []
+      "reviewed_at": "2026-12-14T14:08:15.139Z",
+      "published_at": "2026-12-14T14:08:15.139Z",
+      "documents": [
+        {
+          "id": "IZV-08020850-610-1404-2026",
+          "title": "Akt 610-1404/2026 — naknadni rok i organizacija administrativne službe",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/idjos-milivoj-omorac-610-1404-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "391ae1e0540412555cbc6037da90fc2751e8d15c8af6c01f4a09a0c184a26004",
+          "size_bytes": 956
+        }
+      ]
     },
     {
       "id": "ODG-b6e830c99259ee20ded2",
