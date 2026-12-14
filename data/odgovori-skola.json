@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T10:00:23.107Z",
+  "updated_at": "2026-12-14T10:47:26Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9957,6 +9957,528 @@
           "size_bytes": 431
         }
       ]
+    },
+    {
+      "id": "ODG-2566c163a197af529dcc",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08168466",
+        "name": "OŠ „Miroslav Antić“",
+        "place": "Odžaci",
+        "maticni_broj": "08168466"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Prijem zahteva pod brojem 03-320/26",
+      "summary": "Škola je potvrdila prijem zahteva o školskom odboru i zaposlenima i navela broj 03-320/26.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-11a8a0bead5d25e72c49",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08002118",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Zrenjanin",
+        "maticni_broj": "08002118"
+      },
+      "topic": "Donacije",
+      "title": "Dostavljen dokument o ugovorima o donaciji",
+      "summary": "Za tačku E2 škola je dostavila dokument od 12 strana o ugovorima o donaciji. Preostale tačke zahteva još se proveravaju.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-a8408641acaa62b9b911",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07138431",
+        "name": "OŠ „Gornja Jablanica“",
+        "place": "Medveđa",
+        "maticni_broj": "07138431"
+      },
+      "topic": "Dokumentacija o radu škole",
+      "title": "Prvi deo odgovora na zahtev broj 848",
+      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-51e699058baf41274ce2",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07096984",
+        "name": "OŠ „Andra Savčić“",
+        "place": "Valjevo",
+        "maticni_broj": "07096984"
+      },
+      "topic": "Dokumentacija o radu škole",
+      "title": "Delimičan odgovor na zahtev broj 943/1",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-40a2216ad9d4d225dcbc",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08132046",
+        "name": "OŠ „Isidora Sekulić“",
+        "place": "Pančevo",
+        "maticni_broj": "08132046"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Zahtev zaveden pod brojem 296",
+      "summary": "Škola je potvrdila da je 14. decembra primila zahtev o školskom odboru i zaposlenima, poslat prethodnog dana. Dodeljen mu je broj 296.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-caad42fe7aa263c9a2f4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08023522",
+        "name": "OŠ „23. oktobar“",
+        "place": "Sremski Karlovci",
+        "maticni_broj": "08023522"
+      },
+      "topic": "Troškovi kopiranja dokumentacije",
+      "title": "Škola navela trošak izrade kopija",
+      "summary": "U aktu 407/2026 za zahtev od 6. novembra škola navodi da odgovor obuhvata 530 strana, od kojih je 515 skenirano. Navela je iznos od 15.450 dinara i depozit od 7.725 dinara. Tražena dokumentacija se čeka.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-036dac048912932e8bb1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07127197",
+        "name": "Prva tehnička škola",
+        "place": "Jagodina",
+        "maticni_broj": "07127197"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Najavljeno postupanje do 15. januara 2027.",
+      "summary": "Prva tehnička škola je u aktu 02-3022 potvrdila da je 9. decembra primila zahtev zaveden pod brojem 02-2984. Kao datum do kojeg će postupiti navela je 15. januar 2027. Pomenula je moguće troškove, bez iznosa.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-b4538465798100c883f7",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07163584",
+        "name": "OŠ „Đura Jakšić“",
+        "place": "Oreškovica",
+        "maticni_broj": "07163584"
+      },
+      "topic": "Dokumentacija o radu škole",
+      "title": "Primljen akt 1345/26 uz najavu prateće dokumentacije",
+      "summary": "Škola je dostavila akt od 25. novembra koji ima 11 strana i odnosi se na školske brojeve 1280/26 i 1298/26. Najavila je zasebnu dostavu prateće dokumentacije. Provera potpunosti odgovora je otvorena.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-213bce83d0ccf116c584",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08012199",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Kovin",
+        "maticni_broj": "08012199"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola najavila dostavu do 17. januara 2027.",
+      "summary": "U aktu 1262/1 od 14. decembra škola je navela da će postupiti do 17. januara 2027. Obaveštenje se odnosi na zahtev 1245/1 od 9. decembra.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f0420551ef3a09fcf5c2",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09022023",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Prilužje",
+        "maticni_broj": "09022023"
+      },
+      "topic": "Ekskurzije, nastava u prirodi i donacije",
+      "title": "Dokumentacija o ekskurzijama, nastavi u prirodi i donacijama",
+      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bb75314efb62cf69420f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08120706",
+        "name": "OŠ „4. oktobar“",
+        "place": "Vojvoda Stepa",
+        "maticni_broj": "08120706"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Prijemni pečat broj 530/2026",
+      "summary": "Škola je dostavila kopiju zahteva o školskom odboru i zaposlenima sa prijemnim pečatom od 14. decembra i brojem 530/2026.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-cad765b26adcb2786dc9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07108311",
+        "name": "OŠ „Drinka Pavlović“",
+        "place": "Kuršumlija",
+        "maticni_broj": "07108311"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Najavljeno postupanje do 18. januara 2027.",
+      "summary": "U aktu 04-131 od 14. decembra škola se pozvala na zahtev primljen 9. decembra. Kao krajnji datum za postupanje navela je 18. januar 2027.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d9d6ae435c4397f26634",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174403",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Niš (Crveni Krst)",
+        "maticni_broj": "07174403"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje o roku za zahtev 01-649/1",
+      "summary": "Škola je potvrdila prijem zahteva pod brojem 01-649/1 od 9. decembra. Pozvala se na član 16. i najavila da će tražene informacije dostaviti u roku do 40 dana od prijema.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-e0dd3efa279496890004",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07154046",
+        "name": "OŠ „Petar Nikolić“",
+        "place": "Samaila",
+        "maticni_broj": "07154046"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 1683 o roku za dostavu",
+      "summary": "Škola je u aktu 1683 od 10. decembra potvrdila prijem zahteva 1682 od istog dana. Navela je da će postupiti u roku do 40 dana od prijema urednog zahteva.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-0c3d31569e7ed77b9947",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07035217",
+        "name": "OŠ „Ivo Lola Ribar“",
+        "place": "Begaljica",
+        "maticni_broj": "07035217"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Zahtev 1595 i obaveštenje o roku",
+      "summary": "Aktom 1609 od 14. decembra škola je potvrdila da je 9. decembra primila zahtev zaveden pod brojem 1595. Za dostavu podataka navela je rok do 40 dana od prijema.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-52b7f01e2b55ee858a02",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174462",
+        "name": "Osnovna škola „Ratko Vukićević“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07174462"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Zahtev zaveden pod brojem 01-2197/1",
+      "summary": "Škola je potvrdila prijem zahteva o školskom odboru i zaposlenima. Navela je da je zahtev zavela 11. decembra pod brojem 01-2197/1.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d29d6da470b5d290bdca",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137699",
+        "name": "OŠ „Bora Stanković“",
+        "place": "Guberevac",
+        "maticni_broj": "07137699"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola najavila dostavu u roku do 40 dana",
+      "summary": "Škola je navela obim tražene dokumentacije i tehnička ograničenja kao razloge za naknadni rok. Pozvala se na član 16. stav 3. i najavila dostavu u roku do 40 dana.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c4f02deb638680ae45b4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07130066",
+        "name": "OŠ „Stanoje Miljković“",
+        "place": "Brestovac",
+        "maticni_broj": "07130066"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Naknadni rok za zahtev 1329",
+      "summary": "U aktu 1341 od 14. decembra škola navodi da je zahtev 1329 primila i zavela 9. decembra. Najavila je da će postupiti najkasnije do 18. januara 2027.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-34a54b3411a340f6a806",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08007497",
+        "name": "OŠ „Kosta Stamenković“",
+        "place": "Srpski Miletić",
+        "maticni_broj": "08007497"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Dostavljeno osam dokumenata o ekskurzijama i izletima",
+      "summary": "Škola je 14. decembra dostavila osam PDF dokumenata za deo D zahteva, koji se odnosi na ekskurzije i izlete. U evidenciji je potvrđen prijem svih osam dokumenata. Pokrivenost pojedinačnih stavki zahteva još se proverava.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1851829865eef2ee7b6e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08006288",
+        "name": "OŠ „Aksentije Maksimović“",
+        "place": "Dolovo",
+        "maticni_broj": "08006288"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Zahtev zaveden pod brojem 1756",
+      "summary": "Škola je potvrdila da je 14. decembra zavela zahtev o školskom odboru i zaposlenima pod brojem 1756.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-493c778df149ef461d91",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08043370",
+        "name": "Tehnička škola „Mileva Marić-Ajnštajn“",
+        "place": "Novi Sad",
+        "maticni_broj": "08043370"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 1274 o roku za dostavu",
+      "summary": "Za zahtev 1273, primljen 14. decembra, škola je u aktu 1274 navela 23. januar 2027. kao datum isteka roka, a 25. januar kao prvi naredni radni dan.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bafd80c0218385f109ad",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08057184",
+        "name": "OŠ „Borisav Petrov Braca“",
+        "place": "Pančevo",
+        "maticni_broj": "08057184"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Potvrda prijema zahteva broj 1217",
+      "summary": "Škola je potvrdila prijem zahteva o školskom odboru i zaposlenima i navela broj 1217 od 14. decembra 2026.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-30a06bbf16d93ea9db17",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08012504",
+        "name": "OŠ „Đura Jakšić“",
+        "place": "Kovin",
+        "maticni_broj": "08012504"
+      },
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "title": "Akt 1258 i dokumentacija o radu škole",
+      "summary": "Škola je 14. decembra odgovorila na zahtev od 5. novembra. Uz akt 1258 od pet strana dostavila je elektronsku dokumentaciju. Popisano je 85 datoteka. Provera koje su tačke zahteva time pokrivene još traje.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8609fcc2c5489e542d1b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07149131",
+        "name": "OŠ „Treći kragujevački bataljon“",
+        "place": "Kragujevac",
+        "maticni_broj": "07149131"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Zahtev zaveden pod brojem 01-1283",
+      "summary": "Škola je navela da je zahtev pronašla u neželjenoj pošti i zavela ga 14. decembra pod brojem 01-1283.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-eab8b732b66421890fc7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08054126",
+        "name": "OŠ „Jan Amos Komenski“",
+        "place": "Kulpin",
+        "maticni_broj": "08054126"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Produženje roka za zahtev 186/2026",
+      "summary": "U aktu 374/2026 od 14. decembra škola se pozvala na zahtev 186/2026 od 9. decembra. Navela je dodatnih 25 dana, odnosno ukupno 40 dana od prijema zahteva.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-60ff6de0363eb10d5138",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08020850",
+        "name": "OŠ „Milivoj Omorac“",
+        "place": "Iđoš",
+        "maticni_broj": "08020850"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola najavila postupanje do 18. januara 2027.",
+      "summary": "U aktu 610-1404/2026 od 14. decembra škola je navela da je zahtev od 9. decembra zavela sledećeg dana pod brojem 1388/2026. Najavila je postupanje do 18. januara 2027.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-b6e830c99259ee20ded2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07120427",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Loznica",
+        "maticni_broj": "07120427"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Najavljena dostava dokumentacije u delovima",
+      "summary": "U aktu 812/1 od 11. decembra škola se pozvala na zahtev 812 od istog dana. Najavila je da će dokumentaciju dostavljati u delovima u roku do 40 dana od prijema urednog zahteva.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-98d17eece4edef3b432c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08007454",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Odžaci",
+        "maticni_broj": "08007454"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje o roku za zahtev 209/2026",
+      "summary": "U obaveštenju 209-1/2026 od 14. decembra škola je potvrdila da je 12. decembra primila i zavela zahtev 209/2026. Navela je rok do 40 dana od prijema.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-23cd44ce848e24be504f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07007205",
+        "name": "OŠ „Kosta Đukić“",
+        "place": "Mladenovac (Varoš)",
+        "maticni_broj": "07007205"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 2204 za zahtev P-535",
+      "summary": "Škola je potvrdila da je uredan zahtev primila 11. decembra i zavela ga pod brojem P-535. U aktu 2204 od 14. decembra navela je da će postupiti u roku do 40 dana od prijema.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T10:46:17Z",
+      "published_at": "2026-12-14T10:46:17Z",
+      "documents": []
     }
   ]
 }
