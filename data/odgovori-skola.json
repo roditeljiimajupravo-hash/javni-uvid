@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T19:55:58.042Z",
+  "updated_at": "2026-12-14T20:08:51.543Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -11237,6 +11237,118 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-14T19:55:32.084Z",
       "published_at": "2026-12-14T19:55:32.084Z"
+    },
+    {
+      "id": "ODG-913a99c50e1741cba4af",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08066612",
+        "name": "OŠ „Đorđe Natošević“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066612"
+      },
+      "topic": "Prihodi od donacija",
+      "title": "Akt 1726/26 — odgovor o prihodima od donacija",
+      "summary": "U aktu 1726/26 od 14.12.2026. škola navodi da dostavlja evidencije, ugovore, račune i godišnje izveštaje o donacijama za 28.10.2021–28.10.2026. i da u okviru donacija fizičkih i pravnih lica nema evidentiranih roditeljskih uplata. Rok koji škola navodi je 15.12.2026. Prateća RAR arhiva ostaje za pregled.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "published_at": "2026-12-14T20:08:51.543Z",
+      "documents": [
+        {
+          "id": "IZV-08066612-1726-26-E",
+          "title": "Akt 1726/26 — tačke E1–E6, anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-sad-natosevic-1726-26-donacije.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "91e8e136feed42d5e530b23d8ab2dd7ade773b46b6e126d3a0d2f4f0508aff60",
+          "size_bytes": 884
+        }
+      ]
+    },
+    {
+      "id": "ODG-82138ab4f9aa42593a3c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08574740",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Žitište",
+        "maticni_broj": "08574740"
+      },
+      "topic": "Prihodi od donacija",
+      "title": "Donacije 2026 — trezorski izvodi i računi",
+      "summary": "U prilogu uz odgovor od 14.12.2026. evidentirani su trezorski transfer od 3.500.000 dinara na evidenciji neutrošenih sredstava NIS, plaćanje 3.256.350 dinara po fakturi ALU PLANNING i 23.650 dinara za komarnike. Pregledano je svih pet strana ovog priloga, ne i kompletna dokumentacija dostave.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "published_at": "2026-12-14T20:08:51.543Z",
+      "documents": [
+        {
+          "id": "IZV-08574740-DONACIJE-2026",
+          "title": "Donacije 2026 — pet strana računa i trezorskih izvoda",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/zitiste-sveti-sava-donacije-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8efec695d4321b81e31c0b77ea7530485bb2294855f930b721de25f11cfeb3a7",
+          "size_bytes": 860
+        }
+      ]
+    },
+    {
+      "id": "ODG-c3e2391f3544fbddb100",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029659",
+        "name": "OŠ „Marko Orešković“",
+        "place": "Novi Beograd",
+        "maticni_broj": "07029659"
+      },
+      "topic": "Nastava u prirodi",
+      "title": "Dopis o nerealizaciji nastave u prirodi za partije 2 i 3",
+      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "published_at": "2026-12-14T20:08:51.543Z",
+      "documents": [
+        {
+          "id": "IZV-07029659-PARTIJE-2-3",
+          "title": "Obaveštenje o nerealizaciji nastave u prirodi od 29.10.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/novi-beograd-marko-oreskovic-partije-2-3.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9b619a60a1ede515ca652347fc35bf4084763a5422208aa987c0b6f62461d72a",
+          "size_bytes": 583
+        }
+      ]
+    },
+    {
+      "id": "ODG-4cf5d4c0672e5d82d85c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07174390",
+        "name": "OŠ „Vožd Karađorđe“",
+        "place": "Niš",
+        "maticni_broj": "07174390"
+      },
+      "topic": "Fizičko-tehničko obezbeđenje",
+      "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled.",
+      "received_on": "2026-12-14",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-14T20:08:51.543Z",
+      "published_at": "2026-12-14T20:08:51.543Z",
+      "documents": [
+        {
+          "id": "IZV-07174390-FTO-2025-ODLUKA",
+          "title": "Odluka o izboru najpovoljnije ponude — 2.10.2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/nis-vozd-karadjordje-fto-2025-ponuda.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "59f57efaca5f713dab2c48b19ec5a4488c3c1410c1cf8029462407bbcb005dfb",
+          "size_bytes": 640
+        }
+      ]
     }
   ]
 }
