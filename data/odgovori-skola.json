@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T06:02:57.729Z",
+  "updated_at": "2026-12-14T07:06:45.293Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8851,6 +8851,114 @@
           "size_bytes": 1780
         }
       ]
+    },
+    {
+      "id": "ODG-da0911d3a9c012a94793",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07004362",
+        "name": "OŠ „Vasa Pelagić“",
+        "place": "Beograd (Palilula)",
+        "maticni_broj": "07004362"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema i zavođenja zahteva pod brojem 1919",
+      "summary": "Škola je 14. decembra 2026. u dve uzastopne poruke potvrdila prijem zahteva i navela da je zaveden pod delovodnim brojem 1919 od 14. decembra 2026. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T07:06:45.293Z",
+      "published_at": "2026-12-14T07:06:45.293Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-30da16a54059ee3898b5",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07280599",
+        "name": "OŠ „Ilija Garašanin“",
+        "place": "Aranđelovac",
+        "maticni_broj": "07280599"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva",
+      "summary": "Škola je 14. decembra 2026. potvrdila prijem zahteva o školskom odboru i zaposlenima. Nije navela delovodni broj niti dostavila tražene informacije ili dokumentaciju.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T07:06:45.293Z",
+      "published_at": "2026-12-14T07:06:45.293Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-573cc184637f30944c36",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17856669",
+        "name": "OŠ „Kraljica Marija“",
+        "place": "Ovča",
+        "maticni_broj": "17856669"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema i zavođenja zahteva pod brojem 656",
+      "summary": "Škola je navela da je zahtev primljen 14. decembra 2026. i zaveden pod delovodnim brojem 656 istog dana. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T07:06:45.293Z",
+      "published_at": "2026-12-14T07:06:45.293Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ca0cfc3b3b671f21f282",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066973",
+        "name": "Tehnička škola „Pavle Savić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066973"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva i najava odgovora",
+      "summary": "Škola je 14. decembra 2026. potvrdila prijem zahteva i najavila dostavu odgovora u zakonom propisanom roku. Delovodni broj i tačan datum dostave nisu navedeni; traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T07:06:45.293Z",
+      "published_at": "2026-12-14T07:06:45.293Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-463fc62b9a5bb6c0cdab",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08024863",
+        "name": "OŠ „Mihajlo Pupin“",
+        "place": "Veternik",
+        "maticni_broj": "08024863"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva pod brojem 01-4633/2026",
+      "summary": "Škola je 14. decembra 2026. potvrdila prijem zahteva i navela da je zaveden pod brojem 01-4633/2026. Uz poruku nisu dostavljeni traženi podaci o školskom odboru i zaposlenima.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T07:06:45.293Z",
+      "published_at": "2026-12-14T07:06:45.293Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9f07c39f9d63fa61b716",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07106980",
+        "name": "OŠ „Ljupče Nikolić“",
+        "place": "Aleksinac",
+        "maticni_broj": "07106980"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o naknadnom roku od 40 dana",
+      "summary": "Škola je 14. decembra 2026. navela da zbog obima dokumentacije, tekućih poslova i završetka kalendarske godine neće postupiti u roku od 15 dana po zahtevu od 9. decembra. Pozvala se na član 16. stav 4. zakona i odredila naknadni rok od 40 dana od prijema. Datum prijema nije izričito naveden. Tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-14",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-14T07:06:45.293Z",
+      "published_at": "2026-12-14T07:06:45.293Z",
+      "documents": []
     }
   ]
 }
