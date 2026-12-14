@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T17:09:14.411Z",
+  "updated_at": "2026-12-14T18:11:48.234Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-06eeb0c8108b7003d505",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07222327",
+        "name": "OŠ „Slobodan Jović“",
+        "place": "Voluja (Kučevo)",
+        "maticni_broj": "07222327"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Akt 2400 — odgovor na svih pet oblasti zahteva",
+      "summary": "Škola je dostavila akt 2400 od 14.12.2026. za zahtev 2234 primljen 6.11.2026. Navodi da nije ustupala sportske prostore trećima, da nema spoljnog FTO, da poseduje dokumentaciju o nabavci higijene, ali nema evidenciju zaliha i potrošnje, da je realizovala ekskurzije 2022/23–2025/26 i da nije primala donacije u traženom periodu. Broj učenika i zaposlenih opao je sa 129 i 52 u 2020/21. na 105 i 44 u 2026/27. U odgovorima B6–B8 postoji nedoslednost u odnosu na navod da ne koristi spoljno FTO. Pregledan je ceo akt; prateći dokumenti u fascikli još nisu provereni, pa potpunost ostaje otvorena.",
+      "received_on": "2026-12-14",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-14T18:11:48.234Z",
+      "published_at": "2026-12-14T18:11:48.234Z",
+      "documents": [
+        {
+          "id": "IZV-07222327-AKT-2400",
+          "title": "Akt 2400 — odgovor na svih pet oblasti zahteva",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/voluja-slobodan-jovic-2400.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0689fafc8904540874bebb266aac4d2ca5fafcc268da715193cc4d54e8e61398",
+          "size_bytes": 1503
+        }
+      ]
+    },
     {
       "id": "ODG-5c0d194c4a9f284d152e",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -10063,11 +10091,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Prvi deo odgovora na zahtev broj 848",
-      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak. Škola navodi da sportske prostore koristi isključivo za nastavu i školske aktivnosti, bez ustupanja trećim licima, i da obezbeđenje obavlja pripadnik MUP-a, bez angažovanja spoljnog FTO pružaoca. Izvod iz akta je dostupan. Pregledan je i dodat izvod iz redovnog rasporeda A8; Dodat je izvod iz rešenja o ozakonjenju sale i katastarskog izvoda; preostali raspored projekta čeka pregled.",
+      "summary": "U aktu 891 od 14. decembra škola je odgovorila na oblasti A i B zahteva zavedenog 10. novembra pod brojem 848. Dostavila je prateću dokumentaciju. Za oblasti C, D i E čeka se nastavak. Škola navodi da sportske prostore koristi isključivo za nastavu i školske aktivnosti, bez ustupanja trećim licima, i da obezbeđenje obavlja pripadnik MUP-a, bez angažovanja spoljnog FTO pružaoca. Izvod iz akta je dostupan. Pregledan je i dodat izvod iz redovnog rasporeda A8; Dodat je izvod iz rešenja o ozakonjenju sale i katastarskog izvoda; pregledan je i dodat anonimizovan izvod iz rasporeda projekta IPEIP.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T16:10:43.823Z",
-      "published_at": "2026-12-14T14:08:15.139Z",
+      "reviewed_at": "2026-12-14T18:11:48.234Z",
+      "published_at": "2026-12-14T18:11:48.234Z",
       "documents": [
         {
           "id": "IZV-07138431-891",
@@ -10095,6 +10123,15 @@
           "content_kind": "izvod",
           "sha256": "ea3209517840e534b75ee4f27f9380f10cd73e4e33c044670a90927304a78533",
           "size_bytes": 1104
+        },
+        {
+          "id": "IZV-07138431-A8-IPEIP",
+          "title": "A8 — nedeljni raspored aktivnosti IPEIP",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/medvedja-gornja-jablanica-a8-ipeip.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ad6be24b8a259608360639efcfdfd251a7e4cd333250f2a2bcd4c9e88fc8bd96",
+          "size_bytes": 648
         }
       ]
     },
@@ -10109,11 +10146,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Delimičan odgovor na zahtev broj 943/1",
-      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine. Dodat je izvod iz rešenja RGZ od 23.02.2017. o upisu javne svojine Grada i prava korišćenja škole na pet objekata; današnje stanje katastra nije provereno.",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine. Dodat je izvod iz rešenja RGZ od 23.02.2017. o upisu javne svojine Grada i prava korišćenja škole na pet objekata; današnje stanje katastra nije provereno. Dodat je izvod iz deset strana rasporeda fizičkog vaspitanja za pet školskih godina, koji ne potvrđuje realizovane termine ni naplatu.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T16:10:43.823Z",
-      "published_at": "2026-12-14T15:16:19.728Z",
+      "reviewed_at": "2026-12-14T18:11:48.234Z",
+      "published_at": "2026-12-14T18:11:48.234Z",
       "documents": [
         {
           "id": "IZV-07096984-01-943-2",
@@ -10150,6 +10187,15 @@
           "content_kind": "izvod",
           "sha256": "4ee53c150b885d213427cf92979904677d05d06f37bb636ab167d761465914fa",
           "size_bytes": 858
+        },
+        {
+          "id": "IZV-07096984-FIZICKO-RASPORED",
+          "title": "Raspored fizičkog vaspitanja 2022/23–2026/27",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/valjevo-andra-savcic-raspored-fizickog.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "daa73af19701d3ad51417de9b012145f7fe1fd615a8142c8b4d5c3930d3b7709",
+          "size_bytes": 564
         }
       ]
     },
@@ -10294,11 +10340,11 @@
       },
       "topic": "Ekskurzije, nastava u prirodi i donacije",
       "title": "Dokumentacija o ekskurzijama, nastavi u prirodi i donacijama",
-      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu. Dodat je izvod iz ugovora br. 33/2025 i tri ponude za matursku ekskurziju 2025, sa cenama 175, 195 i 205 EUR po osobi. Spisak učenika nije objavljen.",
+      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu. Dodat je izvod iz ugovora br. 33/2025 i tri ponude za matursku ekskurziju 2025, sa cenama 175, 195 i 205 EUR po osobi. Spisak učenika nije objavljen. Dodat je izvod iz ugovora i programa maturske ekskurzije 2024: ugovorena cena 175 EUR, dok program za isti oktobarski termin navodi 185 EUR; stvarno plaćanje nije utvrđeno.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T16:10:43.823Z",
-      "published_at": "2026-12-14T11:10:18.003Z",
+      "reviewed_at": "2026-12-14T18:11:48.234Z",
+      "published_at": "2026-12-14T18:11:48.234Z",
       "documents": [
         {
           "id": "IZV-09022023-priluzje-426811",
@@ -10325,6 +10371,15 @@
           "mime_type": "text/plain",
           "content_kind": "izvod",
           "sha256": "5d1bfb6f114b44b64f9917b5aaa15331665ceef3e16e5e2b044b667219e58c1f",
+          "size_bytes": 847
+        },
+        {
+          "id": "IZV-09022023-EKSKURZIJA-128-2024",
+          "title": "Maturska ekskurzija 2024 — ugovor 128/2024 i programi",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-14/priluzje-maturska-ekskurzija-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "eaf3b06447b318f60b2c0d2b0ff659823c76c52b056f94454e6b1595219b8e6c",
           "size_bytes": 847
         }
       ]
