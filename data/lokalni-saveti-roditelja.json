@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-13T08:31:21Z",
+  "updated_at": "2026-12-14T08:28:30Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -1672,7 +1672,9 @@
       "id": "jls:70785",
       "source_url": "https://majdanpek.rs/informacije_od_znacaja",
       "documents": [],
-      "note": "Prvobitni kontakt nije bio odgovarajući. Zahtev ponovo poslat na potvrđeni službeni kontakt 12.12.2026. Prijem nije potvrđen."
+      "note": "Posle ponovnog slanja 12.12.2026. na službeni kontakt, ovlašćeno lice Opštine 14.12.2026. potvrdilo je prijem i navelo broj predmeta. Tačan datum prijema nije izričito naveden; rok još nije utvrđen. Sadržinski odgovor i dokumentacija nisu dostavljeni.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-14"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70840",
