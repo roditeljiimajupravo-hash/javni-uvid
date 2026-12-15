@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T10:04:35.319Z",
+  "updated_at": "2026-12-15T11:00:53.278Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10729,11 +10729,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Delimičan odgovor na zahtev broj 943/1",
-      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine. Dodat je izvod iz rešenja RGZ od 23.02.2017. o upisu javne svojine Grada i prava korišćenja škole na pet objekata; današnje stanje katastra nije provereno. Dodat je izvod iz deset strana rasporeda fizičkog vaspitanja za pet školskih godina, koji ne potvrđuje realizovane termine ni naplatu. Popisna lista sa stanjem na 31.12.2023. na prvoj strani navodi veliku salu od 254 m² i malu salu od 83 m²; nije dokaz današnjeg stanja. Preostalih 26 strana PDF-a čeka pregled.",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine. Dodat je izvod iz rešenja RGZ od 23.02.2017. o upisu javne svojine Grada i prava korišćenja škole na pet objekata; današnje stanje katastra nije provereno. Dodat je izvod iz deset strana rasporeda fizičkog vaspitanja za pet školskih godina, koji ne potvrđuje realizovane termine ni naplatu. Popisna lista sa stanjem na 31.12.2023. na prvoj strani navodi veliku salu od 254 m² i malu salu od 83 m²; nije dokaz današnjeg stanja. Preostalih 26 strana PDF-a čeka pregled. Odluke 01-1031/1 od 14.12.2023. i 01-810/1 od 13.09.2024. navode površinu sale 286 m², početnu zakupninu 1.200 dinara bez PDV-a po satu i obavezu zakupca da zaposlenoj u školi plati 500 dinara neto dnevno za higijenu i dežurstvo uz poreze i doprinose. Prva strana ponude RK Radnički VA od 18.09.2025. navodi 1.250 dinara po terminu plus 500 dinara za održavanje i dežurstvo. Različite površine u dokumentima nisu razjašnjene. Ovo nisu dokazi naplate ni realizacije; ostatak tri paketa ostaje na pregledu.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T08:12:44.553Z",
-      "published_at": "2026-12-15T08:12:44.553Z",
+      "reviewed_at": "2026-12-15T11:00:53.278Z",
+      "published_at": "2026-12-15T11:00:53.278Z",
       "documents": [
         {
           "id": "IZV-07096984-01-943-2",
@@ -10788,6 +10788,33 @@
           "content_kind": "izvod",
           "sha256": "1dbf0ee1eac393b18476c38454e8f83968c14262e497a6405919b4cdceb598eb",
           "size_bytes": 397
+        },
+        {
+          "id": "IZV-07096984-ZAKUP-2024-810-1",
+          "title": "Odluka 01-810/1 o izdavanju fiskulturne sale — 13.09.2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/valjevo-andra-savcic-zakup-2024-810-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6bf368314b8d8903bf4cbf7536042e1c03897cd0590e1e2f3680ec49cf498668",
+          "size_bytes": 1045
+        },
+        {
+          "id": "IZV-07096984-ZAKUP-2025-PONUDA",
+          "title": "Ponuda RK Radnički VA za zakup sale — 18.09.2025.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/valjevo-andra-savcic-zakup-2025-ponuda.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9f86180a983be3a28cc5e7316823b71a82b4e8318ebe62004ddbc7917686a358",
+          "size_bytes": 785
+        },
+        {
+          "id": "IZV-07096984-ZAKUP-2023-1031-1",
+          "title": "Odluka 01-1031/1 o izdavanju fiskulturne sale — 14.12.2023.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/valjevo-andra-savcic-zakup-2023-1031-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "258f26ecd29dd918f6deae4121c22ab693a35e15f23c3fade38e6b9276f5b7bf",
+          "size_bytes": 1019
         }
       ]
     },
@@ -10932,11 +10959,11 @@
       },
       "topic": "Ekskurzije, nastava u prirodi i donacije",
       "title": "Dokumentacija o ekskurzijama, nastavi u prirodi i donacijama",
-      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu. Dodat je izvod iz ugovora br. 33/2025 i tri ponude za matursku ekskurziju 2025, sa cenama 175, 195 i 205 EUR po osobi. Spisak učenika nije objavljen. Dodat je izvod iz ugovora i programa maturske ekskurzije 2024: ugovorena cena 175 EUR, dok program za isti oktobarski termin navodi 185 EUR; stvarno plaćanje nije utvrđeno. Ugovor 36/2022 od 10.05.2022. navodi cenu aranžmana maturske ekskurzije od 115 EUR bez prevoza i naknade za brigu o deci, uz avans 60%. Pregledana prva od šest strana; realizacija i plaćanje nisu utvrđeni.",
+      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu. Dodat je izvod iz ugovora br. 33/2025 i tri ponude za matursku ekskurziju 2025, sa cenama 175, 195 i 205 EUR po osobi. Spisak učenika nije objavljen. Dodat je izvod iz ugovora i programa maturske ekskurzije 2024: ugovorena cena 175 EUR, dok program za isti oktobarski termin navodi 185 EUR; stvarno plaćanje nije utvrđeno. Ugovor 36/2022 od 10.05.2022. navodi cenu aranžmana maturske ekskurzije od 115 EUR bez prevoza i naknade za brigu o deci, uz avans 60%. Pregledana prva od šest strana; realizacija i plaćanje nisu utvrđeni. Ugovor 77/2023 za nastavu u prirodi na Zlataru 28.05–01.06.2024. navodi cenu 175 EUR, četiri puna pansiona, prevoz i ostale usluge, uz rate do 10.06.2024. Na pregledanoj strani nije vidljiv potpis agencije. Spisak učenika nije javno prenet; realizacija i plaćanje nisu utvrđeni. Pregledane su strane 1 i 3 od 7.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-15T08:12:44.553Z",
-      "published_at": "2026-12-15T08:12:44.553Z",
+      "reviewed_at": "2026-12-15T11:00:53.278Z",
+      "published_at": "2026-12-15T11:00:53.278Z",
       "documents": [
         {
           "id": "IZV-09022023-priluzje-426811",
@@ -10982,6 +11009,15 @@
           "content_kind": "izvod",
           "sha256": "55b1d35fd87fe242b35a2d90ee473c66d654c0274a25f275edd90870910b342b",
           "size_bytes": 651
+        },
+        {
+          "id": "IZV-09022023-NASTAVA-PRIRODA-77-2023",
+          "title": "Ugovor 77/2023 — nastava u prirodi, Zlatar 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/priluzje-nastava-u-prirodi-77-2023.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "322a4c1bf58bff02ce62a6b37493e07b18aa71f1dbe6d96d687a3e94b397b1d5",
+          "size_bytes": 1027
         }
       ]
     },
@@ -12061,11 +12097,11 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
-      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena. Odluka 02-899/1-2026 od 30.09.2026. predviđa procenjenu vrednost nabavke za 2026/27. od 1.505.833 dinara bez PDV-a, uz finansiranje iz budžeta Grada Niša. To nije iznos stvarno izvršenih plaćanja. Ponuda BZR Bezbednost d.o.o. od 05.10.2026. za 2026/27. navodi 825 dinara po času bez PDV-a (990 dinara sa PDV-om po obračunu iz ponude). To je ponuda, a ne dokaz da je taj ponuđač izabran ili plaćen. Izveštaj o postupku od 09.10.2026. potvrđuje poređenje ponuda: Perfect Company 730/796 dinara neto po satu, BZR Bezbednost 825 dinara, dok je Nifon Security prema izveštaju povukao ponudu 08.10.2026. zbog greške. Predloženo je prihvatanje ponude Perfect Company. Originalna ponuda Perfect Company od 02.10.2026. potvrđuje ponuđene neto cene 730 i 796 dinara po satu i mesečno fakturisanje. Poziv od 26.09.2025. za obezbeđenje navodi najnižu cenu bez PDV-a kao kriterijum, a kao rezervni kriterijum duži garantni rok za navedeni aparat. Poseban ugovor 229/23 sa Nifon Security od 07.07.2023. do 07.07.2024. utvrđuje mesečnu naknadu za kontrolni centar i intervenciju patrole od 3.600 dinara bez PDV-a, odnosno 43.200 dinara godišnje bez PDV-a. To nije dokaz izvršenog plaćanja. Za 2023. dostavljena kartica konta i dva računa Perfect Company (372 i 409) navode 492 radna sata po 450 dinara bez PDV-a i ukupno 265.680 dinara sa PDV-om. To nije dokaz plaćanja niti celog godišnjeg troška. Poziv 02-899/2-2026 od 2.10.2026. za nabavku FTO 2026/27. navodi rok za ponude 6.10.2026. i kriterijum najniže cene bez PDV-a; rezervni kriterijum je bolji kvalitet usluga. Izvorna ponuda Perfect Company od 29.09.2025. potvrđuje ponuđene neto cene 670 i 730 dinara po radnom satu i mesečno fakturisanje. Analitička kartica 424911003 za 2024. prikazuje 1.183.356 RSD knjiženih rashoda i zatvaranje u istom iznosu na kraju godine. Kartica za period 05.01–09.12.2026. prikazuje 1.467.564 RSD na strani duguje i isti saldo. Obuhvaćene su prve strane dva dostavljena paketa (1/10 i 1/9); ostali računi čekaju pregled. To su knjigovodstveni prikazi, ne nezavisna potvrda plaćanja.",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena. Odluka 02-899/1-2026 od 30.09.2026. predviđa procenjenu vrednost nabavke za 2026/27. od 1.505.833 dinara bez PDV-a, uz finansiranje iz budžeta Grada Niša. To nije iznos stvarno izvršenih plaćanja. Ponuda BZR Bezbednost d.o.o. od 05.10.2026. za 2026/27. navodi 825 dinara po času bez PDV-a (990 dinara sa PDV-om po obračunu iz ponude). To je ponuda, a ne dokaz da je taj ponuđač izabran ili plaćen. Izveštaj o postupku od 09.10.2026. potvrđuje poređenje ponuda: Perfect Company 730/796 dinara neto po satu, BZR Bezbednost 825 dinara, dok je Nifon Security prema izveštaju povukao ponudu 08.10.2026. zbog greške. Predloženo je prihvatanje ponude Perfect Company. Originalna ponuda Perfect Company od 02.10.2026. potvrđuje ponuđene neto cene 730 i 796 dinara po satu i mesečno fakturisanje. Poziv od 26.09.2025. za obezbeđenje navodi najnižu cenu bez PDV-a kao kriterijum, a kao rezervni kriterijum duži garantni rok za navedeni aparat. Poseban ugovor 229/23 sa Nifon Security od 07.07.2023. do 07.07.2024. utvrđuje mesečnu naknadu za kontrolni centar i intervenciju patrole od 3.600 dinara bez PDV-a, odnosno 43.200 dinara godišnje bez PDV-a. To nije dokaz izvršenog plaćanja. Za 2023. dostavljena kartica konta i dva računa Perfect Company (372 i 409) navode 492 radna sata po 450 dinara bez PDV-a i ukupno 265.680 dinara sa PDV-om. To nije dokaz plaćanja niti celog godišnjeg troška. Poziv 02-899/2-2026 od 2.10.2026. za nabavku FTO 2026/27. navodi rok za ponude 6.10.2026. i kriterijum najniže cene bez PDV-a; rezervni kriterijum je bolji kvalitet usluga. Izvorna ponuda Perfect Company od 29.09.2025. potvrđuje ponuđene neto cene 670 i 730 dinara po radnom satu i mesečno fakturisanje. Analitička kartica 424911003 za 2024. prikazuje 1.183.356 RSD knjiženih rashoda i zatvaranje u istom iznosu na kraju godine. Kartica za period 05.01–09.12.2026. prikazuje 1.467.564 RSD na strani duguje i isti saldo. Obuhvaćene su prve strane dva dostavljena paketa (1/10 i 1/9); ostali računi čekaju pregled. To su knjigovodstveni prikazi, ne nezavisna potvrda plaćanja. Kartica konta 424911003 za 03.01–31.12.2025. prikazuje knjižene rashode od 1.276.788 dinara i zatvaranje u istom iznosu na kraju godine. To nije nezavisna potvrda isplate. Pregledana je prva od deset strana dostavljenog PDF-a.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T09:04:30.059Z",
-      "published_at": "2026-12-15T09:04:30.059Z",
+      "reviewed_at": "2026-12-15T11:00:53.278Z",
+      "published_at": "2026-12-15T11:00:53.278Z",
       "documents": [
         {
           "id": "IZV-07174390-FTO-2025-ODLUKA",
@@ -12210,6 +12246,15 @@
           "content_kind": "izvod",
           "sha256": "501743db8abee7dd3d3be3dbe819df1bd727e618f3db1467e4a8314259bf67e2",
           "size_bytes": 685
+        },
+        {
+          "id": "IZV-07174390-FTO-2025-KONTO",
+          "title": "FTO 2025 — analitička kartica konta 424911003",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/nis-vozd-karadjordje-fto-2025-konto-str1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6f8980b06805c2fa60e9c709118058f4f25e6204630625df908cee8bf92c5436",
+          "size_bytes": 950
         }
       ]
     },
