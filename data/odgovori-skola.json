@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T09:04:30.059Z",
+  "updated_at": "2026-12-15T10:04:35.319Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12210,6 +12210,146 @@
           "content_kind": "izvod",
           "sha256": "501743db8abee7dd3d3be3dbe819df1bd727e618f3db1467e4a8314259bf67e2",
           "size_bytes": 685
+        }
+      ]
+    },
+    {
+      "id": "ODG-03438d964d85b84c0c88",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07128142",
+        "name": "OŠ „Branko Perić“",
+        "place": "Rudna Glava",
+        "maticni_broj": "07128142"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 621/2026",
+      "summary": "Škola je zahtev primila 10.12.2026. i obavestila tražioca da je zbog obima dokumentacije potreban naknadni rok do 40 dana od prijema. Traženi podaci još nisu dostavljeni.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T10:04:23.676Z",
+      "published_at": "2026-12-15T10:04:23.676Z",
+      "documents": [
+        {
+          "id": "IZV-07128142-621-2026",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — 621/2026",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/rudna-glava-branko-peric-621.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8dec355c6e98d4f1036037118a7b2935f50909f2cd836b7449d1a29b897397c7",
+          "size_bytes": 682
+        }
+      ]
+    },
+    {
+      "id": "ODG-d8bcce18125900450ceb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137648",
+        "name": "OŠ „Josif Pančić“",
+        "place": "Orašac",
+        "maticni_broj": "07137648"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o preciziranju zahteva i naknadnom roku — 946/2026",
+      "summary": "Škola predlaže preciziranje zahteva ili postupanje do 15.01.2027. i nudi besplatan uvid u dokumentaciju uz prethodni dogovor. Sadržinski odgovor nije dostavljen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T10:04:23.676Z",
+      "published_at": "2026-12-15T10:04:23.676Z",
+      "documents": [
+        {
+          "id": "IZV-07137648-946-2026",
+          "title": "Anonimizovani izvod — Obaveštenje o preciziranju zahteva i naknadnom roku — 946/2026",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/orasac-josif-pancic-946.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a70de9ecf8ebedf30b31232be0a654fb8e439208bf43e66adace00530b5b4a46",
+          "size_bytes": 601
+        }
+      ]
+    },
+    {
+      "id": "ODG-9c660589608ccbee1604",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137656",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Brestovac",
+        "maticni_broj": "07137656"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 1091/2026",
+      "summary": "Za zahtev o školskom odboru i zaposlenima škola navodi naknadni rok 19.01.2027. zbog obima dokumentacije i potrebe zaštite podataka. Sadržinski odgovor još nije dostavljen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T10:04:23.676Z",
+      "published_at": "2026-12-15T10:04:23.676Z",
+      "documents": [
+        {
+          "id": "IZV-07137656-1091-2026",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — 1091/2026",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/brestovac-branko-radicevic-1091.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9ae6f8af4286d824fe3d343a88a87d78bbb82278f9c90cabfc81a7ea8bf198dc",
+          "size_bytes": 643
+        }
+      ]
+    },
+    {
+      "id": "ODG-7dfaeeafd794bf48f39e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07150067",
+        "name": "OŠ „Miloje Simović“",
+        "place": "Dragobraća",
+        "maticni_broj": "07150067"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 01-1066",
+      "summary": "Škola navodi da je za zahtev od 9.12.2026. zbog obima dokumentacije potreban naknadni rok do 17.01.2027. Traženi podaci još nisu dostavljeni.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T10:04:23.676Z",
+      "published_at": "2026-12-15T10:04:23.676Z",
+      "documents": [
+        {
+          "id": "IZV-07150067-01-1066-2026",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — 01-1066",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/dragobraca-miloje-simovic-01-1066.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3d998236873fdd71de7c6c06ab2ed5f1512000c9d4c215a743945fe4e8e3836c",
+          "size_bytes": 564
+        }
+      ]
+    },
+    {
+      "id": "ODG-0dc6fcd5da1e577f264b",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07161409",
+        "name": "Medicinska škola",
+        "place": "Požarevac",
+        "maticni_broj": "07161409"
+      },
+      "topic": "Sapun i toalet papir",
+      "title": "Odgovor o nabavkama sredstava za higijenu — akt 4988",
+      "summary": "Škola je odgovorila na zahtev od 6.11.2026. za period 2020–31.08.2026. Navodi finansiranje iz sredstava lokalne samouprave, dostavu računa i izvoda i da ne vodi zasebnu evidenciju potrošnje. Tri navedena prateća dokumenta još čekaju pojedinačni pregled; tvrdnje škole o nabavkama nisu nezavisno potvrđene.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T10:04:23.676Z",
+      "published_at": "2026-12-15T10:04:23.676Z",
+      "documents": [
+        {
+          "id": "IZV-07161409-4988-2026",
+          "title": "Anonimizovani izvod — Odgovor o nabavkama sredstava za higijenu — akt 4988",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/pozarevac-medicinska-higijena-4988.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8ff1b03bba4e16c6b55d62d33c24e6a6d133e37345e997a892d460efad77c47d",
+          "size_bytes": 1332
         }
       ]
     }
