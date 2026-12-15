@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T03:06:14.906Z",
+  "updated_at": "2026-12-15T04:07:59.244Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,10 +47,10 @@
       },
       "topic": "Sapun i toalet papir / higijena",
       "title": "Računi i kartica konta za higijenu 2026.",
-      "summary": "U odgovoru od 14.12.2026. škola navodi STR Meteor iz Zrenjanina kao dobavljača higijenskih sredstava. Pregledan je prilog sa šest računa i karticom konta 426812 (7/7 strana): knjiženo je 202.722,00 dinara, uz korekciju −51.162,00 dinara i saldo 151.560,00 dinara. To nije zbir samo za sapun i toalet papir niti dokaz izvršenih uplata. Ostala dva paketa računa čekaju pregled.",
+      "summary": "U odgovoru od 14.12.2026. škola navodi STR Meteor iz Zrenjanina kao dobavljača higijenskih sredstava. Pregledan je prilog sa šest računa i karticom konta 426812 (7/7 strana): knjiženo je 202.722,00 dinara, uz korekciju −51.162,00 dinara i saldo 151.560,00 dinara. To nije zbir samo za sapun i toalet papir niti dokaz izvršenih uplata. Drugi paket je delimično pregledan, treći čeka pregled. U drugom paketu (str. 1–2 od 19) račun 426-2026 od 13.09.2026. iznosi 31.467,60 dinara sa PDV-om za različita higijenska sredstva. Ostale strane paketa čekaju pregled. Zasebna dostava istog dana sadrži GFI za 2021: konto 426800, plan 1.000.000 i izvršenje 638.000 dinara iz lokalnog budžeta za širu kategoriju higijene i ugostiteljstva.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T03:06:14.906Z",
+      "reviewed_at": "2026-12-15T04:07:59.244Z",
       "published_at": "2026-12-15T03:06:14.906Z",
       "documents": [
         {
@@ -61,6 +61,24 @@
           "content_kind": "izvod",
           "sha256": "74f6bc5c3738ae0b58d3d5da10a45dfea76e69ae76383f8e0d2d80573f55d7cb",
           "size_bytes": 928
+        },
+        {
+          "id": "IZV-08574740-METEOR-426-2026-STR1-2",
+          "title": "Račun Meteor 426-2026 od 13.09.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-meteor-426-2026-str1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "14ff8a703400f07857b31977b694309768cfd99079d6ced7d5d387da0e4ca987",
+          "size_bytes": 650
+        },
+        {
+          "id": "IZV-08574740-GFI-2021-426800",
+          "title": "GFI za 2021. — izvršenje budžeta, konto 426800",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-gfi-2021-konto-426800.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f0f8735673592d86dba0436413349175e0932e1491b08aa3e977c23c5c2155e2",
+          "size_bytes": 724
         }
       ]
     },
@@ -194,10 +212,10 @@
       },
       "topic": "Sednice Saveta roditelja i ekskurzije",
       "title": "Dopuna dokumentacije — zapisnik Saveta roditelja iz 2021.",
-      "summary": "Dopuna od 14.12.2026. sadrži zapisnike Saveta roditelja i Nastavničkog veća. Na prve dve strane dostavljenog dokumenta, u zapisniku 733 od 14.9.2021, navode se saglasnost za plan ekskurzija za 2021/22, roditeljska članarina od 500 dinara i naknada odeljenjskim starešinama od 500 dinara dnevno po učeniku.  Zaseban zapisnik Nastavničkog veća 634 od 31.8.2021. navodi 66 prisutnih i jednoglasno usvojene predloge relacija ekskurzija, izleta i rekreativne nastave.  U zapisniku Saveta roditelja 745 od 14.9.2022. na stranama 3–4 navode se saglasnost za plan ekskurzija za 2022/23, roditeljska članarina od 600 dinara i naknada odeljenjskim starešinama od 600 dinara dnevno po učeniku. Na stranama 5–8 zapisnik 638 od 14.09.2023. navodi naknadu od 600 dinara neto po učeniku dnevno; zapisnik 1450 od 13.09.2024. navodi da roditelji plaćaju konsultantsku kuću za nabavku ekskurzija 100 dinara po učeniku i da je dogovorena naknada nastavnicima od 800 dinara neto po danu. To su navodi zapisnika, a ne potvrda izvršenih uplata. Zapisnici 361 od 26.05.2025. i 428 od 27.05.2026. (str. 9–12) navode neto naknade odeljenjskim starešinama od 800 dinara dnevno po učeniku za 2025/26. i 1.000 dinara za 2026/27, kao i odluke o angažovanju konsultantske agencije za javnu nabavku. Pregled svih 12 strana dokumenta Saveta roditelja je završen. To nisu dokazi izvršenih uplata. Zapisnik Nastavničkog veća 681 od 30.08.2022. (str. 3–4) beleži 47 prisutnih i jednoglasno usvojene predloge relacija za ekskurzije, jednodnevne izlete i rekreativnu nastavu.  Zapisnici Nastavničkog veća od 31.08.2023. i 30.08.2024. (str. 5–8) navode jednoglasno usvojene predloge relacija ekskurzija, izleta i rekreativne nastave. Kumulativno je pregledano osam od 12 strana dokumenta Nastavničkog veća.",
+      "summary": "Dopuna od 14.12.2026. sadrži zapisnike Saveta roditelja i Nastavničkog veća. Na prve dve strane dostavljenog dokumenta, u zapisniku 733 od 14.9.2021, navode se saglasnost za plan ekskurzija za 2021/22, roditeljska članarina od 500 dinara i naknada odeljenjskim starešinama od 500 dinara dnevno po učeniku.  Zaseban zapisnik Nastavničkog veća 634 od 31.8.2021. navodi 66 prisutnih i jednoglasno usvojene predloge relacija ekskurzija, izleta i rekreativne nastave.  U zapisniku Saveta roditelja 745 od 14.9.2022. na stranama 3–4 navode se saglasnost za plan ekskurzija za 2022/23, roditeljska članarina od 600 dinara i naknada odeljenjskim starešinama od 600 dinara dnevno po učeniku. Na stranama 5–8 zapisnik 638 od 14.09.2023. navodi naknadu od 600 dinara neto po učeniku dnevno; zapisnik 1450 od 13.09.2024. navodi da roditelji plaćaju konsultantsku kuću za nabavku ekskurzija 100 dinara po učeniku i da je dogovorena naknada nastavnicima od 800 dinara neto po danu. To su navodi zapisnika, a ne potvrda izvršenih uplata. Zapisnici 361 od 26.05.2025. i 428 od 27.05.2026. (str. 9–12) navode neto naknade odeljenjskim starešinama od 800 dinara dnevno po učeniku za 2025/26. i 1.000 dinara za 2026/27, kao i odluke o angažovanju konsultantske agencije za javnu nabavku. Pregled svih 12 strana dokumenta Saveta roditelja je završen. To nisu dokazi izvršenih uplata. Zapisnik Nastavničkog veća 681 od 30.08.2022. (str. 3–4) beleži 47 prisutnih i jednoglasno usvojene predloge relacija za ekskurzije, jednodnevne izlete i rekreativnu nastavu.  Zapisnici Nastavničkog veća od 31.08.2023. i 30.08.2024. (str. 5–8) navode jednoglasno usvojene predloge relacija ekskurzija, izleta i rekreativne nastave. Pregledane su strane 1–10 i 12; strana 11 nije čitljiva. Zapisnici 236 od 10.04.2025. i 420 od 26.05.2026. potvrđuju jednoglasno usvajanje predloga relacija za naredne školske godine. Strana 11 nije čitljiva u korišćenom prikazu.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T03:06:14.906Z",
+      "reviewed_at": "2026-12-15T04:07:59.244Z",
       "published_at": "2026-12-14T21:01:16.634Z",
       "documents": [
         {
@@ -262,6 +280,15 @@
           "content_kind": "izvod",
           "sha256": "8abbb186bd7372f59961ec89cae1d4ec0c3b8fd963ddbab9c162fb387c55974a",
           "size_bytes": 883
+        },
+        {
+          "id": "IZV-07330162-NV-2025-2026-STR9-12",
+          "title": "Zapisnici Nastavničkog veća 236 i 420 — 2025. i 2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/vranje-svetozar-markovic-nv-2025-2026-str9-12.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "217dc7f83ab27ebd3731d0efbf7144f65fb856860bc3a293ffab2df357ef23dd",
+          "size_bytes": 669
         }
       ]
     },
@@ -11752,10 +11779,10 @@
       },
       "topic": "Nastava u prirodi",
       "title": "Dopis o nerealizaciji nastave u prirodi za partije 2 i 3",
-      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju. Dostavljeni izvod iz zapisnika Saveta roditelja od 24.6.2026. beleži 13 prisutnih i devet odsutnih članova, te 13 glasova za saglasnost na plan ekskurzija, nastave u prirodi i izleta za 2026/27. Zapisnik druge sednice Saveta roditelja 18.11.2026. beleži dve odluke o pomeranju nastave u prirodi za drugi i četvrti razred na maj/jun 2027, svaku sa 15 glasova za od 15 prisutnih. Aneks plana na stranama 7–8 predviđa po sedam dana nastave u prirodi za drugi i četvrti razred; izbor agencije poveren je komisiji iz reda zaposlenih i Saveta roditelja, uz evaluaciju na kraju školske godine. Plan nije dokaz realizacije; ostale strane aneksa nisu pregledane ovim izvodom. Strane 9–11 aneksa razrađuju pripremu nastavnika, nastavne i vannastavne aktivnosti; operativni plan za drugi razred predviđa pregled ispravnosti autobusa od strane MUP-a. To je planirana, a ne potvrđeno izvršena radnja. Zapisnik 933 od 09.09.2026. (str. 1–3 od 6) navodi 20 prisutnih i 20 glasova za dnevni red koji uključuje ekskurzije, naknade nastavnicima, osiguranje, ishranu, donacije i upoznavanje sa tri zapisnika vanrednog inspekcijskog nadzora. Ishod glasanja o pojedinačnim tačkama još nije utvrđen iz tog dokumenta. Strana 12 aneksa plana predviđa sastanak učitelja sa upravnikom hotela, kuhinjom, lekarom i rekreatorom, upoznavanje sa pravilima boravka i organizaciju aktivnosti. Plan nije potvrda realizacije. Izvod iz zapisnika 458 od 21.04.2026. beleži da je Savet roditelja jednoglasno odložio davanje saglasnosti na plan ekskurzija i nastave u prirodi do sledeće sednice. Prema zapisniku, planirana ekskurzija sedmog razreda nije realizovana jer ni u ponovljenoj nabavci nije bilo ponuda.",
+      "summary": "U dopisu od 29.10.2026, dostavljenom 14.12.2026, škola je agenciju Happy Kids Travel obavestila da nastava u prirodi za drugi i četvrti razred nije mogla biti realizovana u predloženim terminima zbog nedovoljnog interesovanja. Broj zainteresovanih učenika nije naveden. Ostala dokumentacija iz dostave čeka pregled. Ponuda agencije Happy Kids Travel od 6.10.2026. navodi termine 13–19.10.2026. za II i IV razred i dva termina u maju 2027. za I i III razred; ponuda ne potvrđuje realizaciju. Dostavljeni izvod iz zapisnika Saveta roditelja od 24.6.2026. beleži 13 prisutnih i devet odsutnih članova, te 13 glasova za saglasnost na plan ekskurzija, nastave u prirodi i izleta za 2026/27. Zapisnik druge sednice Saveta roditelja 18.11.2026. beleži dve odluke o pomeranju nastave u prirodi za drugi i četvrti razred na maj/jun 2027, svaku sa 15 glasova za od 15 prisutnih. Aneks plana na stranama 7–8 predviđa po sedam dana nastave u prirodi za drugi i četvrti razred; izbor agencije poveren je komisiji iz reda zaposlenih i Saveta roditelja, uz evaluaciju na kraju školske godine. Plan nije dokaz realizacije; ostale strane aneksa nisu pregledane ovim izvodom. Strane 9–11 aneksa razrađuju pripremu nastavnika, nastavne i vannastavne aktivnosti; operativni plan za drugi razred predviđa pregled ispravnosti autobusa od strane MUP-a. To je planirana, a ne potvrđeno izvršena radnja. Zapisnik 933 od 09.09.2026. (str. 1–3 od 6) navodi 20 prisutnih i 20 glasova za dnevni red koji uključuje ekskurzije, naknade nastavnicima, osiguranje, ishranu, donacije i upoznavanje sa tri zapisnika vanrednog inspekcijskog nadzora. Ishod glasanja o pojedinačnim tačkama još nije utvrđen iz tog dokumenta. Strana 12 aneksa plana predviđa sastanak učitelja sa upravnikom hotela, kuhinjom, lekarom i rekreatorom, upoznavanje sa pravilima boravka i organizaciju aktivnosti. Plan nije potvrda realizacije. Izvod iz zapisnika 458 od 21.04.2026. beleži da je Savet roditelja jednoglasno odložio davanje saglasnosti na plan ekskurzija i nastave u prirodi do sledeće sednice. Prema zapisniku, planirana ekskurzija sedmog razreda nije realizovana jer ni u ponovljenoj nabavci nije bilo ponuda. Na stranama 13–15 aneksa razrađene su nastavne, sportsko-rekreativne i kulturno-zabavne aktivnosti; pregled nije potvrda realizacije.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T03:06:14.906Z",
+      "reviewed_at": "2026-12-15T04:07:59.244Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11838,6 +11865,15 @@
           "content_kind": "izvod",
           "sha256": "bb3e68d2d6703f0087783400ce600feebd35628c65e9d012f9e3115ee7dd85a5",
           "size_bytes": 1113
+        },
+        {
+          "id": "IZV-07029659-ANEKS-2026-27-STR13-15",
+          "title": "Aneks plana nastave u prirodi 2026/27 — str. 13–15",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/novi-beograd-marko-oreskovic-aneks-str13-15.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7e8b939cba606780d9d5851f55b899f97bad30a7a9120d9b57df68e13f4c0ca0",
+          "size_bytes": 611
         }
       ]
     },
@@ -11852,10 +11888,10 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
-      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena. Odluka 02-899/1-2026 od 30.09.2026. predviđa procenjenu vrednost nabavke za 2026/27. od 1.505.833 dinara bez PDV-a, uz finansiranje iz budžeta Grada Niša. To nije iznos stvarno izvršenih plaćanja. Ponuda BZR Bezbednost d.o.o. od 05.10.2026. za 2026/27. navodi 825 dinara po času bez PDV-a (990 dinara sa PDV-om po obračunu iz ponude). To je ponuda, a ne dokaz da je taj ponuđač izabran ili plaćen. Izveštaj o postupku od 09.10.2026. potvrđuje poređenje ponuda: Perfect Company 730/796 dinara neto po satu, BZR Bezbednost 825 dinara, dok je Nifon Security prema izveštaju povukao ponudu 08.10.2026. zbog greške. Predloženo je prihvatanje ponude Perfect Company.",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena. Odluka 02-899/1-2026 od 30.09.2026. predviđa procenjenu vrednost nabavke za 2026/27. od 1.505.833 dinara bez PDV-a, uz finansiranje iz budžeta Grada Niša. To nije iznos stvarno izvršenih plaćanja. Ponuda BZR Bezbednost d.o.o. od 05.10.2026. za 2026/27. navodi 825 dinara po času bez PDV-a (990 dinara sa PDV-om po obračunu iz ponude). To je ponuda, a ne dokaz da je taj ponuđač izabran ili plaćen. Izveštaj o postupku od 09.10.2026. potvrđuje poređenje ponuda: Perfect Company 730/796 dinara neto po satu, BZR Bezbednost 825 dinara, dok je Nifon Security prema izveštaju povukao ponudu 08.10.2026. zbog greške. Predloženo je prihvatanje ponude Perfect Company. Originalna ponuda Perfect Company od 02.10.2026. potvrđuje ponuđene neto cene 730 i 796 dinara po satu i mesečno fakturisanje.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T03:06:14.906Z",
+      "reviewed_at": "2026-12-15T04:07:59.244Z",
       "published_at": "2026-12-14T20:08:51.543Z",
       "documents": [
         {
@@ -11929,6 +11965,15 @@
           "content_kind": "izvod",
           "sha256": "8bca7ebbe035d708e7c20c5a93bf790180ec37936ee6ba03dc0f24a450bf1ebe",
           "size_bytes": 807
+        },
+        {
+          "id": "IZV-07174390-FTO-PERFECT-20261002",
+          "title": "Ponuda Perfect Company od 02.10.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/nis-vozd-karadjordje-perfect-20261002.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "138c0a052c9c3b0325ca4c87932783a768e076229ff8abc328adff2e3e24f706",
+          "size_bytes": 559
         }
       ]
     }
