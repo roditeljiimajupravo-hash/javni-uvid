@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T11:00:53.278Z",
+  "updated_at": "2026-12-15T12:07:44.254Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12395,6 +12395,146 @@
           "content_kind": "izvod",
           "sha256": "8ff1b03bba4e16c6b55d62d33c24e6a6d133e37345e997a892d460efad77c47d",
           "size_bytes": 1332
+        }
+      ]
+    },
+    {
+      "id": "ODG-009e17571771dd79a3e7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07172109",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Doljevac",
+        "maticni_broj": "07172109"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o naknadnom roku i naknadi — 02-3067/26",
+      "summary": "Škola navodi naknadni rok do 18.01.2027. zbog obima dokumentacije. Navodi cenu skeniranja od 30 dinara po strani i traži osnov oslobađanja od naknade. Konačan obračun nije naveden; traženi sadržinski podaci nisu dostavljeni.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T12:07:44.254Z",
+      "published_at": "2026-12-15T12:07:44.254Z",
+      "documents": [
+        {
+          "id": "IZV-07172109-02-3067",
+          "title": "Anonimizovani izvod — Obaveštenje o naknadnom roku i naknadi — 02-3067/26",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/doljevac-vuk-karadzic-02-3067.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8ec6ac37dbd4e59794439b43b73a9e941ee1279bdc67ac30c6a419d481a1b1b1",
+          "size_bytes": 684
+        }
+      ]
+    },
+    {
+      "id": "ODG-d59fe831e3053c227537",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17796577",
+        "name": "OŠ „Miloje Vasić“",
+        "place": "Kaluđerica",
+        "maticni_broj": "17796577"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 1399",
+      "summary": "Škola navodi obim tražene dokumentacije i pojačane obaveze na kraju godine i polugodišta. Određuje rok 18.01.2027. i navodi da će nastojati da odgovori ranije. Traženi podaci još nisu dostavljeni.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T12:07:44.254Z",
+      "published_at": "2026-12-15T12:07:44.254Z",
+      "documents": [
+        {
+          "id": "IZV-17796577-1399-2026",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — 1399",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kaludjerica-miloje-vasic-1399.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3b59d3ce7cd25c78eb273085c6ca63a615e70ab4d002eccddcec775a844da498",
+          "size_bytes": 511
+        }
+      ]
+    },
+    {
+      "id": "ODG-a9a9d0f8b148ec043352",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07129726",
+        "name": "OŠ „Svetozar Radić“",
+        "place": "Tekija",
+        "maticni_broj": "07129726"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o naknadnom roku — 548",
+      "summary": "Škola navodi da je zahtev stigao 9.12.2026, a da je pregledan i zaveden 14.12.2026. pod brojem 545. Određuje rok 18.01.2027. zbog obima i složenosti dokumentacije i zaštite podataka. Sadržinski odgovor nije dostavljen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T12:07:44.254Z",
+      "published_at": "2026-12-15T12:07:44.254Z",
+      "documents": [
+        {
+          "id": "IZV-07129726-548-2026",
+          "title": "Anonimizovani izvod — Obaveštenje o naknadnom roku — 548",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/tekija-svetozar-radic-548.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1767d678b138b9e4d86f4325ceed6d83eac531182fb0bae07c6a4d0e19dc0301",
+          "size_bytes": 515
+        }
+      ]
+    },
+    {
+      "id": "ODG-31b740433d4fa8c01336",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17057375",
+        "name": "OŠ „Knez Lazar“",
+        "place": "Lazarevac",
+        "maticni_broj": "17057375"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Produženje roka i ispravka datuma — 1225/01",
+      "summary": "U prvobitnom obaveštenju 1225 od 15.12.2026. rok je greškom naveden kao 18.01.2026. Škola je istog dana dostavila ispravku 1225/01 i potvrdila 18.01.2027. Zahtev je zaveden pod brojem 1203. Traženi podaci još nisu dostavljeni.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T12:07:44.254Z",
+      "published_at": "2026-12-15T12:07:44.254Z",
+      "documents": [
+        {
+          "id": "IZV-17057375-1225-2026",
+          "title": "Anonimizovani izvod — Produženje roka i ispravka datuma — 1225/01",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/lazarevac-knez-lazar-1225.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3f892774d18516358fbe1bb5c04adc980406bd7f82a0ed40b6021c773d940633",
+          "size_bytes": 720
+        }
+      ]
+    },
+    {
+      "id": "ODG-f3d9533955bd43cad3cb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07191952",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Osaonica, Novi Pazar",
+        "maticni_broj": "07191952"
+      },
+      "topic": "Nabavke — fakture i izbor dobavljača",
+      "title": "Odgovor o dobavljačima — period 2020–2024",
+      "summary": "Škola u odgovoru na zahtev od 6.12.2026. navodi da za period 01.01.2020–01.01.2024. ne poseduje fakture, dokumentaciju o ispitivanju tržišta i izboru dobavljača niti ugovore za Zmaga 22, Cigla 020 i Reina 023. To je navod škole o dokumentaciji, ne nezavisna potvrda da nabavki nije bilo.",
+      "received_on": "2026-12-15",
+      "status": "ne_poseduje",
+      "reviewed_at": "2026-12-15T12:07:44.254Z",
+      "published_at": "2026-12-15T12:07:44.254Z",
+      "documents": [
+        {
+          "id": "IZV-07191952-NABAVKE-2020-2024",
+          "title": "Anonimizovani izvod — Odgovor o dobavljačima — period 2020–2024",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/osaonica-dositej-obradovic-nabavke-2020-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0b728a82474acfb5b1fadba886e56db7253d756dfb51cf02587de7f56eccaf45",
+          "size_bytes": 773
         }
       ]
     }
