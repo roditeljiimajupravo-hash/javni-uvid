@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T08:12:44.553Z",
+  "updated_at": "2026-12-15T09:04:30.059Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -202,11 +202,11 @@
       },
       "topic": "Sportski prostori",
       "title": "Evidencija fiskulturne sale u Banatskom Dvoru",
-      "summary": "U službenom odgovoru od 14.12.2026. škola navodi četiri lokacije zatvorenih sportskih objekata. Prilog za Banatski Dvor potvrđuje da je u nacionalnoj evidenciji sportskih objekata 22.11.2018. evidentiran zatvoren multifunkcionalni školski sportski centar od 482 m², namenjen nastavi fizičkog vaspitanja. Kao vlasnik navedena je Republika Srbija, a kao korisnik škola. Upis za Žitište od 26.10.2018. navodi 681 m², zatvoren multifunkcionalni objekat, državnu svojinu i školu kao korisnika. Upis za Ravni Topolovac od 22.11.2018. navodi 450 m², zatvoren multifunkcionalni objekat, Republiku Srbiju kao vlasnika i školu kao korisnika. Ostali prilozi i aktuelno stanje nisu utvrđeni. Upis za Torak broj 22756410-18/1 od 26.10.2018. navodi 428 m², zatvoren multifunkcionalni školski sportski centar, Republiku Srbiju kao vlasnika i školu kao korisnika. Upisi ne dokazuju današnje stanje. Katastarski izvod od 04.09.2020. za Ravni Topolovac, list 920, navodi parcele 844 (3.378 m²) i 845 (1.705 m²), zgradu osnovnog obrazovanja od 960 m² i kotlarnicu od 29 m²; škola je korisnik, Republika Srbija vlasnik. Izvod ne potvrđuje današnje stanje. Katastarski izvod za Banatski Dvor od 04.09.2020. (6/6 strana) navodi parcelu 674 i fiskulturnu salu od 314 m², sa Dobrovoljnim vatrogasnim društvom Banatski Dvor kao korisnikom objekta i Republikom Srbijom kao vlasnikom. To se razlikuje od površine 482 m² u evidenciji sportskih objekata; različit obuhvat i današnje stanje nisu razjašnjeni. Katastarski izvod za Torak (4.9.2020, KO Begejci, LN 318) navodi parcelu od 5.976 m² i zgradu osnovnog obrazovanja građevinske površine 1.700 m², korisne 1.360 m², bez zasebno iskazane površine sale. Republika Srbija je vlasnik, škola korisnik.",
+      "summary": "U službenom odgovoru od 14.12.2026. škola navodi četiri lokacije zatvorenih sportskih objekata. Prilog za Banatski Dvor potvrđuje da je u nacionalnoj evidenciji sportskih objekata 22.11.2018. evidentiran zatvoren multifunkcionalni školski sportski centar od 482 m², namenjen nastavi fizičkog vaspitanja. Kao vlasnik navedena je Republika Srbija, a kao korisnik škola. Upis za Žitište od 26.10.2018. navodi 681 m², zatvoren multifunkcionalni objekat, državnu svojinu i školu kao korisnika. Upis za Ravni Topolovac od 22.11.2018. navodi 450 m², zatvoren multifunkcionalni objekat, Republiku Srbiju kao vlasnika i školu kao korisnika. Ostali prilozi i aktuelno stanje nisu utvrđeni. Upis za Torak broj 22756410-18/1 od 26.10.2018. navodi 428 m², zatvoren multifunkcionalni školski sportski centar, Republiku Srbiju kao vlasnika i školu kao korisnika. Upisi ne dokazuju današnje stanje. Katastarski izvod od 04.09.2020. za Ravni Topolovac, list 920, navodi parcele 844 (3.378 m²) i 845 (1.705 m²), zgradu osnovnog obrazovanja od 960 m² i kotlarnicu od 29 m²; škola je korisnik, Republika Srbija vlasnik. Izvod ne potvrđuje današnje stanje. Katastarski izvod za Banatski Dvor od 04.09.2020. (6/6 strana) navodi parcelu 674 i fiskulturnu salu od 314 m², sa Dobrovoljnim vatrogasnim društvom Banatski Dvor kao korisnikom objekta i Republikom Srbijom kao vlasnikom. To se razlikuje od površine 482 m² u evidenciji sportskih objekata; različit obuhvat i današnje stanje nisu razjašnjeni. Katastarski izvod za Torak (4.9.2020, KO Begejci, LN 318) navodi parcelu od 5.976 m² i zgradu osnovnog obrazovanja građevinske površine 1.700 m², korisne 1.360 m², bez zasebno iskazane površine sale. Republika Srbija je vlasnik, škola korisnik. Katastarski izvod za Žitište od 01.03.2023, LN 869 (str. 1–2 od 3), navodi parcelu 1502 od 9.817 m² i zgradu osnovnog obrazovanja od 2.357 m², Opštinu Žitište kao vlasnika i školu kao korisnika. Posebna površina sale nije navedena.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T07:02:36.684Z",
-      "published_at": "2026-12-15T07:02:36.684Z",
+      "reviewed_at": "2026-12-15T09:04:30.059Z",
+      "published_at": "2026-12-15T09:04:30.059Z",
       "documents": [
         {
           "id": "IZV-08574740-BANATSKI-DVOR-20181122",
@@ -270,6 +270,15 @@
           "content_kind": "izvod",
           "size_bytes": 542,
           "sha256": "9da41d70b32ed0f70821122be118fb4687b7da050b355ad0f4af3024f4297b36"
+        },
+        {
+          "id": "IZV-08574740-KATASTAR-ZITISTE-2023",
+          "title": "Katastar Žitište, list 869 — izvod sa strana 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-katastar-ln869-str1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "2bf5d40e276409ab6a1b1a597a438b5d719b0efa8fd1d6b8f41612d956c0701a",
+          "size_bytes": 752
         }
       ]
     },
@@ -11861,11 +11870,11 @@
       },
       "topic": "Prihodi od donacija",
       "title": "Donacije 2026 — trezorski izvodi i računi",
-      "summary": "U prilogu uz odgovor od 14.12.2026. evidentirani su trezorski transfer od 3.500.000 dinara na evidenciji neutrošenih sredstava NIS, plaćanje 3.256.350 dinara po fakturi ALU PLANNING i 23.650 dinara za komarnike. Pregledano je svih pet strana ovog priloga, ne i kompletna dokumentacija dostave. Dodatni trezorski izvod broj 5 evidentira uplatu po rešenju od 85.000 dinara na dan 2.7.2026. sa evidencije neutrošenih sredstava NIS.",
+      "summary": "U prilogu uz odgovor od 14.12.2026. evidentirani su trezorski transfer od 3.500.000 dinara na evidenciji neutrošenih sredstava NIS, plaćanje 3.256.350 dinara po fakturi ALU PLANNING i 23.650 dinara za komarnike. Pregledano je svih pet strana ovog priloga, ne i kompletna dokumentacija dostave. Dodatni trezorski izvod broj 5 evidentira uplatu po rešenju od 85.000 dinara na dan 2.7.2026. sa evidencije neutrošenih sredstava NIS. Finalni finansijski izveštaj konkursa Zajednici zajedno 2023 navodi 2.000.000 RSD sredstava NIS (radovi na zidovima dve sale 1.999.920 RSD i administracija 80 RSD). Izveštaj konkursa 2025 za zamenu stolarije u Ravnom Topolovcu navodi 3.500.000 RSD: stolarija 3.256.350, stručni nadzor 135.000, komarnici 23.650 i porez 85.000 RSD. Oba izveštaja predstavljaju podatke škole, ne nezavisnu proveru isplata.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T21:01:16.634Z",
-      "published_at": "2026-12-14T20:08:51.543Z",
+      "reviewed_at": "2026-12-15T09:04:30.059Z",
+      "published_at": "2026-12-15T09:04:30.059Z",
       "documents": [
         {
           "id": "IZV-08574740-DONACIJE-2026",
@@ -11884,6 +11893,24 @@
           "content_kind": "izvod",
           "sha256": "1d7373ccbcc03daa829f4d4676c6ff7ed0fea808f0979e0cb6589f2f720d8302",
           "size_bytes": 635
+        },
+        {
+          "id": "IZV-08574740-ZZ2023-FIN",
+          "title": "Zajednici zajedno 2023 — finalni finansijski izveštaj",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-zz2023-finansijski-izvestaj.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "faa42c20052305f2ae189bad9b3c8827977e65f936548a00c8539995688a258e",
+          "size_bytes": 631
+        },
+        {
+          "id": "IZV-08574740-ZZ2025-FIN",
+          "title": "Zajednici zajedno 2025 — finalni finansijski izveštaj",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-zz2025-finansijski-izvestaj.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0e823131496e78407890deaf76621c4749396d0437e1ceebf5a1e71b978ba362",
+          "size_bytes": 756
         }
       ]
     },
@@ -12034,11 +12061,11 @@
       },
       "topic": "Fizičko-tehničko obezbeđenje",
       "title": "Odluka o izboru ponude za obezbeđenje 2025/26",
-      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena. Odluka 02-899/1-2026 od 30.09.2026. predviđa procenjenu vrednost nabavke za 2026/27. od 1.505.833 dinara bez PDV-a, uz finansiranje iz budžeta Grada Niša. To nije iznos stvarno izvršenih plaćanja. Ponuda BZR Bezbednost d.o.o. od 05.10.2026. za 2026/27. navodi 825 dinara po času bez PDV-a (990 dinara sa PDV-om po obračunu iz ponude). To je ponuda, a ne dokaz da je taj ponuđač izabran ili plaćen. Izveštaj o postupku od 09.10.2026. potvrđuje poređenje ponuda: Perfect Company 730/796 dinara neto po satu, BZR Bezbednost 825 dinara, dok je Nifon Security prema izveštaju povukao ponudu 08.10.2026. zbog greške. Predloženo je prihvatanje ponude Perfect Company. Originalna ponuda Perfect Company od 02.10.2026. potvrđuje ponuđene neto cene 730 i 796 dinara po satu i mesečno fakturisanje. Poziv od 26.09.2025. za obezbeđenje navodi najnižu cenu bez PDV-a kao kriterijum, a kao rezervni kriterijum duži garantni rok za navedeni aparat. Poseban ugovor 229/23 sa Nifon Security od 07.07.2023. do 07.07.2024. utvrđuje mesečnu naknadu za kontrolni centar i intervenciju patrole od 3.600 dinara bez PDV-a, odnosno 43.200 dinara godišnje bez PDV-a. To nije dokaz izvršenog plaćanja. Za 2023. dostavljena kartica konta i dva računa Perfect Company (372 i 409) navode 492 radna sata po 450 dinara bez PDV-a i ukupno 265.680 dinara sa PDV-om. To nije dokaz plaćanja niti celog godišnjeg troška. Poziv 02-899/2-2026 od 2.10.2026. za nabavku FTO 2026/27. navodi rok za ponude 6.10.2026. i kriterijum najniže cene bez PDV-a; rezervni kriterijum je bolji kvalitet usluga. Izvorna ponuda Perfect Company od 29.09.2025. potvrđuje ponuđene neto cene 670 i 730 dinara po radnom satu i mesečno fakturisanje.",
+      "summary": "Odluka od 2.10.2025. za nabavku 2.2.5 bira PERFECT COMPANY OBEZBEĐENJE-SECURITY, Niš, po ponuđenoj neto ceni od 670 dinara po satu u prvom i 730 u drugom polugodištu. Odluka je dostavljena 14.12.2026. uz odgovor o obezbeđenju. Nije dokaz ukupne ugovorene ili isplaćene vrednosti; ostali prilozi čekaju pregled. Odluka o pokretanju nabavke 2.2.5 navodi procenjenu vrednost od 1.420.260 dinara bez PDV-a. Dokument sadrži različite datumske i budžetske reference za 2024. i 2025; to nije dokaz stvarno utrošenih sredstava. Ugovor potpisan 6.10.2025. za period 7.10.2025–12.6.2026. potvrđuje neto cene od 670 i 730 dinara po radnom satu i mesečno fakturisanje; ukupna isplaćena vrednost nije utvrđena. Posebna odluka 02-936/2-2026 od 9.10.2026. za nabavku 2.2.5 navodi neto cene 730 i 796 dinara po satu u prvom i drugom polugodištu za izabranog ponuđača PERFECT COMPANY OBEZBEDJENJE-SECURITY. Ugovor od 9.10.2026. sa PERFECT COMPANY d.o.o., Beograd, za period 12.10.2026–11.06.2027 potvrđuje cene 730 i 796 dinara neto po satu, mesečno plaćanje do pet dana od dostave fakture i promenu cene uz saglasnost naručioca u slučaju povećanja minimalne cene rada. Ukupna isplaćena vrednost nije utvrđena. Odluka 02-899/1-2026 od 30.09.2026. predviđa procenjenu vrednost nabavke za 2026/27. od 1.505.833 dinara bez PDV-a, uz finansiranje iz budžeta Grada Niša. To nije iznos stvarno izvršenih plaćanja. Ponuda BZR Bezbednost d.o.o. od 05.10.2026. za 2026/27. navodi 825 dinara po času bez PDV-a (990 dinara sa PDV-om po obračunu iz ponude). To je ponuda, a ne dokaz da je taj ponuđač izabran ili plaćen. Izveštaj o postupku od 09.10.2026. potvrđuje poređenje ponuda: Perfect Company 730/796 dinara neto po satu, BZR Bezbednost 825 dinara, dok je Nifon Security prema izveštaju povukao ponudu 08.10.2026. zbog greške. Predloženo je prihvatanje ponude Perfect Company. Originalna ponuda Perfect Company od 02.10.2026. potvrđuje ponuđene neto cene 730 i 796 dinara po satu i mesečno fakturisanje. Poziv od 26.09.2025. za obezbeđenje navodi najnižu cenu bez PDV-a kao kriterijum, a kao rezervni kriterijum duži garantni rok za navedeni aparat. Poseban ugovor 229/23 sa Nifon Security od 07.07.2023. do 07.07.2024. utvrđuje mesečnu naknadu za kontrolni centar i intervenciju patrole od 3.600 dinara bez PDV-a, odnosno 43.200 dinara godišnje bez PDV-a. To nije dokaz izvršenog plaćanja. Za 2023. dostavljena kartica konta i dva računa Perfect Company (372 i 409) navode 492 radna sata po 450 dinara bez PDV-a i ukupno 265.680 dinara sa PDV-om. To nije dokaz plaćanja niti celog godišnjeg troška. Poziv 02-899/2-2026 od 2.10.2026. za nabavku FTO 2026/27. navodi rok za ponude 6.10.2026. i kriterijum najniže cene bez PDV-a; rezervni kriterijum je bolji kvalitet usluga. Izvorna ponuda Perfect Company od 29.09.2025. potvrđuje ponuđene neto cene 670 i 730 dinara po radnom satu i mesečno fakturisanje. Analitička kartica 424911003 za 2024. prikazuje 1.183.356 RSD knjiženih rashoda i zatvaranje u istom iznosu na kraju godine. Kartica za period 05.01–09.12.2026. prikazuje 1.467.564 RSD na strani duguje i isti saldo. Obuhvaćene su prve strane dva dostavljena paketa (1/10 i 1/9); ostali računi čekaju pregled. To su knjigovodstveni prikazi, ne nezavisna potvrda plaćanja.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T07:02:36.684Z",
-      "published_at": "2026-12-15T07:02:36.684Z",
+      "reviewed_at": "2026-12-15T09:04:30.059Z",
+      "published_at": "2026-12-15T09:04:30.059Z",
       "documents": [
         {
           "id": "IZV-07174390-FTO-2025-ODLUKA",
@@ -12165,6 +12192,24 @@
           "content_kind": "izvod",
           "size_bytes": 451,
           "sha256": "788d5435083b7347c39c1bed6acb20e482bad941f031688fbe92c39e96315bd3"
+        },
+        {
+          "id": "IZV-07174390-FTO-2026-KONTO",
+          "title": "FTO 2026 — analitička kartica konta 424911003",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/nis-vozd-karadjordje-fto-2026-konto-str1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "070cf8c5dd23064dacf86b9b6a74300f991f70f8fe0c063f8e61e5c59c12f8d1",
+          "size_bytes": 705
+        },
+        {
+          "id": "IZV-07174390-FTO-2024-KONTO",
+          "title": "FTO 2024 — analitička kartica konta 424911003",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/nis-vozd-karadjordje-fto-2024-konto-str1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "501743db8abee7dd3d3be3dbe819df1bd727e618f3db1467e4a8314259bf67e2",
+          "size_bytes": 685
         }
       ]
     }
