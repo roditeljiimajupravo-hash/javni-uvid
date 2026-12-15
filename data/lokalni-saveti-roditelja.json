@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-14T08:28:30Z",
+  "updated_at": "2026-12-15T08:34:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -1276,12 +1276,25 @@
       "sent_at": "2026-12-09T17:32:16.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70530.html",
       "id": "jls:70530",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Odgovor Skupštine opštine — javna tekstualna kopija",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/zagubica-odgovor-2026-12-14.html",
+          "received_on": "2026-12-15"
+        },
+        {
+          "title": "Tri rešenja o obrazovanju saveta — javna tekstualna kopija",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/zagubica-resenja-2024-2027.html",
+          "received_on": "2026-12-15"
+        }
+      ],
+      "note": "Opština je dostavila 17 PDF priloga, uključujući rešenja za 2024/25, 2025/26. i 2026/27. Skupštinska služba izričito navodi da do 14.12.2026. nije održana nijedna sednica i da ne poseduje drugu traženu dokumentaciju. U rešenju 24.09.2026. član 3 navodi prestanak važenja rešenja za istu školsku godinu; potrebna provera ispravke. Tačan datum prijema zahteva nije potvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-15"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70696",
@@ -3588,12 +3601,20 @@
       "sent_at": "2026-12-09T17:38:55.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70238.html",
       "id": "go:70238",
       "source_url": "https://www.sopot.org.rs/kontakt/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Odgovor skupštinske službe — javna tekstualna kopija",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/sopot-odgovor-2026-12-11.html",
+          "received_on": "2026-12-14"
+        }
+      ],
+      "note": "Skupštinska služba navodi da savet nije obrazovan za 2024/25, 2025/26. i 2026/27. do prijema zahteva, jer škole nisu dostavile predloge; nema akata o obrazovanju, imenovanju, konstituisanju, planu rada i sednicama. Ostale tačke zahteva nisu izričito razjašnjene. Tačan datum prijema zahteva nije potvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-14"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70246",
