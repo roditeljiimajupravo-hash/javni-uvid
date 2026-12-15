@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T21:16:25.174Z",
+  "updated_at": "2026-12-15T22:06:36.595Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12976,11 +12976,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Obaveštenje 01-3415 i sukcesivna dostava dokumentacije",
-      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja. Tri pregledana ugovora sa SC ADA iz 2023, 2025. i 2026. (6/6 strana) potvrđuju ugovoreno korišćenje bez naknade za periode 01.10.2023–01.04.2024, 20.01–31.12.2025. i 19.01–31.12.2026. Ne dokazuju pojedinačne održane termine. Odluka 01-2435 od 14.10.2024. o nabavci servisa video-nadzora bez sprovođenja postupka navodi procenjenu vrednost 56.570 RSD bez PDV-a i 67.880 RSD sa PDV-om. Na dodatno pregledanim stranama 2–8 zapisnik 01-2475 navodi jedan odgovor na tri poziva. Narudžbenica 01-2476 i faktura 2024-104 od 04.11.2024. iznose 41.600 RSD bez PDV-a odnosno 49.920 RSD sa PDV-om. Svih osam strana paketa sada je obuhvaćeno pregledom; faktura nije dokaz izvršene isplate.",
+      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja. Tri pregledana ugovora sa SC ADA iz 2023, 2025. i 2026. (6/6 strana) potvrđuju ugovoreno korišćenje bez naknade za periode 01.10.2023–01.04.2024, 20.01–31.12.2025. i 19.01–31.12.2026. Ne dokazuju pojedinačne održane termine. Odluka 01-2435 od 14.10.2024. o nabavci servisa video-nadzora bez sprovođenja postupka navodi procenjenu vrednost 56.570 RSD bez PDV-a i 67.880 RSD sa PDV-om. Na dodatno pregledanim stranama 2–8 zapisnik 01-2475 navodi jedan odgovor na tri poziva. Narudžbenica 01-2476 i faktura 2024-104 od 04.11.2024. iznose 41.600 RSD bez PDV-a odnosno 49.920 RSD sa PDV-om. Svih osam strana paketa sada je obuhvaćeno pregledom; faktura nije dokaz izvršene isplate. Dodatno je pregledana odluka 01-1603 od 10.10.2023. za servis video-nadzora: procena 52.000 RSD bez PDV-a, odnosno 62.400 RSD sa PDV-om, finansiranje iz finansijskog plana škole i budžeta opštine. Pregledane strane 1–2 od 16 novog paketa; strane 3–16 ostaju otvorene. Odluka nije dokaz realizacije ili isplate.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T21:16:25.174Z",
-      "published_at": "2026-12-15T21:16:25.174Z",
+      "reviewed_at": "2026-12-15T22:06:36.595Z",
+      "published_at": "2026-12-15T22:06:36.595Z",
       "documents": [
         {
           "id": "IZV-07166877-01-3415",
@@ -13026,6 +13026,15 @@
           "content_kind": "izvod",
           "sha256": "c149ff9473a9615b77ca03ac9f1d6f401fc9ec1e66c2feefa431bee6e62a8ecc",
           "size_bytes": 870
+        },
+        {
+          "id": "IZV-07166877-VIDEO-2023-01-1603",
+          "title": "Servis video-nadzora 2023 – odluka 01-1603, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/cuprija-video-2023-odluka-01-1603.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "60abecab1b0207b9e311e55e0dbfe8a8679511737c05f1fbacbf0d89f2a80be7",
+          "size_bytes": 706
         }
       ]
     },
@@ -13040,11 +13049,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Program ekskurzije 2025. i odluke o partijama 6 i 7 iz 2022.",
-      "summary": "Program dvodnevne ekskurzije za učenike sedmog razreda iz školske 2024/25. navodi planiranu realizaciju 20–21.09.2025. i cenu od 15.200 dinara, u četiri rate po 3.800 dinara. U cenu su uključene dnevnice nastavnika i vođe puta prema odluci Saveta roditelja, sa porezima i doprinosima, kao i naknada lekaru pratiocu. Iznos pojedinačne dnevnice nije iskazan. Program ne dokazuje realizaciju ni isplatu. Dodatno, odluka 1118 od 11.05.2022. obustavlja partiju 6 za osmi razred (procenjeno 715.000 RSD bez PDV-a); jedina ponuda Arriva Litas iznosila je 600.600 RSD sa PDV-om. Ne predstavlja dokaz realizacije ili plaćanja. Odluka 1119 od 11.05.2022. za partiju 7 (nastava u prirodi 3. i 4. razreda) navodi jedinu ponudu Arriva Litas d.o.o. i dodelu ugovora za prijavljeni broj učenika: 950.788,10 RSD sa PDV-om, odnosno 15.335 RSD po učeniku. Pregledane sve četiri strane odluke. Dodela nije dokaz realizacije ili plaćanja. Pregledana su i oba lista ugovora 7253 i 7254 od 13.05.2022: ekskurzija drugog i trećeg razreda 3.480 RSD × 56 = 194.880 RSD, polisa 59 RSD × 10 = 590 RSD. Ugovori ne dokazuju realizaciju ili plaćanje.",
+      "summary": "Program dvodnevne ekskurzije za učenike sedmog razreda iz školske 2024/25. navodi planiranu realizaciju 20–21.09.2025. i cenu od 15.200 dinara, u četiri rate po 3.800 dinara. U cenu su uključene dnevnice nastavnika i vođe puta prema odluci Saveta roditelja, sa porezima i doprinosima, kao i naknada lekaru pratiocu. Iznos pojedinačne dnevnice nije iskazan. Program ne dokazuje realizaciju ni isplatu. Dodatno, odluka 1118 od 11.05.2022. obustavlja partiju 6 za osmi razred (procenjeno 715.000 RSD bez PDV-a); jedina ponuda Arriva Litas iznosila je 600.600 RSD sa PDV-om. Ne predstavlja dokaz realizacije ili plaćanja. Odluka 1119 od 11.05.2022. za partiju 7 (nastava u prirodi 3. i 4. razreda) navodi jedinu ponudu Arriva Litas d.o.o. i dodelu ugovora za prijavljeni broj učenika: 950.788,10 RSD sa PDV-om, odnosno 15.335 RSD po učeniku. Pregledane sve četiri strane odluke. Dodela nije dokaz realizacije ili plaćanja. Pregledana su i oba lista ugovora 7253 i 7254 od 13.05.2022: ekskurzija drugog i trećeg razreda 3.480 RSD × 56 = 194.880 RSD, polisa 59 RSD × 10 = 590 RSD. Ugovori ne dokazuju realizaciju ili plaćanje. U dostavljenoj kopiji zapisnika Saveta roditelja 2230 od 14.09.2021. pregledane su obe strane, ali su veliki delovi prekriveni. Vidljive su relacije ekskurzija i navod o naknadi nastavnicima od 450 RSD za jednodnevne ekskurzije; puna obračunska jedinica nije pouzdano utvrđena. Ne potvrđuje isplatu.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T21:16:25.174Z",
-      "published_at": "2026-12-15T21:16:25.174Z",
+      "reviewed_at": "2026-12-15T22:06:36.595Z",
+      "published_at": "2026-12-15T22:06:36.595Z",
       "documents": [
         {
           "id": "IZV-07161271-PROGRAM-EKSKURZIJE-2025-SEPTEMBAR",
@@ -13081,6 +13090,15 @@
           "content_kind": "izvod",
           "sha256": "babdf3532d3e578b2b243b968655d411933115e063d9afb0305cb70be8cf26b6",
           "size_bytes": 688
+        },
+        {
+          "id": "IZV-07161271-SAVET-2230-2021",
+          "title": "Zapisnik Saveta roditelja 2230 – vidljivi deo, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/pozarevac-sveti-sava-savet-2230-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5c78ba4ccef4b973b2acc1467c73528457b23e45ad788fdc1c23e0921e22f433",
+          "size_bytes": 735
         }
       ]
     },
@@ -13253,11 +13271,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Plan ekskurzija 2024/25 – sukcesivna dostava",
-      "summary": "Deveti deo sukcesivne dostave od 15.12.2026. sadrži, između ostalog, plan ekskurzija. Na prvoj strani od sedam, označenoj 2024/25, planirane su jednodnevne ekskurzije za 1–7. razred u maju ili junu, a za 8. razred dvodnevna u oktobru, sa jednodnevnom alternativom u aprilu. Konkretne relacije po razredima nalaze se u izvodu. Plan ne dokazuje realizaciju; dodatno su pregledane strane 2–3, uključujući plan bez oznake godine i plan 2025/26. Strane 4–7 i drugi prilozi čekaju pregled.",
+      "summary": "Deveti deo sukcesivne dostave od 15.12.2026. sadrži, između ostalog, plan ekskurzija. Na prvoj strani od sedam, označenoj 2024/25, planirane su jednodnevne ekskurzije za 1–7. razred u maju ili junu, a za 8. razred dvodnevna u oktobru, sa jednodnevnom alternativom u aprilu. Konkretne relacije po razredima nalaze se u izvodu. Plan ne dokazuje realizaciju; dodatno su pregledane strane 2–3, uključujući plan bez oznake godine i plan 2025/26. Dodatno su pregledane strane 4–7 bez oznake školske godine, uključujući planirane dvodnevne ekskurzije osmog razreda i alternativu jednodnevnog putovanja. Sa ranijim pregledom sada je obuhvaćeno svih sedam strana PDF-a; drugi prilozi čekaju pregled. Strane 6–7 sadrže iste vidljive relacije i termine.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T21:16:25.174Z",
-      "published_at": "2026-12-15T21:16:25.174Z",
+      "reviewed_at": "2026-12-15T22:06:36.595Z",
+      "published_at": "2026-12-15T22:06:36.595Z",
       "documents": [
         {
           "id": "IZV-07334206-PLAN-EKSKURZIJA-2024-25",
@@ -13276,6 +13294,15 @@
           "content_kind": "izvod",
           "sha256": "fb879fcd02bee14cbbc57990d302e7c0ead4a160833c627e0ecdb5e194b917e1",
           "size_bytes": 960
+        },
+        {
+          "id": "IZV-07334206-PLAN-EKSKURZIJA-STR4-7",
+          "title": "Planovi ekskurzija – str. 4–7 od 7",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kragujevac-dragisa-plan-ekskurzija-str4-7.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1e04895d742b11083132389c4ddf79d091b94be03068af92969ffe76ef79acce",
+          "size_bytes": 897
         }
       ]
     }
