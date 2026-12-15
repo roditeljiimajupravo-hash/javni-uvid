@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T16:07:50.098Z",
+  "updated_at": "2026-12-15T16:16:18.758Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,11 +47,11 @@
       },
       "topic": "Sapun i toalet papir / higijena",
       "title": "Računi i kartica konta za higijenu 2026.",
-      "summary": "U odgovoru od 14.12.2026. škola navodi STR Meteor iz Zrenjanina kao dobavljača higijenskih sredstava. Pregledan je prilog sa šest računa i karticom konta 426812 (7/7 strana): knjiženo je 202.722,00 dinara, uz korekciju −51.162,00 dinara i saldo 151.560,00 dinara. To nije zbir samo za sapun i toalet papir niti dokaz izvršenih uplata. Drugi paket je delimično pregledan, treći je delimično pregledan. U drugom paketu (str. 1–2 od 19) račun 426-2026 od 13.09.2026. iznosi 31.467,60 dinara sa PDV-om za različita higijenska sredstva. Ostale strane paketa čekaju pregled. Zasebna dostava istog dana sadrži GFI za 2021: konto 426800, plan 1.000.000 i izvršenje 638.000 dinara iz lokalnog budžeta za širu kategoriju higijene i ugostiteljstva. Škola navodi da su računi iz 2020. izlučeni; zapisnik 168-1/26 od 04.03.2026. predlaže izlučivanje 2,10 dužnih metara, uključujući četiri registratora faktura iz 2020. Rešenje Istorijskog arhiva Zrenjanin 11/33-26 od 12.03.2026. odobrava izlučivanje 2,10 dužnih metara materijala; zapisnik i rešenje sami ne dokazuju izvršeno uništenje. GFI za 2022–2025, na pregledanim stranama konta 426800, navode plan/izvršenje iz lokalnog budžeta: 2022. 1.000.000/751.000, 2023. 935.000/879.000, 2024. 1.060.000/1.012.000 i 2025. 1.079.000/980.000 dinara. To je šira kategorija higijene i ugostiteljstva, a ne samo sapun i toalet papir; ostatak GFI čeka pregled. U trećem paketu pregledana je strana 1/37: račun Meteor 8-2025 od 26.01.2025. iznosi 27.850,80 dinara sa PDV-om; 192 toalet rolne po 26 dinara bez PDV-a, ukupno 4.992 dinara bez PDV-a. Napomena navodi isporuku u Banatski Dvor. Ostalih 36 strana čeka pregled; račun ne dokazuje plaćanje.",
+      "summary": "U odgovoru od 14.12.2026. škola navodi STR Meteor iz Zrenjanina kao dobavljača higijenskih sredstava. Pregledan je prilog sa šest računa i karticom konta 426812 (7/7 strana): knjiženo je 202.722,00 dinara, uz korekciju −51.162,00 dinara i saldo 151.560,00 dinara. To nije zbir samo za sapun i toalet papir niti dokaz izvršenih uplata. Drugi paket je delimično pregledan, treći je delimično pregledan. U drugom paketu (str. 1–2 od 19) račun 426-2026 od 13.09.2026. iznosi 31.467,60 dinara sa PDV-om za različita higijenska sredstva. Ostale strane paketa čekaju pregled. Zasebna dostava istog dana sadrži GFI za 2021: konto 426800, plan 1.000.000 i izvršenje 638.000 dinara iz lokalnog budžeta za širu kategoriju higijene i ugostiteljstva. Škola navodi da su računi iz 2020. izlučeni; zapisnik 168-1/26 od 04.03.2026. predlaže izlučivanje 2,10 dužnih metara, uključujući četiri registratora faktura iz 2020. Rešenje Istorijskog arhiva Zrenjanin 11/33-26 od 12.03.2026. odobrava izlučivanje 2,10 dužnih metara materijala; zapisnik i rešenje sami ne dokazuju izvršeno uništenje. GFI za 2022–2025, na pregledanim stranama konta 426800, navode plan/izvršenje iz lokalnog budžeta: 2022. 1.000.000/751.000, 2023. 935.000/879.000, 2024. 1.060.000/1.012.000 i 2025. 1.079.000/980.000 dinara. To je šira kategorija higijene i ugostiteljstva, a ne samo sapun i toalet papir; ostatak GFI čeka pregled. U trećem paketu pregledana je strana 1/37: račun Meteor 8-2025 od 26.01.2025. iznosi 27.850,80 dinara sa PDV-om; 192 toalet rolne po 26 dinara bez PDV-a, ukupno 4.992 dinara bez PDV-a. Napomena navodi isporuku u Banatski Dvor. Ostalih 36 strana čeka pregled; račun ne dokazuje plaćanje. Dodatno je pregledan račun Meteor 12-2024 od 22.01.2024. na prvim dvema od 15 strana: ukupno 48.468 dinara sa PDV-om, uključujući 150 toalet rolni po 24 dinara bez PDV-a i 15 komada tečnog sapuna po 98 dinara bez PDV-a. Preostalih 13 strana paketa čeka pregled; račun ne dokazuje plaćanje.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T07:02:36.684Z",
-      "published_at": "2026-12-15T07:02:36.684Z",
+      "reviewed_at": "2026-12-15T16:16:18.758Z",
+      "published_at": "2026-12-15T16:16:18.758Z",
       "documents": [
         {
           "id": "IZV-08574740-METEOR-426812-2026",
@@ -142,6 +142,15 @@
           "content_kind": "izvod",
           "size_bytes": 502,
           "sha256": "35082aa5e91ff7325546182bf7d65ca960986678e8fead6f51fa7f9e0056cd38"
+        },
+        {
+          "id": "IZV-08574740-METEOR-12-2024",
+          "title": "Račun Meteor 12-2024 — 22.01.2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zitiste-sveti-sava-meteor-12-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0fa4ab3aef4ced2fa22330a9f030bac2ca5dea7e98bd68ebf2490ebe0c00e7d2",
+          "size_bytes": 671
         }
       ]
     },
@@ -12721,6 +12730,118 @@
           "content_kind": "izvod",
           "sha256": "3957cdaf54a2341c63541f0ccd6d16d6b383dcc66cddcde5b541998101a8c842",
           "size_bytes": 1832
+        }
+      ]
+    },
+    {
+      "id": "ODG-bb81889f6aa72862edb7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07101031",
+        "name": "OŠ „Braća Vilotijević“",
+        "place": "Kraljevo",
+        "maticni_broj": "07101031"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 2259 o produženju roka",
+      "summary": "Dopis 2259 od 15.12.2026. navodi da je zahtev za školski odbor i zaposlene upućen 09.12.2026, primljen i zaveden 10.12.2026. pod brojem 2230. Škola najavljuje naknadni rok do 19.01.2027. zbog obima i složenosti dokumentacije, kopiranja, skeniranja, provere i anonimizacije, kao i redovnih poslova. Tražena dokumentacija još nije dostavljena; nije ocenjena zakonitost produženja.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T16:16:18.758Z",
+      "published_at": "2026-12-15T16:16:18.758Z",
+      "documents": [
+        {
+          "id": "IZV-07101031-2259-20261215",
+          "title": "Anonimizovani izvod — Obaveštenje 2259 o produženju roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kraljevo-braca-vilotijevic-2259.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d515491ee60955a5cf45e92a6fe67c3c503dafa46c5ea37351d1e2baa364eb03",
+          "size_bytes": 681
+        }
+      ]
+    },
+    {
+      "id": "ODG-3c7a8f14f421ca51c222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08012156",
+        "name": "OŠ „Miša Stojković“",
+        "place": "Gaj",
+        "maticni_broj": "08012156"
+      },
+      "topic": "Sportski prostori",
+      "title": "Besplatno korišćenje sportskih sala — ugovor 655-10/2024-II",
+      "summary": "Ugovor Opštine Kovin i Karate kluba „Radnički“ Kovin od 21.06.2024. uređuje besplatno korišćenje i dodelu termina u sportskim objektima. Za školu u Gaju ugovorena su tri termina nedeljno; navedeno je još pet škola i dve sale zgrade za male sportove. Ugovor ne potvrđuje stvarno korišćenje ili finansijske tokove. Pregledane su obe strane.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T16:16:18.758Z",
+      "published_at": "2026-12-15T16:16:18.758Z",
+      "documents": [
+        {
+          "id": "IZV-08012156-KARATE-655-10-2024",
+          "title": "Anonimizovani izvod — Besplatno korišćenje sportskih sala — ugovor 655-10/2024-II",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/gaj-misa-stojkovic-karate-655-10-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4579c89640baaa1be2a5304199c901c19bbe5bbdb2f908d700cac14538c48976",
+          "size_bytes": 832
+        }
+      ]
+    },
+    {
+      "id": "ODG-54d231419d68427ef77f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07294034",
+        "name": "OŠ „Mića Stanojlović“",
+        "place": "Koceljeva",
+        "maticni_broj": "07294034"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Odgovor 1683/26 na zahtev 1535/26",
+      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T16:16:18.758Z",
+      "published_at": "2026-12-15T16:16:18.758Z",
+      "documents": [
+        {
+          "id": "IZV-07294034-1683-26",
+          "title": "Anonimizovani izvod — Odgovor 1683/26 na zahtev 1535/26",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/koceljeva-mica-stanojlovic-1683-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5fdc9039e38564167fae2e58fa911e6f48c95a00b54f7d9df0dbda3ed4b318ad",
+          "size_bytes": 980
+        }
+      ]
+    },
+    {
+      "id": "ODG-f0ea80e8c4fd35695944",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08027277",
+        "name": "Srednja tehnička škola",
+        "place": "Sombor",
+        "maticni_broj": "08027277"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Potpisani odgovor 995 na zahtev 884",
+      "summary": "Potpisani dopis 995 od 15.12.2026. navodi salu od 681 m² i teren od 800 m², bez izdavanja ili ustupanja trećim licima. Prema školi, licencirano FTO postoji od 01.02.2026. i roditelji ga ne plaćaju. Na 30.09.2026. navodi 715 učenika i 121 zaposlenog. Navodi da nije imala izlete u obuhvaćenom periodu; dostavljen je i pravilnik o donacijama roditelja. Pregledano svih pet strana dopisa, a prateća arhiva nije pregledana u celini.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T16:16:18.758Z",
+      "published_at": "2026-12-15T16:16:18.758Z",
+      "documents": [
+        {
+          "id": "IZV-08027277-995-20261215",
+          "title": "Anonimizovani izvod — Potpisani odgovor 995 na zahtev 884",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/sombor-srednja-tehnicka-995.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "274820b0c9048e5c7c34f6cf4a28861607a26358bc61c3fc4aa12f2deb4c6cd8",
+          "size_bytes": 1395
         }
       ]
     }
