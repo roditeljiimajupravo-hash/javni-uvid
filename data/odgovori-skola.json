@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T12:07:44.254Z",
+  "updated_at": "2026-12-15T13:05:35.960Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12535,6 +12535,146 @@
           "content_kind": "izvod",
           "sha256": "0b728a82474acfb5b1fadba886e56db7253d756dfb51cf02587de7f56eccaf45",
           "size_bytes": 773
+        }
+      ]
+    },
+    {
+      "id": "ODG-1d86795b62ab68b80048",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07130074",
+        "name": "OŠ „Petar Radovanović“",
+        "place": "Zlot",
+        "maticni_broj": "07130074"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — predmet 1353",
+      "summary": "Škola navodi obim tražene dokumentacije i zaštitu podataka o ličnosti kao razloge za naknadni rok do 18.01.2027. Predmet je zaveden 09.12.2026. pod brojem 1353. O načinu uvida ili dostave kopija najavljuje posebno obaveštenje. Sadržinski odgovor još nije dostavljen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T13:05:35.960Z",
+      "published_at": "2026-12-15T13:05:35.960Z",
+      "documents": [
+        {
+          "id": "IZV-07130074-zlot-petar-radovanovic-1353",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — predmet 1353",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/zlot-petar-radovanovic-1353.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4ab9fd80289c57040a9d249752edd8b508b2c8d1b241792791f562203b7a6dbc",
+          "size_bytes": 464
+        }
+      ]
+    },
+    {
+      "id": "ODG-da4f21a776c77bd08a7c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08005176",
+        "name": "OŠ „Petefi brigada“",
+        "place": "Kula",
+        "maticni_broj": "08005176"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 648-0203",
+      "summary": "Škola navodi 106 zaposlenih i 9 članova organa upravljanja. Zahtev je zaveden 10.12.2026. pod brojem 368. Zbog obima građe, skeniranja i zaštite ličnih podataka škola najavljuje elektronsku dostavu do 18.01.2027. Traženi podaci još nisu dostavljeni.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T13:05:35.960Z",
+      "published_at": "2026-12-15T13:05:35.960Z",
+      "documents": [
+        {
+          "id": "IZV-08005176-kula-petefi-brigada-648-0203",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — 648-0203",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kula-petefi-brigada-648-0203.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "329605d7b1f0560a35fe8c23362f7e3cb0d9039fd5a8c1bb57da6804bedb48fb",
+          "size_bytes": 470
+        }
+      ]
+    },
+    {
+      "id": "ODG-05ec03ae155e31c4a2ba",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07142102",
+        "name": "OŠ „Milisav Nikolić“",
+        "place": "Boževac",
+        "maticni_broj": "07142102"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva — 1777/26",
+      "summary": "Škola je 15.12.2026. potvrdila da je zahtev zaveden 10.12.2026. pod brojem 1777/26. Dostavila je jednu stranu kopije zahteva sa prijemnim pečatom. Tražene informacije nisu dostavljene.",
+      "received_on": "2026-12-15",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-15T13:05:35.960Z",
+      "published_at": "2026-12-15T13:05:35.960Z",
+      "documents": [
+        {
+          "id": "IZV-07142102-bozevac-milisav-nikolic-1777",
+          "title": "Anonimizovani izvod — Potvrda prijema zahteva — 1777/26",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/bozevac-milisav-nikolic-1777.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6e1fc94849407166af5d0431e778b6828333510fa95bb0559f398b615e797022",
+          "size_bytes": 464
+        }
+      ]
+    },
+    {
+      "id": "ODG-4480e3519f87e35ff86f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066817",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Sremska Kamenica",
+        "maticni_broj": "08066817"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 1727",
+      "summary": "Škola navodi da je zahtev zaveden 12.12.2026. pod brojem 1720. Kao razloge za naknadni rok navodi obim dokumentacije i zaštitu podataka o ličnosti. U aktu navodi krajnji rok 22.01.2027. Sadržinski odgovor nije dostavljen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T13:05:35.960Z",
+      "published_at": "2026-12-15T13:05:35.960Z",
+      "documents": [
+        {
+          "id": "IZV-08066817-sremska-kamenica-jovan-jovanovic-zmaj-1727",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka — 1727",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/sremska-kamenica-jovan-jovanovic-zmaj-1727.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c14eecf20490f6628fe2f5e3c9f58f7165d5bb78339e13dae0da60edb64b7c95",
+          "size_bytes": 492
+        }
+      ]
+    },
+    {
+      "id": "ODG-dff973ef2b4bfe7b9e7d",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08012156",
+        "name": "OŠ „Miša Stojković“",
+        "place": "Gaj",
+        "maticni_broj": "08012156"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Prijave dve ekskurzije iz maja 2024.",
+      "summary": "Dostavljena su dva obrasca prijave putovanja iz maja 2024. U prvom su navedeni 85 dece, 6 nastavnog osoblja i 2 autobusa, u drugom 82 dece, 5 nastavnog osoblja i 2 autobusa. Kao organizator i prevoznik navedena je agencija AleNik SDN d.o.o. Vršac. Prijave nisu dokaz realizacije putovanja ni plaćanja. Potpunost ranijeg zahteva se i dalje proverava.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T13:05:35.960Z",
+      "published_at": "2026-12-15T13:05:35.960Z",
+      "documents": [
+        {
+          "id": "IZV-08012156-gaj-misa-stojkovic-prijave-2024",
+          "title": "Anonimizovani izvod — Prijave dve ekskurzije iz maja 2024.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/gaj-misa-stojkovic-prijave-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "53bbfc8bd4f0426e6b040e4f29f15e3938e34d7f05db68209e64b8bd1c248ffb",
+          "size_bytes": 586
         }
       ]
     }
