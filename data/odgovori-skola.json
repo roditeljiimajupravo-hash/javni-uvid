@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T15:06:33.474Z",
+  "updated_at": "2026-12-15T16:07:50.098Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12698,10 +12698,10 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Dostava po predmetu 640 — sportski prostori",
-      "summary": "Škola je 15.12.2026. dostavila dopis 640 i pet tematskih arhiva. Na pregledanim stranama 1–3 od 17 navodi da od osnivanja 1956. učenici koriste opštinsku fiskulturnu salu, udaljenu oko 100 m od škole, bez potpisanog dokumenta o pravnom osnovu korišćenja. Sala nije na popisnim listama škole. Škola navodi da ne poseduje dokumentaciju o ustupanju prostora trećim licima, da zaključavanje i održavanje higijene nisu u njenoj nadležnosti i da nije bilo prijavljenih povreda, šteta i incidenata. Preostalih 14 strana i sadržaj pet arhiva čekaju pregled; potpunost dostave nije utvrđena.",
+      "summary": "Škola je 15.12.2026. dostavila dopis 640 i pet tematskih arhiva. Na pregledanim stranama 1–3 od 17 navodi da od osnivanja 1956. učenici koriste opštinsku fiskulturnu salu, udaljenu oko 100 m od škole, bez potpisanog dokumenta o pravnom osnovu korišćenja. Sala nije na popisnim listama škole. Škola navodi da ne poseduje dokumentaciju o ustupanju prostora trećim licima, da zaključavanje i održavanje higijene nisu u njenoj nadležnosti i da nije bilo prijavljenih povreda, šteta i incidenata. Na dodatno pregledanim stranama 4–8 škola navodi video-nadzor od januara 2024, bez fizičkog obezbeđenja i roditeljskih uplata za obezbeđenje; ugovor 3/23 iznosi 1.327.950 RSD sa PDV-om, uz sredstva AP Vojvodine. Za higijenu navodi telefonsko naručivanje bez ugovora i neposedovanje posebnih evidencija zaliha i potrošnje; navodi 683 učenika i 70 zaposlenih u 2026. U periodu 2021–2026 navodi četiri ekskurzije i dva studijska putovanja. Strane 9–17 i sadržaj pet arhiva čekaju pregled; navodi i isplate nisu nezavisno potvrđeni.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T15:06:33.474Z",
+      "reviewed_at": "2026-12-15T16:07:50.098Z",
       "published_at": "2026-12-15T15:06:33.474Z",
       "documents": [
         {
@@ -12712,6 +12712,15 @@
           "content_kind": "izvod",
           "sha256": "5aa330e116124fd5c8ad34aa25d0a524dc7679bea862f1a0b89130e6eb531ab8",
           "size_bytes": 1469
+        },
+        {
+          "id": "IZV-08170649-640-A16-D1-str4-8",
+          "title": "Anonimizovani izvod — obezbeđenje, higijena i početak ekskurzija, strane 4–8",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/stara-pazova-ets-vuk-karadzic-640-str4-8.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3957cdaf54a2341c63541f0ccd6d16d6b383dcc66cddcde5b541998101a8c842",
+          "size_bytes": 1832
         }
       ]
     }
