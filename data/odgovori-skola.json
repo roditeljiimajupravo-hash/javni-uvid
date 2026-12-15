@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T17:04:29.437Z",
+  "updated_at": "2026-12-15T18:19:49.849Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12800,11 +12800,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Odgovor 1683/26 na zahtev 1535/26",
-      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini.",
+      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini. Ugovor 527-2/24 od 30.04.2024. za higijenu škole i sportske hale navodi planiranu vrednost od 439.087,38 dinara bez PDV-a; ne predstavlja dokaz izvršenih plaćanja.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T16:16:18.758Z",
-      "published_at": "2026-12-15T16:16:18.758Z",
+      "reviewed_at": "2026-12-15T18:19:49.849Z",
+      "published_at": "2026-12-15T18:19:49.849Z",
       "documents": [
         {
           "id": "IZV-07294034-1683-26",
@@ -12814,6 +12814,15 @@
           "content_kind": "izvod",
           "sha256": "5fdc9039e38564167fae2e58fa911e6f48c95a00b54f7d9df0dbda3ed4b318ad",
           "size_bytes": 980
+        },
+        {
+          "id": "IZV-07294034-527-2-24-HIGIJENA",
+          "title": "Ugovor 527-2/24 – higijena 2024, izvod, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/koceljeva-mica-stanojlovic-527-2-24.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a0a5dd945776c4de7486c2c9e3d976f08d6b7a5682bcb69d125f6451db9c67d7",
+          "size_bytes": 847
         }
       ]
     },
@@ -12940,11 +12949,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Obaveštenje 01-3415 i sukcesivna dostava dokumentacije",
-      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni.",
+      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T17:04:29.437Z",
-      "published_at": "2026-12-15T17:04:29.437Z",
+      "reviewed_at": "2026-12-15T18:19:49.849Z",
+      "published_at": "2026-12-15T18:19:49.849Z",
       "documents": [
         {
           "id": "IZV-07166877-01-3415",
@@ -12954,6 +12963,15 @@
           "content_kind": "izvod",
           "sha256": "1a774b0ba28f1423ad9a36a9fb67f742c8ae66fe24627873fcfc9a523a957a52",
           "size_bytes": 1178
+        },
+        {
+          "id": "IZV-07166877-RACUN-290325-08-5558",
+          "title": "Račun za servis video-nadzora 2025. – izvod, str. 1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/cuprija-gimnazija-racun-video-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "73130bf893f092c44709c849ae9724c4000febb4cb4c2f443532e1ec02faabb8",
+          "size_bytes": 558
         }
       ]
     },
@@ -12982,6 +13000,90 @@
           "content_kind": "izvod",
           "sha256": "eb5681898efb300695e8e6f2b322912b92745544c632c9aa5a5205f7c9cf99a0",
           "size_bytes": 872
+        }
+      ]
+    },
+    {
+      "id": "ODG-4c83ad32f3ff2efebb7f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09230408",
+        "name": "Gimnazija i Tehnička škola Vučitrn",
+        "place": "Kosovska Mitrovica",
+        "maticni_broj": "09230408"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-460 o produženju roka",
+      "summary": "Škola je aktom 01-460 od 15.12.2026. obavestila da je zahtev 07-459 zaveden 14.12.2026. i da zbog obima dokumentacije i zaštite podataka produžava rok najduže do 40 dana od prijema zahteva. Tražene informacije o organu upravljanja i zaposlenima ovim aktom nisu dostavljene.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T18:19:49.849Z",
+      "published_at": "2026-12-15T18:19:49.849Z",
+      "documents": [
+        {
+          "id": "IZV-09230408-01-460",
+          "title": "Obaveštenje 01-460 – produženje roka, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/vucitrn-01-460-produzenje.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fdcac30fb7cbc82724680634583e29b2e75316a80ffc0165aa2efd7f6471c835",
+          "size_bytes": 783
+        }
+      ]
+    },
+    {
+      "id": "ODG-1fb3af1b34b37128a11a",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07334206",
+        "name": "OŠ „Dragiša Mihailović“",
+        "place": "Kragujevac",
+        "maticni_broj": "07334206"
+      },
+      "topic": "Higijena u školi",
+      "title": "Dve fakture za higijenu i evidencija izmirenja 2026.",
+      "summary": "U dostavljenom četvorostranom PDF-u nalaze se fakture 270826 i 050326 dobavljača LAF LUX, Kragujevac, na 80.360,58 i 44.734,16 dinara sa PDV-om. Priloženi prikazi evidencije navode izmirenje u punom iznosu 22.09. i 13.03.2026. Fakture sadrže stavke za sapun, toaletni papir i ostalu higijenu; nisu dokaz ukupnih godišnjih rashoda.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T18:19:49.849Z",
+      "published_at": "2026-12-15T18:19:49.849Z",
+      "documents": [
+        {
+          "id": "IZV-07334206-HIGIJENA-RACUNI-2026",
+          "title": "Dve fakture i evidencija izmirenja 2026. – izvod, str. 1–4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kragujevac-dragisa-mihailovic-racuni-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "98666f3b6554fc2a1a187168c1e7f760379cf60a60be728422912a0ab6e020ff",
+          "size_bytes": 959
+        }
+      ]
+    },
+    {
+      "id": "ODG-cd0aa3218352b65ee8bc",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07161271",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Požarevac",
+        "maticni_broj": "07161271"
+      },
+      "topic": "Fizičko-tehničko obezbeđenje",
+      "title": "Ugovor o obezbeđenju 1090 – mesečna naknada",
+      "summary": "Na prve dve strane dostavljenog PDF-a od 12 strana nalazi se ugovor 1090 sa Security Home d.o.o. iz Požarevca. Navodi mesečnu naknadu od 1.250 dinara bez PDV-a, početak 01.12.2025. i neodređeno trajanje. Preostalih deset strana nije pregledano; izvod ne dokazuje izvršene isplate.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T18:19:49.849Z",
+      "published_at": "2026-12-15T18:19:49.849Z",
+      "documents": [
+        {
+          "id": "IZV-07161271-FTO-1090",
+          "title": "Ugovor 1090 – finansijski izvod sa str. 1–2 od 12",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/pozarevac-sveti-sava-fto-1090.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5ff70d1a46b8480b459157e6c6cdd6ec183b927f12402580dfa31cd5b811f76e",
+          "size_bytes": 727
         }
       ]
     }
