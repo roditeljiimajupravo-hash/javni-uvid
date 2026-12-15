@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T18:19:49.849Z",
+  "updated_at": "2026-12-15T19:04:33.239Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12800,11 +12800,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Odgovor 1683/26 na zahtev 1535/26",
-      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini. Ugovor 527-2/24 od 30.04.2024. za higijenu škole i sportske hale navodi planiranu vrednost od 439.087,38 dinara bez PDV-a; ne predstavlja dokaz izvršenih plaćanja.",
+      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini. Ugovor 527-2/24 od 30.04.2024. za higijenu škole i sportske hale navodi planiranu vrednost od 439.087,38 dinara bez PDV-a; ne predstavlja dokaz izvršenih plaćanja. Pregledana je i ponuda STR Đukić od 22.04.2024. (511/24): 268.004,20 RSD sa PDV-om za 25 stavki; WC papir 20 pakovanja ukupno 3.580 RSD, tečni sapun 160 litarskih komada ukupno 16.800 RSD. Ponuđene količine i cene nisu dokaz nabavke ili isplate.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T18:19:49.849Z",
-      "published_at": "2026-12-15T18:19:49.849Z",
+      "reviewed_at": "2026-12-15T19:04:33.239Z",
+      "published_at": "2026-12-15T19:04:33.239Z",
       "documents": [
         {
           "id": "IZV-07294034-1683-26",
@@ -12823,6 +12823,15 @@
           "content_kind": "izvod",
           "sha256": "a0a5dd945776c4de7486c2c9e3d976f08d6b7a5682bcb69d125f6451db9c67d7",
           "size_bytes": 847
+        },
+        {
+          "id": "IZV-07294034-PONUDA-511-24",
+          "title": "Ponuda za higijenu 511/24 – cene i količine, str. 1–3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/koceljeva-mica-stanojlovic-ponuda-511-24.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c3485edab452c19489b02eefadf924f09683fd3b1a8256bf9b259dde7a3d7b48",
+          "size_bytes": 673
         }
       ]
     },
@@ -12949,11 +12958,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Obaveštenje 01-3415 i sukcesivna dostava dokumentacije",
-      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja.",
+      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja. Tri pregledana ugovora sa SC ADA iz 2023, 2025. i 2026. (6/6 strana) potvrđuju ugovoreno korišćenje bez naknade za periode 01.10.2023–01.04.2024, 20.01–31.12.2025. i 19.01–31.12.2026. Ne dokazuju pojedinačne održane termine.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T18:19:49.849Z",
-      "published_at": "2026-12-15T18:19:49.849Z",
+      "reviewed_at": "2026-12-15T19:04:33.239Z",
+      "published_at": "2026-12-15T19:04:33.239Z",
       "documents": [
         {
           "id": "IZV-07166877-01-3415",
@@ -12972,6 +12981,15 @@
           "content_kind": "izvod",
           "sha256": "73130bf893f092c44709c849ae9724c4000febb4cb4c2f443532e1ec02faabb8",
           "size_bytes": 558
+        },
+        {
+          "id": "IZV-07166877-ADA-2023-2026",
+          "title": "Tri ugovora sa SC ADA – korišćenje sale, str. 1–6",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/cuprija-gimnazija-ugovori-ada-2023-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fa0cdd767484765e99a2ba372c154f79f3db95e189bd2516ffbd6704f23a8a8d",
+          "size_bytes": 745
         }
       ]
     },
@@ -12985,12 +13003,12 @@
         "maticni_broj": "07161271"
       },
       "topic": "Ekskurzije i izleti",
-      "title": "Program dvodnevne ekskurzije – planirana realizacija septembra 2025.",
-      "summary": "Program dvodnevne ekskurzije za učenike sedmog razreda iz školske 2024/25. navodi planiranu realizaciju 20–21.09.2025. i cenu od 15.200 dinara, u četiri rate po 3.800 dinara. U cenu su uključene dnevnice nastavnika i vođe puta prema odluci Saveta roditelja, sa porezima i doprinosima, kao i naknada lekaru pratiocu. Iznos pojedinačne dnevnice nije iskazan. Program ne dokazuje realizaciju ni isplatu.",
+      "title": "Program ekskurzije 2025. i odluka o obustavi partije 2022.",
+      "summary": "Program dvodnevne ekskurzije za učenike sedmog razreda iz školske 2024/25. navodi planiranu realizaciju 20–21.09.2025. i cenu od 15.200 dinara, u četiri rate po 3.800 dinara. U cenu su uključene dnevnice nastavnika i vođe puta prema odluci Saveta roditelja, sa porezima i doprinosima, kao i naknada lekaru pratiocu. Iznos pojedinačne dnevnice nije iskazan. Program ne dokazuje realizaciju ni isplatu. Dodatno, odluka 1118 od 11.05.2022. obustavlja partiju 6 za osmi razred (procenjeno 715.000 RSD bez PDV-a); jedina ponuda Arriva Litas iznosila je 600.600 RSD sa PDV-om. Ne predstavlja dokaz realizacije ili plaćanja.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T17:04:29.437Z",
-      "published_at": "2026-12-15T17:04:29.437Z",
+      "reviewed_at": "2026-12-15T19:04:33.239Z",
+      "published_at": "2026-12-15T19:04:33.239Z",
       "documents": [
         {
           "id": "IZV-07161271-PROGRAM-EKSKURZIJE-2025-SEPTEMBAR",
@@ -13000,6 +13018,15 @@
           "content_kind": "izvod",
           "sha256": "eb5681898efb300695e8e6f2b322912b92745544c632c9aa5a5205f7c9cf99a0",
           "size_bytes": 872
+        },
+        {
+          "id": "IZV-07161271-OBUSTAVA-1118-2022",
+          "title": "Odluka 1118 – obustava partije 6, str. 1–3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/pozarevac-sveti-sava-obustava-1118-2022.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "68fb0686b76009fa37f8bc4e309bcec85de85625e9d2596b2cbcc30367fd02e0",
+          "size_bytes": 719
         }
       ]
     },
@@ -13084,6 +13111,62 @@
           "content_kind": "izvod",
           "sha256": "5ff70d1a46b8480b459157e6c6cdd6ec183b927f12402580dfa31cd5b811f76e",
           "size_bytes": 727
+        }
+      ]
+    },
+    {
+      "id": "ODG-643273c649943f499b59",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07334206",
+        "name": "OŠ „Dragiša Mihailović“",
+        "place": "Kragujevac",
+        "maticni_broj": "07334206"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Faktura za ekskurzije 2023. i evidencija izmirenja",
+      "summary": "Faktura 130582 od 30.06.2023. dobavljača Balkanik Export-Import d.o.o. za razrede I–VII iznosi 1.272.360 RSD. Priložena evidencija navodi izmirenje u punom iznosu istog dana. Pregledane su obe strane PDF-a; drugi prateći dokument čeka pregled. Evidencija nije nezavisna bankarska potvrda.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T19:04:33.239Z",
+      "published_at": "2026-12-15T19:04:33.239Z",
+      "documents": [
+        {
+          "id": "IZV-07334206-130582-2023",
+          "title": "Faktura 130582 i evidencija izmirenja, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kragujevac-dragisa-mihailovic-ekskurzije-racun-130582.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9ae86a6857e1e8ed0655b8630f834f7df377c0bbcdc708131eca9a0e4dab572f",
+          "size_bytes": 665
+        }
+      ]
+    },
+    {
+      "id": "ODG-a5de3dac6edc69c7217b",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07138814",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Vranje",
+        "maticni_broj": "07138814"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Ugovor za ekskurziju prvog razreda 2025/26",
+      "summary": "Na prve dve od 28 strana paketa ugovora za 2025/26, partija 1 sa Scorpio Tours d.o.o. navodi 3.990 RSD sa PDV-om po učeniku za jednodnevnu ekskurziju prvog razreda, okvirno 84 učenika i četiri učitelja. Cena uključuje prateće troškove, plaćanje samo za učenike koji su išli. Preostalih 26 strana i paket 2026/27 čekaju pregled; ugovor nije dokaz realizacije ili plaćanja.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T19:04:33.239Z",
+      "published_at": "2026-12-15T19:04:33.239Z",
+      "documents": [
+        {
+          "id": "IZV-07138814-EKSKURZIJA-2026-P1",
+          "title": "Ugovor za ekskurziju prvog razreda – izvod, str. 1–2 od 28",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/vranje-jjz-ekskurzija-2026-partija-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "14bbc1a0205c2b8b19fcda1967cac64aa69ebc250b8a932d30f55ac72f3144a2",
+          "size_bytes": 823
         }
       ]
     }
