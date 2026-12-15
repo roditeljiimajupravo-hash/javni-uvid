@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:02:36.684Z",
+  "updated_at": "2026-12-15T08:12:44.553Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -10720,11 +10720,11 @@
       },
       "topic": "Dokumentacija o radu škole",
       "title": "Delimičan odgovor na zahtev broj 943/1",
-      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine. Dodat je izvod iz rešenja RGZ od 23.02.2017. o upisu javne svojine Grada i prava korišćenja škole na pet objekata; današnje stanje katastra nije provereno. Dodat je izvod iz deset strana rasporeda fizičkog vaspitanja za pet školskih godina, koji ne potvrđuje realizovane termine ni naplatu.",
+      "summary": "Škola je 14. decembra dostavila akt 01-943/2 i prateće dokumente za oblasti A i B zahteva od 6. novembra. Primljeno je ukupno 11 datoteka, uključujući akt. Za oblasti C, D i E čeka se nastavak. Prema aktu, fiskulturna sala izdaje se od 2024, a prihodi se uplaćuju u budžet Grada Valjeva. Škola navodi da ne vodi evidenciju stvarno održanih i otkazanih termina i da nije angažovala spoljnog pružaoca FTO. Izvod iz akta je dodat; prateći dokumenti se pregledaju odvojeno. Dodat je i izvod iz dopisa Skupštine grada o dostavi rešenja o početnoj ceni zakupa sala; ostali dokumenti pregledaju se odvojeno. Dodat je izvod iz samog rešenja 361-22/2022-08: početna cena za ovu školu iznosi 1.200 dinara po satu; izvod obuhvata svih šest škola iz rešenja. To nije dokaz stvarno naplaćene zakupnine. Dodat je izvod iz rešenja RGZ od 23.02.2017. o upisu javne svojine Grada i prava korišćenja škole na pet objekata; današnje stanje katastra nije provereno. Dodat je izvod iz deset strana rasporeda fizičkog vaspitanja za pet školskih godina, koji ne potvrđuje realizovane termine ni naplatu. Popisna lista sa stanjem na 31.12.2023. na prvoj strani navodi veliku salu od 254 m² i malu salu od 83 m²; nije dokaz današnjeg stanja. Preostalih 26 strana PDF-a čeka pregled.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T18:11:48.234Z",
-      "published_at": "2026-12-14T18:11:48.234Z",
+      "reviewed_at": "2026-12-15T08:12:44.553Z",
+      "published_at": "2026-12-15T08:12:44.553Z",
       "documents": [
         {
           "id": "IZV-07096984-01-943-2",
@@ -10770,6 +10770,15 @@
           "content_kind": "izvod",
           "sha256": "daa73af19701d3ad51417de9b012145f7fe1fd615a8142c8b4d5c3930d3b7709",
           "size_bytes": 564
+        },
+        {
+          "id": "IZV-07096984-POPIS-2023-STR1",
+          "title": "Popisna lista sportskih prostora, 31.12.2023. (str. 1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/valjevo-andra-savcic-popis-2023-str1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1dbf0ee1eac393b18476c38454e8f83968c14262e497a6405919b4cdceb598eb",
+          "size_bytes": 397
         }
       ]
     },
@@ -10914,11 +10923,11 @@
       },
       "topic": "Ekskurzije, nastava u prirodi i donacije",
       "title": "Dokumentacija o ekskurzijama, nastavi u prirodi i donacijama",
-      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu. Dodat je izvod iz ugovora br. 33/2025 i tri ponude za matursku ekskurziju 2025, sa cenama 175, 195 i 205 EUR po osobi. Spisak učenika nije objavljen. Dodat je izvod iz ugovora i programa maturske ekskurzije 2024: ugovorena cena 175 EUR, dok program za isti oktobarski termin navodi 185 EUR; stvarno plaćanje nije utvrđeno.",
+      "summary": "Za zahtev 110/2026 od 17. novembra škola je dostavila akt 150/26 sa pratećom dokumentacijom. Među šest primljenih datoteka su odgovor i dokumenti o ekskurzijama, nastavi u prirodi i donacijama. Pregled svih delova dostave je u toku. Pregled akta 150/26 i kartica hemijskih sredstava pokazuje da škola navodi da nema FTO, da ne izdaje halu trećima i da je 2024. primila donaciju od 1.000.000 dinara. Za 2024. u dostavljenom PDF-u kartica je za knjige u biblioteci, a ne za sredstva za čišćenje; iznos za čišćenje postoji u aktu, ne na toj kartici. Izvodi iz ova dva dokumenta su dodati; ostali prilozi ostaju na pregledu. Dodat je izvod iz ugovora br. 33/2025 i tri ponude za matursku ekskurziju 2025, sa cenama 175, 195 i 205 EUR po osobi. Spisak učenika nije objavljen. Dodat je izvod iz ugovora i programa maturske ekskurzije 2024: ugovorena cena 175 EUR, dok program za isti oktobarski termin navodi 185 EUR; stvarno plaćanje nije utvrđeno. Ugovor 36/2022 od 10.05.2022. navodi cenu aranžmana maturske ekskurzije od 115 EUR bez prevoza i naknade za brigu o deci, uz avans 60%. Pregledana prva od šest strana; realizacija i plaćanje nisu utvrđeni.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T18:11:48.234Z",
-      "published_at": "2026-12-14T18:11:48.234Z",
+      "reviewed_at": "2026-12-15T08:12:44.553Z",
+      "published_at": "2026-12-15T08:12:44.553Z",
       "documents": [
         {
           "id": "IZV-09022023-priluzje-426811",
@@ -10955,6 +10964,15 @@
           "content_kind": "izvod",
           "sha256": "eaf3b06447b318f60b2c0d2b0ff659823c76c52b056f94454e6b1595219b8e6c",
           "size_bytes": 847
+        },
+        {
+          "id": "IZV-09022023-EKSKURZIJA-36-2022",
+          "title": "Maturska ekskurzija 2022 — ugovor 36/2022 (str. 1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/priluzje-vuk-karadzic-ekskurzija-2022-ugovor.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "55b1d35fd87fe242b35a2d90ee473c66d654c0274a25f275edd90870910b342b",
+          "size_bytes": 651
         }
       ]
     },
@@ -11245,11 +11263,11 @@
       },
       "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
       "title": "Akt 1258 i dokumentacija o radu škole",
-      "summary": "Škola je 14. decembra odgovorila na zahtev od 5. novembra. Uz akt 1258 od pet strana dostavila je elektronsku dokumentaciju. Popisano je 85 datoteka. Provera koje su tačke zahteva time pokrivene još traje. Dodat je izvod iz svih pet strana akta 1258, sa brojevima odluka o nabavkama higijene za 2020–2026, navodima o tehničkoj zaštiti, ekskurzijama i popisom pet ugovora o donacijama. Pregled pratećih datoteka ostaje otvoren.",
+      "summary": "Škola je 14. decembra odgovorila na zahtev od 5. novembra. Uz akt 1258 od pet strana dostavila je elektronsku dokumentaciju. Popisano je 85 datoteka. Provera koje su tačke zahteva time pokrivene još traje. Dodat je izvod iz svih pet strana akta 1258, sa brojevima odluka o nabavkama higijene za 2020–2026, navodima o tehničkoj zaštiti, ekskurzijama i popisom pet ugovora o donacijama. Pregled pratećih datoteka ostaje otvoren. Finansijski plan za 2023, br. 254 od 29.08.2022, na str. 1–2 planira 500.000 dinara za materijale za čistoću (426811) i ukupne tekuće rashode od 18.170.000 dinara; plan nije dokaz izvršenja. Str. 3–6 čekaju pregled.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T17:09:14.411Z",
-      "published_at": "2026-12-14T17:09:14.411Z",
+      "reviewed_at": "2026-12-15T08:12:44.553Z",
+      "published_at": "2026-12-15T08:12:44.553Z",
       "documents": [
         {
           "id": "IZV-08012504-1258",
@@ -11259,6 +11277,15 @@
           "content_kind": "izvod",
           "sha256": "6a7bc8955db1efa0af101b958fb273be2d2c5550161b905c97e3ec33e33c7f0e",
           "size_bytes": 1527
+        },
+        {
+          "id": "IZV-08012504-FIN-PLAN-2023-STR1-2",
+          "title": "Finansijski plan za 2023. godinu (str. 1–2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kovin-djura-jaksic-fin-plan-2023-str1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "41c467ce8715ce19ceb88dc9a938f491653c355f28e2f26f8c3bcc42b90ca7be",
+          "size_bytes": 602
         }
       ]
     },
@@ -11431,12 +11458,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Delimičan odgovor i termini za uvid u Skorenovcu",
-      "summary": "Škola je zahtev o školskom odboru i zaposlenima zavela 10. decembra pod brojem 646/26. Navodi da ima deo podataka o odboru i da nema podatke o obrazovanju članova iz reda roditelja i lokalne samouprave. Uvid je ponudila 15, 16. i 17. decembra od 7 do 13 časova. Odgovor o zaposlenima još se proverava.",
+      "summary": "Škola je zahtev o školskom odboru i zaposlenima zavela 10. decembra pod brojem 646/26. Navodi da ima deo podataka o odboru i da nema podatke o obrazovanju članova iz reda roditelja i lokalne samouprave. Uvid je ponudila 15, 16. i 17. decembra od 7 do 13 časova. Odgovor o zaposlenima još se proverava. Dostupan je izvod iz celog dopisa 655/2026 od 14.12.2026, koji se odnosi na tačku 1 zahteva. Skenirana dokumenta najavljena su u nastavku mejla; njihova sadržina nije potvrđena ovim dopisom.",
       "received_on": "2026-12-14",
       "status": "delimicno",
-      "reviewed_at": "2026-12-14T11:32:14Z",
-      "published_at": "2026-12-14T11:32:14Z",
-      "documents": []
+      "reviewed_at": "2026-12-15T08:12:44.553Z",
+      "published_at": "2026-12-15T08:12:44.553Z",
+      "documents": [
+        {
+          "id": "IZV-08012172-AKT-655-2026",
+          "title": "Redigovani izvod dopisa 655/2026 od 14.12.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/skorenovac-zarko-zrenjanin-akt-655-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7fcbcc8f171d2900264ee4ddfab1ec97219d472ab9694bd99896acd195ceea67",
+          "size_bytes": 602
+        }
+      ]
     },
     {
       "id": "ODG-244810ad1eae50a9bafe",
@@ -11539,12 +11576,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Škola u Horgošu dostavila odgovor i dokumentaciju",
-      "summary": "Škola je 14. decembra 2026. dostavila akt 02-469/2026 u vezi sa zahtevom 02-468/2026. Odgovor obuhvata podatke o školskom odboru, zaposlenima i pravilima sistematizacije. Potpunost dostave po pojedinačnim tačkama još se proverava.",
+      "summary": "Škola je 14. decembra 2026. dostavila akt 02-469/2026 u vezi sa zahtevom 02-468/2026. Odgovor obuhvata podatke o školskom odboru, zaposlenima i pravilima sistematizacije. Potpunost dostave po pojedinačnim tačkama još se proverava. U aktu 02-469/2026 škola navodi da ima dokaze o stručnoj spremi samo za članove školskog odbora zaposlene u školi. Najavljuje tabele, rešenja, diplome, potvrde o stručnom ispitu ili licence i pravilnik o sistematizaciji 2026/27; pregled tih priloga ostaje otvoren.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T11:32:14Z",
-      "published_at": "2026-12-14T11:32:14Z",
-      "documents": []
+      "reviewed_at": "2026-12-15T08:12:44.553Z",
+      "published_at": "2026-12-15T08:12:44.553Z",
+      "documents": [
+        {
+          "id": "IZV-08025398-AKT-02-469-2026",
+          "title": "Redigovani izvod dopisa 02-469/2026 od 14.12.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/horgos-karolina-karas-akt-02-469-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8a226e39129e3ac427623e4e3d8bf1f448d31e7fb393ac8454ecdc70638084c9",
+          "size_bytes": 770
+        }
+      ]
     },
     {
       "id": "ODG-cbe5c279ac15f10da3f1",
