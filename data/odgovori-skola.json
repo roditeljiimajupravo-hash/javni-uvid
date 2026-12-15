@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T16:16:18.758Z",
+  "updated_at": "2026-12-15T17:04:29.437Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12842,6 +12842,146 @@
           "content_kind": "izvod",
           "sha256": "274820b0c9048e5c7c34f6cf4a28861607a26358bc61c3fc4aa12f2deb4c6cd8",
           "size_bytes": 1395
+        }
+      ]
+    },
+    {
+      "id": "ODG-ea3ee5bbd92c161e77ca",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07140509",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Vladičin Han",
+        "maticni_broj": "07140509"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Specifikacija javnih nabavki – predmet 1774/2026, oblast D",
+      "summary": "Škola je u nastavku postupanja po zahtevu 1774 od 06.11.2026. dostavila specifikaciju sedam postupaka javnih nabavki za ekskurzije i izlete, sa oznakama postupaka i datumima objava. Specifikacija navodi i obustave pojedinih partija te izmenu uslova polise osiguranja u JN 6/2025. Ne predstavlja popis svih traženih spisa; preostala dokumentacija čeka dostavu i pregled.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T17:04:29.437Z",
+      "published_at": "2026-12-15T17:04:29.437Z",
+      "documents": [
+        {
+          "id": "IZV-07140509-1774-SPECIFIKACIJA-D",
+          "title": "Specifikacija javnih objava za ekskurzije – izvod sa str. 1–5",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/vladicin-han-branko-radicevic-1774-oblast-d.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a26a8f9195081e05b3eae09f383aba6af50228c8af4ef249141a2d9445f06155",
+          "size_bytes": 1287
+        }
+      ]
+    },
+    {
+      "id": "ODG-1d166a8c9b9514b09ccb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07151250",
+        "name": "Trgovinsko-ugostiteljska škola „Toza Dragović“",
+        "place": "Kragujevac",
+        "maticni_broj": "07151250"
+      },
+      "topic": "Dostava dokumentacije i obračun troškova",
+      "title": "Obaveštenje 2064 – zahtev za depozit od 18.375 dinara",
+      "summary": "U aktu 2064 od 15.12.2026. škola navodi da popis obuhvata 1.225 papirnih strana. Obračunala je 36.750 dinara po ceni od 30 dinara po strani, uz zahtev za depozit od 18.375 dinara u roku od osam dana od prijema. Navodi i mogućnost besplatnog uvida. Dokumentacija nije dostavljena ovim aktom; osnov naplate nije nezavisno utvrđen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T17:04:29.437Z",
+      "published_at": "2026-12-15T17:04:29.437Z",
+      "documents": [
+        {
+          "id": "IZV-07151250-2064-DEPOZIT",
+          "title": "Obaveštenje 2064 – obračun troškova i depozita, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/kragujevac-toza-dragovic-2064-depozit.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "120ed4e91e12b7ff93da2237f5973e9caf1de9ff8a4fd278ce1f1621ad9822ec",
+          "size_bytes": 977
+        }
+      ]
+    },
+    {
+      "id": "ODG-fdc025018356e6894e2c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174659",
+        "name": "Prva niška gimnazija „Stevan Sremac“",
+        "place": "Niš",
+        "maticni_broj": "07174659"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-1576 o produženju roka",
+      "summary": "Škola navodi da je zahtev primljen 11.12.2026. i zaveden 15.12.2026. pod brojem 01-1575. Zbog obima dokumentacije, procene pristupa, zaštite ličnih podataka i skeniranja najavljuje postupanje najkasnije do 20.01.2027. Sadržinski odgovor nije dostavljen.",
+      "received_on": "2026-12-15",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-15T17:04:29.437Z",
+      "published_at": "2026-12-15T17:04:29.437Z",
+      "documents": [
+        {
+          "id": "IZV-07174659-01-1576-PRODUZENJE",
+          "title": "Obaveštenje 01-1576 – naknadni rok, str. 1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/nis-stevan-sremac-01-1576.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "02b0055648278645cf96b04e0332210e7af2af0d12a81c324c7b730cd70874c3",
+          "size_bytes": 905
+        }
+      ]
+    },
+    {
+      "id": "ODG-ebcad9f0dc3546a70ad2",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07166877",
+        "name": "Gimnazija",
+        "place": "Ćuprija",
+        "maticni_broj": "07166877"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje 01-3415 i sukcesivna dostava dokumentacije",
+      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T17:04:29.437Z",
+      "published_at": "2026-12-15T17:04:29.437Z",
+      "documents": [
+        {
+          "id": "IZV-07166877-01-3415",
+          "title": "Obaveštenje 01-3415 – oblasti A–E, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/cuprija-gimnazija-01-3415.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1a774b0ba28f1423ad9a36a9fb67f742c8ae66fe24627873fcfc9a523a957a52",
+          "size_bytes": 1178
+        }
+      ]
+    },
+    {
+      "id": "ODG-73e04c3c8f3745afb1c2",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07161271",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Požarevac",
+        "maticni_broj": "07161271"
+      },
+      "topic": "Ekskurzije i izleti",
+      "title": "Program dvodnevne ekskurzije – planirana realizacija septembra 2025.",
+      "summary": "Program dvodnevne ekskurzije za učenike sedmog razreda iz školske 2024/25. navodi planiranu realizaciju 20–21.09.2025. i cenu od 15.200 dinara, u četiri rate po 3.800 dinara. U cenu su uključene dnevnice nastavnika i vođe puta prema odluci Saveta roditelja, sa porezima i doprinosima, kao i naknada lekaru pratiocu. Iznos pojedinačne dnevnice nije iskazan. Program ne dokazuje realizaciju ni isplatu.",
+      "received_on": "2026-12-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-15T17:04:29.437Z",
+      "published_at": "2026-12-15T17:04:29.437Z",
+      "documents": [
+        {
+          "id": "IZV-07161271-PROGRAM-EKSKURZIJE-2025-SEPTEMBAR",
+          "title": "Program ekskurzije – cena i uslovi, str. 1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-15/pozarevac-sveti-sava-program-ekskurzije-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "eb5681898efb300695e8e6f2b322912b92745544c632c9aa5a5205f7c9cf99a0",
+          "size_bytes": 872
         }
       ]
     }
