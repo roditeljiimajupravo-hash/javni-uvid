@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:09:26.616Z",
+  "updated_at": "2026-12-16T14:07:16.300Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,42 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-b05487fdf1dedf89edac",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07347332",
+        "name": "Osnovna muzička škola „Petar Ilić“",
+        "place": "Aranđelovac",
+        "maticni_broj": "07347332"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 0105-735",
+      "summary": "Dopis 0105-735 od 16.12.2026. odnosi se na zahtev primljen i zaveden 09.12.2026. pod brojem 0105-729. Škola zbog obima dokumentacije i redovnih poslova određuje naknadni rok do 18.01.2027. Najavljuje naknadni obračun eventualnih nužnih troškova i obaveštenje ako utvrdi obavezu depozita; iznos nije određen. Pregledane obe strane dopisa. Traženi podaci još nisu dostavljeni. Objavljen samo anonimizovani sažetak.",
+      "received_on": "2026-12-16",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-16T14:07:16.300Z",
+      "published_at": "2026-12-16T14:07:16.300Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f95fcfc5d06666bcd497",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174446",
+        "name": "OŠ „Kralj Petar I“",
+        "place": "Niš (Palilula)",
+        "maticni_broj": "07174446"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema zahteva — 01/1091-1",
+      "summary": "Škola je 16.12.2026. potvrdila prijem zahteva za podatke o školskom odboru i zaposlenima, zavedenog pod brojem 01/1091-1. Traženi podaci i dokumentacija nisu dostavljeni.",
+      "received_on": "2026-12-16",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-16T14:07:16.300Z",
+      "published_at": "2026-12-16T14:07:16.300Z",
+      "documents": []
+    },
     {
       "id": "ODG-4f261a0f5e9048950ccb",
       "campaign_id": "RIP-SO-ZAP-20261209",
