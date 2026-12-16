@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T10:04:45.187Z",
+  "updated_at": "2026-12-16T11:05:00Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 6,
+      "confirmed_responses": 7,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,62 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-4f261a0f5e9048950ccb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07114893",
+        "name": "OŠ „Boško Đuričić“",
+        "place": "Jagodina",
+        "maticni_broj": "07114893"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava dokumentacije — dopis 1342",
+      "summary": "Škola je 16.12.2026. dostavila dopis 1342 i šest pratećih datoteka. U dopisu navodi da dostavlja rešenje o sastavu školskog odbora, tabele o obrazovanju članova i zaposlenih i pravilnik o sistematizaciji. Ponuđen je i neposredan uvid od 7 do 14 časova. Pregledan je dopis u celosti; prateće datoteke čekaju pregled i zaštitu ličnih podataka. Potpunost i kvalifikacije nisu ocenjene.",
+      "received_on": "2026-12-16",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-16T11:05:00Z",
+      "published_at": "2026-12-16T11:05:00Z",
+      "documents": [
+        {
+          "id": "IZV-07114893-SO-1342-20261216",
+          "title": "Dopis 1342 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/jagodina-bosko-djuricic-1342-20261216.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a50b077ddd145fd0b2e0593bb76254043e5e72632fbc18c83dc6040661d57bb3",
+          "size_bytes": 769
+        }
+      ]
+    },
+    {
+      "id": "ODG-4abcaf2e02d320cd9b53",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07100957",
+        "name": "Šumarska škola",
+        "place": "Kraljevo",
+        "maticni_broj": "07100957"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — predmet 2675",
+      "summary": "Škola je 16.12.2026. obavestila da, zbog obima i složenosti prikupljanja i pregleda građe i potrebe za zaštitom podataka o ličnosti, određuje naknadni rok do 19.01.2027. Zahtev je zaveden 10.12.2026. pod brojem 2675. Pregledane su obe strane obaveštenja. Traženi podaci još nisu dostavljeni.",
+      "received_on": "2026-12-16",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-16T11:05:00Z",
+      "published_at": "2026-12-16T11:05:00Z",
+      "documents": [
+        {
+          "id": "IZV-07100957-SO-2675-20261216",
+          "title": "Obaveštenje o produženju roka — anonimizovani izvod, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/kraljevo-sumarska-2675-20261216.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "32441995b1034cccd787ce35a1ac64f610e34656d7d5130ff0fa14266f3fceb5",
+          "size_bytes": 936
+        }
+      ]
+    },
     {
       "id": "ODG-ec5b96b0719b3fb2e92b",
       "campaign_id": null,
