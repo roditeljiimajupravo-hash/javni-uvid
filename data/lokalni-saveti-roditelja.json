@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-15T08:34:00Z",
+  "updated_at": "2026-12-16T08:36:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -41,12 +41,20 @@
       "sent_at": "2026-12-09T17:26:54.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80071.html",
       "id": "jls:80071",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Odgovor Skupštine opštine 16.12.2026 — pregledani javni sažetak",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/backa-topola-odgovor-2026-12-16.html",
+          "received_on": "2026-12-16"
+        }
+      ],
+      "note": "Odgovor 16.12.2026. obuhvata svih deset tačaka; opština potvrđuje da poslednje tri godine nije održana nijedna sednica, nema zapisnika, planova, poslovnika, programa, izveštaja ni predloga mera. Nema posebno iskazanih budžetskih sredstava. Tri rešenja o imenovanju doneta 20.12.2024, 18.12.2025. i 15.12.2026; novi mandat počinje 26.12.2026. ZIP sa 26 PDF dokumenata sačuvan privatno; pojedinačni predlozi još nisu u celini pregledani. Tačan datum prijema zahteva nije utvrđen; potpunost se još proverava.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-16"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80241",
