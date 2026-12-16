@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T22:06:36.595Z",
+  "updated_at": "2026-12-16T00:07:18.118Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -12707,11 +12707,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Dostava po predmetu 640 — sportski prostori",
-      "summary": "Škola je 15.12.2026. dostavila dopis 640 i pet tematskih arhiva. Na pregledanim stranama 1–3 od 17 navodi da od osnivanja 1956. učenici koriste opštinsku fiskulturnu salu, udaljenu oko 100 m od škole, bez potpisanog dokumenta o pravnom osnovu korišćenja. Sala nije na popisnim listama škole. Škola navodi da ne poseduje dokumentaciju o ustupanju prostora trećim licima, da zaključavanje i održavanje higijene nisu u njenoj nadležnosti i da nije bilo prijavljenih povreda, šteta i incidenata. Na dodatno pregledanim stranama 4–8 škola navodi video-nadzor od januara 2024, bez fizičkog obezbeđenja i roditeljskih uplata za obezbeđenje; ugovor 3/23 iznosi 1.327.950 RSD sa PDV-om, uz sredstva AP Vojvodine. Za higijenu navodi telefonsko naručivanje bez ugovora i neposedovanje posebnih evidencija zaliha i potrošnje; navodi 683 učenika i 70 zaposlenih u 2026. U periodu 2021–2026 navodi četiri ekskurzije i dva studijska putovanja. Na stranama 9–10 škola navodi procenjene vrednosti postupaka za Italiju: 5.000.000 RSD za prvi i ponovljeni postupak 2023, 3.780.000 RSD 2024. i 8.800.000 RSD 2025; Budimpešta 2025. procenjeno 4.000.000 RSD. Prvi postupak 2023. obustavljen zbog izostanka ponuda; Zlatibor 2025. prema školi nije realizovan zbog nedovoljnog broja učenika. Strane 11–17 i sadržaj pet arhiva čekaju pregled; navodi i isplate nisu nezavisno potvrđeni.",
+      "summary": "Škola je 15.12.2026. dostavila dopis 640 i pet tematskih arhiva. Na pregledanim stranama 1–3 od 17 navodi da od osnivanja 1956. učenici koriste opštinsku fiskulturnu salu, udaljenu oko 100 m od škole, bez potpisanog dokumenta o pravnom osnovu korišćenja. Sala nije na popisnim listama škole. Škola navodi da ne poseduje dokumentaciju o ustupanju prostora trećim licima, da zaključavanje i održavanje higijene nisu u njenoj nadležnosti i da nije bilo prijavljenih povreda, šteta i incidenata. Na dodatno pregledanim stranama 4–8 škola navodi video-nadzor od januara 2024, bez fizičkog obezbeđenja i roditeljskih uplata za obezbeđenje; ugovor 3/23 iznosi 1.327.950 RSD sa PDV-om, uz sredstva AP Vojvodine. Za higijenu navodi telefonsko naručivanje bez ugovora i neposedovanje posebnih evidencija zaliha i potrošnje; navodi 683 učenika i 70 zaposlenih u 2026. U periodu 2021–2026 navodi četiri ekskurzije i dva studijska putovanja. Na stranama 9–10 škola navodi procenjene vrednosti postupaka za Italiju: 5.000.000 RSD za prvi i ponovljeni postupak 2023, 3.780.000 RSD 2024. i 8.800.000 RSD 2025; Budimpešta 2025. procenjeno 4.000.000 RSD. Prvi postupak 2023. obustavljen zbog izostanka ponuda; Zlatibor 2025. prema školi nije realizovan zbog nedovoljnog broja učenika. Navodi i isplate nisu nezavisno potvrđeni. Na stranama 11–12 škola navodi procenu za Italiju 2026. od 10.735.000 RSD i ugovorenu vrednost 6.540.750 RSD sa PDV-om, za Italiju 2025. ugovoreno 6.929.550 RSD, a za Zlatibor 2025. ugovoreno 8.971.200 RSD uz navod da nije realizovan. Iznosi i ponuđači za ostale postupke navedeni su u izvodu. Strane 13–17 i pet arhiva ostaju otvoreni.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T21:16:25.174Z",
-      "published_at": "2026-12-15T21:16:25.174Z",
+      "reviewed_at": "2026-12-16T00:07:18.118Z",
+      "published_at": "2026-12-16T00:07:18.118Z",
       "documents": [
         {
           "id": "IZV-08170649-640-A1-A15",
@@ -12739,6 +12739,15 @@
           "content_kind": "izvod",
           "sha256": "36b7786527c98a35203ba0da8491dda5d624d5833323db0bf1ce80b9eeeac870",
           "size_bytes": 1101
+        },
+        {
+          "id": "IZV-08170649-640-D5-STR11-12",
+          "title": "Dopis 640 – procenjene i ugovorene vrednosti ekskurzija, str. 11–12",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/stara-pazova-ets-vuk-karadzic-640-str11-12.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "aaca9293ea64ab331efbd726c42865edbceba5e0e13a69a52c6321fa7c12fb6c",
+          "size_bytes": 984
         }
       ]
     },
@@ -12809,11 +12818,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Odgovor 1683/26 na zahtev 1535/26",
-      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini. Ugovor 527-2/24 od 30.04.2024. za higijenu škole i sportske hale navodi planiranu vrednost od 439.087,38 dinara bez PDV-a; ne predstavlja dokaz izvršenih plaćanja. Pregledana je i ponuda STR Đukić od 22.04.2024. (511/24): 268.004,20 RSD sa PDV-om za 25 stavki; WC papir 20 pakovanja ukupno 3.580 RSD, tečni sapun 160 litarskih komada ukupno 16.800 RSD. Ponuđene količine i cene nisu dokaz nabavke ili isplate. Ponuda za 2026. (277/26, dve strane) navodi 250.554,20 RSD sa PDV-om za 25 stavki, 20 pakovanja WC papira ukupno 5.300 RSD i 160 litarskih komada sapuna ukupno 15.200 RSD. To su ponuđene, ne potvrđene isplaćene vrednosti.",
+      "summary": "Dopis 1683/26 od 14.12.2026. navodi da škola raspolaže sportskom halom za nastavu, a ne poseduje dokumentaciju za ostale tražene tačke o sportskim prostorima. Od 01.09.2023. nije imala organizovano ili ugovoreno FTO. Za higijenu i ekskurzije dokumentaciju dostavlja sukcesivno. Navodi da od 28.10.2021. do 28.10.2026. nije imala prihode od donacija. Prateći paketi nisu pregledani u celini. Ugovor 527-2/24 od 30.04.2024. za higijenu škole i sportske hale navodi planiranu vrednost od 439.087,38 dinara bez PDV-a; ne predstavlja dokaz izvršenih plaćanja. Pregledana je i ponuda STR Đukić od 22.04.2024. (511/24): 268.004,20 RSD sa PDV-om za 25 stavki; WC papir 20 pakovanja ukupno 3.580 RSD, tečni sapun 160 litarskih komada ukupno 16.800 RSD. Ponuđene količine i cene nisu dokaz nabavke ili isplate. Ponuda za 2026. (277/26, dve strane) navodi 250.554,20 RSD sa PDV-om za 25 stavki, 20 pakovanja WC papira ukupno 5.300 RSD i 160 litarskih komada sapuna ukupno 15.200 RSD. To su ponuđene, ne potvrđene isplaćene vrednosti. Ugovor 330/26 od 20.03.2026. sa STR Đukić (2/2 strane) predviđa sukcesivnu isporuku do 31.12.2026, planiranu vrednost 666.640 RSD bez PDV-a i plaćanje po fakturama u roku od 30 dana. Planirana vrednost nije dokaz plaćanja niti neposredno uporediva sa ukupnim iznosom pojedinačne ponude.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T20:08:00.471Z",
-      "published_at": "2026-12-15T20:08:00.471Z",
+      "reviewed_at": "2026-12-16T00:07:18.118Z",
+      "published_at": "2026-12-16T00:07:18.118Z",
       "documents": [
         {
           "id": "IZV-07294034-1683-26",
@@ -12850,6 +12859,15 @@
           "content_kind": "izvod",
           "sha256": "f50b767e232ab1ef7682503cfba27dbb8ce3a0a3632a9360c974ffb1ed5ec1a7",
           "size_bytes": 712
+        },
+        {
+          "id": "IZV-07294034-330-26-HIGIJENA",
+          "title": "Ugovor 330/26 – higijena 2026, str. 1–2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/koceljeva-mica-stanojlovic-330-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8f93c18dd21f2f222e167d05144fbeffd2baa828f8ac33326c6ba7d2388cdf65",
+          "size_bytes": 886
         }
       ]
     },
@@ -12976,11 +12994,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Obaveštenje 01-3415 i sukcesivna dostava dokumentacije",
-      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja. Tri pregledana ugovora sa SC ADA iz 2023, 2025. i 2026. (6/6 strana) potvrđuju ugovoreno korišćenje bez naknade za periode 01.10.2023–01.04.2024, 20.01–31.12.2025. i 19.01–31.12.2026. Ne dokazuju pojedinačne održane termine. Odluka 01-2435 od 14.10.2024. o nabavci servisa video-nadzora bez sprovođenja postupka navodi procenjenu vrednost 56.570 RSD bez PDV-a i 67.880 RSD sa PDV-om. Na dodatno pregledanim stranama 2–8 zapisnik 01-2475 navodi jedan odgovor na tri poziva. Narudžbenica 01-2476 i faktura 2024-104 od 04.11.2024. iznose 41.600 RSD bez PDV-a odnosno 49.920 RSD sa PDV-om. Svih osam strana paketa sada je obuhvaćeno pregledom; faktura nije dokaz izvršene isplate. Dodatno je pregledana odluka 01-1603 od 10.10.2023. za servis video-nadzora: procena 52.000 RSD bez PDV-a, odnosno 62.400 RSD sa PDV-om, finansiranje iz finansijskog plana škole i budžeta opštine. Pregledane strane 1–2 od 16 novog paketa; strane 3–16 ostaju otvorene. Odluka nije dokaz realizacije ili isplate.",
+      "summary": "U aktu 01-3415 od 14.12.2026. Gimnazija navodi da nema sopstvenu fiskulturnu salu i da koristi sportsku halu Ada bez novčane naknade. Navodi sistem video-nadzora sa 20 kamera, nabavke higijenskih sredstava u prvom kvartalu i da 2021. zbog pandemije nije organizovala ekskurzije. Dostavlja dokumentaciju u više poruka; obim i potpunost pojedinačnih priloga još nisu utvrđeni. Dodatno je pregledana faktura za servis video-nadzora od 21.08.2025. na 31.800 dinara sa PDV-om; nije dokaz plaćanja. Tri pregledana ugovora sa SC ADA iz 2023, 2025. i 2026. (6/6 strana) potvrđuju ugovoreno korišćenje bez naknade za periode 01.10.2023–01.04.2024, 20.01–31.12.2025. i 19.01–31.12.2026. Ne dokazuju pojedinačne održane termine. Odluka 01-2435 od 14.10.2024. o nabavci servisa video-nadzora bez sprovođenja postupka navodi procenjenu vrednost 56.570 RSD bez PDV-a i 67.880 RSD sa PDV-om. Na dodatno pregledanim stranama 2–8 zapisnik 01-2475 navodi jedan odgovor na tri poziva. Narudžbenica 01-2476 i faktura 2024-104 od 04.11.2024. iznose 41.600 RSD bez PDV-a odnosno 49.920 RSD sa PDV-om. Svih osam strana paketa sada je obuhvaćeno pregledom; faktura nije dokaz izvršene isplate. Dodatno je pregledana odluka 01-1603 od 10.10.2023. za servis video-nadzora: procena 52.000 RSD bez PDV-a, odnosno 62.400 RSD sa PDV-om, finansiranje iz finansijskog plana škole i budžeta opštine. Pregledane strane 1–4 od 16 novog paketa. Odluka nije dokaz realizacije ili isplate. Na dodatno pregledanim stranama 3–4 poziv od 10.10.2023. predviđa najnižu ukupnu cenu bez PDV-a, dostavu ponuda do 13.10.2023. u 11 časova i plaćanje u roku od 45 dana od izvršenja. Strane 5–16 ostaju otvorene.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T22:06:36.595Z",
-      "published_at": "2026-12-15T22:06:36.595Z",
+      "reviewed_at": "2026-12-16T00:07:18.118Z",
+      "published_at": "2026-12-16T00:07:18.118Z",
       "documents": [
         {
           "id": "IZV-07166877-01-3415",
@@ -13035,6 +13053,15 @@
           "content_kind": "izvod",
           "sha256": "60abecab1b0207b9e311e55e0dbfe8a8679511737c05f1fbacbf0d89f2a80be7",
           "size_bytes": 706
+        },
+        {
+          "id": "IZV-07166877-VIDEO-2023-POZIV-STR3-4",
+          "title": "Servis video-nadzora 2023 – poziv za ponude, str. 3–4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/cuprija-video-2023-poziv-str3-4.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "dff891c1b5398aaca2949b6d3dc3042ff53c250c313d99ee6fc61f7421b11389",
+          "size_bytes": 712
         }
       ]
     },
@@ -13197,11 +13224,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Faktura za ekskurzije 2023. i evidencija izmirenja",
-      "summary": "Faktura 130582 od 30.06.2023. dobavljača Balkanik Export-Import d.o.o. za razrede I–VII iznosi 1.272.360 RSD. Priložena evidencija navodi izmirenje u punom iznosu istog dana. Pregledane su obe strane PDF-a; drugi prateći dokument čeka pregled. Evidencija nije nezavisna bankarska potvrda.",
+      "summary": "Faktura 130582 od 30.06.2023. dobavljača Balkanik Export-Import d.o.o. za razrede I–VII iznosi 1.272.360 RSD. Priložena evidencija navodi izmirenje u punom iznosu istog dana. Pregledane su obe strane PDF-a; drugi prateći dokument pregledan je delimično. Evidencija nije nezavisna bankarska potvrda. U istom dostavljenom predmetu pregledane su i prve dve od 54 strane paketa ekskurzija 2023: odluka 01-281 od 22.03.2023. pokreće postupak 0008/2023 za osam partija, procenjena ukupna vrednost 2.645.550 RSD; kriterijum cena. Strane 3–54 čekaju pregled.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T19:04:33.239Z",
-      "published_at": "2026-12-15T19:04:33.239Z",
+      "reviewed_at": "2026-12-16T00:07:18.118Z",
+      "published_at": "2026-12-16T00:07:18.118Z",
       "documents": [
         {
           "id": "IZV-07334206-130582-2023",
@@ -13211,6 +13238,15 @@
           "content_kind": "izvod",
           "sha256": "9ae86a6857e1e8ed0655b8630f834f7df377c0bbcdc708131eca9a0e4dab572f",
           "size_bytes": 665
+        },
+        {
+          "id": "IZV-07334206-0008-2023-ODLUKA",
+          "title": "Ekskurzije 2023 – odluka 01-281, str. 1–2 od 54",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/kragujevac-dragisa-0008-2023-odluka.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8a978d8252cc6ac1952f363fe978d2f8312494f8a32fbd5f20ba3fd2310aa521",
+          "size_bytes": 704
         }
       ]
     },
@@ -13225,11 +13261,11 @@
       },
       "topic": "Ekskurzije i izleti",
       "title": "Ugovori za ekskurziju prvog razreda 2025/26 i 2026/27",
-      "summary": "Na prve dve od 28 strana paketa ugovora za 2025/26, partija 1 sa Scorpio Tours d.o.o. navodi 3.990 RSD sa PDV-om po učeniku za jednodnevnu ekskurziju prvog razreda, okvirno 84 učenika i četiri učitelja. Cena uključuje prateće troškove, plaćanje samo za učenike koji su išli. Preostalih 26 strana paketa za 2025/26 čekaju pregled; ugovor nije dokaz realizacije ili plaćanja. Dodatno, iz paketa za 2026/27 pregledane su prve dve od 29 strana: ugovor sa Scorpio Tours d.o.o. predviđa cenu od 4.220 RSD sa PDV-om po učeniku, okvirno 67 učenika i tri učitelja, i naknadu odeljenskim starešinama od 1.000 RSD neto po danu i učeniku. Dodatno pregledane strane 3–4: obaveze osiguranja, pratilaca i gratisa, dostava spiska učenika najkasnije tri dana pre putovanja i ugovorne posledice neispunjenja. Preostalih 25 strana ovog paketa čeka pregled. Nije dokaz izvršene isplate ili poreskog obračuna.",
+      "summary": "Na prve dve od 28 strana paketa ugovora za 2025/26, partija 1 sa Scorpio Tours d.o.o. navodi 3.990 RSD sa PDV-om po učeniku za jednodnevnu ekskurziju prvog razreda, okvirno 84 učenika i četiri učitelja. Cena uključuje prateće troškove, plaćanje samo za učenike koji su išli. ugovor nije dokaz realizacije ili plaćanja. Dodatno, iz paketa za 2026/27 pregledane su prve dve od 29 strana: ugovor sa Scorpio Tours d.o.o. predviđa cenu od 4.220 RSD sa PDV-om po učeniku, okvirno 67 učenika i tri učitelja, i naknadu odeljenskim starešinama od 1.000 RSD neto po danu i učeniku. Dodatno pregledane strane 3–4: obaveze osiguranja, pratilaca i gratisa, dostava spiska učenika najkasnije tri dana pre putovanja i ugovorne posledice neispunjenja. Preostalih 25 strana ovog paketa čeka pregled. Nije dokaz izvršene isplate ili poreskog obračuna. Na str. 3–4 paketa za 2025/26 ugovor za partiju 1 navodi termin 03.06.2026. i naknadu odeljenskim starešinama 1.000 RSD neto po danu i učeniku, uz odredbe o osiguranju i raskidu. Strane 5–28 tog paketa ostaju otvorene.",
       "received_on": "2026-12-15",
       "status": "delimicno",
-      "reviewed_at": "2026-12-15T21:16:25.174Z",
-      "published_at": "2026-12-15T21:16:25.174Z",
+      "reviewed_at": "2026-12-16T00:07:18.118Z",
+      "published_at": "2026-12-16T00:07:18.118Z",
       "documents": [
         {
           "id": "IZV-07138814-EKSKURZIJA-2026-P1",
@@ -13257,6 +13293,15 @@
           "content_kind": "izvod",
           "sha256": "faca345852917dabca2b2ae8656a1e9d54fc7541dae4df8cdff64ab138366594",
           "size_bytes": 900
+        },
+        {
+          "id": "IZV-07138814-EKSKURZIJA-2025-26-P1-STR3-4",
+          "title": "Ugovor 2025/26, partija 1 – naknada nastavnicima, str. 3–4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-16/vranje-jjz-ekskurzija-2025-26-str3-4.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "09ac83765265bf42a635c7661a4a8052c99efca282c80a9923aec965f37e6bde",
+          "size_bytes": 814
         }
       ]
     },
