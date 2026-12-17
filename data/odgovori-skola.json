@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:14:51.037Z",
+  "updated_at": "2026-12-17T22:05:22.167Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 8,
+      "confirmed_responses": 9,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-50782a92d35679f8055c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029730",
+        "name": "OŠ „Jovan Dučić“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07029730"
+      },
+      "topic": "Sportski prostori",
+      "title": "Delimičan odgovor 1077 o korišćenju školskih sportskih prostora",
+      "summary": "U aktu 1077 od 15.10.2026, na zahtev od 20.09.2026, škola navodi delimično posedovanje dokumentacije i nudi uvid radnim danima od 10 do 12. Navodi fiskulturnu salu, dve svlačionice od po 30 m² i svečanu salu, prihod kao sopstveni prihod iz izvora 04, korišćenje prema ugovorenim terminima i da nema odluka o popustu ili besplatnom korišćenju. Navodi da nema evidentiranih incidenata, dugovanja, raskida ni pritužbi u traženom obuhvatu. Pregledan akt od tri strane; ostali prilozi čekaju pregled. Prijem potvrđen iz originalne poruke od 15.10.2026, naknadno prosleđene 17.12.2026. Ovo nije odgovor na kampanju o školskim odborima i zaposlenima.",
+      "received_on": "2026-10-15",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T22:05:22.167Z",
+      "published_at": "2026-12-17T22:05:22.167Z",
+      "documents": [
+        {
+          "id": "IZV-07029730-1077-20261217",
+          "title": "Akt 1077 — anonimizovani izvod, str. 1–3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/jovan-ducic-1077-sportski-prostori.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "118f8afddd6869e1e18f104660512e65d405cb872f1b1bc73c506cbaaffc7311",
+          "size_bytes": 1194
+        }
+      ]
+    },
     {
       "id": "ODG-e75c2f57c15758b11c7f",
       "campaign_id": null,
@@ -121,12 +149,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Prijem u spam fascikli, zavođenje i naknadni rok",
-      "summary": "Škola navodi da je zahtev uočen u spam fascikli 17.12. i zaveden istog dana pod brojem 561/2-2026, uz obaveštenje o najkasnijoj dostavi do 26.01.2027. Prvobitni datum prijema tek treba utvrditi iz dokaza.",
+      "summary": "U aktu 561/3-2026 od 17.12.2026. škola navodi da je zahtev uočen u spam fascikli tog dana oko 16.30 i zaveden pod 561/2-2026. Zbog obima dokumentacije i zaštite podataka najavljuje dostavu elektronskim putem najkasnije do 26.01.2027, uz nastojanje da postupi ranije. Prvobitni datum prijema tek treba utvrditi iz dokaza; sadržinski odgovor se čeka.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T19:17:31Z",
+      "reviewed_at": "2026-12-17T22:05:22.167Z",
       "published_at": "2026-12-17T19:17:31Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-08677301-561-3-20261217",
+          "title": "Obaveštenje 561/3-2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/desanka-maksimovic-561-3.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b444ae53d4fcb6381f6c0d2909b7ed54d0157a044f7c6e01548285ecaaee0a7e",
+          "size_bytes": 619
+        }
+      ]
     },
     {
       "id": "ODG-9e16062b883bc73aac96",
@@ -139,12 +177,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Obaveštenje 1171 o naknadnom roku",
-      "summary": "Škola navodi zahtev od 11.12. broj 1171 i zbog obima traženih podataka najavljuje postupanje do 20.01.2027. Sadržinski odgovor se čeka.",
+      "summary": "U pregledanom obaveštenju 1182 od 15.12.2026. škola navodi zahtev broj 1171 od 11.12.2026. i zbog obima personalne dokumentacije, skeniranja i zaštite podataka najavljuje postupanje do 20.01.2027. Sadržinski odgovor se čeka.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T19:17:31Z",
+      "reviewed_at": "2026-12-17T22:05:22.167Z",
       "published_at": "2026-12-17T19:17:31Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-07222114-1182-20261217",
+          "title": "Obaveštenje 1182 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/ugostiteljsko-turisticka-nis-1182.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0adfdc2d59cd097f460b7e4eb7af79103bceeaea9550cdfb12b4bef5b3d271f7",
+          "size_bytes": 512
+        }
+      ]
     },
     {
       "id": "ODG-c2e9f54642bc4d413903",
@@ -1202,10 +1250,10 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 605/2026 — delimična dostava",
-      "summary": "U aktu 605/2026 od 16.12.2026. škola navodi dostavu priloga za sastav odbora, ograničenje za tačke 1.2–3 zbog zaštite podataka, stav o uvidu u personalne dosijee za tačke 2.4–6 i tabelu evidencije. Pregledan prateći akt, dodatno pregledano rešenje Skupštine grada Kikinde od 06.10.2026. o razrešenju jednog člana odbora iz reda roditelja zbog prestanka osnova imenovanja. Četiri preostala priloga čekaju pregled.",
+      "summary": "U aktu 605/2026 od 16.12.2026. škola navodi dostavu priloga za sastav odbora, ograničenje za tačke 1.2–3 zbog zaštite podataka, stav o uvidu u personalne dosijee za tačke 2.4–6 i tabelu evidencije. Pregledani su prateći akt i svi prilozi iz ove poruke: rešenja Skupštine grada Kikinde od 30.06.2026. o imenovanju devetočlanog odbora i od 06.10.2026. o razrešenju i imenovanju jednog predstavnika roditelja; tabela od 04.11.2026. sadrži 25 zaposlenih, sa zbirnim oznakama licence 10 plus, 13 minus i 2 kosa crta. Oznake ne utvrđuju ispunjenost uslova za rad. Kopija izvornog zahteva nije nov sadržinski odgovor. Dostava ostaje delimična.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T21:07:38.022Z",
+      "reviewed_at": "2026-12-17T22:05:22.167Z",
       "published_at": "2026-12-17T10:09:23Z",
       "documents": [
         {
@@ -1225,6 +1273,33 @@
           "content_kind": "izvod",
           "sha256": "2790c8deac752694e54a73d94071b97d63f030edf80915293452a86fbe182acd",
           "size_bytes": 589
+        },
+        {
+          "id": "IZV-08020922-SAJAN-SO-484-20261217",
+          "title": "Rešenje o imenovanju člana — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/sajan-so-484.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6f7fcb7913e3fe51349f148620653078b94a3be395a758024c931ea4208e18b6",
+          "size_bytes": 356
+        },
+        {
+          "id": "IZV-08020922-SAJAN-SO-316-20261217",
+          "title": "Rešenje o sastavu odbora — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/sajan-so-316.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5a357ccbcad4c6396521470c0fe794e53c8813345fe39d77bc43b885c64aa1c5",
+          "size_bytes": 651
+        },
+        {
+          "id": "IZV-08020922-SAJAN-ZAP-20261217",
+          "title": "Evidencija zaposlenih 04.11.2026 — zbirni anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/sajan-zaposleni-0411.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e3a3e07af72d51e3d6d0d5046575dc7933c4211a8cdf76bfaa6c64dc2e2666e8",
+          "size_bytes": 580
         }
       ]
     },
@@ -1239,12 +1314,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljen odgovor i dokumentacija – broj 335-26",
-      "summary": "Škola je 17.12.2026. dostavila odgovor na zahtev 335-26 od 10.12.2026, 20 MIME priloga i 87 pojedinačnih veza ka dokumentima. Navodi da je dokumentaciju organizovala prema traženim stavkama i da je moguće da pojedine stavke nenamerno nedostaju. Prijem veza nije dokaz preuzimanja; pojedinačni pregled i potpunost ostaju otvoreni.",
+      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Preostalih 19 MIME priloga i 87 veza čekaju pojedinačni pregled; dostava je delimično pregledana, potpunost nije potvrđena.",
       "received_on": "2026-12-17",
-      "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T22:05:22.167Z",
       "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-08020868-338-26-20261217",
+          "title": "Akt 338-26 — anonimizovani izvod, str. 1–6/6",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/slavko-rodic-338-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "eb09a3c52396169806042a785b743ae2db4f407021854011d26705250e722b22",
+          "size_bytes": 1103
+        }
+      ]
     },
     {
       "id": "ODG-e7b6e665d96cd1096fb8",
