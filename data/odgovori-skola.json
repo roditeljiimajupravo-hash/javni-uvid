@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:07:40.355Z",
+  "updated_at": "2026-12-17T21:07:38.022Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-e75c2f57c15758b11c7f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08013144",
+        "name": "Škola za osnovno i srednje obrazovanje sa domom „Vuk Karadžić“",
+        "place": "Sombor",
+        "maticni_broj": "08013144"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
+      "title": "Delimičan odgovor 02-2026 i dodatna dokumentacija",
+      "summary": "Škola je 17.12.2026. dostavila akt 02-2026 od 16.11.2026. na zahtev od 06.11.2026. (broj 02-2013). Navodi da ne poseduje dokumentaciju za tačke A2–A7 i A9–A17 jer ne ustupa fiskulturnu salu trećim licima, za B6 jer nema roditeljskih uplata za obezbeđenje i za D2–D11 jer nije organizovala ekskurzije u traženom periodu. Dostavila je i PDF za E6 i vezu ka dokumentaciji; njihov sadržaj i potpunost nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T21:07:38.022Z",
+      "published_at": "2026-12-17T21:07:38.022Z",
+      "documents": [
+        {
+          "id": "IZV-08013144-SOMBOR-02-2026-20261217",
+          "title": "Akt 02-2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/sombor-02-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a158b1c244ce0bcbffd1fc5b485dc551f432854cb38adaba5184960c8f784120",
+          "size_bytes": 620
+        }
+      ]
+    },
     {
       "id": "ODG-c5406ce0e7b3f0ce6ee6",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -815,12 +843,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Škola navela dostavljenu i nedostupnu dokumentaciju",
-      "summary": "Škola je 17.12.2026. odgovorila na zahtev 868, primljen 10.12.2026. Navela je dostavu kadrovske dokumentacije i dokumentacije o školskom odboru, kao i da ne poseduje diplome članova odbora imenovanih iz reda lokalne samouprave i saveta roditelja. Podeljen je elektronski paket; potpunost odgovora nije potvrđena.",
+      "summary": "Škola je 17.12.2026. dostavila akt 892 od 16.12.2026. na zahtev 868, primljen 10.12.2026. Navodi dostavu kadrovske evidencije, obrazovnih isprava i licenci zaposlenih, pravilnika o sistematizaciji i raspoloživih akata o školskom odboru. Izričito navodi da ne poseduje obrazovne isprave članova odbora iz reda lokalne samouprave i saveta roditelja. Pregledane obe strane akta; sadržaj i potpunost odvojenog paketa ostaju otvoreni.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T11:06:45Z",
+      "reviewed_at": "2026-12-17T21:07:38.022Z",
       "published_at": "2026-12-17T11:06:45Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-07116462-CRNA-BARA-892-20261217",
+          "title": "Akt 892 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/crna-bara-892.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3437dd4f24a9e0bdcda1c0372c41a13f217a5af7f1a888cf2e792aed981cfb1d",
+          "size_bytes": 1077
+        }
+      ]
     },
     {
       "id": "ODG-96b638326150a966b026",
@@ -1017,12 +1055,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Molba za produženje roka",
-      "summary": "Škola je 17.12.2026. elektronski dostavila molbu za produženje roka. U naknadnoj potvrdi prijema navedeni su akt 526/2026 od 16.12. i datum prijema zahteva 11.12. Dokumentacija o školskom odboru i zaposlenima još nije dostavljena; PDF čeka pojedinačni pregled.",
+      "summary": "Škola je 17.12.2026. dostavila akt 526/2026 od 16.12.2026. U njemu navodi da je direktor podneo ostavku, da nema pomoćnog direktora i da nema ovlašćeno lice za postupanje, pa traži produženje roka od 40 dana. Konkretan krajnji datum nije naveden. U naknadnoj potvrdi prijema naveden je datum prijema zahteva 11.12. Dokumentacija o školskom odboru i zaposlenima nije dostavljena ovim aktom. Pregledana jedina strana.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
+      "reviewed_at": "2026-12-17T21:07:38.022Z",
       "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-08120714-NOVA-CRNJA-526-20261217",
+          "title": "Akt 526/2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/nova-crnja-526.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "84490d97c01d764960f0ae2a4f7e832654dc10b71695869e744c525bf66978e6",
+          "size_bytes": 511
+        }
+      ]
     },
     {
       "id": "ODG-2b73f2e772cdd21615dd",
@@ -1154,10 +1202,10 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 605/2026 — delimična dostava",
-      "summary": "U aktu 605/2026 od 16.12.2026. škola navodi dostavu priloga za sastav odbora, ograničenje za tačke 1.2–3 zbog zaštite podataka, stav o uvidu u personalne dosijee za tačke 2.4–6 i tabelu evidencije. Pregledan prateći akt, ostalih pet priloga još čeka pojedinačni pregled.",
+      "summary": "U aktu 605/2026 od 16.12.2026. škola navodi dostavu priloga za sastav odbora, ograničenje za tačke 1.2–3 zbog zaštite podataka, stav o uvidu u personalne dosijee za tačke 2.4–6 i tabelu evidencije. Pregledan prateći akt, dodatno pregledano rešenje Skupštine grada Kikinde od 06.10.2026. o razrešenju jednog člana odbora iz reda roditelja zbog prestanka osnova imenovanja. Četiri preostala priloga čekaju pregled.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T11:05:55.294Z",
+      "reviewed_at": "2026-12-17T21:07:38.022Z",
       "published_at": "2026-12-17T10:09:23Z",
       "documents": [
         {
@@ -1168,6 +1216,15 @@
           "content_kind": "izvod",
           "sha256": "d212991581d3f4edca28e3b4132936415cc938ef76b7a8dfc7b58a34a13982e8",
           "size_bytes": 661
+        },
+        {
+          "id": "IZV-08020922-SAJAN-SO-483-20261217",
+          "title": "Rešenje od 06.10.2026. — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/sajan-so-483.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "2790c8deac752694e54a73d94071b97d63f030edf80915293452a86fbe182acd",
+          "size_bytes": 589
         }
       ]
     },
