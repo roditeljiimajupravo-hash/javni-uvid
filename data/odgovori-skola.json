@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T11:07:00Z",
+  "updated_at": "2026-12-17T19:18:00Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,564 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-2e347f0975b2b4d2e6bf",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08677301",
+        "name": "OŠ \"Desanka Maksimović\"",
+        "place": "Kovin",
+        "maticni_broj": "08677301"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Prijem u spam fascikli, zavođenje i naknadni rok",
+      "summary": "Škola navodi da je zahtev uočen u spam fascikli 17.12. i zaveden istog dana pod brojem 561/2-2026, uz obaveštenje o najkasnijoj dostavi do 26.01.2027. Prvobitni datum prijema tek treba utvrditi iz dokaza.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9e16062b883bc73aac96",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07222114",
+        "name": "Ugostiteljsko-turistička škola",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07222114"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1171 o naknadnom roku",
+      "summary": "Škola navodi zahtev od 11.12. broj 1171 i zbog obima traženih podataka najavljuje postupanje do 20.01.2027. Sadržinski odgovor se čeka.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c2e9f54642bc4d413903",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07221258",
+        "name": "Gimnazija Josif Pančić",
+        "place": "Bajina Bašta",
+        "maticni_broj": "07221258"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Upit za potvrdu prijema obaveštenja",
+      "summary": "Škola traži potvrdu prijema ranije poslatog obaveštenja od 16.12. o produženju roka. Ova poruka ne predstavlja novo obaveštenje.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-26b51f8d1f2a9ca592ed",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07004389",
+        "name": "OŠ \"Olga Petrov\"",
+        "place": "Padinska Skela",
+        "maticni_broj": "07004389"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka",
+      "summary": "Škola navodi da je zahtev upućen 13.12. i traži naknadni rok do 40 dana. Tačan datum završetka i sadržinski odgovor nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7640842f79046e0c4eca",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08964874",
+        "name": "Srednja škola \"Sveti Arhangel\"",
+        "place": "Novi Sad",
+        "maticni_broj": "08964874"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Ponovljen upit za potvrdu prijema",
+      "summary": "Škola traži potvrdu prijema molbe za produženje od 14.12; u citiranoj poruci potvrđeno je zavođenje 927 od 14.12. Sadržinski odgovor se čeka.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-dd5a3c4f5e36b0f9870b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07047380",
+        "name": "Grafičko-medijska škola",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07047380"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljen akt 01-1174/1",
+      "summary": "Škola je dostavila odgovor, delovodni broj 01-1174/1 od 14.12. Naziv PDF priloga ukazuje na odlaganje u predmetu školskog odbora i zaposlenih. Sadržaj i rok iz priloga nisu pregledani.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-fe62f45896e2fc1393c0",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07128134",
+        "name": "OŠ \"Mihajlo Sporić\"",
+        "place": "Majdanpek",
+        "maticni_broj": "07128134"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje o produženju",
+      "summary": "Škola je dostavila obaveštenje o produženju roka; naziv dokumenta upućuje na predmet školskog odbora i zaposlenih. Novi datum iz priloga nije potvrđen.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-119203aab15beea1b63e",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17688162",
+        "name": "OŠ \"Avdo Međedović",
+        "place": "Novi Pazar",
+        "maticni_broj": "17688162"
+      },
+      "topic": "Dokumentacija o nabavci",
+      "title": "Dostavljen odgovor na zahtev od 7. decembra",
+      "summary": "Škola je dostavila odgovor na zahtev od 07.12. sa dokumentacijom o nabavci. Sadržaj pojedinačnih dokumenata i potpunost nisu utvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f08c42803d6d6948c7d9",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07143931",
+        "name": "Muzička škola \"Stevan Hristić\"",
+        "place": "Kruševac",
+        "maticni_broj": "07143931"
+      },
+      "topic": "Nastavni kadar, izbor direktora i opremanje",
+      "title": "Dostavljena dokumentacija o nastavnom kadru, izboru direktora i opremanju",
+      "summary": "Škola je navela da dostavlja traženu dokumentaciju u vezi sa nastavnim kadrom, izborom direktora i opremanjem. Pojedinačni prilozi i potpunost čekaju pregled.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bbc99cbd0c0d661e4b8c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07102836",
+        "name": "OŠ \"Knez Lazar\"",
+        "place": "Veliki Kupci",
+        "maticni_broj": "07102836"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljena dokumentacija za školski odbor i zaposlene",
+      "summary": "Škola je navela da dostavlja traženu dokumentaciju o školskom odboru i zaposlenima i zatražila potvrdu prijema. Pojedinačni prilozi nisu javno objavljeni; potpunost se proverava.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2cc7f012ac63496653e9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17412434",
+        "name": "OŠ \"Borislav Pekić\"",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "17412434"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Prijem 1777/1 i najavljeni rok",
+      "summary": "Škola potvrđuje prijem i delovodni broj 1777/1 od 14.12, uz najavu odgovora do 23.01.2027. Sadržinski odgovor se čeka.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-beafd6928ab723160b6f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07353596",
+        "name": "Osnovna muzička škola Bujanovac",
+        "place": "Bujanovac",
+        "maticni_broj": "07353596"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljen akt 476 od 15. decembra",
+      "summary": "Škola je dostavila akt 476 od 15.12; naziv priloga navodi produženje roka za diplome. Sadržaj i rok čekaju proveru.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-73d18b86f0b7f298c538",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07161409",
+        "name": "Medicinska škola",
+        "place": "Požarevac",
+        "maticni_broj": "07161409"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Prijem 4987 i najavljeni rok",
+      "summary": "Škola potvrđuje prijem 14.12, zavođenje pod brojem 4987 od 15.12, i najavljuje postupanje do 22.01.2027. Sadržinski odgovor se čeka.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2469bb977b7292ffaa0b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066710",
+        "name": "OŠ \"Miloš Crnjanski\"",
+        "place": "Novi Sad",
+        "maticni_broj": "08066710"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o obimnoj dokumentaciji i ponudi uvida",
+      "summary": "Škola je dostavila obaveštenje o velikom broju dokumenata, ponudi neposrednog uvida i naknadnom roku. Datum iz dokumenta nije potvrđen.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-638af399f09ed4535842",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066582",
+        "name": "OŠ \"Aleksa Šantić\"",
+        "place": "Stepanovićevo",
+        "maticni_broj": "08066582"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Ponovljeno obaveštenje 280 – datum roka za proveru",
+      "summary": "Škola je ponovo prosledila potvrdu zahteva od 12.12, zavedenog pod 280 od 14.12. U tekstu je kao datum završetka navedeno 22.01.2026, što je vremenski neusaglašeno i čeka razjašnjenje.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-de0085be00fdd3c34d92",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07035209",
+        "name": "OŠ \"Nikola Tesla\"",
+        "place": "Vinča",
+        "maticni_broj": "07035209"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka",
+      "summary": "Škola je zatražila produženje roka zbog obima dokumentacije i tekućih obaveza, bez navođenja konkretnog datuma.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-fd2620789fe4d67269f0",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174535",
+        "name": "OŠ \"Đura Jakšić\"",
+        "place": "Jelašnica",
+        "maticni_broj": "07174535"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema 01-994 i produženje",
+      "summary": "Škola potvrđuje prijem 11.12. i delovodni broj 01-994, navodi produženje zbog obima dokumentacije; datum naknadnog roka nije naveden.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-00881861b8e837d1eaeb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08007586",
+        "name": "Tehnička škola ",
+        "place": "Odžaci",
+        "maticni_broj": "08007586"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje za zahtev od 12. decembra",
+      "summary": "Škola je dostavila obaveštenje u vezi sa zahtevom od 12.12. Sadržaj priloga nije pojedinačno pregledan.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-126d5cfa70836945a61a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07607202",
+        "name": "Elektro-saobraćajna tehnička škola \"Nikola Tesla\"",
+        "place": "Kraljevo",
+        "maticni_broj": "07607202"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Ponovljeno obaveštenje 3016/01",
+      "summary": "Škola je ponovo dostavila obaveštenje o produženju 3016/01 od 15.12. i navodi dokaz ranijeg slanja. Novi rok se ne može potvrditi bez pregleda priloga.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-48366806ac3e9376e9ba",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07106165",
+        "name": "OŠ \"Bora Stanković\"",
+        "place": "Klenike",
+        "maticni_broj": "07106165"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje za zahtev 1173",
+      "summary": "Škola je dostavila obaveštenje o produženju za zahtev 1173 od 10.12. Novi datum u prilogu nije pregledan.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2e920a09e15487147314",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07004346",
+        "name": "OŠ \"Rade Drainac\"",
+        "place": "Borča",
+        "maticni_broj": "07004346"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema 1681 i najavljeni rok",
+      "summary": "Škola potvrđuje prijem 14.12. i zavođenje pod 1681, navodi da poseduje informacije i najavljuje dostavu do 23.01.2027.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-32d7ececcf4099225bd3",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08153728",
+        "name": "OŠ \"Branko Radičević\"",
+        "place": "Šid",
+        "maticni_broj": "08153728"
+      },
+      "topic": "Dokumentacija po zahtevu",
+      "title": "Izjašnjenje o elektronskoj i papirnoj dokumentaciji",
+      "summary": "Škola navodi da je dostavila svu dokumentaciju kojom raspolaže u izvornom elektronskom obliku, a da je ostatak u papirnoj arhivi. Način dostave preostalog i potpunost ostaju otvoreni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-b3df00f8f484c8445ec5",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07004443",
+        "name": "OŠ \"Vlada Aksentijević\"",
+        "place": "Beograd (Palilula)",
+        "maticni_broj": "07004443"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno potpisano obaveštenje o produženju",
+      "summary": "Škola je dostavila skenirano potpisano obaveštenje o produženju roka, uz prethodnu potvrdu prijema i zavođenja 15.12. pod 563. Datum naknadnog roka iz priloga nije pregledan.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bc1968493daad635b89d",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17642219",
+        "name": "Srednja turistička škola ",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "17642219"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Prijem 01-1533 i dostavljen odgovor",
+      "summary": "Škola potvrđuje prijem zahteva o školskom odboru i zaposlenima, zavedenog pod 01-1533 od 11.12, i dostavlja odgovor u prilogu. Sadržaj i potpunost nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c67deb71a1b08873a42a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07352441",
+        "name": "Ekonomsko-trgovinska škola",
+        "place": "Paraćin",
+        "maticni_broj": "07352441"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje o odlaganju roka",
+      "summary": "Škola je dostavila obaveštenje o odlaganju roka za predmet školskog odbora i zaposlenih. Datum naknadnog roka iz priloga nije potvrđen.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9e3adbfcc820c10720b4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08062366",
+        "name": "Tehnička škola \"9. maj\"",
+        "place": "Bačka Palanka",
+        "maticni_broj": "08062366"
+      },
+      "topic": "Higijena",
+      "title": "Dostavljen link za ugovore o higijeni",
+      "summary": "Škola je dostavila vezu za pregled ugovora o nabavci sredstava za higijenu. Sadržaj, dostupnost i potpunost dokumenata nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c55b247b70b2c7cf45bb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08024863",
+        "name": "OŠ \"Mihajlo Pupin\"",
+        "place": "Veternik",
+        "maticni_broj": "08024863"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljen odgovor 01-4633/2026",
+      "summary": "Škola dostavlja odgovor 01-4633/2026 na zahtev o školskom odboru. Sadržina priloga i potpunost čekaju pregled.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-daa1c9bcdef738e7306c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08072124",
+        "name": "OŠ \"Dušan Jerković - Uča\"",
+        "place": "Šimanovci",
+        "maticni_broj": "08072124"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Prijem 01-1356/26 i obaveštenje o produženju",
+      "summary": "Škola potvrđuje prijem 15.12. i zavođenje 01-1356/26, uz dostavljeno obaveštenje o produženju. Datum iz priloga nije pročitan.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-a3df851b35d42e2fa760",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08970335",
+        "name": "Gimnazija i stručna škola \"Nikola Tesla\" ",
+        "place": "Apatin",
+        "maticni_broj": "08970335"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za pisano produženje roka",
+      "summary": "Škola traži pisano produženje roka i potvrdu prijema prethodne i sadašnje poruke, bez navođenja konkretnog datuma roka.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-6744676d0803f68c9d02",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07172451",
+        "name": "OŠ \"Dušan Radović\"",
+        "place": "Pirot",
+        "maticni_broj": "07172451"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Ispravka datuma najavljenog roka",
+      "summary": "Škola je ispravila najavljeni krajnji rok na 23.01.2027. i navodi da će pokušati da odgovori ranije.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-bf829d8d42c5960f4413",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07205058",
+        "name": "OŠ \"Vladimir Bukilić\"",
+        "place": "Tulare",
+        "maticni_broj": "07205058"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje o produženju",
+      "summary": "Škola dostavlja obaveštenje o produženju roka i ukazuje na zvanični kanal za buduću institucionalnu komunikaciju. Datum roka iz priloga nije pregledan.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T19:17:31Z",
+      "published_at": "2026-12-17T19:17:31Z",
+      "documents": []
+    },
     {
       "id": "ODG-bffbbf26dc8e2ba04fdc",
       "campaign_id": "RIP-SO-ZAP-20261209",
