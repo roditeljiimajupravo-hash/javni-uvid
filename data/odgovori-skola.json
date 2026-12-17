@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T10:09:23Z",
+  "updated_at": "2026-12-17T10:10:24.808Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 7,
+      "confirmed_responses": 8,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -46,13 +46,23 @@
         "maticni_broj": "07161239"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Dostavljeno obaveštenje o produženju roka",
-      "summary": "Škola je 17.12.2026. dostavila PDF obaveštenja za zahtev o školskom odboru i zaposlenima. U naknadnoj potvrdi prijema navedeni su akt 1202 od 17.12. i zahtev 1198 od 15.12. Pojedinačni pregled obaveštenja je otvoren; sadržinski odgovor nije potvrđen.",
+      "title": "Obaveštenje 1202 o naknadnom roku",
+      "summary": "Akt 1202 od 17.12.2026. navodi zahtev zaveden pod 1198 od 15.12.2026. i određuje naknadni rok od 40 dana od prijema zahteva zbog obimnosti informacija i vremenskog perioda na koji se odnose. Traženi podaci nisu dostavljeni ovim aktom. Pregledana jedina strana.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
-      "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "reviewed_at": "2026-12-17T10:10:24.808Z",
+      "published_at": "2026-12-17T10:10:24.808Z",
+      "documents": [
+        {
+          "id": "IZV-07161239-POZAREVAC-1202-20261217",
+          "title": "1202 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/pozarevac-1202.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "86897d453282f52b084f2f9c78d892e7a18a2401ccd0fb79661e1ec81e96e2fe",
+          "size_bytes": 355
+        }
+      ]
     },
     {
       "id": "ODG-ae1ba09c95594de17714",
@@ -226,13 +236,23 @@
         "maticni_broj": "07172451"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Dostavljen odgovor – elektronska dokumentacija čeka",
-      "summary": "Škola je 17.12.2026. dostavila PDF obaveštenja. U povezanoj potvrdi prijema navodi se akt 03-185/2 i da je ponuđen uvid od 17. do 24.12.2026. Zatražena je elektronska dostava dokumentacije. Prilog čeka pojedinačni pregled; potpunost nije potvrđena.",
+      "title": "Odgovor na zahtev 03-185/2 — upućivanje na dokumente i uvid",
+      "summary": "U dvostranom aktu od 17.12.2026. škola navodi da je zahtev zaveden 14.12.2026. pod 03-185/2. Za sastav i obrazovanje školskog odbora upućuje na priloge 1, 1-1 i 2, za zaposlene i sistematizaciju na zvanični sajt, a za nedostajuće podatke nudi uvid radnim danima od 08 do 14 časova, od 17. do 24.12.2026. Navedeni prilozi nisu sastavni deo ovog PDF-a; stvarna dostava i sadržaj zasebnih priloga još nisu potvrđeni. Pregledane obe strane.",
       "received_on": "2026-12-17",
-      "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
-      "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T10:10:24.808Z",
+      "published_at": "2026-12-17T10:10:24.808Z",
+      "documents": [
+        {
+          "id": "IZV-07172451-PIROT-04-603-20261217",
+          "title": "03-185/2 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/pirot-04-603.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9b73f69188252dcf5043a805f38889d90eaa047107c0fa729415b55ff90b58dc",
+          "size_bytes": 704
+        }
+      ]
     },
     {
       "id": "ODG-394af91c963292e0466d",
@@ -244,13 +264,23 @@
         "maticni_broj": "07137575"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Dostavljeno obaveštenje 1846",
-      "summary": "Škola je 17.12.2026. dostavila PDF obaveštenja. U naknadnoj potvrdi navedeni su akt 1846 od 17.12. i zahtev 1827 od 10.12. Dokumentacija o školskom odboru i zaposlenima nije potvrđena; PDF čeka pojedinačni pregled.",
+      "title": "Obaveštenje 1846 o produženju roka",
+      "summary": "Akt 1846 od 17.12.2026. navodi da je zahtev primljen i zaveden pod 1827 od 10.12.2026. i da se rok produžava do 18.01.2027. Obrazloženje: veliki broj dokumenata, pretraga arhive, zaštita podataka i tri zaposlena u administraciji. Tražena dokumentacija nije dostavljena ovim aktom. Pregledane obe strane.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
-      "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "reviewed_at": "2026-12-17T10:10:24.808Z",
+      "published_at": "2026-12-17T10:10:24.808Z",
+      "documents": [
+        {
+          "id": "IZV-07137575-LESKOVAC-1846-20261217",
+          "title": "1846 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/leskovac-1846.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1660085d90ac2aa79ea3b926db4874100b9b2f99915e4456a34f94653f56c256",
+          "size_bytes": 526
+        }
+      ]
     },
     {
       "id": "ODG-9d50d670206ba497612e",
@@ -298,13 +328,23 @@
         "maticni_broj": "08066698"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Obaveštenje o produženju roka – zahtev 1164",
-      "summary": "Škola je 17.12.2026. dostavila obaveštenje o produženju roka za zahtev o školskom odboru i zaposlenima. Iz naziva priloga vidi se broj 1164 od 14.12.2026; u povezanoj potvrdi prijema naveden je broj akta 01-1173 od 16.12.2026. Tačan datum naknadnog roka nije potvrđen u tekstu poruke; kopija obaveštenja čeka proveru. Sadržinski odgovor nije dostavljen ovim obaveštenjem.",
+      "title": "Obaveštenje 01-1173 o produženju roka",
+      "summary": "Škola navodi da je zahtev od 12.12.2026. primila i zavela 14.12.2026. pod brojem 1164. Aktom 01-1173 od 16.12.2026. traži produženje do najviše 40 dana od prijema urednog zahteva zbog obima arhive i anonimizacije ličnih dokumenata zaposlenih. Ne navodi konkretan kalendarski datum; traženi podaci nisu dostavljeni. Pregledana jedina strana.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T09:11:46.000Z",
-      "published_at": "2026-12-17T09:12:14.000Z",
-      "documents": []
+      "reviewed_at": "2026-12-17T10:10:24.808Z",
+      "published_at": "2026-12-17T10:10:24.808Z",
+      "documents": [
+        {
+          "id": "IZV-08066698-BUKOVAC-01-1173-20261217",
+          "title": "01-1173 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/bukovac-01-1173.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "115ffacdbab881cc90e58fdcb77551946b592a511cf58c901f0f456ad514fb45",
+          "size_bytes": 524
+        }
+      ]
     },
     {
       "id": "ODG-b178e8669c0ce098d177",
@@ -370,13 +410,23 @@
         "maticni_broj": "07524285"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Dostavljeno obaveštenje u predmetu 3281",
-      "summary": "Škola je dostavila PDF i zatražila potvrdu prijema. U povezanoj potvrdi prijema naveden je akt 3341 od 17.12.2026. u predmetu 3281 od 11.12.2026. Sadržaj dokumenta i konkretan rok čekaju proveru; nije utvrđen sadržinski odgovor.",
+      "title": "Obaveštenje 3341 o naknadnom roku",
+      "summary": "Aktom 3341 od 17.12.2026. škola određuje rok od 40 dana od prijema zahteva broj 3281 od 11.12.2026. zbog obima dokumenata, kopiranja, zaštite podataka, skeniranja i neodložnih administrativnih poslova. Traženi podaci nisu dostavljeni ovim aktom. Pregledana jedina strana.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T09:11:46.000Z",
-      "published_at": "2026-12-17T09:12:14.000Z",
-      "documents": []
+      "reviewed_at": "2026-12-17T10:10:24.808Z",
+      "published_at": "2026-12-17T10:10:24.808Z",
+      "documents": [
+        {
+          "id": "IZV-07524285-MLADENOVAC-3341-20261217",
+          "title": "3341 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/mladenovac-3341.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8282f9db44df510c964926bb51e93c42862995b5caa0de4291c41ea68844f8af",
+          "size_bytes": 490
+        }
+      ]
     },
     {
       "id": "ODG-d1622965e8afbcc6e8d0",
