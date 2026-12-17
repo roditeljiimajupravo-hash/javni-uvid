@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-16T08:36:00Z",
+  "updated_at": "2026-12-17T08:32:24Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -809,12 +809,20 @@
       "sent_at": "2026-12-09T17:29:49.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80322.html",
       "id": "jls:80322",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Opština Pećinci: pregled odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/pecinci-odgovor-2026-12-16.html",
+          "received_on": "2026-12-16"
+        }
+      ],
+      "note": "Dostavljeno 15 PDF priloga za tačke 1–3. Skupštinska služba navodi da ostale tačke nisu u njenoj nadležnosti. Potpunost priloga u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-16"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80357",
@@ -1582,12 +1590,20 @@
       "sent_at": "2026-12-09T17:33:23.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71048.html",
       "id": "jls:71048",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Grad Jagodina: pregled odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/jagodina-odgovor-2026-12-17.html",
+          "received_on": "2026-12-17"
+        }
+      ],
+      "note": "Grad nudi neposredni uvid 23.12.2026. u 07.00, bez elektronskih kopija. Podnosilac je 17.12. ponovio zahtev za elektronskom dostavom.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-17"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71056",
@@ -3672,14 +3688,22 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:39:03.000Z",
-      "received_at": null,
-      "deadline": null,
-      "response_status": "not_received",
+      "received_at": "2026-12-10",
+      "deadline": "2026-12-25",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-71293.html",
       "id": "go:71293",
       "source_url": "https://surcin.rs/wp-content/uploads/2025/05/nacrt-plana.pdf",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "GO Surčin: pregled odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/surcin-odgovor-2026-12-15.html",
+          "received_on": "2026-12-15"
+        }
+      ],
+      "note": "Uprava potvrđuje da savet nikada nije obrazovan i da nisu primljeni predlozi ustanova. Obuhvaćeno svih deset tačaka; za predloge škola najavljeno prosleđivanje Povereniku po čl. 19. Zahtev primljen 10.12.2026.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-15"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-71340",
@@ -3788,12 +3812,20 @@
       "sent_at": "2026-12-09T17:39:18.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-71323.html",
       "id": "go:71323",
       "source_url": "https://www.ni.rs/gradske-opstine/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "GO Palilula (Niš): pregled odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/palilula-nis-odgovor-2026-12-16.html",
+          "received_on": "2026-12-16"
+        }
+      ],
+      "note": "GO navodi da ne poseduje tražene dokumente i upućuje na nadležnu gradsku upravu Niša. Nije potvrđeno prosleđivanje Povereniku; nije dokaz da savet ne postoji.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-16"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-71331",
