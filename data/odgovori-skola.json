@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T11:05:55.294Z",
+  "updated_at": "2026-12-17T11:07:00Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,168 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-bffbbf26dc8e2ba04fdc",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07169680",
+        "name": "Osnovna muzička škola „Vuk Karadžić“",
+        "place": "Loznica",
+        "maticni_broj": "07169680"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljen odgovor u prilogu",
+      "summary": "Škola je 17.12.2026. poslala odgovor u prilogu u predmetu zahteva o školskom odboru i zaposlenima. U naknadnoj poslatoj poruci evidentiran je akt 560 i osporen traženi depozit; zahtev nije povučen. Sadržina priloga i potpunost ostaju otvorene.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7e7ac1d104e14b730f27",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09233890",
+        "name": "Tehnička škola",
+        "place": "Kosovska Kamenica",
+        "maticni_broj": "09233890"
+      },
+      "topic": "Higijena, ekskurzije i FTO",
+      "title": "Dostavljeno obaveštenje s prilozima",
+      "summary": "Škola je 17.12.2026. dostavila tri PDF priloga uz obaveštenje o zahtevu za informacije o higijeni, ekskurzijama i izletima, i fizičko-tehničkom obezbeđenju. Pojedinačni sadržaj priloga i potpunost nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d53602410d0da9d8048e",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07348746",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Novi Pazar",
+        "maticni_broj": "07348746"
+      },
+      "topic": "Dokumentacija o nabavkama",
+      "title": "Sukcesivna dostava dokumentacije o nabavkama",
+      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-aa6368402d346f9ba181",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07205295",
+        "name": "OŠ „Partizanski dom“",
+        "place": "Donji Bučumet",
+        "maticni_broj": "07205295"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrđen prijem zahteva",
+      "summary": "Škola je 17.12.2026. potvrdila prijem zahteva o školskom odboru i zaposlenima. Delovodni broj i sadržinski odgovor nisu navedeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-150b69863d298a32138b",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029683",
+        "name": "OŠ „Đuro Strugar“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07029683"
+      },
+      "topic": "Školski odbor i podnesci",
+      "title": "Tri podneska zavedena 17. decembra",
+      "summary": "Škola je 17.12.2026. potvrdila da su tri podneska od 13.12. pronađena u neželjenoj pošti i zavedena pod brojevima 11-1686, 11-1687 i 11-1688. Najavljeno je dalje postupanje; sadržinski odgovori nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-74ab6154187af3d4bccd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07293003",
+        "name": "Osnovna škola „Sveti Sava“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07293003"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje o roku",
+      "summary": "Škola je 17.12.2026. dostavila obaveštenje. U poslatoj potvrdi evidentirani su akt 610-31-10/2026-01, zahtev 610-31-9/2026-01 od 10.12. i najavljeni produženi rok od 40 dana od prijema. Pojedinačni pregled akta ostaje otvoren.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-0518d9493fcbc8d473e1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07120303",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Klupci",
+        "maticni_broj": "07120303"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Škola potvrdila najavljeni krajnji datum",
+      "summary": "Škola je 17.12.2026. izričito potvrdila 31.01.2027. kao najavljeni krajnji datum odgovora na zahtev o školskom odboru i zaposlenima. Sadržinski odgovor još nije potvrđen; datum nije samostalna pravna ocena roka.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c2f893022134ba32676b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137621",
+        "name": "OŠ „Milutin Smiljković“",
+        "place": "Vinarce",
+        "maticni_broj": "07137621"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje o odlaganju roka",
+      "summary": "Škola je 17.12.2026. poslala obaveštenje o odlaganju roka u prilogu. U naknadnoj potvrdi prijema evidentirani su akt 1053 od 16.12. i najavljeni datum 19.01.2027. Sadržinski odgovor i potpunost nisu potvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-2bf6a84bbd17c3f26093",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07116462",
+        "name": "OŠ „Janko Veselinović“",
+        "place": "Crna Bara",
+        "maticni_broj": "07116462"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Škola navela dostavljenu i nedostupnu dokumentaciju",
+      "summary": "Škola je 17.12.2026. odgovorila na zahtev 868, primljen 10.12.2026. Navela je dostavu kadrovske dokumentacije i dokumentacije o školskom odboru, kao i da ne poseduje diplome članova odbora imenovanih iz reda lokalne samouprave i saveta roditelja. Podeljen je elektronski paket; potpunost odgovora nije potvrđena.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T11:06:45Z",
+      "published_at": "2026-12-17T11:06:45Z",
+      "documents": []
+    },
     {
       "id": "ODG-96b638326150a966b026",
       "campaign_id": null,
