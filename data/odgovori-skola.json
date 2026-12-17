@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:05:22.167Z",
+  "updated_at": "2026-12-17T23:07:25.274Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,70 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-f8c45e91b66640e4b946",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07174624",
+        "name": "Muzička škola",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07174624"
+      },
+      "topic": "Donacije",
+      "title": "Sukcesivna dostava ugovora o donacijama — tačka E2",
+      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. Pregledan jedan dokument od jedne strane, preostalih devet čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T23:07:25.274Z",
+      "published_at": "2026-12-17T23:07:25.274Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-681d900eb9bfc10371ed",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07169680",
+        "name": "Osnovna muzička škola „Vuk Karadžić“",
+        "place": "Loznica",
+        "maticni_broj": "07169680"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
+      "title": "Akt 497 — obaveštenje o posedovanju informacija i ponuda uvida",
+      "summary": "U aktu 497 na zahtev 495 od 06.11.2026. škola navodi da nema sportske prostore, angažovano privatno FTO ni organizovane ekskurzije u traženim periodima. Za higijenu i donacije navodi da poseduje dokumentaciju i nudi uvid 30.11.2026. od 12 do 14 časova. Interni akti bezbednosti ostaju otvoreni. Zaglavlje akta navodi 09.11.2024, a telo se odnosi na zahtev iz 2026. Prijem potvrđen iz poruke 10.11.2026, ponovo dostavljeno 17.12.2026. Pregledane sve četiri strane; objavljen samo anonimizovani sažetak.",
+      "received_on": "2026-11-10",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T23:07:25.274Z",
+      "published_at": "2026-12-17T23:07:25.274Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-3e288cf773ed33d071ff",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029730",
+        "name": "OŠ „Jovan Dučić“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07029730"
+      },
+      "topic": "FTO",
+      "title": "Odgovor 1078 o fizičko-tehničkom obezbeđenju",
+      "summary": "U aktu 1078 od 15.10.2026. na zahtev od 22.09.2026. škola navodi da nije imala obezbeđenje od 01.09.2023. do datuma akta. Pregledana cela strana. Originalna poruka škole od 16.10.2026. naknadno prosleđena 17.12.2026. Ne odnosi se na novu kampanju.",
+      "received_on": "2026-10-16",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T23:07:25.274Z",
+      "published_at": "2026-12-17T23:07:25.274Z",
+      "documents": [
+        {
+          "id": "IZV-07029730-1078-20261218",
+          "title": "Akt 1078 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/jovan-ducic-1078-fto.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "399671c1f593b92388b97cde94ffce519a02926591a3d57e241eff67e9b986a1",
+          "size_bytes": 563
+        }
+      ]
+    },
     {
       "id": "ODG-50782a92d35679f8055c",
       "campaign_id": null,
@@ -1314,11 +1378,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljen odgovor i dokumentacija – broj 335-26",
-      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Preostalih 19 MIME priloga i 87 veza čekaju pojedinačni pregled; dostava je delimično pregledana, potpunost nije potvrđena.",
+      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Preostalih 18 MIME priloga i 87 veza čekaju pojedinačni pregled; dostava je delimično pregledana, potpunost nije potvrđena.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T22:05:22.167Z",
-      "published_at": "2026-12-17T10:09:23Z",
+      "reviewed_at": "2026-12-17T23:07:25.274Z",
+      "published_at": "2026-12-17T23:07:25.274Z",
       "documents": [
         {
           "id": "IZV-08020868-338-26-20261217",
@@ -1328,6 +1392,15 @@
           "content_kind": "izvod",
           "sha256": "eb09a3c52396169806042a785b743ae2db4f407021854011d26705250e722b22",
           "size_bytes": 1103
+        },
+        {
+          "id": "IZV-08020868-SO-20261218",
+          "title": "Rešenja o školskom odboru i ostavka — anonimizovani izvod, str. 1–4/4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/slavko-rodic-so.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "13abf8cc63d55ac3c95aac890123fa278805554a7c43cf2380d775f61ed4e9ff",
+          "size_bytes": 905
         }
       ]
     },
