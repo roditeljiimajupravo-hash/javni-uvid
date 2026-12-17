@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T10:10:24.808Z",
+  "updated_at": "2026-12-17T11:05:55.294Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,62 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-96b638326150a966b026",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17042165",
+        "name": "OŠ „Braća Ribar“",
+        "place": "Donja Borina",
+        "maticni_broj": "17042165"
+      },
+      "topic": "Školske finansije i učešće roditelja",
+      "title": "Odgovor 706 — posedovanje i dostava dokumentacije",
+      "summary": "Akt 706 od 17.12.2026. za zahtev 587 od 09.11.2026. navodi koje tačke škola ne poseduje (sportski prostori, FTO, C6, donacije i D11), delimično poseduje (D10) i poseduje (C1–C5, C7–C9, D1–D9). Navodi elektronsku dostavu i mogućnost uvida 21–25.12.2026. u izdvojenom odeljenju. Pregledan akt na dve strane, ne i zasebna dokumentacija.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T11:05:55.294Z",
+      "published_at": "2026-12-17T11:05:55.294Z",
+      "documents": [
+        {
+          "id": "IZV-17042165-DONJA-BORINA-706-20261217",
+          "title": "706 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/donja-borina-706.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7f12e9910120d00255e2e6d830f384efc960fc9edf122a94758c5ffa6841b9a5",
+          "size_bytes": 1141
+        }
+      ]
+    },
+    {
+      "id": "ODG-467b0070042fb7392d43",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07174446",
+        "name": "OŠ „Kralj Petar I“",
+        "place": "Niš (Palilula)",
+        "maticni_broj": "07174446"
+      },
+      "topic": "Školske finansije i učešće roditelja",
+      "title": "Rešenje 610-992/3-2026-04 — delimično usvajanje",
+      "summary": "Škola je 17.12.2026. dostavila ispravno rešenje od 15.12.2026. o delimičnom usvajanju zahteva 01-992-1-2026 od 06.11.2026. Odobrava elektronsku dostavu dokumentacije za pet oblasti uz zaštitu podataka i odbija pristup određenim ličnim podacima. Pouka o žalbi Povereniku: 15 dana od prijema. Zaseban paket nije pregledan.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T11:05:55.294Z",
+      "published_at": "2026-12-17T11:05:55.294Z",
+      "documents": [
+        {
+          "id": "IZV-07174446-NIS-610-992-3-20261217",
+          "title": "610-992/3-2026-04 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/nis-610-992-3.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f626baab8f4b5cd9dc01f003cc99ef6cc303e09a511762cf734accf4fa717153",
+          "size_bytes": 1119
+        }
+      ]
+    },
     {
       "id": "ODG-257d457cb2e42d48e4f9",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -92,13 +148,23 @@
         "maticni_broj": "08114617"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Obaveštenje o naknadnom roku",
-      "summary": "Škola je 17.12.2026. dostavila PDF obaveštenja i zatražila potvrdu prijema. U povezanoj potvrdi prijema navedeni su akt 221-11/2026 od 16.12. i zahtev 3-156/2026 od 09.12. Pojedinačni pregled akta i sadržinski odgovor ostaju otvoreni.",
+      "title": "Obaveštenje 221-11/2026 o naknadnom roku",
+      "summary": "Akt od 16.12.2026. za zahtev 3-156/2026 od 09.12.2026. navodi rok najkasnije 18.01.2027. zbog obimnosti informacija i redovnih poslova na kraju godine. Traženi podaci nisu dostavljeni. Pregledana jedina strana.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
+      "reviewed_at": "2026-12-17T11:05:55.294Z",
       "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-08114617-KIKINDA-221-11-20261217",
+          "title": "221-11/2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/kikinda-221-11.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9a0dfd7ab58b10c3c8a18c4ce132b9da111a18bbc4a1ab24277e061f53408fc5",
+          "size_bytes": 618
+        }
+      ]
     },
     {
       "id": "ODG-50e866748161c497cce1",
@@ -236,21 +302,30 @@
         "maticni_broj": "07172451"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Odgovor na zahtev 03-185/2 — upućivanje na dokumente i uvid",
-      "summary": "U dvostranom aktu od 17.12.2026. škola navodi da je zahtev zaveden 14.12.2026. pod 03-185/2. Za sastav i obrazovanje školskog odbora upućuje na priloge 1, 1-1 i 2, za zaposlene i sistematizaciju na zvanični sajt, a za nedostajuće podatke nudi uvid radnim danima od 08 do 14 časova, od 17. do 24.12.2026. Navedeni prilozi nisu sastavni deo ovog PDF-a; stvarna dostava i sadržaj zasebnih priloga još nisu potvrđeni. Pregledane obe strane.",
+      "title": "Naknadno obaveštenje 04-605 — prethodni mejl povučen",
+      "summary": "Škola je 17.12.2026. izričito zatražila zanemarivanje prethodnog mejla i dostavila akt 04-605 o produženju roka za zahtev 03-185/2 od 14.12.2026. Kao razloge navodi obim dokumentacije i redovne obaveze. U aktu je naveden rok 23.01.2026, koji prethodi prijemu zahteva; tačan rok nije potvrđen. Raniji akt 04-603 ostaje u istoriji kao povučen, ne kao važeći sadržinski odgovor.",
       "received_on": "2026-12-17",
-      "status": "delimicno",
-      "reviewed_at": "2026-12-17T10:10:24.808Z",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T11:05:55.294Z",
       "published_at": "2026-12-17T10:10:24.808Z",
       "documents": [
         {
           "id": "IZV-07172451-PIROT-04-603-20261217",
-          "title": "03-185/2 — anonimizovani izvod, str. 1–2/2",
+          "title": "Povučeni akt — 03-185/2 — anonimizovani izvod, str. 1–2/2",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/pirot-04-603.txt",
           "mime_type": "text/plain",
           "content_kind": "izvod",
           "sha256": "9b73f69188252dcf5043a805f38889d90eaa047107c0fa729415b55ff90b58dc",
           "size_bytes": 704
+        },
+        {
+          "id": "IZV-07172451-PIROT-04-605-20261217",
+          "title": "04-605 — naknadno obaveštenje, anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/pirot-04-605.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "efa176fbd7611014cb774c055eae28b143cddf92ba9d774fe8cd5d3838f39c4b",
+          "size_bytes": 821
         }
       ]
     },
@@ -292,13 +367,23 @@
         "maticni_broj": "08020922"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Dostavljena dokumentacija – šest PDF priloga",
-      "summary": "Škola je 17.12.2026. dostavila šest PDF priloga za zahtev o školskom odboru i zaposlenima. U naknadnoj potvrdi naveden je akt 605/2026 od 16.12. i da deo tražene dokumentacije još nedostaje. Pojedinačni pregled i potpunost ostaju otvoreni.",
+      "title": "Odgovor 605/2026 — delimična dostava",
+      "summary": "U aktu 605/2026 od 16.12.2026. škola navodi dostavu priloga za sastav odbora, ograničenje za tačke 1.2–3 zbog zaštite podataka, stav o uvidu u personalne dosijee za tačke 2.4–6 i tabelu evidencije. Pregledan prateći akt, ostalih pet priloga još čeka pojedinačni pregled.",
       "received_on": "2026-12-17",
-      "status": "primljeno",
-      "reviewed_at": "2026-12-17T10:08:34Z",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T11:05:55.294Z",
       "published_at": "2026-12-17T10:09:23Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-08020922-SAJAN-605-20261217",
+          "title": "605/2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/sajan-605.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d212991581d3f4edca28e3b4132936415cc938ef76b7a8dfc7b58a34a13982e8",
+          "size_bytes": 661
+        }
+      ]
     },
     {
       "id": "ODG-a39e2d7cb29789b2aab6",
