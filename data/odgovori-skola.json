@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:07:38.022Z",
+  "updated_at": "2026-12-17T21:14:51.037Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,11 +47,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
       "title": "Delimičan odgovor 02-2026 i dodatna dokumentacija",
-      "summary": "Škola je 17.12.2026. dostavila akt 02-2026 od 16.11.2026. na zahtev od 06.11.2026. (broj 02-2013). Navodi da ne poseduje dokumentaciju za tačke A2–A7 i A9–A17 jer ne ustupa fiskulturnu salu trećim licima, za B6 jer nema roditeljskih uplata za obezbeđenje i za D2–D11 jer nije organizovala ekskurzije u traženom periodu. Dostavila je i PDF za E6 i vezu ka dokumentaciji; njihov sadržaj i potpunost nisu potvrđeni.",
+      "summary": "Škola je 17.12.2026. dostavila akt 02-2026 od 16.11.2026. na zahtev od 06.11.2026. (broj 02-2013). Navodi da ne poseduje dokumentaciju za tačke A2–A7 i A9–A17 jer ne ustupa fiskulturnu salu trećim licima, za B6 jer nema roditeljskih uplata za obezbeđenje i za D2–D11 jer nije organizovala ekskurzije u traženom periodu. Dostavila je i PDF za E6 i vezu ka dokumentaciji; njihov sadržaj i potpunost nisu potvrđeni. Istog dana poslata je potvrda prijema i zatražena dopuna samo za A8 (raspored korišćenja prostora) i B8 (drugi novčani ili nenovčani doprinosi ili pogodnosti u vezi sa obezbeđenjem), odnosno potvrda ako škola tim dokumentima ne raspolaže.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T21:07:38.022Z",
-      "published_at": "2026-12-17T21:07:38.022Z",
+      "reviewed_at": "2026-12-17T21:14:51.037Z",
+      "published_at": "2026-12-17T21:14:51.037Z",
       "documents": [
         {
           "id": "IZV-08013144-SOMBOR-02-2026-20261217",
