@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:18:00Z",
+  "updated_at": "2026-12-17T19:38:24Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,24 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-952b11c270d1be5dbb1c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07274351",
+        "name": "Elektrotehnička škola „Mija Stanimirović“ Niš",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07274351"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
+      "title": "Dostavljena nepotpuna višedelna arhiva dokumentacije",
+      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; sadržina PDF akta i potpunost dokumentacije nisu provereni.",
+      "received_on": "2026-12-17",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-17T19:38:24Z",
+      "published_at": "2026-12-17T19:38:24Z",
+      "documents": []
+    },
     {
       "id": "ODG-2e347f0975b2b4d2e6bf",
       "campaign_id": "RIP-SO-ZAP-20261209",
