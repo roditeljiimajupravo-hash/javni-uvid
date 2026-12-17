@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:07:16.300Z",
+  "updated_at": "2026-12-17T08:06:14.664Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,146 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-9322258c4d791eb19cb2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08118507",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Plandište",
+        "maticni_broj": "08118507"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 61-1165/2026",
+      "summary": "Škola je aktom 61-1165/2026 od 17.12.2026. obavestila da je zahtev primljen 14.12.2026. i zaveden pod 61-1154/2026. Zbog obima traženih podataka određuje naknadni rok od 40 dana od prijema urednog zahteva. Podaci o školskom odboru i zaposlenima nisu dostavljeni ovim aktom. Pregledana jedina strana dokumenta.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T08:06:14.664Z",
+      "published_at": "2026-12-17T08:06:14.664Z",
+      "documents": [
+        {
+          "id": "IZV-08118507-PLANDISTE-61-1165-20261217",
+          "title": "61-1165/2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/plandiste-61-1165.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8f49fb8e3acdc6b02035241c928ad49fbe0b14cb0e677cd40daafacce8aea371",
+          "size_bytes": 673
+        }
+      ]
+    },
+    {
+      "id": "ODG-d6997363c1fcbc449c8e",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066787",
+        "name": "OŠ „Jožef Atila“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066787"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1371/26 — produženje roka i najava troškova",
+      "summary": "U aktu 1371/26 od 17.12.2026. škola navodi da je zahtev primljen 12.12.2026. i zaveden 14.12.2026. pod 1353/26. Određuje naknadni rok do 21.01.2027. Najavljuje naknadni obračun skeniranja (30 dinara po strani) i depozit od 50% ako nužni troškovi prelaze 500 dinara. Iznos još nije utvrđen; postojeća elektronska dokumentacija ne ulazi u troškove pretvaranja. Pregledane sve tri strane. Ovo su navodi škole, ne ocena zakonitosti troškova. Tražena dokumentacija nije dostavljena ovim aktom.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T08:06:14.664Z",
+      "published_at": "2026-12-17T08:06:14.664Z",
+      "documents": [
+        {
+          "id": "IZV-08066787-NOVI-SAD-1371-26-20261217",
+          "title": "1371/26 — anonimizovani izvod, str. 1–3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/novi-sad-1371-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8675db38c4d7faceb6064c14d871facaf2144c9ebf888bdaa0b22fd56056521c",
+          "size_bytes": 1260
+        }
+      ]
+    },
+    {
+      "id": "ODG-f6d74ca32f35bde8ddc5",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07202440",
+        "name": "OŠ „Rada Šubakić“",
+        "place": "Gruža",
+        "maticni_broj": "07202440"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Odgovor 01-615 — produženje roka",
+      "summary": "Aktom 01-615 od 17.12.2026. škola odgovara na dopis od 11.12.2026. zaveden pod 01-600. Navodi produženje roka na 40 dana i poziva se na član 16. stav 3. Zakona, uz obrazloženje da se informacije nalaze u velikom broju papirnih dokumenata i da bi postupanje moglo da optereti sekretarijat i računovodstvo. Pregledana jedina strana; tražene kopije nisu dostavljene ovim aktom.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T08:06:14.664Z",
+      "published_at": "2026-12-17T08:06:14.664Z",
+      "documents": [
+        {
+          "id": "IZV-07202440-GRUZA-01-615-20261217",
+          "title": "01-615 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/gruza-01-615.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "71ff6daabdefd5b6478e85dbab9438889d64a8bd73be4a1ee0eb516202dcf920",
+          "size_bytes": 616
+        }
+      ]
+    },
+    {
+      "id": "ODG-2a26405187a238d9f31b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07020830",
+        "name": "OŠ „Dule Karaklajić“",
+        "place": "Lazarevac",
+        "maticni_broj": "07020830"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 1497/2026",
+      "summary": "Akt 1497/2026 od 16.12.2026. primljen je 17.12.2026. po vremenu u Beogradu. Škola navodi da je zahtev podnet 09.12.2026. i zaveden 10.12.2026. pod 1470/2026. Zbog obima, potrebe za pronalaženjem i anonimizacijom dokumentacije određuje naknadni rok najkasnije do 18.01.2027. Pregledana jedina strana; traženi podaci još nisu dostavljeni ovim aktom.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T08:06:14.664Z",
+      "published_at": "2026-12-17T08:06:14.664Z",
+      "documents": [
+        {
+          "id": "IZV-07020830-LAZAREVAC-1497-2026-20261217",
+          "title": "1497/2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/lazarevac-1497-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7b5a91ef062be18dfa2d4f75420b25adbfcad40cff4e3d3a32d1cbecc4a2013e",
+          "size_bytes": 670
+        }
+      ]
+    },
+    {
+      "id": "ODG-2da49732b267a545e560",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07151250",
+        "name": "Trgovinsko-ugostiteljska škola „Toza Dragović“",
+        "place": "Kragujevac",
+        "maticni_broj": "07151250"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — 2065",
+      "summary": "Škola je aktom 2065 od 15.12.2026, primljenim 16.12.2026, obavestila da je zahtev od 09.12.2026. zaveden pod 2031. Zbog obima, prikupljanja, skeniranja i zaštite podataka određuje naknadni rok do 18.01.2027. Pregledana jedina strana. Traženi podaci nisu dostavljeni ovim aktom. Ovaj akt se odnosi na novu kampanju, odvojeno od ranijeg akta 2064 o troškovima.",
+      "received_on": "2026-12-16",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T08:06:14.664Z",
+      "published_at": "2026-12-17T08:06:14.664Z",
+      "documents": [
+        {
+          "id": "IZV-07151250-KRAGUJEVAC-2065-20261217",
+          "title": "2065 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/kragujevac-2065.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c21e9213fbf6ab6be98cdcef54e7cfd1d16c67ff08689c600f37f38825c2fb3f",
+          "size_bytes": 747
+        }
+      ]
+    },
     {
       "id": "ODG-b05487fdf1dedf89edac",
       "campaign_id": "RIP-SO-ZAP-20261209",
