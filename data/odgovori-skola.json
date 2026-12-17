@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:38:24Z",
+  "updated_at": "2026-12-17T20:07:40.355Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-c5406ce0e7b3f0ce6ee6",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09002413",
+        "name": "OŠ „9. maj“",
+        "place": "Kololeč",
+        "maticni_broj": "09002413"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 857 o naknadnom roku i ponuda uvida",
+      "summary": "Škola je aktom 857 od 17.12.2026. navela da je zahtev o školskom odboru i zaposlenima primila 14.12.2026. i zavela pod 835. Najavljuje postupanje do 25.01.2027, elektronsku dostavu sukcesivno ili u celini, naknadni obračun troškova i eventualni depozit od 50% ako troškovi prelaze 500 dinara. Ponuđen je neposredan uvid. Iznos troškova i traženi podaci nisu dostavljeni. Pregledane obe strane; objavljen anonimizovani izvod.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T20:07:40.355Z",
+      "published_at": "2026-12-17T20:07:40.355Z",
+      "documents": [
+        {
+          "id": "IZV-09002413-KOLOLEC-857-20261217",
+          "title": "Akt 857 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/kololec-857.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1b91402f0d52494206aa1498fbe27c395364f454189c6e6bf5392ed299bf1fe8",
+          "size_bytes": 917
+        }
+      ]
+    },
     {
       "id": "ODG-952b11c270d1be5dbb1c",
       "campaign_id": null,
@@ -713,12 +741,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljeno obaveštenje o roku",
-      "summary": "Škola je 17.12.2026. dostavila obaveštenje. U poslatoj potvrdi evidentirani su akt 610-31-10/2026-01, zahtev 610-31-9/2026-01 od 10.12. i najavljeni produženi rok od 40 dana od prijema. Pojedinačni pregled akta ostaje otvoren.",
+      "summary": "Škola je aktom 610-31-10 od 17.12.2026. navela da je zahtev 610-31-9/2026-01 primila 10.12.2026. i najavila odgovor u roku od 40 dana od prijema. Kao razloge navodi obim dokumentacije i svoj stav da mora tražiti saglasnost svih zaposlenih za izdavanje njihovih podataka. Pregledana je jedina strana akta; traženi podaci ovim aktom nisu dostavljeni. Izvod ne ocenjuje zakonsku neophodnost saglasnosti.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T11:06:45Z",
+      "reviewed_at": "2026-12-17T20:07:40.355Z",
       "published_at": "2026-12-17T11:06:45Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-07293003-NIS-610-31-10-20261217",
+          "title": "Akt 610-31-10 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/nis-sveti-sava-610-31-10.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7a795eec590853d52a8c644a6efee42f3fe3c7d1ab96da1ac52ae135ad82e6b3",
+          "size_bytes": 667
+        }
+      ]
     },
     {
       "id": "ODG-0518d9493fcbc8d473e1",
@@ -749,12 +787,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljeno obaveštenje o odlaganju roka",
-      "summary": "Škola je 17.12.2026. poslala obaveštenje o odlaganju roka u prilogu. U naknadnoj potvrdi prijema evidentirani su akt 1053 od 16.12. i najavljeni datum 19.01.2027. Sadržinski odgovor i potpunost nisu potvrđeni.",
+      "summary": "Škola je 17.12.2026. dostavila akt 1053 od 16.12.2026, prema kojem je zahtev primljen 10.12.2026. i zaveden pod 1037. Zbog obima dokumenata i zaštite podataka o ličnosti najavljuje postupanje najkasnije do 19.01.2027. Pregledana je jedina strana akta; traženi podaci nisu dostavljeni.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T11:06:45Z",
+      "reviewed_at": "2026-12-17T20:07:40.355Z",
       "published_at": "2026-12-17T11:06:45Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-07137621-VINARCE-1053-20261217",
+          "title": "Akt 1053 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/vinarce-1053.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "06344aa673aa318c627266058cbf3252f2866a9101b8ee9d29be611a19095834",
+          "size_bytes": 690
+        }
+      ]
     },
     {
       "id": "ODG-2bf6a84bbd17c3f26093",
@@ -13041,12 +13089,22 @@
       },
       "topic": "Školski odbor i zaposleni",
       "title": "Obaveštenje o roku za zahtev 516/2026",
-      "summary": "Škola je u aktu 519/2026 potvrdila da je zahtev primila 10. decembra 2026. Kao budući rok u istom aktu navodi 30. januar 2026, datum pre prijema zahteva. Datum naknadnog odgovora ostaje otvoren.",
+      "summary": "Škola je u aktu 519/2026 od 14.12.2026. navela da je zahtev primila 10.12.2026. Kao najkasniji datum dostave u aktu doslovno je upisano 30.01.2026, datum pre prijema zahteva. U propratnoj poruci primljenoj 17.12.2026. škola navodi 31.01.2027. Razlika između akta i poruke sačuvana je; rok nije samostalno pravno ocenjen. Pregledana je jedina strana akta. Traženi podaci ovim aktom nisu dostavljeni.",
       "received_on": "2026-12-14",
       "status": "primljeno",
-      "reviewed_at": "2026-12-14T11:32:14Z",
+      "reviewed_at": "2026-12-17T20:07:40.355Z",
       "published_at": "2026-12-14T11:32:14Z",
-      "documents": []
+      "documents": [
+        {
+          "id": "IZV-07120303-KLUPCI-519-20261217",
+          "title": "Akt 519/2026 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-17/klupci-519.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b0259f55cd5969f578c1db071786bcc5c901b7265f8bc6bf19bec26473dc07d3",
+          "size_bytes": 823
+        }
+      ]
     },
     {
       "id": "ODG-40def4b57d9a87b3b88c",
