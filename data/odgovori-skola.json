@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:06:14.664Z",
+  "updated_at": "2026-12-17T09:12:14.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,114 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-e7b6e665d96cd1096fb8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066698",
+        "name": "Osnovna škola „22. avgust“",
+        "place": "Bukovac",
+        "maticni_broj": "08066698"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka – zahtev 1164",
+      "summary": "Škola je 17.12.2026. dostavila obaveštenje o produženju roka za zahtev o školskom odboru i zaposlenima. Iz naziva priloga vidi se broj 1164 od 14.12.2026; u povezanoj potvrdi prijema naveden je broj akta 01-1173 od 16.12.2026. Tačan datum naknadnog roka nije potvrđen u tekstu poruke; kopija obaveštenja čeka proveru. Sadržinski odgovor nije dostavljen ovim obaveštenjem.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T09:11:46.000Z",
+      "published_at": "2026-12-17T09:12:14.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-b178e8669c0ce098d177",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08814511",
+        "name": "Prva privatna srednja frizerska škola „Vojkan“",
+        "place": "Novi Sad",
+        "maticni_broj": "08814511"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka – broj 341",
+      "summary": "Škola je potvrdila prijem zahteva, zavedenog pod brojem 341 od 14.12.2026. Zbog administrativnih poslova i obaveza na kraju prvog polugodišta traži dodatni rok za dokumentaciju, bez navođenja konkretnog datuma. Nije dostavila tražene podatke ovom porukom.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T09:11:46.000Z",
+      "published_at": "2026-12-17T09:12:14.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8002a40b84525218d5b2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17042173",
+        "name": "OŠ „Stevan Filipović“",
+        "place": "Radalj",
+        "maticni_broj": "17042173"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka – broj 585",
+      "summary": "Škola navodi da je zahtev primljen 10.12.2026. i zaveden pod brojem 585 od 11.12.2026. Zbog obimnosti dokumentacije navodi naknadni rok najkasnije do 19.01.2027. i poziva se na član 16. stav 4. Zakona. Ovo je saopšteni rok škole, ne ocena opravdanosti. Tražene informacije nisu dostavljene ovom porukom.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T09:11:46.000Z",
+      "published_at": "2026-12-17T09:12:14.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-12519d4ca6f196b4afa8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08031231",
+        "name": "OŠ „Đorđe Maletić“",
+        "place": "Jasenovo",
+        "maticni_broj": "08031231"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljena veza za dokumentaciju – broj 445",
+      "summary": "Škola navodi da dostavlja dokumentaciju za zahtev zaveden pod brojem 445 od 09.12.2026. Poslat je privremeni link za preuzimanje jednog arhivskog paketa; dostupnost linka je potvrđena, ali paket nije preuzet ni pregledan. Obuhvat i potpunost odgovora još nisu utvrđeni.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T09:11:46.000Z",
+      "published_at": "2026-12-17T09:12:14.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7c4ce6efc682b02faea2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07524285",
+        "name": "Tehnička škola",
+        "place": "Mladenovac",
+        "maticni_broj": "07524285"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostavljeno obaveštenje u predmetu 3281",
+      "summary": "Škola je dostavila PDF i zatražila potvrdu prijema. U povezanoj potvrdi prijema naveden je akt 3341 od 17.12.2026. u predmetu 3281 od 11.12.2026. Sadržaj dokumenta i konkretan rok čekaju proveru; nije utvrđen sadržinski odgovor.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T09:11:46.000Z",
+      "published_at": "2026-12-17T09:12:14.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d1622965e8afbcc6e8d0",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07156626",
+        "name": "OŠ „Stari Grad“",
+        "place": "Užice",
+        "maticni_broj": "07156626"
+      },
+      "topic": "Sportski prostori",
+      "title": "Dopuna dokumentacije o fiskulturnoj sali",
+      "summary": "Škola je 17.12.2026. navela da je naknadno dobila saglasnost za izdavanje fiskulturne sale za školsku 2026/27. godinu i dostavila je kao dopunu dokumentacije. PDF čeka pojedinačni pregled; potpunost odgovora nije utvrđena.",
+      "received_on": "2026-12-17",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-17T09:11:46.000Z",
+      "published_at": "2026-12-17T09:12:14.000Z",
+      "documents": []
+    },
     {
       "id": "ODG-9322258c4d791eb19cb2",
       "campaign_id": "RIP-SO-ZAP-20261209",
