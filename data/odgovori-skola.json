@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:05:44.651Z",
+  "updated_at": "2026-12-18T01:05:03.483Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -37,6 +37,34 @@
   ],
   "responses": [
     {
+      "id": "ODG-a9bdf2c69ff95af88c0c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07029730",
+        "name": "OŠ „Jovan Dučić“",
+        "place": "Novi Beograd",
+        "maticni_broj": "07029730"
+      },
+      "topic": "Sredstva za higijenu",
+      "title": "Delimičan odgovor 1079 — sapun i toalet papir",
+      "summary": "U aktu 1079 od 16.10.2026. na zahtev od 28.09.2026. škola navodi delimično posedovanje dokumentacije, dostavu skeniranih kopija i ponudu neposrednog uvida. Dobavljač prema ugovorima je „Beotabak“ d.o.o.; sapun i toalet papir bili su deo širih nabavki. Navodi da ne postoje magacinske ni materijalne kartice. Dostavljeni su brojevi učenika i nastavnika od 2020/21. do 2025/26. Pregledane obe strane akta. Prateća dokumentacija nije u celini pregledana. Originalna poruka od 16.10.2026. naknadno prosleđena 17.12.2026; nije nova SO kampanja.",
+      "received_on": "2026-10-16",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T01:05:03.483Z",
+      "published_at": "2026-12-18T01:05:03.483Z",
+      "documents": [
+        {
+          "id": "IZV-07029730-1079-20261218",
+          "title": "Akt 1079 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/jovan-ducic-1079.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1061,
+          "sha256": "5eb27db061f964e1df7380a9f9df8d8a0eda2303be2bf060b8f402cdd70d9d36"
+        }
+      ]
+    },
+    {
       "id": "ODG-53515afe04817bf0c3e6",
       "campaign_id": null,
       "school": {
@@ -65,11 +93,11 @@
       },
       "topic": "Donacije",
       "title": "Sukcesivna dostava ugovora o donacijama — tačka E2",
-      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Pregledana dva jednostrana ugovora; preostalih osam čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
+      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Treći pregledani ugovor, zaključen 06.10.2023. i zaveden 17.11.2023, predviđa donaciju „Shared Mobility“ od 40.000 dinara za nabavku hard diskova za informatički kabinet, sa rokom uplate osam dana. Nije utvrđeno da li je uplata izvršena. Pregledana tri jednostrana ugovora; preostalih sedam čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T00:05:44.651Z",
-      "published_at": "2026-12-18T00:05:44.651Z",
+      "reviewed_at": "2026-12-18T01:05:03.483Z",
+      "published_at": "2026-12-18T01:05:03.483Z",
       "documents": []
     },
     {
@@ -157,11 +185,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
       "title": "Delimičan odgovor 02-2026 i dodatna dokumentacija",
-      "summary": "Škola je 17.12.2026. dostavila akt 02-2026 od 16.11.2026. na zahtev od 06.11.2026. (broj 02-2013). Navodi da ne poseduje dokumentaciju za tačke A2–A7 i A9–A17 jer ne ustupa fiskulturnu salu trećim licima, za B6 jer nema roditeljskih uplata za obezbeđenje i za D2–D11 jer nije organizovala ekskurzije u traženom periodu. Dostavila je i PDF za E6 i vezu ka dokumentaciji; njihov sadržaj i potpunost nisu potvrđeni. Istog dana poslata je potvrda prijema i zatražena dopuna samo za A8 (raspored korišćenja prostora) i B8 (drugi novčani ili nenovčani doprinosi ili pogodnosti u vezi sa obezbeđenjem), odnosno potvrda ako škola tim dokumentima ne raspolaže.",
+      "summary": "Škola je 17.12.2026. dostavila akt 02-2026 od 16.11.2026. na zahtev od 06.11.2026. (broj 02-2013). Navodi da ne poseduje dokumentaciju za tačke A2–A7 i A9–A17 jer ne ustupa fiskulturnu salu trećim licima, za B6 jer nema roditeljskih uplata za obezbeđenje i za D2–D11 jer nije organizovala ekskurzije u traženom periodu. Dostavila je i PDF za E6 i vezu ka dokumentaciji; iz dokumenta E6 pregledane su strane 1–2 od 21, zapisnik Saveta roditelja od 15.09.2025. o konstituisanju 25 članova, predstavnicima u organima škole i godišnjem planu. Strane 3–21 i dokumentacija sa veze još nisu pregledane; potpunost nije potvrđena. Istog dana poslata je potvrda prijema i zatražena dopuna samo za A8 (raspored korišćenja prostora) i B8 (drugi novčani ili nenovčani doprinosi ili pogodnosti u vezi sa obezbeđenjem), odnosno potvrda ako škola tim dokumentima ne raspolaže.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T21:14:51.037Z",
-      "published_at": "2026-12-17T21:14:51.037Z",
+      "reviewed_at": "2026-12-18T01:05:03.483Z",
+      "published_at": "2026-12-18T01:05:03.483Z",
       "documents": [
         {
           "id": "IZV-08013144-SOMBOR-02-2026-20261217",
@@ -171,6 +199,15 @@
           "content_kind": "izvod",
           "sha256": "a158b1c244ce0bcbffd1fc5b485dc551f432854cb38adaba5184960c8f784120",
           "size_bytes": 620
+        },
+        {
+          "id": "IZV-08013144-E6-1-2-20261218",
+          "title": "Tačka E6 — zapisnik Saveta roditelja, str. 1–2/21",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/sombor-e6-1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 721,
+          "sha256": "b18d676e84cc429a4cefb51118ea4e2b03c8e1ed39513a8d1da47b78333b8794"
         }
       ]
     },
@@ -827,11 +864,11 @@
       },
       "topic": "Higijena, ekskurzije i FTO",
       "title": "Dostavljeno obaveštenje s prilozima",
-      "summary": "Škola je 17.12.2026. dostavila akt 1259 i dva PDF priloga. Za oblast C navodi da ne poseduje dokumentaciju za tačke 1, 2, 4, 6 i 7, a za tačke 3 i 5 navodi fakture i izvode. Dostavila je broj učenika i zaposlenih po godinama 2020–2025. Za oblast B navodi da ne postoji fizičko-tehničko obezbeđenje i da nema dokumentaciju za svih devet tačaka; za oblast D navodi da ekskurzije i izleti nisu organizovani iz bezbednosnih razloga i da nema dokumentaciju za svih jedanaest tačaka. Pregledane sve tri strane akta. Dva dodatna PDF priloga za oblast C čekaju pregled.",
+      "summary": "Škola je 17.12.2026. dostavila akt 1259 i dva PDF priloga. Za oblast C navodi da ne poseduje dokumentaciju za tačke 1, 2, 4, 6 i 7, a za tačke 3 i 5 navodi fakture i izvode. Dostavila je broj učenika i zaposlenih po godinama 2020–2025. Za oblast B navodi da ne postoji fizičko-tehničko obezbeđenje i da nema dokumentaciju za svih devet tačaka; za oblast D navodi da ekskurzije i izleti nisu organizovani iz bezbednosnih razloga i da nema dokumentaciju za svih jedanaest tačaka. Pregledane sve tri strane akta. Od dodatnog PDF-a „Oblast C - I deo“ pregledane strane 1–2 od 23: izvod trezora i nalog za podizanje 25.750 dinara 21.04.2022. po specifikaciji. Nije utvrđeno na koje je artikle novac utrošen. Strane 3–23 i drugi PDF za oblast C čekaju pregled.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T00:05:44.651Z",
-      "published_at": "2026-12-18T00:05:44.651Z",
+      "reviewed_at": "2026-12-18T01:05:03.483Z",
+      "published_at": "2026-12-18T01:05:03.483Z",
       "documents": [
         {
           "id": "IZV-09233890-1259-20261218",
@@ -841,6 +878,15 @@
           "content_kind": "izvod",
           "size_bytes": 858,
           "sha256": "9a0c480eaf52c1a8dff90d1b6588120e7e8a307dd9742fa8f687830de00309e3"
+        },
+        {
+          "id": "IZV-09233890-C1-1-2-20261218",
+          "title": "Oblast C — izvod iz izvoda trezora i naloga, str. 1–2/23",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/kamenica-c1-1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 705,
+          "sha256": "2178dacc5f05fd563c972a9a129c65b1bc00e596e076b35bb96aabd0975f5601"
         }
       ]
     },
@@ -855,11 +901,11 @@
       },
       "topic": "Dokumentacija o nabavkama",
       "title": "Sukcesivna dostava dokumentacije o nabavkama",
-      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni. Dodatno pregledan akt 1858 od 17.12.2026. o firmi Next Technology. Škola navodi dostavu svih primljenih računa, poziva za ponude, ponuda i odluke o izboru. Navodi da je Next Technology jedini ispunjavao uslove nabavke i imao potrebne licence, da je ponuda bila najprihvatljivija i da su sistemi video-nadzora i elektronskog merenja radnog vremena isporučeni i pušteni u rad. To su navodi škole, a ne nezavisna potvrda. Preostali prilozi čekaju pojedinačni pregled.",
+      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni. Dodatno pregledan akt 1858 od 17.12.2026. o firmi Next Technology. Škola navodi dostavu svih primljenih računa, poziva za ponude, ponuda i odluke o izboru. Navodi da je Next Technology jedini ispunjavao uslove nabavke i imao potrebne licence, da je ponuda bila najprihvatljivija i da su sistemi video-nadzora i elektronskog merenja radnog vremena isporučeni i pušteni u rad. To su navodi škole, a ne nezavisna potvrda. Preostali prilozi čekaju pojedinačni pregled. Dodatno pregledana eFaktura 25-3000-000235 od 26.09.2025. za opremu za video-nadzor: osnovica 277.389,00, PDV 55.477,80, ukupno 332.866,80 dinara; faktura nije dokaz plaćanja.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T00:05:44.651Z",
-      "published_at": "2026-12-18T00:05:44.651Z",
+      "reviewed_at": "2026-12-18T01:05:03.483Z",
+      "published_at": "2026-12-18T01:05:03.483Z",
       "documents": [
         {
           "id": "IZV-07348746-1858-20261218",
@@ -869,6 +915,15 @@
           "content_kind": "izvod",
           "size_bytes": 824,
           "sha256": "4d3a7339edf8acf8e9b89db41e04a78c6306b9356d9d034fa71be953aae4ec41"
+        },
+        {
+          "id": "IZV-07348746-F235-20261218",
+          "title": "eFaktura 25-3000-000235 — anonimizovani izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-pazar-faktura-235.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 689,
+          "sha256": "bb4d0b8966016fcf933ea9345fa010d7e8d578f0e171742b22744e70fb72ed20"
         }
       ]
     },
