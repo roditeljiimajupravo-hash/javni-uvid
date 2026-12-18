@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:02:51.848Z",
+  "updated_at": "2026-12-18T09:07:15.385Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 9,
+      "confirmed_responses": 10,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,80 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-ac740fe502872f3170da",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08122245",
+        "name": "Politehnička škola",
+        "place": "Subotica",
+        "maticni_broj": "08122245"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
+      "title": "Akt 01-1610 — ponuda neposrednog uvida",
+      "summary": "Škola je 18.12.2026. dostavila akt 01-1610 od 18.12.2026. Pozivajući se na član 16 stav 7 Zakona o slobodnom pristupu informacijama od javnog značaja i obim dokumentacije, nudi uvid u prostorijama škole uz prethodni dogovor o terminu tokom radnog vremena od 07:30 do 15:30. Tražene elektronske kopije nisu dostavljene ovim aktom. U odgovoru podnosioca istog dana potvrđen je prijem i navedeno da zahtev ostaje na snazi za ranije precizirane tačke A8, C, D i E, uz insistiranje na elektronskoj dostavi. Pregledana cela dostavljena strana.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08122245-1610-20261218",
+          "title": "Akt 01-1610 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/politehnicka-subotica-1610.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 497,
+          "sha256": "93b7bf6f566f980a4c36daf2c2e9f02bd92e7649c04170691306e2d9a39c312d"
+        }
+      ],
+      "reviewed_at": "2026-12-18T09:07:15.385Z",
+      "published_at": "2026-12-18T09:07:15.385Z"
+    },
+    {
+      "id": "ODG-76f7c8c014d81326f56f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08215740",
+        "name": "Srednja stručna škola „Vasa Pelagić“",
+        "place": "Kovin",
+        "maticni_broj": "08215740"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Sukcesivna dostava po zahtevu 1094 — školski odbor i zaposleni",
+      "summary": "Škola je 18.12.2026. dostavila dopis 1094/1 od 14.12.2026. i više poruka sa dokumentacijom po zahtevu RIP-SO-ZAP-20261209-08215740, primljenom i zavedenom 10.12.2026. pod brojem 1094. Na pregledanim stranama 1–3 od 20 dopisa navodi rešenje SO Kovin 611-3/2026-I od 28.05.2026, devet članova školskog odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, mandat četiri godine. Za tri predstavnika zaposlenih navodi podatke o stručnom obrazovanju i priložene dokaze; za preostalih šest članova navodi da ne poseduje podatke ni dokumentaciju o obrazovanju. Ostale strane dopisa i zasebne diplome, licence, sistematizacija i akti čekaju pojedinačni pregled. Nije potvrđena potpunost niti autentičnost dokaza.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08215740-1094-1-3-20261218",
+          "title": "Dopis 1094/1 — anonimizovani izvod, str. 1–3/20",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/vasa-pelagic-kovin-1094-1-3.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1018,
+          "sha256": "8aca2ee78728091dfb4e6998d4f4acbee4f9cee6b504a6447c7f8cefb58c8d86"
+        }
+      ],
+      "reviewed_at": "2026-12-18T09:07:15.385Z",
+      "published_at": "2026-12-18T09:07:15.385Z"
+    },
+    {
+      "id": "ODG-9d6f7276ea97ba6aaab6",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07177941",
+        "name": "Gimnazija „Takovski ustanak“",
+        "place": "Gornji Milanovac",
+        "maticni_broj": "07177941"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Sukcesivna dostava dokumenata o školskom odboru i zaposlenima",
+      "summary": "Škola je 18.12.2026. najavila sukcesivno slanje datoteka po zahtevu RIP-SO-ZAP-20261209-07177941. Pristigle su poruke sa arhivom o školskom odboru, vezama ka diplomama i licencama, izvodom godišnjeg plana i sistematizacijom. Pregledan je jednostrani DOCX koji upućuje na javno dostupni pravilnik o stepenu i vrsti obrazovanja nastavnika, stručnih saradnika i pomoćnih nastavnika u gimnaziji. Taj dokument sam po sebi ne sadrži pojedinačne kvalifikacije zaposlenih. Sadržaj arhiva i ostalih dokumenata još nije pregledan; potpunost nije potvrđena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-18T09:07:15.385Z",
+      "published_at": "2026-12-18T09:07:15.385Z"
+    },
     {
       "id": "ODG-dde78822930352b7267c",
       "campaign_id": "RIP-SO-ZAP-20261209",
