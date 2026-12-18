@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:23:13.323Z",
+  "updated_at": "2026-12-18T16:31:14.446Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -308,7 +308,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Sukcesivna dostava o školskom odboru i produženje roka za obrazovne isprave zaposlenih",
-      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Četiri ostala priloga o odboru još čekaju pregled; obuhvat nije potvrđen.",
+      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Tri zasebna priloga još čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -320,10 +320,19 @@
           "content_kind": "izvod",
           "size_bytes": 576,
           "sha256": "4f39737c87e69c06a27255a3fbab740ceb63f69b14a79d04376eaa9ba3e49e2f"
+        },
+        {
+          "id": "IZV-07172443-SO-TABELA-20261218",
+          "title": "Školski odbor — zbirni izvod iz tabele, 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pirot-sveti-sava-skolski-odbor.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 711,
+          "sha256": "10d6444d1fdb77677076398e7eea97432553c0ecb9914a77f3c373458d32dc37"
         }
       ],
-      "reviewed_at": "2026-12-18T13:08:24.702Z",
-      "published_at": "2026-12-18T13:08:24.702Z"
+      "reviewed_at": "2026-12-18T16:31:14.446Z",
+      "published_at": "2026-12-18T16:31:14.446Z"
     },
     {
       "id": "ODG-e0bdf100c2705c704051",
@@ -704,7 +713,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 536/2026-2 — elektronska dostava podataka o školskom odboru i zaposlenima",
-      "summary": "Škola je 18.12.2026. dostavila odgovor 536/2026-2 po zahtevu zavedenom 10.12. pod 536/2026-1 i veći broj pratećih priloga. Navodi da poseduje diplome tri člana školskog odbora iz reda zaposlenih, ali ne i dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Navodi dostavu rešenja, kadrovske evidencije, diploma, licenci i sistematizacije. Škola navodi da je anonimizovala zaštićene podatke i da nije obračunala troškove elektronske dostave. Pregledane obe strane dopisa; preostali prilozi čekaju zaseban pregled. Potpunost i autentičnost isprava nisu potvrđene. Dodatno pregledane tri strane: dokument o priznavanju strane diplome i dve isprave na stranom jeziku. Zbog zaštite pojedinca ne objavljuju se lični detalji ni originali. Pregled ne potvrđuje autentičnost isprava.",
+      "summary": "Škola je 18.12.2026. dostavila odgovor 536/2026-2 po zahtevu zavedenom 10.12. pod 536/2026-1 i veći broj pratećih priloga. Navodi da poseduje diplome tri člana školskog odbora iz reda zaposlenih, ali ne i dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Navodi dostavu rešenja, kadrovske evidencije, diploma, licenci i sistematizacije. Škola navodi da je anonimizovala zaštićene podatke i da nije obračunala troškove elektronske dostave. Pregledane obe strane dopisa; preostali prilozi čekaju zaseban pregled. Potpunost i autentičnost isprava nisu potvrđene. Dodatno pregledane tri strane: dokument o priznavanju strane diplome i dve isprave na stranom jeziku. Zbog zaštite pojedinca ne objavljuju se lični detalji ni originali. Pregled ne potvrđuje autentičnost isprava. Dodatno pregledana cela evidencija sa 60 numerisanih redova: 28 oznaka da licenca postoji (jedna za nastavnika i direktora), 11 „nema“, šest „u toku“, 13 „/“, jedan „*“ i jedan prazan red u koloni licence. Oznake ne dokazuju da je licenca potrebna za svako radno mesto niti da su zakonski uslovi ispunjeni.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -716,10 +725,19 @@
           "content_kind": "izvod",
           "size_bytes": 823,
           "sha256": "1dd56e51240944519d8a3e47a16432f6235fa775d51846473622d61666228757"
+        },
+        {
+          "id": "IZV-08126852-EVIDENCIJA-20261218",
+          "title": "Evidencija zaposlenih 2026/2027 — zbirni anonimizovani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/aranj-janos-evidencija-zaposlenih.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 741,
+          "sha256": "b1bdcf3067259123538c97c0564ff494cfc82f734339ed7bd7decedf9d67cfc1"
         }
       ],
-      "reviewed_at": "2026-12-18T11:04:16.244Z",
-      "published_at": "2026-12-18T11:04:16.244Z"
+      "reviewed_at": "2026-12-18T16:31:14.446Z",
+      "published_at": "2026-12-18T16:31:14.446Z"
     },
     {
       "id": "ODG-7617646e20bb3ef3e4f3",
@@ -16815,6 +16833,34 @@
       ],
       "reviewed_at": "2026-12-18T16:23:13.323Z",
       "published_at": "2026-12-18T16:23:13.323Z"
+    },
+    {
+      "id": "ODG-7e49a2c756c6cf2ac65f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07159226",
+        "name": "Srednja škola „Miloje Vasić“",
+        "place": "Veliko Gradište",
+        "maticni_broj": "07159226"
+      },
+      "topic": "Školske finansije i učešće roditelja",
+      "title": "Odgovor na zahtev od 06.11.2026 — sportski objekti, FTO, higijena, ekskurzije i donacije",
+      "summary": "Primljen odgovor na zahtev od 06.11.2026, uz pozivanje na produženje roka od 10.11.2026. Škola navodi besplatno korišćenje sportskih objekata za klubove Sportskog saveza Veliko Gradište, bez spoljnog fizičkog obezbeđenja i roditeljskih uplata za FTO. Navodi dostavu dela dokumentacije i nepostojanje pojedinih evidencija. Pregledano osam strana dopisa, deo D11 nije pouzdano čitljiv. Sadržaj prateće elektronske dokumentacije nije nezavisno potvrđen; obuhvat ostaje na proveri.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-07159226-ODG-20261218",
+          "title": "Odgovor škole — anonimizovani izvod iz osam strana dopisa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/veliko-gradiste-miloje-vasic-odgovor.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1396,
+          "sha256": "1b16d53ec3a9dfd7769f814d594a950f51fcd89dcefdbc608788c35ab398e582"
+        }
+      ],
+      "reviewed_at": "2026-12-18T16:31:14.446Z",
+      "published_at": "2026-12-18T16:31:14.446Z"
     }
   ]
 }
