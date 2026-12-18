@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:59:09.934Z",
+  "updated_at": "2026-12-18T17:05:15.334Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -308,7 +308,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Sukcesivna dostava o školskom odboru i produženje roka za obrazovne isprave zaposlenih",
-      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Tri zasebna priloga još čekaju pregled.",
+      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Pregledan je i overeni izvod zapisnika 264 od 16.12.2026. o konstitutivnoj sednici 12.12.2024. i jednoglasnom izboru predsednice i zamenice. Dva zasebna priloga još čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -329,10 +329,19 @@
           "content_kind": "izvod",
           "size_bytes": 711,
           "sha256": "10d6444d1fdb77677076398e7eea97432553c0ecb9914a77f3c373458d32dc37"
+        },
+        {
+          "id": "IZV-07172443-SO-264-20261218",
+          "title": "Izvod zapisnika konstitutivne sednice — izbor predsednika, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pirot-sveti-sava-so-264.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 758,
+          "sha256": "bfdd5ccd1dfe11585bb26eb2839a3650c4b5512ad9ad55a4527ab345c99a8bbf"
         }
       ],
-      "reviewed_at": "2026-12-18T16:31:14.446Z",
-      "published_at": "2026-12-18T16:31:14.446Z"
+      "reviewed_at": "2026-12-18T17:05:15.334Z",
+      "published_at": "2026-12-18T17:05:15.334Z"
     },
     {
       "id": "ODG-e0bdf100c2705c704051",
@@ -16761,11 +16770,11 @@
       },
       "topic": "Ekskurzije i izleti; donacije",
       "title": "Dopuna 1053-1 — ekskurzije i donacije",
-      "summary": "U aktu od 15.12.2026. škola dostavlja dopunu o finansijskim planovima, završnim računima, licencama i garancijama putovanja. Navodi da ne poseduje celokupne knjigovodstvene priloge i da finansijski planovi ne obuhvataju prihode od donacija. Pretraga arhive se nastavlja sukcesivno. Prateći PDF i ZIP paketi još nisu pregledani.",
+      "summary": "U aktu od 15.12.2026. škola dostavlja dopunu o finansijskim planovima, završnim računima, licencama i garancijama putovanja. Navodi da ne poseduje celokupne knjigovodstvene priloge i da finansijski planovi ne obuhvataju prihode od donacija. Pretraga arhive se nastavlja sukcesivno. Pregledan je jednostrani PDF sa isečcima bilansnih tabela za opremu 2021–2025; prikazane su bruto, neto i ispravke vrednosti, bez vidljive merne jedinice. ZIP paketi i drugi prilozi još čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T15:11:22.452Z",
-      "published_at": "2026-12-18T15:11:22.452Z",
+      "reviewed_at": "2026-12-18T17:05:15.334Z",
+      "published_at": "2026-12-18T17:05:15.334Z",
       "documents": [
         {
           "id": "IZV-07021224-jakovo-1053-1-20261218",
@@ -16775,6 +16784,15 @@
           "content_kind": "izvod",
           "size_bytes": 949,
           "sha256": "da2d8f113470d171d71040d867b5105918ddae903374fde96afdbb1f39f0727b"
+        },
+        {
+          "id": "IZV-07021224-OPREMA-20261218",
+          "title": "Završni računi — oprema 2021–2025, urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/jakovo-zavrsni-oprema.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 702,
+          "sha256": "3f38a37b99c8d01146da13bf5b63a46807a58cb7062fdaa135eddf11ea2530e4"
         }
       ]
     },
@@ -16789,11 +16807,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Odgovor 01–1147/2 — dokumentacija i obračun skeniranja",
-      "summary": "Škola navodi fiskulturnu salu od 451 m² koju ne ustupa trećim licima, bez angažovanog spoljnog FTO, i upućuje na dokumentaciju o nabavkama i ekskurzijama. Za 549 strana obračunava 16.470 dinara za skeniranje i traži dokaz o uplati u roku od 15 dana. Navodi da nije imala novčane donacije; u specifikaciji su navedeni i dokumenti o nenovčanim donacijama. Veze i potpisana PDF verzija još nisu proverene.",
+      "summary": "Škola navodi fiskulturnu salu od 451 m² koju ne ustupa trećim licima, bez angažovanog spoljnog FTO, i upućuje na dokumentaciju o nabavkama i ekskurzijama. Za 549 strana obračunava 16.470 dinara za skeniranje i traži dokaz o uplati u roku od 15 dana. Navodi da nije imala novčane donacije; u specifikaciji su navedeni i dokumenti o nenovčanim donacijama. Pregledana je i potpisana PDF verzija istog akta (8/8 strana), koja potvrđuje ranije objavljene podatke. Prateće veze i izvorna dokumentacija još nisu proverene.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T15:11:22.452Z",
-      "published_at": "2026-12-18T15:11:22.452Z",
+      "reviewed_at": "2026-12-18T17:05:15.334Z",
+      "published_at": "2026-12-18T17:05:15.334Z",
       "documents": [
         {
           "id": "IZV-07216106-medicinska-nis-1147-2-20261218",
