@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T19:04:50.143Z",
+  "updated_at": "2026-12-18T20:08:09.181Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -308,7 +308,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Sukcesivna dostava o školskom odboru i produženje roka za obrazovne isprave zaposlenih",
-      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Pregledan je i overeni izvod zapisnika 264 od 16.12.2026. o konstitutivnoj sednici 12.12.2024. i jednoglasnom izboru predsednice i zamenice. Dva zasebna priloga još čekaju pregled.",
+      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Pregledan je i overeni izvod zapisnika 264 od 16.12.2026. o konstitutivnoj sednici 12.12.2024. i jednoglasnom izboru predsednice i zamenice. Pregledana su i tri rešenja Skupštine grada Pirota: imenovanje devet članova 23.09.2024. i zamene po jednog predstavnika roditelja 16.03.2026. i 25.09.2026. Prilog sa diplomama još čeka pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -338,10 +338,19 @@
           "content_kind": "izvod",
           "size_bytes": 758,
           "sha256": "bfdd5ccd1dfe11585bb26eb2839a3650c4b5512ad9ad55a4527ab345c99a8bbf"
+        },
+        {
+          "id": "IZV-07172443-SO-IMENOVANJA-20261218",
+          "title": "Tri rešenja o imenovanju školskog odbora — urednički izvod, 3/3 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pirot-sveti-sava-imenovanja-so.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 722,
+          "sha256": "26520278be0dd9f6fd5746338167d4afe78ad8741a94ce4b6ec6feb8a2ac7500"
         }
       ],
-      "reviewed_at": "2026-12-18T17:05:15.334Z",
-      "published_at": "2026-12-18T17:05:15.334Z"
+      "reviewed_at": "2026-12-18T20:08:09.181Z",
+      "published_at": "2026-12-18T20:08:09.181Z"
     },
     {
       "id": "ODG-e0bdf100c2705c704051",
@@ -16919,7 +16928,7 @@
       },
       "topic": "Sportski prostori i dokumentacija škole",
       "title": "Dopuna 1172 — pravo korišćenja školskog i sportskog prostora",
-      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Ostalih sedam priloga čeka pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Preostalih šest priloga čeka pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -16931,10 +16940,19 @@
           "content_kind": "izvod",
           "size_bytes": 837,
           "sha256": "de17fb800f71abe2d848c3c969574b971ba3f9cd17df23f363ac359a6b6a4173"
+        },
+        {
+          "id": "IZV-08012482-DUBOVAC-1172-KARTICE-20261218",
+          "title": "Kartice konta 426811 — higijena 2020–2026, urednički izvod, 6/6 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/dubovac-1172-kartice-higijena.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 897,
+          "sha256": "75e0a90524e1bda816577f59f73932030951d3cce01c542891b67a8a3fa4c48c"
         }
       ],
-      "reviewed_at": "2026-12-18T19:04:50.143Z",
-      "published_at": "2026-12-18T19:04:50.143Z"
+      "reviewed_at": "2026-12-18T20:08:09.181Z",
+      "published_at": "2026-12-18T20:08:09.181Z"
     },
     {
       "id": "ODG-f257b26180dcbe92e3c1",
