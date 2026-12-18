@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:11:30.109Z",
+  "updated_at": "2026-12-18T09:02:51.848Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -323,11 +323,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
       "title": "Dostavljena nepotpuna višedelna arhiva dokumentacije",
-      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; potpunost dokumentacije nije potvrđena. Pregledane strane 1–2 od 9 akta 01-1384 od 17.12.2026: škola navodi jednu fiskulturnu salu od 421 m² i da je ne ustupa trećim licima. U odgovorima A4–A6 na drugoj strani pojavljuje se naziv druge ustanove, Pravno-poslovna škola Niš; potrebno je razjašnjenje na koju ustanovu se navodi odnose. Za A7–A11 navodi da ne poseduje informacije. Preostalih sedam strana akta i arhiva čekaju pregled.",
+      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; potpunost dokumentacije nije potvrđena. Pregledane strane 1–2 od 9 akta 01-1384 od 17.12.2026: škola navodi jednu fiskulturnu salu od 421 m² i da je ne ustupa trećim licima. U odgovorima A4–A6 na drugoj strani pojavljuje se naziv druge ustanove, Pravno-poslovna škola Niš; potrebno je razjašnjenje na koju ustanovu se navodi odnose. Za A7–A11 navodi da ne poseduje informacije. Dodatno pregledane strane 3–9, čime je završen pregled svih devet strana dopisa. Škola navodi da nema fizičko obezbeđenje, da tehničko obezbeđenje vrši Nifon d.o.o. i da roditelji ne učestvuju u plaćanju. Za ekskurzije navodi da ne poseduje ugovore sa roditeljima, podatke o realizaciji i reklamacijama ni zbirne preglede. Na str. 8 obračunava 22.410 dinara za pretvaranje 747 strana u elektronski oblik po 30 dinara i traži dokaz uplate u roku od 15 dana od prijema. Obračun je navod škole, ne potvrda njegove zakonitosti ili izvršene uplate. Na str. 9 je spisak dokumenata sa ukupno navedenih 747 strana. Višedelna arhiva ostaje nepregledana i potpunost dostave nije potvrđena.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T07:11:30.109Z",
-      "published_at": "2026-12-18T07:11:30.109Z",
+      "reviewed_at": "2026-12-18T09:02:51.848Z",
+      "published_at": "2026-12-18T09:02:51.848Z",
       "documents": [
         {
           "id": "IZV-07274351-1384-1-2-20261218",
@@ -337,6 +337,15 @@
           "content_kind": "izvod",
           "size_bytes": 724,
           "sha256": "ea041d360cc6fd955c633231f9c0148ef257692889d6d49911382be6767a9c02"
+        },
+        {
+          "id": "IZV-07274351-1384-3-9-20261218",
+          "title": "Akt 01-1384 — izvod, str. 3–9/9",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/mija-stanimirovic-1384-3-9.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1662,
+          "sha256": "af370d71b2b76c99db78f26b76af5c8e6bb434188d59cd2bae2127dea5c19ae7"
         }
       ]
     },
