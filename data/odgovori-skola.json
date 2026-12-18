@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:07:15.385Z",
+  "updated_at": "2026-12-18T10:04:24.209Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 10,
+      "confirmed_responses": 11,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,164 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-ec9d867c229b8f6467f2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066698",
+        "name": "Osnovna škola „22. avgust“",
+        "place": "Bukovac",
+        "maticni_broj": "08066698"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1173/1 — preciziran rok za dostavu",
+      "summary": "Aktom 1173/1 od 17.12.2026, dostavljenim 18.12.2026, škola precizira rok za dostavu do 21.01.2027. Zahtev je primljen 12.12. i zaveden 14.12. pod 1164. Navodi obim i potrebu za anonimizacijom. Ovim aktom tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08066698-1173-1-20261218",
+          "title": "Akt 1173/1 — izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/bukovac-1173-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 502,
+          "sha256": "f4229a92160098e4753c8641293c921e4229c00c6edb7c431e80da712e476983"
+        }
+      ],
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z"
+    },
+    {
+      "id": "ODG-bdc25dc4f266c27b6898",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066680",
+        "name": "OŠ „Nikola Tesla“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066680"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1-1775 — produženje roka i najava troškova",
+      "summary": "Škola je 18.12.2026. dostavila akt 1-1775 od 17.12.2026. kojim određuje rok do 21.01.2027. Navodi 30 dinara po strani za pretvaranje papirne dokumentacije u elektronski oblik i depozit 50% ako troškovi prelaze 500 dinara. Tačan iznos najavljuje posebnim dopisom; za već elektronske dokumente ne najavljuje naknadu za pretvaranje. Ovo je navod škole, ne potvrda zakonitosti troška ili uplate. Pregledane sve četiri strane; traženi podaci nisu dostavljeni ovim aktom.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08066680-1775-20261218",
+          "title": "Akt 1-1775 — izvod, str. 1–4/4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/nikola-tesla-novi-sad-1775.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 794,
+          "sha256": "0307ec80d21bf9f4e02031ab64611e46387e7ee139ab64168cdc1dd70d1f1f84"
+        }
+      ],
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z"
+    },
+    {
+      "id": "ODG-a2067aacd085c9872532",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07577613",
+        "name": "Mašinsko-elektrotehnička škola",
+        "place": "Paraćin",
+        "maticni_broj": "07577613"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 3116 — obaveštenje o produženju roka",
+      "summary": "Škola je 18.12.2026. dostavila akt 3116 od 17.12.2026. o zahtevu zavedenom pod 3096 od 15.12.2026. Zbog obima i ograničenih kadrovskih kapaciteta navodi rok do 24.01.2027. Pregledana jedna strana; tražena dokumentacija nije dostavljena ovim aktom.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-07577613-3116-20261218",
+          "title": "Akt 3116 — izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/paracin-3116.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 446,
+          "sha256": "fddcf6870658801853584a8d0977d89c6b47809e05dfb22161a3556a9592c9b0"
+        }
+      ],
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z"
+    },
+    {
+      "id": "ODG-df0e9ad5e99d0327ff11",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07172419",
+        "name": "Mlekarska škola sa domom učenika „Dr Obren Pejić“",
+        "place": "Pirot",
+        "maticni_broj": "07172419"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 01-1238/2 — obaveštenje o produženju roka",
+      "summary": "Škola je 18.12.2026. dostavila akt 01-1238/2 od 17.12.2026. o zahtevu 01-1238/1 od 15.12.2026. Navodi obim dokumentacije, zaštitu podataka, skeniranje i kadrovske kapacitete. Najavljuje postupanje do 22.01.2027. Pregledana jedna strana; tražene informacije nisu dostavljene ovim aktom.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-07172419-1238-2-20261218",
+          "title": "Akt 01-1238/2 — izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pirot-1238-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 488,
+          "sha256": "6644487ea499fc82297bd259ef81c35e26b0ad41f2cd60c162dce3211edfe273"
+        }
+      ],
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z"
+    },
+    {
+      "id": "ODG-0332aab6a364ea3589fa",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08126852",
+        "name": "OŠ „Aranj Janoš“",
+        "place": "Trešnjevac",
+        "maticni_broj": "08126852"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 536/2026-2 — elektronska dostava podataka o školskom odboru i zaposlenima",
+      "summary": "Škola je 18.12.2026. dostavila odgovor 536/2026-2 po zahtevu zavedenom 10.12. pod 536/2026-1 i veći broj pratećih priloga. Navodi da poseduje diplome tri člana školskog odbora iz reda zaposlenih, ali ne i dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Navodi dostavu rešenja, kadrovske evidencije, diploma, licenci i sistematizacije. Škola navodi da je anonimizovala zaštićene podatke i da nije obračunala troškove elektronske dostave. Pregledane obe strane dopisa; ostali prilozi čekaju zaseban pregled. Potpunost i autentičnost isprava nisu potvrđene.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08126852-536-2026-2-20261218",
+          "title": "Akt 536/2026-2 — izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/aranj-janos-536-2026-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 823,
+          "sha256": "1dd56e51240944519d8a3e47a16432f6235fa775d51846473622d61666228757"
+        }
+      ],
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z"
+    },
+    {
+      "id": "ODG-7617646e20bb3ef3e4f3",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066728",
+        "name": "OŠ „Kosta Trifković“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066728"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o naknadnom roku",
+      "summary": "Škola je 18.12.2026. elektronskom porukom navela da je zahtev dostavljen 12.12.2026. i zaveden 14.12. pod brojem 05-38. Zbog obima dokumentacije i zaštite ličnih podataka najavila je postupanje najkasnije do 23.01.2027. Tražena dokumentacija nije dostavljena ovom porukom.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z"
+    },
     {
       "id": "ODG-ac740fe502872f3170da",
       "campaign_id": null,
@@ -397,11 +555,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
       "title": "Dostavljena nepotpuna višedelna arhiva dokumentacije",
-      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; potpunost dokumentacije nije potvrđena. Pregledane strane 1–2 od 9 akta 01-1384 od 17.12.2026: škola navodi jednu fiskulturnu salu od 421 m² i da je ne ustupa trećim licima. U odgovorima A4–A6 na drugoj strani pojavljuje se naziv druge ustanove, Pravno-poslovna škola Niš; potrebno je razjašnjenje na koju ustanovu se navodi odnose. Za A7–A11 navodi da ne poseduje informacije. Dodatno pregledane strane 3–9, čime je završen pregled svih devet strana dopisa. Škola navodi da nema fizičko obezbeđenje, da tehničko obezbeđenje vrši Nifon d.o.o. i da roditelji ne učestvuju u plaćanju. Za ekskurzije navodi da ne poseduje ugovore sa roditeljima, podatke o realizaciji i reklamacijama ni zbirne preglede. Na str. 8 obračunava 22.410 dinara za pretvaranje 747 strana u elektronski oblik po 30 dinara i traži dokaz uplate u roku od 15 dana od prijema. Obračun je navod škole, ne potvrda njegove zakonitosti ili izvršene uplate. Na str. 9 je spisak dokumenata sa ukupno navedenih 747 strana. Višedelna arhiva ostaje nepregledana i potpunost dostave nije potvrđena.",
+      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; potpunost dokumentacije nije potvrđena. Pregledane strane 1–2 od 9 akta 01-1384 od 17.12.2026: škola navodi jednu fiskulturnu salu od 421 m² i da je ne ustupa trećim licima. U odgovorima A4–A6 na drugoj strani pojavljuje se naziv druge ustanove, Pravno-poslovna škola Niš; potrebno je razjašnjenje na koju ustanovu se navodi odnose. Za A7–A11 navodi da ne poseduje informacije. Dodatno pregledane strane 3–9, čime je završen pregled svih devet strana dopisa. Škola navodi da nema fizičko obezbeđenje, da tehničko obezbeđenje vrši Nifon d.o.o. i da roditelji ne učestvuju u plaćanju. Za ekskurzije navodi da ne poseduje ugovore sa roditeljima, podatke o realizaciji i reklamacijama ni zbirne preglede. Na str. 8 obračunava 22.410 dinara za pretvaranje 747 strana u elektronski oblik po 30 dinara i traži dokaz uplate u roku od 15 dana od prijema. Obračun je navod škole, ne potvrda njegove zakonitosti ili izvršene uplate. Na str. 9 je spisak dokumenata sa ukupno navedenih 747 strana. Višedelna arhiva ostaje nepregledana i potpunost dostave nije potvrđena. Dana 18.12.2026. škola je ponovo poslala višedelnu arhivu; među novim porukama postoji i deo 12, koji je ranije nedostajao. Škola navodi da je ponovljeni paket celokupan. Sadržaj arhive još nije otvoren niti je potvrđena potpuna dostava.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T09:02:51.848Z",
-      "published_at": "2026-12-18T09:02:51.848Z",
+      "reviewed_at": "2026-12-18T10:04:24.209Z",
+      "published_at": "2026-12-18T10:04:24.209Z",
       "documents": [
         {
           "id": "IZV-07274351-1384-1-2-20261218",
