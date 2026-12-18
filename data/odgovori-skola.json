@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T20:11:11.743Z",
+  "updated_at": "2026-12-18T21:08:58.072Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -280,7 +280,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
-      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Preostali prilozi i potpunost dostave čekaju pregled.",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -301,10 +301,19 @@
           "content_kind": "izvod",
           "size_bytes": 895,
           "sha256": "8d926ae4996eecfe7d7058e91896cabbb5b807c0b021e705f8b4b565e3455da8"
+        },
+        {
+          "id": "IZV-07137583-ODLUKA-355-20261218",
+          "title": "Odluka 355 — izmena pravilnika o sistematizaciji, izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/grdelica-odluka-355.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 842,
+          "sha256": "d0a7ce4b42f31ab14259298e2d1bf6be6f38de4a54eb952746c8a93ace58c6eb"
         }
       ],
-      "reviewed_at": "2026-12-18T20:11:11.743Z",
-      "published_at": "2026-12-18T20:11:11.743Z"
+      "reviewed_at": "2026-12-18T21:08:58.072Z",
+      "published_at": "2026-12-18T21:08:58.072Z"
     },
     {
       "id": "ODG-c337ee609230253e6060",
@@ -317,7 +326,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Sukcesivna dostava o školskom odboru i produženje roka za obrazovne isprave zaposlenih",
-      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Pregledan je i overeni izvod zapisnika 264 od 16.12.2026. o konstitutivnoj sednici 12.12.2024. i jednoglasnom izboru predsednice i zamenice. Pregledana su i tri rešenja Skupštine grada Pirota: imenovanje devet članova 23.09.2024. i zamene po jednog predstavnika roditelja 16.03.2026. i 25.09.2026. Prilog sa diplomama još čeka pregled.",
+      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Pregledana je i tabela školskog odbora: devet članova, mandat do 22.10.2028. Za šest predstavnika roditelja i lokalne samouprave u tabeli nema podataka o obrazovanju. Pregledan je i overeni izvod zapisnika 264 od 16.12.2026. o konstitutivnoj sednici 12.12.2024. i jednoglasnom izboru predsednice i zamenice. Pregledana su i tri rešenja Skupštine grada Pirota: imenovanje devet članova 23.09.2024. i zamene po jednog predstavnika roditelja 16.03.2026. i 25.09.2026. Pregledan je i prilog sa tri diplome (3/3 strane): master profesor tehnike i informatike, profesor fizičke kulture i master biolog. Time je pregledano svih pet priloga ove poruke; autentičnost isprava i potpunost ukupnog zahteva nisu nezavisno potvrđene.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -356,10 +365,19 @@
           "content_kind": "izvod",
           "size_bytes": 722,
           "sha256": "26520278be0dd9f6fd5746338167d4afe78ad8741a94ce4b6ec6feb8a2ac7500"
+        },
+        {
+          "id": "IZV-07172443-SO-DIPLOME-20261218",
+          "title": "Tri diplome članova školskog odbora — anonimizovani izvod, 3/3 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pirot-sveti-sava-diplome-so.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 817,
+          "sha256": "d17bd1d0e2be2bc22c8ab3dbbc127acd2e615635d8119324887a54defceb798b"
         }
       ],
-      "reviewed_at": "2026-12-18T20:08:09.181Z",
-      "published_at": "2026-12-18T20:08:09.181Z"
+      "reviewed_at": "2026-12-18T21:08:58.072Z",
+      "published_at": "2026-12-18T21:08:58.072Z"
     },
     {
       "id": "ODG-e0bdf100c2705c704051",
@@ -16937,7 +16955,7 @@
       },
       "topic": "Sportski prostori i dokumentacija škole",
       "title": "Dopuna 1172 — pravo korišćenja školskog i sportskog prostora",
-      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Preostalih šest priloga čeka pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Preostalih pet priloga čeka pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -16958,10 +16976,19 @@
           "content_kind": "izvod",
           "size_bytes": 897,
           "sha256": "75e0a90524e1bda816577f59f73932030951d3cce01c542891b67a8a3fa4c48c"
+        },
+        {
+          "id": "IZV-08012482-DUBOVAC-1172-RASPORED-20261218",
+          "title": "Rasporedi nastave za V–VIII razred — izvod iz 8/8 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/dubovac-1172-raspored-v-viii.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 766,
+          "sha256": "151ad55db37da7a16a1ca2dea12c777cf800c5b97d503b272f222b336fae3a16"
         }
       ],
-      "reviewed_at": "2026-12-18T20:08:09.181Z",
-      "published_at": "2026-12-18T20:08:09.181Z"
+      "reviewed_at": "2026-12-18T21:08:58.072Z",
+      "published_at": "2026-12-18T21:08:58.072Z"
     },
     {
       "id": "ODG-f257b26180dcbe92e3c1",
@@ -16974,7 +17001,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava 1590 — dokumentacija o školskom odboru",
-      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Preostalih osam priloga čeka pregled.",
+      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -16986,10 +17013,19 @@
           "content_kind": "izvod",
           "size_bytes": 670,
           "sha256": "bd0b7676b33ff2735c8bb24d07cb1b4ef3f02ae88a3b269f3f841fd073ba09f5"
+        },
+        {
+          "id": "IZV-09269550-UGLJARE-1590-NASTAVNICKO-20261218",
+          "title": "Zapisnik Nastavničkog veća 750 — izvod iz dve dostavljene strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/ugljare-1590-nastavnicko-vece.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 937,
+          "sha256": "a0db811b76d56e77eb82488ad5b979b0679e085efc17f2d21b4a2b9dd3a7aea7"
         }
       ],
-      "reviewed_at": "2026-12-18T19:04:50.143Z",
-      "published_at": "2026-12-18T19:04:50.143Z"
+      "reviewed_at": "2026-12-18T21:08:58.072Z",
+      "published_at": "2026-12-18T21:08:58.072Z"
     },
     {
       "id": "ODG-90b73b16746c8c9cce0a",
@@ -17086,7 +17122,7 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
-      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Ostalih 13 priloga i potpunost dostave čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Ostalih 12 priloga i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17098,10 +17134,19 @@
           "content_kind": "izvod",
           "size_bytes": 650,
           "sha256": "241349170003c7e572268469f6faaf3048613966842932e0e55091bab1174847"
+        },
+        {
+          "id": "IZV-08020221-CRF-USL-24-988-20261218",
+          "title": "CRF — faktura USL.24.988, urednički izvod, 1/1 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/bocar-crf-usl-24-988.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 728,
+          "sha256": "b352c89b57a91f2b9d5d5dc73737a4668277b4f4e08cf971222d93e67ae80209"
         }
       ],
-      "reviewed_at": "2026-12-18T20:11:11.743Z",
-      "published_at": "2026-12-18T20:11:11.743Z"
+      "reviewed_at": "2026-12-18T21:08:58.072Z",
+      "published_at": "2026-12-18T21:08:58.072Z"
     }
   ]
 }
