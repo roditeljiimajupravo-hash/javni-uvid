@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:05:15.334Z",
+  "updated_at": "2026-12-18T19:04:50.143Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 15,
+      "confirmed_responses": 16,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -16907,6 +16907,146 @@
       ],
       "reviewed_at": "2026-12-18T16:59:09.934Z",
       "published_at": "2026-12-18T16:59:09.934Z"
+    },
+    {
+      "id": "ODG-d71b3c33106ce731a05a",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08012482",
+        "name": "OŠ „Predrag Kožić“",
+        "place": "Dubovac",
+        "maticni_broj": "08012482"
+      },
+      "topic": "Sportski prostori i dokumentacija škole",
+      "title": "Dopuna 1172 — pravo korišćenja školskog i sportskog prostora",
+      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Ostalih sedam priloga čeka pregled.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08012482-dubovac-1172-sport-20261218",
+          "title": "Odluka SO Kovin i katastarski izvod — 3/3 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/dubovac-1172-sport.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 837,
+          "sha256": "de17fb800f71abe2d848c3c969574b971ba3f9cd17df23f363ac359a6b6a4173"
+        }
+      ],
+      "reviewed_at": "2026-12-18T19:04:50.143Z",
+      "published_at": "2026-12-18T19:04:50.143Z"
+    },
+    {
+      "id": "ODG-f257b26180dcbe92e3c1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09269550",
+        "name": "OŠ „Ugljare“",
+        "place": "Ugljare",
+        "maticni_broj": "09269550"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava 1590 — dokumentacija o školskom odboru",
+      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Preostalih osam priloga čeka pregled.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-09269550-ugljare-1590-savet-20261218",
+          "title": "Zapisnik Saveta roditelja — izvod iz jedne dostavljene strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/ugljare-1590-savet.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 670,
+          "sha256": "bd0b7676b33ff2735c8bb24d07cb1b4ef3f02ae88a3b269f3f841fd073ba09f5"
+        }
+      ],
+      "reviewed_at": "2026-12-18T19:04:50.143Z",
+      "published_at": "2026-12-18T19:04:50.143Z"
+    },
+    {
+      "id": "ODG-90b73b16746c8c9cce0a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08028800",
+        "name": "Medicinska škola „Stevica Jovanović“",
+        "place": "Pančevo",
+        "maticni_broj": "08028800"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 574 — produženje roka",
+      "summary": "Akt 574 od 18.12.2026. za zahtev primljen 14.12.2026. i zaveden pod 563 određuje naknadni rok do 21.01.2027. Škola navodi obim građe, zaštitu podataka, ograničene tehničke mogućnosti i mali broj raspoloživih zaposlenih. Obe strane pregledane; tražena dokumentacija ovim aktom nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08028800-pancevo-stevica-574-20261218",
+          "title": "Obaveštenje 574 — urednički izvod, 2/2 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pancevo-stevica-574.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 687,
+          "sha256": "b04525f377205e0ce7793b0e0cc3d35ece173eb7e7ae8695761924e5b47622e0"
+        }
+      ],
+      "reviewed_at": "2026-12-18T19:04:50.143Z",
+      "published_at": "2026-12-18T19:04:50.143Z"
+    },
+    {
+      "id": "ODG-539c097234cf396bd1fd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174489",
+        "name": "OŠ „Učitelj Tasa“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07174489"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-1918 — naknadni rok",
+      "summary": "Akt 01-1918 od 18.12.2026. navodi prijem zahteva 11.12.2026. i naknadni rok do 40 dana od prijema. Računski datum je 20.01.2027, a nije izričito naveden u aktu. Razlozi su obim dokumentacije, pojedinačna provera i zaštita podataka, te redovni poslovi na kraju polugodišta i godine. Pregledana jedna strana; dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-07174489-nis-ucitelj-tasa-01-1918-20261218",
+          "title": "Obaveštenje 01-1918 — urednički izvod, 1/1 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/nis-ucitelj-tasa-01-1918.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 718,
+          "sha256": "e0cc3e6ccb711b80ca45c014e882f26b7adb78a277ee8efe7cefc32970cf9419"
+        }
+      ],
+      "reviewed_at": "2026-12-18T19:04:50.143Z",
+      "published_at": "2026-12-18T19:04:50.143Z"
+    },
+    {
+      "id": "ODG-bc20ef84730cf5c90d28",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066868",
+        "name": "Medicinska škola „7. april“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066868"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 08-2772/2 — produženje roka",
+      "summary": "Akt 08-2772/2 od 17.12.2026. za zahtev primljen 14.12.2026. pod 08-2772/1 navodi 40 dana i datum 23.01.2027. na prvoj, a 23.01.2026. na drugoj strani. U obrazloženju se navode 219, potom 218 zaposlenih. Nesaglasnosti nisu samostalno ispravljene; tačan broj zaposlenih i datum roka nisu razjašnjeni. Obe strane pregledane; tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08066868-novi-sad-7-april-08-2772-2-20261218",
+          "title": "Obaveštenje 08-2772/2 — urednički izvod, 2/2 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-sad-7-april-08-2772-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 817,
+          "sha256": "32a747ea1d13dc1cdad3b4eb15bcf92c5de80fdcca4e6fe4c6783f88b5de513c"
+        }
+      ],
+      "reviewed_at": "2026-12-18T19:04:50.143Z",
+      "published_at": "2026-12-18T19:04:50.143Z"
     }
   ]
 }
