@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T23:07:57.164Z",
+  "updated_at": "2026-12-18T23:12:19.733Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,90 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-7faaeffbab0bc9bf05ac",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07216114",
+        "name": "OŠ „Karađorđe“",
+        "place": "Gornji Matejevac",
+        "maticni_broj": "07216114"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 739/2026 — produženje roka",
+      "summary": "Akt 739/2026 od 18.12.2026. odnosi se na zahtev zaveden pod 610-719/2026 od 14.12.2026. Škola navodi obim i prirodu dokumentacije, broj lica, personalne dosijee i dokumentaciju odbora, zaštitu podataka, digitalizaciju i redovne poslove na kraju polugodišta i godine. Određen rok od 40 dana od prijema urednog zahteva, bez posebnog kalendarskog datuma. Tražena dokumentacija nije dostavljena. Pregledana jedna strana.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T23:12:19.733Z",
+      "published_at": "2026-12-18T23:12:19.733Z",
+      "documents": [
+        {
+          "id": "IZV-07216114-739-20261218",
+          "title": "Obaveštenje 739/2026 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/gornji-matejevac-karadjordje-739.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 567,
+          "sha256": "bc0a5d3946d71b1401b98cfc699aa20d1cd2427c1a712f574e59844d818a43bb"
+        }
+      ]
+    },
+    {
+      "id": "ODG-305402c212963223e165",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07314191",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Negotin",
+        "maticni_broj": "07314191"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-738 — produženje roka",
+      "summary": "Akt 01-738 od 18.12.2026. potvrđuje prijem zahteva 11.12.2026, zavedenog pod 713 istog dana. Škola navodi veliki obim, izdvajanje dokumenata iz personalnih dosijea, kopiranje, zaštitu podataka i ponovno skeniranje, uz jednog zaposlenog zaduženog za te poslove. Naknadni rok do 20.01.2027. Traženi dokumenti nisu dostavljeni. Pregledana jedna strana.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T23:12:19.733Z",
+      "published_at": "2026-12-18T23:12:19.733Z",
+      "documents": [
+        {
+          "id": "IZV-07314191-01-738-20261218",
+          "title": "Obaveštenje 01-738 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/negotin-branko-radicevic-01-738.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 477,
+          "sha256": "d2d05ccd6cac38dfa76aa02529b4bc517bf20156179c8fa36492adf59f26122e"
+        }
+      ]
+    },
+    {
+      "id": "ODG-52baf33c66b70504b90b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17863916",
+        "name": "Srednja škola „Viva Asja“",
+        "place": "Kragujevac",
+        "maticni_broj": "17863916"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Ispravljeno obaveštenje o produženju roka",
+      "summary": "Škola je 18.12.2026. dostavila ispravljeno obaveštenje od 17.12.2026. sa tačnom oznakom zahteva, primljenog 15.12.2026. i zavedenog pod 3222/1. Pozivajući se na obim dokumentacije, anonimizaciju i proveru, najavljuje postupanje u roku od 40 dana od prijema, bez posebnog kalendarskog datuma. Tražene isprave nisu dostavljene. Pregledana jedna strana.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T23:12:19.733Z",
+      "published_at": "2026-12-18T23:12:19.733Z",
+      "documents": [
+        {
+          "id": "IZV-17863916-3222-1-20261218",
+          "title": "Ispravljeno obaveštenje — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/kragujevac-viva-asja-3222-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 498,
+          "sha256": "954ceb66b7b9c1a3d3a69199da2571433513f71f3085adaea1ad0e9bc0c6da2f"
+        }
+      ]
+    },
     {
       "id": "ODG-90544a53bc35cca591da",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -17205,7 +17289,7 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
-      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Ostalih 11 priloga i potpunost dostave čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano. Ostalih 10 priloga i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17235,10 +17319,19 @@
           "content_kind": "izvod",
           "size_bytes": 741,
           "sha256": "b0f52f79a4ecec0947eab2e62f8a27dd574f6224b0493a2b6cc4d9b47cc39bc4"
+        },
+        {
+          "id": "IZV-08020221-AUTOPREVOZ-20261218",
+          "title": "Ponuda JP Autoprevoz Kikinda — Divčibare, izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/bocar-autoprevoz-divcibare.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 499,
+          "sha256": "046dd67ba4a008b9d51d5a065ce6c638c069ab213d2318bd68c41ed776d24185"
         }
       ],
-      "reviewed_at": "2026-12-18T22:09:54.066Z",
-      "published_at": "2026-12-18T22:09:54.066Z"
+      "reviewed_at": "2026-12-18T23:12:19.733Z",
+      "published_at": "2026-12-18T23:12:19.733Z"
     }
   ]
 }
