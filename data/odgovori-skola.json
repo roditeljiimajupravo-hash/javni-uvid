@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:18:08.068Z",
+  "updated_at": "2026-12-18T15:11:22.452Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -16645,6 +16645,146 @@
           "content_kind": "izvod",
           "sha256": "a63ce845d4831dd76cc909dfe9ca1b9e35e258ad75e65468defb7bfb6d4af5e0",
           "size_bytes": 529
+        }
+      ]
+    },
+    {
+      "id": "ODG-140991fcb005245444d3",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08042063",
+        "name": "OŠ „Đura Daničić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08042063"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 2376 — naknadni rok i ponuda neposrednog uvida",
+      "summary": "Škola navodi da je zahtev primljen i zaveden 14.12.2026. pod brojem 2363, i produžava rok do 23.01.2027. zbog obima, arhive i zaštite podataka. Nudi neposredan uvid i moli za izjašnjenje do 30.12.2026; navodi da će postupati i bez izjašnjenja. Tražena dokumentacija ovim aktom nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T15:11:22.452Z",
+      "published_at": "2026-12-18T15:11:22.452Z",
+      "documents": [
+        {
+          "id": "IZV-08042063-djuradanicic-2376-20261218",
+          "title": "Obaveštenje 2376 od 18.12.2026 — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/djuradanicic-2376.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 784,
+          "sha256": "89470067d2f8c3a2adc59d8318c89a4341cdb9a35e1b87ef41b08b65c104cb16"
+        }
+      ]
+    },
+    {
+      "id": "ODG-74f3ebdb0311264f6b31",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17840053",
+        "name": "OŠ „Milena Pavlović Barili“",
+        "place": "Beograd (Palilula)",
+        "maticni_broj": "17840053"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1975/1 — produženje roka",
+      "summary": "Zahtev je prema školi primljen 14.12.2026. pod brojem 1975. Akt od 18.12.2026. najavljuje postupanje najkasnije 22.01.2027, uz pojedinačni pregled kadrovske dokumentacije i zaštitu podataka. Škola navodi da ovo nije odbijanje pristupa. Tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T15:11:22.452Z",
+      "published_at": "2026-12-18T15:11:22.452Z",
+      "documents": [
+        {
+          "id": "IZV-17840053-barili-1975-1-20261218",
+          "title": "Obaveštenje 1975/1 — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/barili-1975-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 664,
+          "sha256": "0d75136d14876d9f6a93fc2b22d52761330af381692ebda3b70600b9185a1992"
+        }
+      ]
+    },
+    {
+      "id": "ODG-23a344cc4dfe96dedd5a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07029802",
+        "name": "OŠ „Novi Beograd“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07029802"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 462 — škola najavljuje odloženo postupanje",
+      "summary": "Škola navodi da poseduje tražene informacije. Zahtev je primljen 14.12.2026. i zaveden pod brojem 451. Zbog obima, arhive, skeniranja i kopiranja navodi da ne može postupiti u redovnom roku. Akt ne navodi konkretan datum naknadnog roka; dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T15:11:22.452Z",
+      "published_at": "2026-12-18T15:11:22.452Z",
+      "documents": [
+        {
+          "id": "IZV-07029802-novi-beograd-462-20261218",
+          "title": "Obaveštenje 462 — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-beograd-462.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 530,
+          "sha256": "4dda9bf35546cddcbb404a85cfd414550cf553f4fce4007c0d7f204fd4b80808"
+        }
+      ]
+    },
+    {
+      "id": "ODG-0c7d9df3fd25ea133d9f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07021224",
+        "name": "OŠ „Vožd Karađorđe“",
+        "place": "Jakovo",
+        "maticni_broj": "07021224"
+      },
+      "topic": "Ekskurzije i izleti; donacije",
+      "title": "Dopuna 1053-1 — ekskurzije i donacije",
+      "summary": "U aktu od 15.12.2026. škola dostavlja dopunu o finansijskim planovima, završnim računima, licencama i garancijama putovanja. Navodi da ne poseduje celokupne knjigovodstvene priloge i da finansijski planovi ne obuhvataju prihode od donacija. Pretraga arhive se nastavlja sukcesivno. Prateći PDF i ZIP paketi još nisu pregledani.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T15:11:22.452Z",
+      "published_at": "2026-12-18T15:11:22.452Z",
+      "documents": [
+        {
+          "id": "IZV-07021224-jakovo-1053-1-20261218",
+          "title": "Dopuna 1053-1 — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/jakovo-1053-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 949,
+          "sha256": "da2d8f113470d171d71040d867b5105918ddae903374fde96afdbb1f39f0727b"
+        }
+      ]
+    },
+    {
+      "id": "ODG-0ba5e0e039be630f997f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07216106",
+        "name": "Medicinska škola „Dr Miodrag Lazić“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07216106"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Odgovor 01–1147/2 — dokumentacija i obračun skeniranja",
+      "summary": "Škola navodi fiskulturnu salu od 451 m² koju ne ustupa trećim licima, bez angažovanog spoljnog FTO, i upućuje na dokumentaciju o nabavkama i ekskurzijama. Za 549 strana obračunava 16.470 dinara za skeniranje i traži dokaz o uplati u roku od 15 dana. Navodi da nije imala novčane donacije; u specifikaciji su navedeni i dokumenti o nenovčanim donacijama. Veze i potpisana PDF verzija još nisu proverene.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T15:11:22.452Z",
+      "published_at": "2026-12-18T15:11:22.452Z",
+      "documents": [
+        {
+          "id": "IZV-07216106-medicinska-nis-1147-2-20261218",
+          "title": "Odgovor 01–1147/2 — izvod iz DOCX obaveštenja i specifikacije",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/medicinska-nis-1147-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1400,
+          "sha256": "23c6129056a2a7d81fec2072959f7694f9186c69e3398d05c56cd7bfa8e366e5"
         }
       ]
     }
