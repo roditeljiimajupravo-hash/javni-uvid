@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T20:08:09.181Z",
+  "updated_at": "2026-12-18T20:11:11.743Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -280,7 +280,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
-      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano; ostali prilozi i potpunost dostave čekaju pregled.",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Preostali prilozi i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -292,10 +292,19 @@
           "content_kind": "izvod",
           "size_bytes": 1185,
           "sha256": "ec07f06e37162083647e6dc14621cd9022edeb19f5c0416d8dcbed9006f85235"
+        },
+        {
+          "id": "IZV-07137583-SO-539-20261218",
+          "title": "Zapisnik 539 — konstitutivna sednica školskog odbora, izvod iz 2/2 dostavljene strane istog sadržaja",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/grdelica-so-539.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 895,
+          "sha256": "8d926ae4996eecfe7d7058e91896cabbb5b807c0b021e705f8b4b565e3455da8"
         }
       ],
-      "reviewed_at": "2026-12-18T13:08:24.702Z",
-      "published_at": "2026-12-18T13:08:24.702Z"
+      "reviewed_at": "2026-12-18T20:11:11.743Z",
+      "published_at": "2026-12-18T20:11:11.743Z"
     },
     {
       "id": "ODG-c337ee609230253e6060",
@@ -17065,6 +17074,34 @@
       ],
       "reviewed_at": "2026-12-18T19:04:50.143Z",
       "published_at": "2026-12-18T19:04:50.143Z"
+    },
+    {
+      "id": "ODG-782223bdc3ad168e98c7",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08020221",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Bočar",
+        "maticni_broj": "08020221"
+      },
+      "topic": "Ekskurzije, izleti i nastava u prirodi",
+      "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Ostalih 13 priloga i potpunost dostave čekaju pregled.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08020221-CRF-USL-25-1157-20261218",
+          "title": "CRF — faktura USL.25.1157, urednički izvod, 1/1 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/bocar-crf-usl-25-1157.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 650,
+          "sha256": "241349170003c7e572268469f6faaf3048613966842932e0e55091bab1174847"
+        }
+      ],
+      "reviewed_at": "2026-12-18T20:11:11.743Z",
+      "published_at": "2026-12-18T20:11:11.743Z"
     }
   ]
 }
