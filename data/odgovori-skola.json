@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:11:22.452Z",
+  "updated_at": "2026-12-18T16:23:13.323Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -16787,6 +16787,34 @@
           "sha256": "23c6129056a2a7d81fec2072959f7694f9186c69e3398d05c56cd7bfa8e366e5"
         }
       ]
+    },
+    {
+      "id": "ODG-50c83ae79e3a5b0a6bf9",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07175655",
+        "name": "OŠ „Jovan Kursula“",
+        "place": "Varvarin",
+        "maticni_broj": "07175655"
+      },
+      "topic": "Školske finansije i učešće roditelja",
+      "title": "Odgovor 970 — sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "summary": "Škola navodi da nema sopstvenu fiskulturnu salu ni fizičko obezbeđenje; salu SC „Temnić“ koristi bez naknade. Navodi finansiranje video-nadzora iz lokalnog budžeta i donacija, a higijene iz sredstava lokalne samouprave. Dostavljen je dopis sa odgovorima A–E i zasebna arhiva od oko 102 MB; sve četiri strane dopisa pregledane, arhiva privatno sačuvana ali još nije sadržinski pregledana. Potpunost dostave nije potvrđena.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-07175655-970-20261218",
+          "title": "Akt 970 — urednički anonimizovan izvod, str. 1–4/4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/varvarin-kursula-970.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1980,
+          "sha256": "0a1d30200b6e80a060e331f226931dedd15ab088d8f0c352d6affeee9c758d59"
+        }
+      ],
+      "reviewed_at": "2026-12-18T16:23:13.323Z",
+      "published_at": "2026-12-18T16:23:13.323Z"
     }
   ]
 }
