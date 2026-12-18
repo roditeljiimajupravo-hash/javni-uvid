@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T10:04:24.209Z",
+  "updated_at": "2026-12-18T10:12:26.194Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -233,7 +233,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Sukcesivna dostava po zahtevu 1094 — školski odbor i zaposleni",
-      "summary": "Škola je 18.12.2026. dostavila dopis 1094/1 od 14.12.2026. i više poruka sa dokumentacijom po zahtevu RIP-SO-ZAP-20261209-08215740, primljenom i zavedenom 10.12.2026. pod brojem 1094. Na pregledanim stranama 1–3 od 20 dopisa navodi rešenje SO Kovin 611-3/2026-I od 28.05.2026, devet članova školskog odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, mandat četiri godine. Za tri predstavnika zaposlenih navodi podatke o stručnom obrazovanju i priložene dokaze; za preostalih šest članova navodi da ne poseduje podatke ni dokumentaciju o obrazovanju. Ostale strane dopisa i zasebne diplome, licence, sistematizacija i akti čekaju pojedinačni pregled. Nije potvrđena potpunost niti autentičnost dokaza.",
+      "summary": "Škola je 18.12.2026. dostavila dopis 1094/1 od 14.12.2026. i više poruka sa dokumentacijom po zahtevu RIP-SO-ZAP-20261209-08215740, primljenom i zavedenom 10.12.2026. pod brojem 1094. Na pregledanim stranama 1–3 od 20 dopisa navodi rešenje SO Kovin 611-3/2026-I od 28.05.2026, devet članova školskog odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, mandat četiri godine. Za tri predstavnika zaposlenih navodi podatke o stručnom obrazovanju i priložene dokaze; za preostalih šest članova navodi da ne poseduje podatke ni dokumentaciju o obrazovanju. Ostale strane dopisa i zasebne diplome, licence, sistematizacija i akti čekaju pojedinačni pregled. Nije potvrđena potpunost niti autentičnost dokaza. Dodatno pregledane strane 4–6 dopisa: škola navodi da je izradila tabelu zaposlenih po zahtevu i da je za 57 zaposlenih sa zamenama skenirala 65 diploma i 27 licenci ili stručnih ispita, plus dva dokumenta o školskom odboru. Traži 2.820 dinara za 94 skenirana dokumenta po 30 dinara. Broj stvarnih strana i osnov naplate nisu nezavisno potvrđeni. Strane 7–20 i pojedinačni dokazi čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -245,10 +245,19 @@
           "content_kind": "izvod",
           "size_bytes": 1018,
           "sha256": "8aca2ee78728091dfb4e6998d4f4acbee4f9cee6b504a6447c7f8cefb58c8d86"
+        },
+        {
+          "id": "IZV-08215740-1094-4-6-20261218",
+          "title": "Dopis 1094/1 — anonimizovani izvod, str. 4–6/20",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/vasa-pelagic-kovin-1094-4-6.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 791,
+          "sha256": "8ecaaab3f7aac7abab44cc910bc1ae79eaf467509bddc9df2d9ef424a5df282e"
         }
       ],
-      "reviewed_at": "2026-12-18T09:07:15.385Z",
-      "published_at": "2026-12-18T09:07:15.385Z"
+      "reviewed_at": "2026-12-18T10:12:26.194Z",
+      "published_at": "2026-12-18T10:12:26.194Z"
     },
     {
       "id": "ODG-9d6f7276ea97ba6aaab6",
@@ -261,12 +270,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Sukcesivna dostava dokumenata o školskom odboru i zaposlenima",
-      "summary": "Škola je 18.12.2026. najavila sukcesivno slanje datoteka po zahtevu RIP-SO-ZAP-20261209-07177941. Pristigle su poruke sa arhivom o školskom odboru, vezama ka diplomama i licencama, izvodom godišnjeg plana i sistematizacijom. Pregledan je jednostrani DOCX koji upućuje na javno dostupni pravilnik o stepenu i vrsti obrazovanja nastavnika, stručnih saradnika i pomoćnih nastavnika u gimnaziji. Taj dokument sam po sebi ne sadrži pojedinačne kvalifikacije zaposlenih. Sadržaj arhiva i ostalih dokumenata još nije pregledan; potpunost nije potvrđena.",
+      "summary": "Škola je 18.12.2026. najavila sukcesivno slanje datoteka po zahtevu RIP-SO-ZAP-20261209-07177941. Pristigle su poruke sa arhivom o školskom odboru, vezama ka diplomama i licencama, izvodom godišnjeg plana i sistematizacijom. Pregledan je jednostrani DOCX koji upućuje na javno dostupni pravilnik o stepenu i vrsti obrazovanja nastavnika, stručnih saradnika i pomoćnih nastavnika u gimnaziji. Taj dokument sam po sebi ne sadrži pojedinačne kvalifikacije zaposlenih. Sadržaj arhiva i ostalih nepregledanih dokumenata nije potvrđen; potpunost nije potvrđena. Dodatno pregledano svih šest dostavljenih strana izvoda iz pravilnika o sistematizaciji: grupe poslova, uslovi za direktora, nastavnike, sekretara, finansijsko i pomoćno osoblje, licence i radni odnos. Izvod ne sadrži pojedinačne kvalifikacije niti predstavlja potpun pravilnik.",
       "received_on": "2026-12-18",
       "status": "primljeno",
-      "documents": [],
-      "reviewed_at": "2026-12-18T09:07:15.385Z",
-      "published_at": "2026-12-18T09:07:15.385Z"
+      "documents": [
+        {
+          "id": "IZV-07177941-SIST-1-6-20261218",
+          "title": "Sistematizacija — izvod iz šest dostavljenih strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/takovski-sistematizacija-1-6.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 817,
+          "sha256": "37f7ebea3177563775eb7a0818be55fe922735b06e4cf93942cdee7c57b3350a"
+        }
+      ],
+      "reviewed_at": "2026-12-18T10:12:26.194Z",
+      "published_at": "2026-12-18T10:12:26.194Z"
     },
     {
       "id": "ODG-dde78822930352b7267c",
@@ -1188,11 +1207,11 @@
       },
       "topic": "Higijena, ekskurzije i FTO",
       "title": "Dostavljeno obaveštenje s prilozima",
-      "summary": "Škola je 17.12.2026. dostavila akt 1259 i dva PDF priloga. Za oblast C navodi da ne poseduje dokumentaciju za tačke 1, 2, 4, 6 i 7, a za tačke 3 i 5 navodi fakture i izvode. Dostavila je broj učenika i zaposlenih po godinama 2020–2025. Za oblast B navodi da ne postoji fizičko-tehničko obezbeđenje i da nema dokumentaciju za svih devet tačaka; za oblast D navodi da ekskurzije i izleti nisu organizovani iz bezbednosnih razloga i da nema dokumentaciju za svih jedanaest tačaka. Pregledane sve tri strane akta. Od dodatnog PDF-a „Oblast C - I deo“ pregledane strane 1–2 od 23: izvod trezora i nalog za podizanje 25.750 dinara 21.04.2022. po specifikaciji. Nije utvrđeno na koje je artikle novac utrošen. Strane 3–23 prvog PDF-a čekaju pregled. U drugom PDF-u za oblast C pregledane strane 1–2 od 35: izvod trezora br. 4 za 27.05.2024. prikazuje osam zaduženja ukupno 83.600,00 dinara, a priloženi nalog i račun 35/24 povezuju jedno zaduženje od 14.955,00 dinara sa nabavkom koja uključuje sredstva za higijenu. Preostale 33 strane čekaju pregled.",
+      "summary": "Škola je 17.12.2026. dostavila akt 1259 i dva PDF priloga. Za oblast C navodi da ne poseduje dokumentaciju za tačke 1, 2, 4, 6 i 7, a za tačke 3 i 5 navodi fakture i izvode. Dostavila je broj učenika i zaposlenih po godinama 2020–2025. Za oblast B navodi da ne postoji fizičko-tehničko obezbeđenje i da nema dokumentaciju za svih devet tačaka; za oblast D navodi da ekskurzije i izleti nisu organizovani iz bezbednosnih razloga i da nema dokumentaciju za svih jedanaest tačaka. Pregledane sve tri strane akta. Od dodatnog PDF-a „Oblast C - I deo“ pregledane strane 1–2 od 23: izvod trezora i nalog za podizanje 25.750 dinara 21.04.2022. po specifikaciji. Nije utvrđeno na koje je artikle novac utrošen. Strane 3–23 prvog PDF-a čekaju pregled. U drugom PDF-u za oblast C pregledane strane 1–2 od 35: izvod trezora br. 4 za 27.05.2024. prikazuje osam zaduženja ukupno 83.600,00 dinara, a priloženi nalog i račun 35/24 povezuju jedno zaduženje od 14.955,00 dinara sa nabavkom koja uključuje sredstva za higijenu. U trenutku prvog pregleda preostale su 33 strane. Dodatno pregledane strane 3–6 drugog PDF-a: dva ponavljanja istog izvoda trezora, račun 19/4 i nalog za 20.300 dinara, kao i račun 36/24 za 595 dinara. Računi obuhvataju toalet papir i tečni sapun; isti promet nije dvostruko uračunat. Strane 7–35 ostaju otvorene.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T06:03:36.889Z",
-      "published_at": "2026-12-18T06:03:36.889Z",
+      "reviewed_at": "2026-12-18T10:12:26.194Z",
+      "published_at": "2026-12-18T10:12:26.194Z",
       "documents": [
         {
           "id": "IZV-09233890-1259-20261218",
@@ -1220,6 +1239,15 @@
           "content_kind": "izvod",
           "size_bytes": 870,
           "sha256": "3cc953b443f342e90ac0b9d93d9f0822d83d1dce9588d474626df84072ee5fac"
+        },
+        {
+          "id": "IZV-09233890-C2-3-6-20261218",
+          "title": "Oblast C, II deo — izvod, str. 3–6/35",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/kamenica-c2-3-6.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 693,
+          "sha256": "f88480b643a842ae171d2d84b8eae69d8e183039ff8515ae65345169892c1109"
         }
       ]
     },
@@ -1840,11 +1868,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljen odgovor i dokumentacija – broj 335-26",
-      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Dodatno pregledane tri dostavljene strane zapisnika Saveta roditelja od 19.03.2026. i konstitutivne sednice školskog odbora od 14.09.2026. Tri predstavnika roditelja izabrana tajnim glasanjem, po osam glasova; na konstitutivnoj sednici izabrane predsednica iz reda zaposlenih i zamenica. Treća strana je delimično zaklonjena i zapisnik se nastavlja van dostavljenog prikaza. Dodatno pregledana jedna dostavljena strana pravilnika o organizaciji i sistematizaciji poslova br. 20-18 od 30.01.2018, uz navedenu saglasnost školskog odbora 14/4-18 od 23.01.2018. Sadrži opšte odredbe čl. 1–3 i početak čl. 4 o uslovima prijema i stručnoj spremi. Nije potvrđen sadržaj celog pravilnika ni njegova sadašnja važnost. Preostalih 13 MIME priloga i 87 veza čekaju pregled. Dostava je delimično pregledana, potpunost nije potvrđena. Dodatno pregledan ceo DOCX pregled radnih mesta, stručne spreme, vrste radnog odnosa i norme (II 4): 36 redova angažovanja, od toga 24 nastavničkih, četiri rukovodeća/stručna/administrativna i osam pomoćnih. To nije broj jedinstvenih zaposlenih. U tabeli se za deo predmeta navodi angažovanje do pojave stručnog lica. Izvod je zbirni i ne potvrđuje autentičnost diploma niti ispunjenost zakonskih uslova. Dodatno pregledan tekst DOCX II 6 o uslovima za zasnivanje radnog odnosa. Navodi uslove za direktora (najmanje osam godina rada, u izuzetku deset), sekretara (pravne studije i licenca), nastavnike, stručne saradnike i pomoćno osoblje. Izvod obuhvata i navedene posebne uslove za produženi boravak, informatiku i bibliotekara. Dostavljeni tekst nije dokaz važenja pravilnika niti pojedinačnog ispunjenja uslova. Dodatno pregledan jedan paket od osam strana koji obuhvata dokumentaciju o obrazovanju, stručnom ispitu, preuzimanju i radnom odnosu. Pojedinačne podatke iz personalne dokumentacije ne objavljujemo; nije potvrđena autentičnost isprava niti ispunjenost uslova za konkretno radno mesto.",
+      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Dodatno pregledane tri dostavljene strane zapisnika Saveta roditelja od 19.03.2026. i konstitutivne sednice školskog odbora od 14.09.2026. Tri predstavnika roditelja izabrana tajnim glasanjem, po osam glasova; na konstitutivnoj sednici izabrane predsednica iz reda zaposlenih i zamenica. Treća strana je delimično zaklonjena i zapisnik se nastavlja van dostavljenog prikaza. Dodatno pregledana jedna dostavljena strana pravilnika o organizaciji i sistematizaciji poslova br. 20-18 od 30.01.2018, uz navedenu saglasnost školskog odbora 14/4-18 od 23.01.2018. Sadrži opšte odredbe čl. 1–3 i početak čl. 4 o uslovima prijema i stručnoj spremi. Nije potvrđen sadržaj celog pravilnika ni njegova sadašnja važnost. Preostalih 13 MIME priloga i 87 veza čekaju pregled. Dostava je delimično pregledana, potpunost nije potvrđena. Dodatno pregledan ceo DOCX pregled radnih mesta, stručne spreme, vrste radnog odnosa i norme (II 4): 36 redova angažovanja, od toga 24 nastavničkih, četiri rukovodeća/stručna/administrativna i osam pomoćnih. To nije broj jedinstvenih zaposlenih. U tabeli se za deo predmeta navodi angažovanje do pojave stručnog lica. Izvod je zbirni i ne potvrđuje autentičnost diploma niti ispunjenost zakonskih uslova. Dodatno pregledan tekst DOCX II 6 o uslovima za zasnivanje radnog odnosa. Navodi uslove za direktora (najmanje osam godina rada, u izuzetku deset), sekretara (pravne studije i licenca), nastavnike, stručne saradnike i pomoćno osoblje. Izvod obuhvata i navedene posebne uslove za produženi boravak, informatiku i bibliotekara. Dostavljeni tekst nije dokaz važenja pravilnika niti pojedinačnog ispunjenja uslova. Dodatno pregledan jedan paket od osam strana koji obuhvata dokumentaciju o obrazovanju, stručnom ispitu, preuzimanju i radnom odnosu. Pojedinačne podatke iz personalne dokumentacije ne objavljujemo; nije potvrđena autentičnost isprava niti ispunjenost uslova za konkretno radno mesto. Dodatno pregledana jedna diploma iz personalne dokumentacije (jedna dostavljena strana). Zbog zaštite pojedinca ne objavljuje se dokument niti individualni detalji; sam pregled nije potvrda autentičnosti ili ispunjenosti uslova.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T06:03:36.889Z",
-      "published_at": "2026-12-18T06:03:36.889Z",
+      "reviewed_at": "2026-12-18T10:12:26.194Z",
+      "published_at": "2026-12-18T10:12:26.194Z",
       "documents": [
         {
           "id": "IZV-08020868-338-26-20261217",
