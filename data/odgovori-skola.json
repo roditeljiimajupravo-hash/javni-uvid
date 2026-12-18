@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:31:14.446Z",
+  "updated_at": "2026-12-18T16:59:09.934Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 14,
+      "confirmed_responses": 15,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -16861,6 +16861,34 @@
       ],
       "reviewed_at": "2026-12-18T16:31:14.446Z",
       "published_at": "2026-12-18T16:31:14.446Z"
+    },
+    {
+      "id": "ODG-eee70a481a2d5a456ba4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08006326",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Omoljica (Pančevo)",
+        "maticni_broj": "08006326"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 2155 — produženje roka i dokumentacija članova školskog odbora",
+      "summary": "Akt od 18.12.2026. odnosi se na zahtev od 13.12.2026, zaveden 14.12.2026. pod brojem 2119. Škola najavljuje odgovor do 22.01.2027. i besplatan neposredan uvid u dogovorenom terminu. Navodi da poseduje obrazovne isprave članova školskog odbora iz reda zaposlenih, ali ne i predstavnika roditelja i lokalne samouprave. Obrazovne isprave ovim aktom nisu dostavljene.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08006326-2155-20261218",
+          "title": "Obaveštenje 2155 — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/omoljica-2155.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1148,
+          "sha256": "650c0111cd4c2b550e27d9e58a790c2b797945ff5325c3c731d06c76c292375a"
+        }
+      ],
+      "reviewed_at": "2026-12-18T16:59:09.934Z",
+      "published_at": "2026-12-18T16:59:09.934Z"
     }
   ]
 }
