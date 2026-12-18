@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:09:33.552Z",
+  "updated_at": "2026-12-18T14:18:08.068Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,146 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-9d516d2d2c9c7c6acabc",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07116012",
+        "name": "OŠ „Momčilo Popović Ozren“",
+        "place": "Paraćin",
+        "maticni_broj": "07116012"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1197 — produženje roka i poziv na uvid",
+      "summary": "Škola navodi rok do 25.01.2027. i termin neposrednog uvida 29.12.2026. od 9 do 12 časova. Najavljuje naknadu troškova kopija i skeniranja, bez konačnog obračuna. Dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-07116012-1197-20261218",
+          "title": "Obaveštenje 1197 — produženje roka i poziv na uvid — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/paracin-1197.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 865,
+          "sha256": "a9bb699989201297d90b51850588a05858cc972b5f361377de7abd6204c08aa9"
+        }
+      ],
+      "reviewed_at": "2026-12-18T14:18:08.068Z",
+      "published_at": "2026-12-18T14:18:08.068Z"
+    },
+    {
+      "id": "ODG-881acc6e6bc8e37463e2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07043309",
+        "name": "Poljoprivredna škola sa domom učenika PK „Beograd“",
+        "place": "Beograd (Palilula)",
+        "maticni_broj": "07043309"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-1-3961/2026 — produženje roka",
+      "summary": "Škola potvrđuje prijem zahteva 13.12.2026. i najavljuje dostavu najkasnije 22.01.2027. zbog obima dokumentacije i zaštite ličnih podataka. Dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-07043309-01-1-3961-20261218",
+          "title": "Obaveštenje 01-1-3961/2026 — produženje roka — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pk-beograd-01-1-3961.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 546,
+          "sha256": "5756c9926d156e025df51c377f619a25a75724e4a875ff8c0c84d15c3acc61b6"
+        }
+      ],
+      "reviewed_at": "2026-12-18T14:18:08.068Z",
+      "published_at": "2026-12-18T14:18:08.068Z"
+    },
+    {
+      "id": "ODG-f7042c1bb8adb3b45d20",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066663",
+        "name": "OŠ „Svetozar Marković Toza“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066663"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-2366 — rok i obračun troškova",
+      "summary": "Škola produžava rok do 21.01.2027. i obračunava 24.930 dinara (kopiranje 360 strana i skeniranje 795 strana), uz avans 12.465 dinara. Poziva na preciziranje zahteva ili uvid; dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08066663-01-2366-20261218",
+          "title": "Obaveštenje 01-2366 — rok i obračun troškova — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-sad-toza-01-2366.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 766,
+          "sha256": "9d183a704dca32e5ad30d4f99440ce3793e216b4c77ec8fc3c1478b4fca4d641"
+        }
+      ],
+      "reviewed_at": "2026-12-18T14:18:08.068Z",
+      "published_at": "2026-12-18T14:18:08.068Z"
+    },
+    {
+      "id": "ODG-5f6499a3bc2312c2f350",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08126356",
+        "name": "Tehnička škola „Milenko Verkić Neša“",
+        "place": "Pećinci",
+        "maticni_broj": "08126356"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-850/2026 — produženje roka",
+      "summary": "Škola određuje rok do 23.01.2027. zbog obima građe, zaštite podataka i završetka polugodišta i kalendarske godine. Dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08126356-01-850-20261218",
+          "title": "Obaveštenje 01-850/2026 — produženje roka — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pecinci-01-850.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 548,
+          "sha256": "b65bd99f2086862ac6a57c03e9cbc1606292b60db178b9bb7948f15b56e51585"
+        }
+      ],
+      "reviewed_at": "2026-12-18T14:18:08.068Z",
+      "published_at": "2026-12-18T14:18:08.068Z"
+    },
+    {
+      "id": "ODG-20913f684774e4a853dd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066639",
+        "name": "OŠ „Vasa Stajić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066639"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-1834/26 — produženje roka",
+      "summary": "Akt datiran 14.12.2026, primljen 18.12.2026, navodi rok do 27.01.2027. i istovremeno najviše 40 dana od prijema urednog zahteva. Datumi zahtevaju proveru usklađenosti. Dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08066639-01-1834-20261218",
+          "title": "Obaveštenje 01-1834/26 — produženje roka — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-sad-vasa-stajic-01-1834.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 686,
+          "sha256": "f8dcbf067d8a2f61154b101bccb9e8bce11f161becc16c7ae9ec828324bc9bf7"
+        }
+      ],
+      "reviewed_at": "2026-12-18T14:18:08.068Z",
+      "published_at": "2026-12-18T14:18:08.068Z"
+    },
     {
       "id": "ODG-3469ea00910b40ee5501",
       "campaign_id": "RIP-SO-ZAP-20261209",
