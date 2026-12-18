@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T12:06:07.934Z",
+  "updated_at": "2026-12-18T13:08:24.702Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 12,
+      "confirmed_responses": 14,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,182 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-3469ea00910b40ee5501",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08006288",
+        "name": "OŠ „Aksentije Maksimović“",
+        "place": "Dolovo",
+        "maticni_broj": "08006288"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1795 — produženje roka do 22.01.2027.",
+      "summary": "Aktom 1795 od 18.12.2026. škola navodi da je zahtev zaveden 14.12.2026. pod brojem 1756 i da će informacije i dokumentaciju dostaviti najkasnije do 22.01.2027. Razlozi su poslovi na kraju godine, obim dokumenata, anonimizacija i skeniranje. Ovim aktom tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-08006288-1795-20261218",
+          "title": "Obaveštenje 1795 — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/dolovo-1795.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 608,
+          "sha256": "b87a3245cdfaab4e2bc7e560293311a486cb1bacf52a5993f82650ee454267e0"
+        }
+      ],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
+    {
+      "id": "ODG-c46ed1faac3256c97ae1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07116004",
+        "name": "OŠ „Branko Krsmanović“",
+        "place": "Sikirica",
+        "maticni_broj": "07116004"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1318 — produženje roka do 22.01.2027.",
+      "summary": "Akt 1318 od 18.12.2026. navodi da je zahtev primljen 14.12.2026. i zaveden 16.12.2026. pod brojem 1313. Škola produžava rok do 22.01.2027. zbog obimnosti, različitih kategorija dokumenata i potrebe da ih prikupi sa više mesta. Dokumentacija ovim aktom nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [
+        {
+          "id": "IZV-07116004-1318-20261218",
+          "title": "Obaveštenje 1318 — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/sikirica-1318.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 532,
+          "sha256": "da85652903aae5ac8273b14bba8d33907ec17fe7f57da32f32a8a62cf9723151"
+        }
+      ],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
+    {
+      "id": "ODG-d372de616675a653f36c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07357117",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Novi Pazar",
+        "maticni_broj": "07357117"
+      },
+      "topic": "Nabavke — 3D Graphic Center",
+      "title": "Odgovor 442 — izbor dobavljača i finansijska dokumentacija 3D Graphic Center",
+      "summary": "U aktu 442 od 18.12.2026, povodom zahteva 429 od 08.12.2026, škola navodi da poseduje fakture i izvode o izmirenju obaveza, ali ne i posebnu drugu ugovornu dokumentaciju. Istraživanje tržišta za nabavke ispod 300.000 dinara opisuje kao pregled interneta i Instagrama i komunikaciju sa drugim obrazovnim ustanovama. Navodi da ne poseduje posebne pisane izveštaje o tehničkim i stručnim kapacitetima, pisane preporuke ili posebne uporedne analize. Pet pratećih PDF faktura još čeka pregled; navod o izmirenju nije nezavisno potvrđen.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-07357117-442-20261218",
+          "title": "Odgovor 442 — urednički izvod, str. 1–2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-pazar-zmaj-442-3dgraphiccenter.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1161,
+          "sha256": "81434b3cd64a9a79fc26ee029fb5612662d30f16dd2c5f0d0db3fb467b596436"
+        }
+      ],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
+    {
+      "id": "ODG-db3d567e4aace7f32236",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137583",
+        "name": "OŠ „Desanka Maksimović“",
+        "place": "Grdelica (Varoš)",
+        "maticni_broj": "07137583"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano; ostali prilozi i potpunost dostave čekaju pregled.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-07137583-830-26-20261218",
+          "title": "Odgovor 830/26 — urednički izvod, str. 1–5/5",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/grdelica-830-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1185,
+          "sha256": "ec07f06e37162083647e6dc14621cd9022edeb19f5c0416d8dcbed9006f85235"
+        }
+      ],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
+    {
+      "id": "ODG-c337ee609230253e6060",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07172443",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Pirot",
+        "maticni_broj": "07172443"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Sukcesivna dostava o školskom odboru i produženje roka za obrazovne isprave zaposlenih",
+      "summary": "Škola je 18.12.2026. navela da dostavlja informacije pod tačkom I (školski odbor) i obaveštenje o produženju roka za tačku II (zaposleni). Pregledani akt 266 od 18.12.2026, povodom zahteva zavedenog 15.12.2026. pod 264, produžava rok za tačku 5 — dokaze o obrazovanju i stručnim uslovima svih zaposlenih — do 22.01.2027. Četiri ostala priloga o odboru još čekaju pregled; obuhvat nije potvrđen.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-07172443-266-20261218",
+          "title": "Sukcesivna dostava o školskom odboru i produženje roka za obrazovne isprave zaposlenih — urednički izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/pirot-sveti-sava-266.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 576,
+          "sha256": "4f39737c87e69c06a27255a3fbab740ceb63f69b14a79d04376eaa9ba3e49e2f"
+        }
+      ],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
+    {
+      "id": "ODG-e0bdf100c2705c704051",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17014943",
+        "name": "OŠ „Bogosav Janković“",
+        "place": "Kremna",
+        "maticni_broj": "17014943"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Ponovljena elektronska dostava dokumentacije preko privremene veze",
+      "summary": "Škola je 18.12.2026. ponovila dostavu privremene veze za skeniranu dokumentaciju po ranijem zahtevu. Obaveštenje o transferu navodi paket od 149 MB, dostupan do 21.12.2026. Preuzimanje i pregled sadržaja nisu potvrđeni; potpunost dostave nije utvrđena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
+    {
+      "id": "ODG-42f5b212ff3fdeb66518",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08005249",
+        "name": "Srednja tehnička škola „Mihajlo Pupin“",
+        "place": "Kula",
+        "maticni_broj": "08005249"
+      },
+      "topic": "Higijena u školi",
+      "title": "Sukcesivna dostava — sredstva za higijenu",
+      "summary": "Škola je 18.12.2026. navela da je podelila dodatni odgovor i dokumentaciju za tačku C (sapun i toalet papir) ranijeg zahteva zavedenog pod brojem 6-611-647 od 25.11.2026. Najavljuje dostavu preostale dve tačke i odgovor na poseban zahtev o školskom odboru i zaposlenima tokom naredne nedelje. Sadržaj podeljenog direktorijuma nije pregledan; potpunost nije potvrđena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-18T13:08:24.702Z",
+      "published_at": "2026-12-18T13:08:24.702Z"
+    },
     {
       "id": "ODG-412d155d0deaa6ca38fd",
       "campaign_id": "RIP-SO-ZAP-20261209",
