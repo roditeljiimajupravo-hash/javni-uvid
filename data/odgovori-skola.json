@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:04:16.244Z",
+  "updated_at": "2026-12-18T12:06:07.934Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 11,
+      "confirmed_responses": 12,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,70 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-412d155d0deaa6ca38fd",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08020949",
+        "name": "OŠ „6. oktobar“",
+        "place": "Kikinda",
+        "maticni_broj": "08020949"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Ispravljeno obaveštenje 611-403-1/2026 — produženje roka i obuhvat dokumenata",
+      "summary": "Škola je 18.12.2026. dostavila ispravljeni akt od 17.12.2026. sa tačnom oznakom zahteva RIP-SO-ZAP-20261209-08020949. Navodi da je zahtev zaveden 11.12.2026. pod brojem 611-403/26, da ima 46 zaposlenih i da će dostupne informacije dostaviti najkasnije do 20.01.2027. Najavljuje razmatranje naplate 30 dinara po strani skeniranja i depozita od 50% ako troškovi pređu 500 dinara; konačan obračun nije dostavljen. Navodi da poseduje dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne i dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Pregledane sve tri strane; obrazovne isprave još nisu dostavljene.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "documents": [
+        {
+          "id": "IZV-08020949-611-403-1-ISPR",
+          "title": "Ispravljeno obaveštenje 611-403-1/2026 — izvod, str. 1–3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/kikinda-6-oktobar-611-403-1-ispravljeno.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 959,
+          "sha256": "eadf0907901f7dd408e95c1cdbfa659598ac283fe68310513565852ce9dc962f"
+        }
+      ],
+      "reviewed_at": "2026-12-18T12:06:07.934Z",
+      "published_at": "2026-12-18T12:06:07.934Z"
+    },
+    {
+      "id": "ODG-178108ccb4b9efcec64a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08006270",
+        "name": "OŠ „Žarko Zrenjanin“",
+        "place": "Banatsko Novo Selo",
+        "maticni_broj": "08006270"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka — zahtev 1449",
+      "summary": "Škola je 18.12.2026. navela da je zahtev zaveden 15.12.2026. pod brojem 1449. Zbog završetka polugodišta i predstojećeg raspusta najavljuje produženje, svojim rečima za dodatnih 40 dana; tačan krajnji datum nije naveden. Ovim mejlom tražene informacije i dokumentacija nisu dostavljene.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-18T12:06:07.934Z",
+      "published_at": "2026-12-18T12:06:07.934Z"
+    },
+    {
+      "id": "ODG-3ac4a5017a7da28d35e4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07191570",
+        "name": "OŠ „Jošanica“",
+        "place": "Lukare",
+        "maticni_broj": "07191570"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za produženje roka za dostavljanje dokumentacije",
+      "summary": "Škola je 18.12.2026. zatražila dodatno vreme zbog obima kadrovske dokumentacije, zaštite podataka i završetka polugodišta. Navodi da nema odgovarajući skener za masovno skeniranje i traži produženje u okviru maksimalnog roka od 40 dana od prijema zahteva. Tačan datum prijema i krajnji datum nisu navedeni u odgovoru; dokumentacija nije dostavljena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "documents": [],
+      "reviewed_at": "2026-12-18T12:06:07.934Z",
+      "published_at": "2026-12-18T12:06:07.934Z"
+    },
     {
       "id": "ODG-54211a8e9e8bd1ef588b",
       "campaign_id": "RIP-SO-ZAP-20261209",
