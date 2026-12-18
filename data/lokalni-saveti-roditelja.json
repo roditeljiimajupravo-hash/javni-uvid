@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-17T08:32:24Z",
+  "updated_at": "2026-12-18T08:31:28Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -2255,14 +2255,22 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:35:19.000Z",
-      "received_at": null,
+      "received_at": "2026-12-09",
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71170.html",
       "id": "jls:71170",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Trstenik — pregledani sažetak poziva za uređenje zahteva",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/trstenik-poziv-2026-12-15.html",
+          "received_on": "2026-12-15"
+        }
+      ],
+      "note": "Skupština opštine Trstenik u pozivu od 15.12.2026. potvrđuje dostavljanje zahteva 9.12.2026. i zavođenje 10.12.2026. pod brojem 005389751. Traži preciziranje u roku od osam dana. Tražilac je 17.12.2026. poslao dopunu kojom precizira periode i svih deset tačaka; nema novog zahteva. Prijem dopune još nije potvrđen, rok za odgovor po uređenom zahtevu nije utvrđen. Nema sadržinskog odgovora o savetu.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-15"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71196",
@@ -2371,12 +2379,20 @@
       "sent_at": "2026-12-09T17:35:38.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71005.html",
       "id": "jls:71005",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Ražanj — pregledani sažetak odgovora i dopune od 17.12.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/razanj-odgovor-2026-12-17.html",
+          "received_on": "2026-12-17"
+        }
+      ],
+      "note": "Opština Ražanj dostavila je odgovor 17.12.2026. sa tri PDF priloga (rešenja i predlozi ustanova). Rešenja za 2024/25, 2025/26. i 2026/27. doneta 13.10.2024, 13.10.2025. i 13.10.2026. U dopuni istog dana potvrđuje da nisu nastali traženi dokumenti iz tačaka 4–10, da savet nije sazvao nijednu sednicu niti se obraćao upravi, te da nije određena posebna služba za administrativno-tehničke poslove. Dostavljen link do Statuta. Zahtev zaveden 10.12.2026; tačan raniji datum prijema nije utvrđen. Potpunost predloga ustanova u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-17"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71064",
