@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:08:58.072Z",
+  "updated_at": "2026-12-18T22:09:54.066Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-7f9715715fdf96813f6b",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07137524",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Leskovac",
+        "maticni_broj": "07137524"
+      },
+      "topic": "Školske finansije i donacije",
+      "title": "Obaveštenje 1656 — dostava finansijske dokumentacije",
+      "summary": "Akt 1656 od 18.12.2026. upućuje na finansijsku dokumentaciju za tačke C1, C2, C3, C5, C9, D1, D8, D10, D11 i E1–E5. Škola navodi da zaključni list prikazuje prihode i rashode po izvorima finansiranja, a kolona „Ostali izvori“ učenička sredstva. Navodi i folder izvoda o uplatama i isplatama i prateće evidencije prihoda i rashoda. Pregledane obe strane dopisa; stvarni sadržaj foldera i potpunost dostave nisu pregledani.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T22:09:54.066Z",
+      "published_at": "2026-12-18T22:09:54.066Z",
+      "documents": [
+        {
+          "id": "IZV-07137524-LESKOVAC-1656-20261218",
+          "title": "Obaveštenje 1656 — finansijska dokumentacija, izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/leskovac-vuk-karadzic-1656.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 846,
+          "sha256": "7ffffa2f7afb2d6e114e34d3fe2599cea23c6d49656ad5c46661881270a6ddff"
+        }
+      ]
+    },
     {
       "id": "ODG-9d516d2d2c9c7c6acabc",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -1247,11 +1275,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Obaveštenje 1171 o naknadnom roku",
-      "summary": "U pregledanom obaveštenju 1182 od 15.12.2026. škola navodi zahtev broj 1171 od 11.12.2026. i zbog obima personalne dokumentacije, skeniranja i zaštite podataka najavljuje postupanje do 20.01.2027. Sadržinski odgovor se čeka.",
+      "summary": "U pregledanom obaveštenju 1182 od 15.12.2026. škola navodi zahtev broj 1171 od 11.12.2026. i zbog obima personalne dokumentacije, skeniranja i zaštite podataka najavljuje postupanje do 20.01.2027. Naknadno je 18.12.2026. dostavljen i potpisani akt 1193 od 17.12.2026. koji ponavlja rok do 20.01.2027. za isti zahtev. Sadržinski odgovor se čeka.",
       "received_on": "2026-12-17",
       "status": "primljeno",
-      "reviewed_at": "2026-12-17T22:05:22.167Z",
-      "published_at": "2026-12-17T19:17:31Z",
+      "reviewed_at": "2026-12-18T22:09:54.066Z",
+      "published_at": "2026-12-18T22:09:54.066Z",
       "documents": [
         {
           "id": "IZV-07222114-1182-20261217",
@@ -1261,6 +1289,15 @@
           "content_kind": "izvod",
           "sha256": "0adfdc2d59cd097f460b7e4eb7af79103bceeaea9550cdfb12b4bef5b3d271f7",
           "size_bytes": 512
+        },
+        {
+          "id": "IZV-07222114-NIS-1193-20261218",
+          "title": "Obaveštenje 1193 — produženje roka, izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/nis-ugostiteljsko-turisticka-1193.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 690,
+          "sha256": "664350192d0890f726c26222e7c83c287aaf81d502a77a92341731c623903961"
         }
       ]
     },
@@ -16955,7 +16992,7 @@
       },
       "topic": "Sportski prostori i dokumentacija škole",
       "title": "Dopuna 1172 — pravo korišćenja školskog i sportskog prostora",
-      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Preostalih pet priloga čeka pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Pregledan je i raspored IV razreda za školsku 2023/2024. godinu (dve strane, prepodnevna i poslepodnevna smena); ne sadrži tražene ukupne brojeve. Preostala četiri priloga čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -16985,10 +17022,19 @@
           "content_kind": "izvod",
           "size_bytes": 766,
           "sha256": "151ad55db37da7a16a1ca2dea12c777cf800c5b97d503b272f222b336fae3a16"
+        },
+        {
+          "id": "IZV-08012482-DUBOVAC-1172-RASPORED-IV-20261218",
+          "title": "Raspored nastave IV razreda 2023/2024 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/dubovac-1172-raspored-iv.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 700,
+          "sha256": "73a731671aa9e21cef28d0926529f444b261c0d3207536ba64d3a82384cfbac3"
         }
       ],
-      "reviewed_at": "2026-12-18T21:08:58.072Z",
-      "published_at": "2026-12-18T21:08:58.072Z"
+      "reviewed_at": "2026-12-18T22:09:54.066Z",
+      "published_at": "2026-12-18T22:09:54.066Z"
     },
     {
       "id": "ODG-f257b26180dcbe92e3c1",
@@ -17001,7 +17047,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava 1590 — dokumentacija o školskom odboru",
-      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni.",
+      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Pregledano i rešenje 01-08 od 09.01.2026. o imenovanju devet članova školskog odbora na četiri godine, bez pojedinačne oznake predlagača ili kvalifikacija. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17022,10 +17068,19 @@
           "content_kind": "izvod",
           "size_bytes": 937,
           "sha256": "a0db811b76d56e77eb82488ad5b979b0679e085efc17f2d21b4a2b9dd3a7aea7"
+        },
+        {
+          "id": "IZV-09269550-UGLJARE-RESENJE-08-20261218",
+          "title": "Rešenje 01-08 o imenovanju školskog odbora — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/ugljare-resenje-08.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 697,
+          "sha256": "0aedcfeebce10d4cc5b3b67a54b6deab38d106694641d9e00dff4ba4056c764a"
         }
       ],
-      "reviewed_at": "2026-12-18T21:08:58.072Z",
-      "published_at": "2026-12-18T21:08:58.072Z"
+      "reviewed_at": "2026-12-18T22:09:54.066Z",
+      "published_at": "2026-12-18T22:09:54.066Z"
     },
     {
       "id": "ODG-90b73b16746c8c9cce0a",
@@ -17122,7 +17177,7 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
-      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Ostalih 12 priloga i potpunost dostave čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Ostalih 11 priloga i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17143,10 +17198,19 @@
           "content_kind": "izvod",
           "size_bytes": 728,
           "sha256": "b352c89b57a91f2b9d5d5dc73737a4668277b4f4e08cf971222d93e67ae80209"
+        },
+        {
+          "id": "IZV-08020221-PROFFIS-DIVCIBARE-20261218",
+          "title": "Program Proffis — Divčibare, urednički izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/bocar-proffis-divcibare.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 741,
+          "sha256": "b0f52f79a4ecec0947eab2e62f8a27dd574f6224b0493a2b6cc4d9b47cc39bc4"
         }
       ],
-      "reviewed_at": "2026-12-18T21:08:58.072Z",
-      "published_at": "2026-12-18T21:08:58.072Z"
+      "reviewed_at": "2026-12-18T22:09:54.066Z",
+      "published_at": "2026-12-18T22:09:54.066Z"
     }
   ]
 }
