@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T06:03:36.889Z",
+  "updated_at": "2026-12-18T07:11:30.109Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-dde78822930352b7267c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07038674",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Obrenovac",
+        "maticni_broj": "07038674"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1301 o produženju roka",
+      "summary": "Škola je 18.12.2026. dostavila obaveštenje 1301 od 16.12.2026. o zahtevu zavedenom pod 1300. Navodi vanredno stanje u Obrenovcu, oštećenje objekta i obaveze škole kao prihvatnog centra, kao i obim dokumentacije i potrebu za zaštitom ličnih podataka. Određen je naknadni rok do 25.01.2027. Tražena dokumentacija nije dostavljena ovim aktom.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-18T07:11:30.109Z",
+      "published_at": "2026-12-18T07:11:30.109Z",
+      "documents": [
+        {
+          "id": "IZV-07038674-1301-20261218",
+          "title": "Akt 1301 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/obrenovac-1301.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 507,
+          "sha256": "81e2996a78feff84ab51d4c5ba4d61015074c0c14eecb86ca91b45b7f2e3696f"
+        }
+      ]
+    },
     {
       "id": "ODG-a9bdf2c69ff95af88c0c",
       "campaign_id": null,
@@ -93,11 +121,11 @@
       },
       "topic": "Školski odbor i Savet roditelja",
       "title": "Sukcesivna dopuna zapisnika Saveta roditelja",
-      "summary": "Škola je 18.12.2026. po vremenu u Beogradu dostavila tri priloga kao dopunu tačke 3 zahteva od 20.11.2026. Pregledane obe dostavljene strane zapisnika 47-9 sa konstitutivne sednice Saveta roditelja od 10.09.2026. za 2026/27. godinu: jednoglasno verifikovani mandati, izabrani predsednik i potpredsednica, predstavnici za školske timove i opštinski savet roditelja. Na dostavljenoj strani navedeno je i da je Savet usvojio godišnji plan rada i izabrao AMC osiguranje, uz premiju za srednju muzičku školu 500 dinara po učeniku. Dodatno pregledane četiri dostavljene strane zapisnika br. 360 od 08.09.2021: verifikovan mandat Saveta roditelja za 2021/22, izabrani predstavnici, razmatrani izveštaj i plan rada. Prema zapisniku, Savet je jednoglasno dao saglasnost na predlog dobrovoljne roditeljske donacije od 8.000 dinara za 2021/22, sa navedenim namenama: FTO, osiguranje, održavanje instrumenata, takmičenja, javni nastupi i drugi školski troškovi. To nije dokaz naplate. Zapisnik na četvrtoj strani navodi tri ponude osiguranja; konačna odluka nije vidljiva u dostavljenom delu. Preostali jedan prilog i eventualni nastavci zapisnika čekaju pregled; nije potvrđena potpuna dostava. Samo anonimizovani sažetak.",
+      "summary": "Škola je 18.12.2026. po vremenu u Beogradu dostavila tri priloga kao dopunu tačke 3 zahteva od 20.11.2026. Pregledane obe dostavljene strane zapisnika 47-9 sa konstitutivne sednice Saveta roditelja od 10.09.2026. za 2026/27. godinu: jednoglasno verifikovani mandati, izabrani predsednik i potpredsednica, predstavnici za školske timove i opštinski savet roditelja. Na dostavljenoj strani navedeno je i da je Savet usvojio godišnji plan rada i izabrao AMC osiguranje, uz premiju za srednju muzičku školu 500 dinara po učeniku. Dodatno pregledane četiri dostavljene strane zapisnika br. 360 od 08.09.2021: verifikovan mandat Saveta roditelja za 2021/22, izabrani predstavnici, razmatrani izveštaj i plan rada. Prema zapisniku, Savet je jednoglasno dao saglasnost na predlog dobrovoljne roditeljske donacije od 8.000 dinara za 2021/22, sa navedenim namenama: FTO, osiguranje, održavanje instrumenata, takmičenja, javni nastupi i drugi školski troškovi. To nije dokaz naplate. Zapisnik na četvrtoj strani navodi tri ponude osiguranja; konačna odluka nije vidljiva u dostavljenom delu. Preostali jedan prilog i eventualni nastavci zapisnika čekaju pregled; nije potvrđena potpuna dostava. Samo anonimizovani sažetak. Ponovnim pregledom obe dostavljene strane zapisnika 47-9 potvrđeno je da je na sednici razmatrana namena dobrovoljnih roditeljskih donacija za 2026/27 (instrumenti, oprema, školski materijal, koncerti i takmičenja); iznos nije naveden na te dve strane. Za učenike osnovne muzičke škole zapisnik navodi da roditelji, ukoliko žele osiguranje, premiju uplaćuju samostalno. Samo anonimizovani sažetak.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T04:08:15.355Z",
-      "published_at": "2026-12-18T04:08:15.355Z",
+      "reviewed_at": "2026-12-18T07:11:30.109Z",
+      "published_at": "2026-12-18T07:11:30.109Z",
       "documents": []
     },
     {
@@ -111,11 +139,11 @@
       },
       "topic": "Donacije",
       "title": "Sukcesivna dostava ugovora o donacijama — tačka E2",
-      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Treći pregledani ugovor, zaključen 06.10.2023. i zaveden 17.11.2023, predviđa donaciju „Shared Mobility“ od 40.000 dinara za nabavku hard diskova za informatički kabinet, sa rokom uplate osam dana. Nije utvrđeno da li je uplata izvršena. Četvrti pregledani ugovor (zaveden 03.05.2023.) sa kompanijom High Tech Engineering Center DOO Beograd predviđa donaciju 20 korišćenih računara i 20 korišćenih monitora za redovnu nastavu, na osnovu odluke donatora od 21.04.2023, bez naknade ili protivusluge. Nije utvrđeno da li je isporuka izvršena. Peti pregledani ugovor, zaključen 02.12.2024. sa preduzećem Vending 018, predviđa 1.500 dinara mesečno za školsku 2024/25, počev od 02.12.2024, za potrebe obrazovno-vaspitnog rada. Nisu potvrđene uplate. Šesti pregledani ugovor sa Vending 018, zaključen 01.10.2024. i zaveden 02.10.2024, predviđa 2.000 dinara mesečno za školsku 2024/25, počev od 01.10.2024. Nije utvrđen odnos sa ugovorom od 02.12.2024. niti su potvrđene uplate.  Objavljen samo anonimizovani sažetak. Dodatno pregledan ugovor sa Vending 018 od 01.09.2026, kojim je predviđeno 3.500 dinara mesečno za školsku 2026/27, počev od 01.09.2026, za potrebe obrazovno-vaspitnog rada. Uplate nisu potvrđene. Sedam ugovora obuhvaćeno je javnim sažetkom, jedan pregledani dokument zadržan je privatno, a dva priloga čekaju pregled.",
+      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Treći pregledani ugovor, zaključen 06.10.2023. i zaveden 17.11.2023, predviđa donaciju „Shared Mobility“ od 40.000 dinara za nabavku hard diskova za informatički kabinet, sa rokom uplate osam dana. Nije utvrđeno da li je uplata izvršena. Četvrti pregledani ugovor (zaveden 03.05.2023.) sa kompanijom High Tech Engineering Center DOO Beograd predviđa donaciju 20 korišćenih računara i 20 korišćenih monitora za redovnu nastavu, na osnovu odluke donatora od 21.04.2023, bez naknade ili protivusluge. Nije utvrđeno da li je isporuka izvršena. Peti pregledani ugovor, zaključen 02.12.2024. sa preduzećem Vending 018, predviđa 1.500 dinara mesečno za školsku 2024/25, počev od 02.12.2024, za potrebe obrazovno-vaspitnog rada. Nisu potvrđene uplate. Šesti pregledani ugovor sa Vending 018, zaključen 01.10.2024. i zaveden 02.10.2024, predviđa 2.000 dinara mesečno za školsku 2024/25, počev od 01.10.2024. Nije utvrđen odnos sa ugovorom od 02.12.2024. niti su potvrđene uplate.  Objavljen samo anonimizovani sažetak. Dodatno pregledan ugovor sa Vending 018 od 01.09.2026, kojim je predviđeno 3.500 dinara mesečno za školsku 2026/27, počev od 01.09.2026, za potrebe obrazovno-vaspitnog rada. Uplate nisu potvrđene. Jedan pregledani dokument zadržan je privatno. Dodatno pregledane obe strane ugovora zavedenog 16.10.2026. sa humanitarnom organizacijom Milenijalci za Srbiju: predmet je plaćena reklama na društvenim mrežama u iznosu od 20.000 dinara od strane donatora, uz rok uplate osam dana od potpisivanja i obavezu namenskog trošenja. Uplata nije potvrđena. Jedan prilog još čeka pregled; samo anonimizovani sažetak.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T06:03:36.889Z",
-      "published_at": "2026-12-18T06:03:36.889Z",
+      "reviewed_at": "2026-12-18T07:11:30.109Z",
+      "published_at": "2026-12-18T07:11:30.109Z",
       "documents": []
     },
     {
@@ -295,12 +323,22 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije, izleti i donacije",
       "title": "Dostavljena nepotpuna višedelna arhiva dokumentacije",
-      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; sadržina PDF akta i potpunost dokumentacije nisu provereni.",
+      "summary": "Škola je 17.12.2026. navela da postupa po zahtevu broj 01-1223 od 09.11.2026. i dostavila obaveštenje i 14 poruka sa delovima arhive. Prilozi uz delove 1–11, 13 i 14 postoje, ali deo 12 nema prilog. Istog dana poslata je potvrda prijema i zatražen samo nedostajući deo; u dopuni je odbijen obračun troška i potvrđeno da zahtev ostaje na snazi. Arhiva nije otvorena; potpunost dokumentacije nije potvrđena. Pregledane strane 1–2 od 9 akta 01-1384 od 17.12.2026: škola navodi jednu fiskulturnu salu od 421 m² i da je ne ustupa trećim licima. U odgovorima A4–A6 na drugoj strani pojavljuje se naziv druge ustanove, Pravno-poslovna škola Niš; potrebno je razjašnjenje na koju ustanovu se navodi odnose. Za A7–A11 navodi da ne poseduje informacije. Preostalih sedam strana akta i arhiva čekaju pregled.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T19:38:24Z",
-      "published_at": "2026-12-17T19:38:24Z",
-      "documents": []
+      "reviewed_at": "2026-12-18T07:11:30.109Z",
+      "published_at": "2026-12-18T07:11:30.109Z",
+      "documents": [
+        {
+          "id": "IZV-07274351-1384-1-2-20261218",
+          "title": "Akt 01-1384 — izvod, str. 1–2/9",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/mija-stanimirovic-1384-1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 724,
+          "sha256": "ea041d360cc6fd955c633231f9c0148ef257692889d6d49911382be6767a9c02"
+        }
+      ]
     },
     {
       "id": "ODG-2e347f0975b2b4d2e6bf",
@@ -955,11 +993,11 @@
       },
       "topic": "Dokumentacija o nabavkama",
       "title": "Sukcesivna dostava dokumentacije o nabavkama",
-      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni. Dodatno pregledan akt 1858 od 17.12.2026. o firmi Next Technology. Škola navodi dostavu svih primljenih računa, poziva za ponude, ponuda i odluke o izboru. Navodi da je Next Technology jedini ispunjavao uslove nabavke i imao potrebne licence, da je ponuda bila najprihvatljivija i da su sistemi video-nadzora i elektronskog merenja radnog vremena isporučeni i pušteni u rad. To su navodi škole, a ne nezavisna potvrda. Preostali prilozi čekaju pojedinačni pregled. Dodatno pregledana eFaktura 25-3000-000235 od 26.09.2025. za opremu za video-nadzor: osnovica 277.389,00, PDV 55.477,80, ukupno 332.866,80 dinara; faktura nije dokaz plaćanja. Dodatno pregledane obe strane eFakture 25-3000-000236 od 26.09.2025, ugovor 12/25, za opremu za kontrolu radnog vremena i pristupa: osnovica 239.453,33, PDV 47.890,67, ukupno 287.344,00 dinara. Faktura nije dokaz plaćanja. Dodatno pregledana analitička kartica dobavljača NEXT (1/1 strana): za oba računa navodi plaćanje 13.11.2025. po izvodu br. 103, ukupno 620.210,80 dinara i saldo 0,00. To je podatak iz školske evidencije; izvršenje nabavke nije nezavisno potvrđeno. Dodatno pregledan dostavljeni izveštaj Uprave za trezor br. 103 o izvršenim plaćanjima na dan 13.11.2025. (1/1 strana): red 2, račun 25-3000-000235, 332.866,80 dinara; red 5, račun 25-3000-000236, 287.344,00 dinara. Oba plaćanja su prikazana kao izvršena tog dana, ukupno 620.210,80 dinara. Ostale stavke na kopiji su delimično zaklonjene; nije utvrđena isporuka ili zakonitost nabavke. Pregledana i dobavljačeva verzija računa 25-3000-000236 (2/2 strane); datum, broj i ukupni iznos podudaraju se sa ranije objavljenom eFakturom. Ne računa se kao nova nabavka niti novo plaćanje.",
+      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni. Dodatno pregledan akt 1858 od 17.12.2026. o firmi Next Technology. Škola navodi dostavu svih primljenih računa, poziva za ponude, ponuda i odluke o izboru. Navodi da je Next Technology jedini ispunjavao uslove nabavke i imao potrebne licence, da je ponuda bila najprihvatljivija i da su sistemi video-nadzora i elektronskog merenja radnog vremena isporučeni i pušteni u rad. To su navodi škole, a ne nezavisna potvrda. Preostali prilozi čekaju pojedinačni pregled. Dodatno pregledana eFaktura 25-3000-000235 od 26.09.2025. za opremu za video-nadzor: osnovica 277.389,00, PDV 55.477,80, ukupno 332.866,80 dinara; faktura nije dokaz plaćanja. Dodatno pregledane obe strane eFakture 25-3000-000236 od 26.09.2025, ugovor 12/25, za opremu za kontrolu radnog vremena i pristupa: osnovica 239.453,33, PDV 47.890,67, ukupno 287.344,00 dinara. Faktura nije dokaz plaćanja. Dodatno pregledana analitička kartica dobavljača NEXT (1/1 strana): za oba računa navodi plaćanje 13.11.2025. po izvodu br. 103, ukupno 620.210,80 dinara i saldo 0,00. To je podatak iz školske evidencije; izvršenje nabavke nije nezavisno potvrđeno. Dodatno pregledan dostavljeni izveštaj Uprave za trezor br. 103 o izvršenim plaćanjima na dan 13.11.2025. (1/1 strana): red 2, račun 25-3000-000235, 332.866,80 dinara; red 5, račun 25-3000-000236, 287.344,00 dinara. Oba plaćanja su prikazana kao izvršena tog dana, ukupno 620.210,80 dinara. Ostale stavke na kopiji su delimično zaklonjene; nije utvrđena isporuka ili zakonitost nabavke. Pregledana i dobavljačeva verzija računa 25-3000-000236 (2/2 strane); datum, broj i ukupni iznos podudaraju se sa ranije objavljenom eFakturom. Ne računa se kao nova nabavka niti novo plaćanje. Dodatno pregledano svih šest strana PDF-a sa radnim nalozima i zapisnicima o primopredaji br. 235 i 236: dokumenti navode završetak radova i isporuku 26.09.2025. i sadrže oznake overe i potpise. Dva priložena obrasca izjava za nabavke 03/25 i 04/25 sadrže kriterijume, uključujući licence, ali polja identiteta ponuđača nisu popunjena. To nije nezavisna potvrda izvršenja ili ispunjenosti kriterijuma.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T06:03:36.889Z",
-      "published_at": "2026-12-18T06:03:36.889Z",
+      "reviewed_at": "2026-12-18T07:11:30.109Z",
+      "published_at": "2026-12-18T07:11:30.109Z",
       "documents": [
         {
           "id": "IZV-07348746-1858-20261218",
@@ -1005,6 +1043,15 @@
           "content_kind": "izvod",
           "size_bytes": 695,
           "sha256": "2a0ee01d4383e6b3473422f1c3c60d35704365bf9a8e1481c54a32f15f767c34"
+        },
+        {
+          "id": "IZV-07348746-NEXT-PRIMOPREDAJA-20261218",
+          "title": "Radni nalozi, primopredaja i obrasci izjava — izvod, str. 1–6/6",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-pazar-next-primopredaja.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 897,
+          "sha256": "fcf1cdecfe6c256bc46bfb150350f4e862cf031646b1d46e612c19ecbe58f0bb"
         }
       ]
     },
