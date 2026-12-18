@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T01:05:03.483Z",
+  "updated_at": "2026-12-18T02:00:00.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,11 +47,11 @@
       },
       "topic": "Sredstva za higijenu",
       "title": "Delimičan odgovor 1079 — sapun i toalet papir",
-      "summary": "U aktu 1079 od 16.10.2026. na zahtev od 28.09.2026. škola navodi delimično posedovanje dokumentacije, dostavu skeniranih kopija i ponudu neposrednog uvida. Dobavljač prema ugovorima je „Beotabak“ d.o.o.; sapun i toalet papir bili su deo širih nabavki. Navodi da ne postoje magacinske ni materijalne kartice. Dostavljeni su brojevi učenika i nastavnika od 2020/21. do 2025/26. Pregledane obe strane akta. Prateća dokumentacija nije u celini pregledana. Originalna poruka od 16.10.2026. naknadno prosleđena 17.12.2026; nije nova SO kampanja.",
+      "summary": "U aktu 1079 od 16.10.2026. na zahtev od 28.09.2026. škola navodi delimično posedovanje dokumentacije, dostavu skeniranih kopija i ponudu neposrednog uvida. Dobavljač prema ugovorima je „Beotabak“ d.o.o.; sapun i toalet papir bili su deo širih nabavki. Navodi da ne postoje magacinske ni materijalne kartice. Dostavljeni su brojevi učenika i nastavnika od 2020/21. do 2025/26. Pregledane obe strane akta. Prateća dokumentacija nije u celini pregledana. Originalna poruka od 16.10.2026. naknadno prosleđena 17.12.2026; nije nova SO kampanja. Dodatno pregledane sve tri dostavljene strane ugovora sa Beotabak d.o.o.: sukcesivne isporuke, fiksne jedinične cene iz ponude, rok plaćanja 45 dana, isporuka najviše dva dana; član 10 navodi važenje do 01.08.2025. Ukupna vrednost nije navedena, a mesto potpisa naručioca na kopiji je prazno. Nije utvrđeno da li postoji druga potpisana kopija niti da li je ugovor izvršen.",
       "received_on": "2026-10-16",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T01:05:03.483Z",
-      "published_at": "2026-12-18T01:05:03.483Z",
+      "reviewed_at": "2026-12-18T02:00:00.000Z",
+      "published_at": "2026-12-18T02:00:00.000Z",
       "documents": [
         {
           "id": "IZV-07029730-1079-20261218",
@@ -61,6 +61,15 @@
           "content_kind": "izvod",
           "size_bytes": 1061,
           "sha256": "5eb27db061f964e1df7380a9f9df8d8a0eda2303be2bf060b8f402cdd70d9d36"
+        },
+        {
+          "id": "IZV-07029730-HIG-UG-20261218",
+          "title": "Ugovor za higijenu — anonimizovani izvod, str. 1–3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/jovan-ducic-ugovor-higijena.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 950,
+          "sha256": "c9c9eff31c8691d90d983352df31b37a87da7788b80d8d0334817a8f611ba1c5"
         }
       ]
     },
@@ -93,11 +102,11 @@
       },
       "topic": "Donacije",
       "title": "Sukcesivna dostava ugovora o donacijama — tačka E2",
-      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Treći pregledani ugovor, zaključen 06.10.2023. i zaveden 17.11.2023, predviđa donaciju „Shared Mobility“ od 40.000 dinara za nabavku hard diskova za informatički kabinet, sa rokom uplate osam dana. Nije utvrđeno da li je uplata izvršena. Pregledana tri jednostrana ugovora; preostalih sedam čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
+      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Treći pregledani ugovor, zaključen 06.10.2023. i zaveden 17.11.2023, predviđa donaciju „Shared Mobility“ od 40.000 dinara za nabavku hard diskova za informatički kabinet, sa rokom uplate osam dana. Nije utvrđeno da li je uplata izvršena. Četvrti pregledani ugovor (zaveden 03.05.2023.) sa kompanijom High Tech Engineering Center DOO Beograd predviđa donaciju 20 korišćenih računara i 20 korišćenih monitora za redovnu nastavu, na osnovu odluke donatora od 21.04.2023, bez naknade ili protivusluge. Nije utvrđeno da li je isporuka izvršena. Pregledana četiri ugovora (tri jednostrana i jedan dvostrani); preostalih šest čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T01:05:03.483Z",
-      "published_at": "2026-12-18T01:05:03.483Z",
+      "reviewed_at": "2026-12-18T02:00:00.000Z",
+      "published_at": "2026-12-18T02:00:00.000Z",
       "documents": []
     },
     {
@@ -1471,11 +1480,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljen odgovor i dokumentacija – broj 335-26",
-      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Dodatno pregledane tri dostavljene strane zapisnika Saveta roditelja od 19.03.2026. i konstitutivne sednice školskog odbora od 14.09.2026. Tri predstavnika roditelja izabrana tajnim glasanjem, po osam glasova; na konstitutivnoj sednici izabrane predsednica iz reda zaposlenih i zamenica. Treća strana je delimično zaklonjena i zapisnik se nastavlja van dostavljenog prikaza. Preostalih 17 MIME priloga i 87 veza čekaju pregled. Dostava je delimično pregledana, potpunost nije potvrđena.",
+      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Dodatno pregledane tri dostavljene strane zapisnika Saveta roditelja od 19.03.2026. i konstitutivne sednice školskog odbora od 14.09.2026. Tri predstavnika roditelja izabrana tajnim glasanjem, po osam glasova; na konstitutivnoj sednici izabrane predsednica iz reda zaposlenih i zamenica. Treća strana je delimično zaklonjena i zapisnik se nastavlja van dostavljenog prikaza. Dodatno pregledana jedna dostavljena strana pravilnika o organizaciji i sistematizaciji poslova br. 20-18 od 30.01.2018, uz navedenu saglasnost školskog odbora 14/4-18 od 23.01.2018. Sadrži opšte odredbe čl. 1–3 i početak čl. 4 o uslovima prijema i stručnoj spremi. Nije potvrđen sadržaj celog pravilnika ni njegova sadašnja važnost. Preostalih 16 MIME priloga i 87 veza čekaju pregled. Dostava je delimično pregledana, potpunost nije potvrđena.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-18T00:05:44.651Z",
-      "published_at": "2026-12-18T00:05:44.651Z",
+      "reviewed_at": "2026-12-18T02:00:00.000Z",
+      "published_at": "2026-12-18T02:00:00.000Z",
       "documents": [
         {
           "id": "IZV-08020868-338-26-20261217",
@@ -1503,6 +1512,15 @@
           "content_kind": "izvod",
           "size_bytes": 953,
           "sha256": "7b55694697fc81b9e860551f99674d0e095c279de3b9a476410ad0657ed067f7"
+        },
+        {
+          "id": "IZV-08020868-20-18-20261218",
+          "title": "Pravilnik 20-18 — izvod iz jedne dostavljene strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/slavko-rodic-pravilnik-20-18.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 793,
+          "sha256": "2aef15d5816789431fa26cbf440b63268d5d011ab4fed592aa0572d58a6a9513"
         }
       ]
     },
