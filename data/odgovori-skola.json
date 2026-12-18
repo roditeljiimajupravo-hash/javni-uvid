@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:08:24.702Z",
+  "updated_at": "2026-12-18T14:09:33.552Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -103,7 +103,7 @@
       },
       "topic": "Nabavke — 3D Graphic Center",
       "title": "Odgovor 442 — izbor dobavljača i finansijska dokumentacija 3D Graphic Center",
-      "summary": "U aktu 442 od 18.12.2026, povodom zahteva 429 od 08.12.2026, škola navodi da poseduje fakture i izvode o izmirenju obaveza, ali ne i posebnu drugu ugovornu dokumentaciju. Istraživanje tržišta za nabavke ispod 300.000 dinara opisuje kao pregled interneta i Instagrama i komunikaciju sa drugim obrazovnim ustanovama. Navodi da ne poseduje posebne pisane izveštaje o tehničkim i stručnim kapacitetima, pisane preporuke ili posebne uporedne analize. Pet pratećih PDF faktura još čeka pregled; navod o izmirenju nije nezavisno potvrđen.",
+      "summary": "U aktu 442 od 18.12.2026, povodom zahteva 429 od 08.12.2026, škola navodi da poseduje fakture i izvode o izmirenju obaveza, ali ne i posebnu drugu ugovornu dokumentaciju. Istraživanje tržišta za nabavke ispod 300.000 dinara opisuje kao pregled interneta i Instagrama i komunikaciju sa drugim obrazovnim ustanovama. Navodi da ne poseduje posebne pisane izveštaje o tehničkim i stručnim kapacitetima, pisane preporuke ili posebne uporedne analize. Pregledano je svih pet pratećih PDF faktura (14 strana): zbir 96.955,44 RSD, od čega priložene evidencije navode izmirenje 54.835,44 RSD. Faktura 1024 iz decembra 2023. evidentirana je kao izmirena 21.02.2024; faktura 097/26 za četiri rollup banera (42.120,00 RSD) u dostavljenom prikazu ima izmireni iznos 0,00 RSD i rok 21.12.2026. Prikazi nisu nezavisna potvrda uplata niti dokaz potpunosti nabavki.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -115,10 +115,19 @@
           "content_kind": "izvod",
           "size_bytes": 1161,
           "sha256": "81434b3cd64a9a79fc26ee029fb5612662d30f16dd2c5f0d0db3fb467b596436"
+        },
+        {
+          "id": "IZV-07357117-442-FAKTURE-20261218",
+          "title": "Pet faktura i evidencije izmirenja 2023–2026 — urednički izvod, str. 1–14/14",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/zmaj-3dgraphiccenter-fakture-2023-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1859,
+          "sha256": "a5662d90a65dd5787b104623f29a5fc0abb56f91ae1499aa21cfd06528771dc9"
         }
       ],
-      "reviewed_at": "2026-12-18T13:08:24.702Z",
-      "published_at": "2026-12-18T13:08:24.702Z"
+      "reviewed_at": "2026-12-18T14:09:33.552Z",
+      "published_at": "2026-12-18T14:09:33.552Z"
     },
     {
       "id": "ODG-db3d567e4aace7f32236",
