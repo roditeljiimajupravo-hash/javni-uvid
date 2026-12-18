@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T22:09:54.066Z",
+  "updated_at": "2026-12-18T23:07:57.164Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 16,
+      "confirmed_responses": 17,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-90544a53bc35cca591da",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08055211",
+        "name": "OŠ „Veljko Vlahović“",
+        "place": "Novi Sad",
+        "maticni_broj": "08055211"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Rešenje o školskom odboru i poziv na neposredan uvid",
+      "summary": "Škola je 18.12.2026. dostavila rešenje Skupštine Grada Novog Sada 020-15/2026-263-I od 15.10.2026. o razrešenju devet članova sa 21.11.2026. i imenovanju devet članova od 22.11.2026. na četiri godine (po tri predstavnika lokalne samouprave, zaposlenih i roditelja). Pregledane sve tri strane. Za ostatak zahteva škola navodi da ima samo jednog zaposlenog na poslovima sekretara i da bi prikupljanje, pregledanje, skeniranje i elektronsko slanje ugrozilo redovne obaveze; poziva na uvid 25.12.2026. u 10 časova, uz pozivanje na član 16. stav 3. zakona. Dokazi o obrazovanju i preostala tražena dokumentacija nisu dostavljeni ovom porukom.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T23:07:57.164Z",
+      "published_at": "2026-12-18T23:07:57.164Z",
+      "documents": [
+        {
+          "id": "IZV-08055211-SO-263-I-20261218",
+          "title": "Rešenje 020-15/2026-263-I — anonimizovani izvod iz 3/3 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-sad-veljko-vlahovic-020-15-2026-263-I.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 981,
+          "sha256": "0aaa0e5a9e056ce2c4128a0c56099c9f7f3f4a04de5182e3b8c654c03925425e"
+        }
+      ]
+    },
     {
       "id": "ODG-7f9715715fdf96813f6b",
       "campaign_id": null,
