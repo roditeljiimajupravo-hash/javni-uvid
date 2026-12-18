@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:07:25.274Z",
+  "updated_at": "2026-12-18T00:05:44.651Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -37,6 +37,24 @@
   ],
   "responses": [
     {
+      "id": "ODG-53515afe04817bf0c3e6",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004311",
+        "name": "Muzička škola „Mokranjac“",
+        "place": "Beograd (Stari grad)",
+        "maticni_broj": "07004311"
+      },
+      "topic": "Školski odbor i Savet roditelja",
+      "title": "Sukcesivna dopuna zapisnika Saveta roditelja",
+      "summary": "Škola je 18.12.2026. po vremenu u Beogradu dostavila tri priloga kao dopunu tačke 3 zahteva od 20.11.2026. Pregledane obe dostavljene strane zapisnika 47-9 sa konstitutivne sednice Saveta roditelja od 10.09.2026. za 2026/27. godinu: jednoglasno verifikovani mandati, izabrani predsednik i potpredsednica, predstavnici za školske timove i opštinski savet roditelja. Na dostavljenoj strani navedeno je i da je Savet usvojio godišnji plan rada i izabrao AMC osiguranje, uz premiju za srednju muzičku školu 500 dinara po učeniku. Preostala dva priloga i eventualni nastavak zapisnika čekaju pregled; nije potvrđena potpuna dostava. Samo anonimizovani sažetak.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T00:05:44.651Z",
+      "published_at": "2026-12-18T00:05:44.651Z",
+      "documents": []
+    },
+    {
       "id": "ODG-f8c45e91b66640e4b946",
       "campaign_id": null,
       "school": {
@@ -47,11 +65,11 @@
       },
       "topic": "Donacije",
       "title": "Sukcesivna dostava ugovora o donacijama — tačka E2",
-      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. Pregledan jedan dokument od jedne strane, preostalih devet čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
+      "summary": "Škola je 17.12.2026. dostavila deset PDF priloga za tačku E2 u ranijem predmetu. U pregledanom ugovoru od 20.02.2023. javno komunalno preduzeće „Parking-servis“ Niš ugovara donaciju od 40.000 dinara za organizovanje 16. međunarodnog takmičenja mladih pijanista; rok uplate osam dana od zaključenja. Ovo je ugovoreni iznos, ne dokaz izvršene uplate. U dodatno pregledanom ugovoru od 31.03.2023. JKP „Mediana“ Niš ugovara 30.000 dinara za isto takmičenje, održavano od 31.03. do 04.04.2023. Ugovorena sredstva nisu dokaz uplate. Pregledana dva jednostrana ugovora; preostalih osam čeka pojedinačni pregled. Objavljen samo anonimizovani sažetak.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T23:07:25.274Z",
-      "published_at": "2026-12-17T23:07:25.274Z",
+      "reviewed_at": "2026-12-18T00:05:44.651Z",
+      "published_at": "2026-12-18T00:05:44.651Z",
       "documents": []
     },
     {
@@ -791,11 +809,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljen odgovor u prilogu",
-      "summary": "Škola je 17.12.2026. poslala odgovor u prilogu u predmetu zahteva o školskom odboru i zaposlenima. U naknadnoj poslatoj poruci evidentiran je akt 560 i osporen traženi depozit; zahtev nije povučen. Sadržina priloga i potpunost ostaju otvorene.",
+      "summary": "Akt 560 od 17.12.2026. navodi rešenje o imenovanju devet članova školskog odbora od 29.06.2026. i dostavlja odluku 418/1 od 15.09.2026. o izboru predsednice iz reda zaposlenih na četiri godine. Škola navodi da raspolaže podacima o obrazovanju predstavnika zaposlenih, ne i predstavnika roditelja i lokalne samouprave. Za 49 zaposlenih navodi da poseduje kadrovsku dokumentaciju od 119 strana; obračunava 3.570 dinara (30 dinara po strani) i traži depozit 1.785 dinara u roku od osam dana, uz navod da će u protivnom smatrati zahtev povučenim. U ranijoj odlaznoj poruci evidentirano je osporavanje depozita i da zahtev nije povučen. Pregledane sve četiri strane, diplome nisu dostavljene. Samo anonimizovani sažetak.",
       "received_on": "2026-12-17",
-      "status": "primljeno",
-      "reviewed_at": "2026-12-17T11:06:45Z",
-      "published_at": "2026-12-17T11:06:45Z",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T00:05:44.651Z",
+      "published_at": "2026-12-18T00:05:44.651Z",
       "documents": []
     },
     {
@@ -809,12 +827,22 @@
       },
       "topic": "Higijena, ekskurzije i FTO",
       "title": "Dostavljeno obaveštenje s prilozima",
-      "summary": "Škola je 17.12.2026. dostavila tri PDF priloga uz obaveštenje o zahtevu za informacije o higijeni, ekskurzijama i izletima, i fizičko-tehničkom obezbeđenju. Pojedinačni sadržaj priloga i potpunost nisu potvrđeni.",
+      "summary": "Škola je 17.12.2026. dostavila akt 1259 i dva PDF priloga. Za oblast C navodi da ne poseduje dokumentaciju za tačke 1, 2, 4, 6 i 7, a za tačke 3 i 5 navodi fakture i izvode. Dostavila je broj učenika i zaposlenih po godinama 2020–2025. Za oblast B navodi da ne postoji fizičko-tehničko obezbeđenje i da nema dokumentaciju za svih devet tačaka; za oblast D navodi da ekskurzije i izleti nisu organizovani iz bezbednosnih razloga i da nema dokumentaciju za svih jedanaest tačaka. Pregledane sve tri strane akta. Dva dodatna PDF priloga za oblast C čekaju pregled.",
       "received_on": "2026-12-17",
-      "status": "primljeno",
-      "reviewed_at": "2026-12-17T11:06:45Z",
-      "published_at": "2026-12-17T11:06:45Z",
-      "documents": []
+      "status": "delimicno",
+      "reviewed_at": "2026-12-18T00:05:44.651Z",
+      "published_at": "2026-12-18T00:05:44.651Z",
+      "documents": [
+        {
+          "id": "IZV-09233890-1259-20261218",
+          "title": "Akt 1259 — anonimizovani izvod, str. 1–3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/kosovska-kamenica-1259.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 858,
+          "sha256": "9a0c480eaf52c1a8dff90d1b6588120e7e8a307dd9742fa8f687830de00309e3"
+        }
+      ]
     },
     {
       "id": "ODG-d53602410d0da9d8048e",
@@ -827,12 +855,22 @@
       },
       "topic": "Dokumentacija o nabavkama",
       "title": "Sukcesivna dostava dokumentacije o nabavkama",
-      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni.",
+      "summary": "Škola je 17.12.2026. dostavila više poruka sa ukupno 31 PDF prilogom o nabavkama. U naknadnom dopisu potvrđeno je da dodatne kopije navedene u ranijem dopisu više ne treba ponavljati. Predmet ostaje otvoren za pregled preostalih stavki; originali nisu javno objavljeni. Dodatno pregledan akt 1858 od 17.12.2026. o firmi Next Technology. Škola navodi dostavu svih primljenih računa, poziva za ponude, ponuda i odluke o izboru. Navodi da je Next Technology jedini ispunjavao uslove nabavke i imao potrebne licence, da je ponuda bila najprihvatljivija i da su sistemi video-nadzora i elektronskog merenja radnog vremena isporučeni i pušteni u rad. To su navodi škole, a ne nezavisna potvrda. Preostali prilozi čekaju pojedinačni pregled.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T11:06:45Z",
-      "published_at": "2026-12-17T11:06:45Z",
-      "documents": []
+      "reviewed_at": "2026-12-18T00:05:44.651Z",
+      "published_at": "2026-12-18T00:05:44.651Z",
+      "documents": [
+        {
+          "id": "IZV-07348746-1858-20261218",
+          "title": "Akt 1858 — anonimizovani izvod, str. 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/novi-pazar-vuk-1858.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 824,
+          "sha256": "4d3a7339edf8acf8e9b89db41e04a78c6306b9356d9d034fa71be953aae4ec41"
+        }
+      ]
     },
     {
       "id": "ODG-aa6368402d346f9ba181",
@@ -1378,11 +1416,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostavljen odgovor i dokumentacija – broj 335-26",
-      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Preostalih 18 MIME priloga i 87 veza čekaju pojedinačni pregled; dostava je delimično pregledana, potpunost nije potvrđena.",
+      "summary": "Škola je 17.12.2026. dostavila odgovor 338-26 na zahtev zaveden 10.12.2026. pod 335-26, uz 20 MIME priloga i 87 pojedinačnih veza. Pregledani akt navodi dostavu rešenja o sastavu odbora, dokumentaciju o obrazovanju predstavnika zaposlenih, ali ne roditelja i lokalne samouprave, tabelu zaposlenih, anonimizovane diplome i ugovore o radu, važeću sistematizaciju i izmene. Škola nudi neposredni uvid i navodi mogućnost da pojedine stavke nedostaju. Dodatno pregledan četvorostrani prilog sa rešenjima Skupštine grada Kikinde: imenovanje devet članova 30.06.2026, razrešenje jedne predstavnice lokalne samouprave zbog ostavke i imenovanje druge 06.10.2026. Ostavka od 15.09.2026. navodi članstvo u drugom školskom odboru. Dodatno pregledane tri dostavljene strane zapisnika Saveta roditelja od 19.03.2026. i konstitutivne sednice školskog odbora od 14.09.2026. Tri predstavnika roditelja izabrana tajnim glasanjem, po osam glasova; na konstitutivnoj sednici izabrane predsednica iz reda zaposlenih i zamenica. Treća strana je delimično zaklonjena i zapisnik se nastavlja van dostavljenog prikaza. Preostalih 17 MIME priloga i 87 veza čekaju pregled. Dostava je delimično pregledana, potpunost nije potvrđena.",
       "received_on": "2026-12-17",
       "status": "delimicno",
-      "reviewed_at": "2026-12-17T23:07:25.274Z",
-      "published_at": "2026-12-17T23:07:25.274Z",
+      "reviewed_at": "2026-12-18T00:05:44.651Z",
+      "published_at": "2026-12-18T00:05:44.651Z",
       "documents": [
         {
           "id": "IZV-08020868-338-26-20261217",
@@ -1401,6 +1439,15 @@
           "content_kind": "izvod",
           "sha256": "13abf8cc63d55ac3c95aac890123fa278805554a7c43cf2380d775f61ed4e9ff",
           "size_bytes": 905
+        },
+        {
+          "id": "IZV-08020868-ZAPISNICI-20261218",
+          "title": "Zapisnici SR i ŠO — anonimizovani izvod, dostavljene str. 1–3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-18/slavko-rodic-zapisnici.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 953,
+          "sha256": "7b55694697fc81b9e860551f99674d0e095c279de3b9a476410ad0657ed067f7"
         }
       ]
     },
