@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:07:53.039Z",
+  "updated_at": "2026-12-19T17:00:07.142Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,11 +47,11 @@
       },
       "topic": "Bezbednost, uslovi nastave i povratak u školsku zgradu",
       "title": "Odgovor 09-1045/2 — stanje radova i privremena nastava",
-      "summary": "Aktom 09-1045/2 od 18.12.2026, na zahtev 09-1045/1 od 04.12.2026, škola navodi da zgrada nije spremna za nastavu i administraciju, da su krečenje i pregled gromobranske instalacije završeni, a sanitarni radovi još traju. Nema pisanog plana ili datuma povratka; nastava se održava u Tehničkoj i Ekonomskoj školi u drugoj smeni. Ponuđen neposredni uvid 22.12.2026. Pregledane obe strane akta, jednog od deset priloga; tada je ostalih devet čekalo pregled. Navodi nisu nezavisna potvrda bezbednosti objekta. Dodatno pregledan dopis Ministarstvu prosvete od 02.11.2026. (1/1): škola traži uputstvo o dokumentaciji, saglasnostima i bezbednosnim uslovima povratka, mogućnosti delimičnog korišćenja objekta i nadležnostima. Ne dokazuje prijem ni odgovor Ministarstva. Pregledana dva od deset priloga; osam ostaje na proveri. Dodatno pregledana jedna dostavljena strana izvoda iz zapisnika Saveta roditelja, bez vidljivog datuma i zaglavlja: povratak učenika se u najboljem slučaju očekuje početkom drugog polugodišta, uz čekanje dozvola i dodatnih sredstava; nakon radova predviđen je pregled komisije. Roditelji su izrazili nezadovoljstvo trajanjem radova. Nije potvrđen datum povratka ili bezbednost objekta. Pregledana tri od deset priloga; sedam ostaje na proveri. Dodatno pregledan sporazum UNOPS i Grada Pirota od 12.08.2026. sa Aneksom I (4/4, četvrta prazna): potvrđuje prihvatanje donacije u okviru IntegratED, uz obaveze namenskog korišćenja, održavanja i čuvanja dokumentacije. Nije potvrda bezbednosti konkretne školske zgrade niti dozvola za povratak učenika. Pregledana četiri od deset priloga; šest ostaje.",
+      "summary": "Aktom 09-1045/2 od 18.12.2026, na zahtev 09-1045/1 od 04.12.2026, škola navodi da zgrada nije spremna za nastavu i administraciju, da su krečenje i pregled gromobranske instalacije završeni, a sanitarni radovi još traju. Nema pisanog plana ili datuma povratka; nastava se održava u Tehničkoj i Ekonomskoj školi u drugoj smeni. Ponuđen neposredni uvid 22.12.2026. Pregledane obe strane akta, jednog od deset priloga; tada je ostalih devet čekalo pregled. Navodi nisu nezavisna potvrda bezbednosti objekta. Dodatno pregledan dopis Ministarstvu prosvete od 02.11.2026. (1/1): škola traži uputstvo o dokumentaciji, saglasnostima i bezbednosnim uslovima povratka, mogućnosti delimičnog korišćenja objekta i nadležnostima. Ne dokazuje prijem ni odgovor Ministarstva. Pregledana dva od deset priloga; osam ostaje na proveri. Dodatno pregledana jedna dostavljena strana izvoda iz zapisnika Saveta roditelja, bez vidljivog datuma i zaglavlja: povratak učenika se u najboljem slučaju očekuje početkom drugog polugodišta, uz čekanje dozvola i dodatnih sredstava; nakon radova predviđen je pregled komisije. Roditelji su izrazili nezadovoljstvo trajanjem radova. Nije potvrđen datum povratka ili bezbednost objekta. Pregledana tri od deset priloga; sedam ostaje na proveri. Dodatno pregledan sporazum UNOPS i Grada Pirota od 12.08.2026. sa Aneksom I (4/4, četvrta prazna): potvrđuje prihvatanje donacije u okviru IntegratED, uz obaveze namenskog korišćenja, održavanja i čuvanja dokumentacije. Nije potvrda bezbednosti konkretne školske zgrade niti dozvola za povratak učenika. Pregledana četiri od deset priloga; šest ostaje. Dodatno pregledan finansijski izveštaj IntegratED od 10.08.2026. (1/1), za period 20.06.2024–30.06.2026: ukupno iskazano finansiranje 1.381.211,13 USD, od toga 1.063.380,15 USD EUPROPLUS i 317.830,98 USD Grad Pirot. Stavka 5.1 za obnovu i energetsku efikasnost istorijske fasade Gimnazije Pirot: budžet 940.000 USD, iskazano 919.837,90 USD (97,86%). Nije nezavisna potvrda isplata ni bezbednosti zgrade. Pregledano pet od deset priloga; pet ostaje.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T16:07:53.039Z",
-      "published_at": "2026-12-19T16:07:53.039Z",
+      "reviewed_at": "2026-12-19T17:00:07.142Z",
+      "published_at": "2026-12-19T17:00:07.142Z",
       "documents": [
         {
           "id": "IZV-07131577-09-1045-2",
@@ -88,6 +88,15 @@
           "content_kind": "izvod",
           "size_bytes": 865,
           "sha256": "ce4c213f015924e56dc4ed60158f5be73387641d4f55372b49bdff0e708b563f"
+        },
+        {
+          "id": "IZV-07131577-FIN-REPORT-20260810",
+          "title": "Finansijski izveštaj 10.08.2026 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/pirot-gimnazija-financial-report.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 601,
+          "sha256": "e914a4146885541cf2106386df7f6b474bd98d0b713db7410f760d4c6f75d1eb"
         }
       ]
     },
@@ -268,11 +277,11 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dostava II-1469 — finansijska dokumentacija",
-      "summary": "Škola je 18.12.2026. u okviru zahteva II-1328 od 06.11.2026. najavila sukcesivnu dostavu finansijske dokumentacije. Pregledana je jedna strana eFakture 001/25-049 od 20.06.2025. za ekskurziju petog razreda u Novi Sad 03.06.2025, dobavljač Trans Jug Travel DOO. Iskazana količina 144,5, jedinična cena 6.397 dinara, umanjenje 9.243,67 dinara, ukupno za plaćanje 915.122,83 dinara. Količina nije dokaz broja učenika; faktura ne dokazuje uplatu ili realizaciju. Ostali prilozi i dostava preko veze čekaju pregled. Pregledana i eFaktura 001/25-048 od 20.06.2025. (1/1): ekskurzija drugog razreda u Valjevo 19.05.2025, količina 131, jedinična cena 5.608 dinara, umanjenje 7.346,48 dinara, za plaćanje 727.301,52 dinara. Ostala dostava je sukcesivna i pregled nije završen. Pregledane i dve fakture od 20.06.2025: 001/25-050 za Resavsku pećinu, šesti razred, 04.06.2025, 627.165 dinara; 001/25-051 za Zlatibor, sedmi razred, 30–31.05.2025, 1.826.144,10 dinara. Ukupno za plaćanje po ova dva dokumenta 2.453.309,10 dinara; ne dokazuje uplatu ili realizaciju. Ostali prilozi čekaju pregled. Faktura 001/25-03 od 10.05.2025. za ekskurziju VIII razreda u Suboticu: ukupno 2.119.831,56 RSD, avans 594.000 RSD, za plaćanje 1.525.831,56 RSD. Pregledane obe strane; nije dokaz uplate ili broja učenika. Dodatno pregledana eFaktura 01/26-008 od 30.04.2026. za ekskurziju VIII razreda u Suboticu 24–25.04.2026: 80 obračunskih jedinica po 19.237 RSD, ukupno 1.538.960 RSD, iskorišćeni avans 800.000 RSD, za plaćanje 738.960 RSD. Pregled 2/2; nije dokaz stvarnog plaćanja ili broja učenika. Dodatno pregledana eFaktura 01/26-058 od 24.06.2026. (1/1), ekskurzija VI razreda u Zrenjanin 05.06.2026: 141 obračunska jedinica po 7.092 RSD, ukupno 999.972 RSD. Nije dokaz stvarnog broja učesnika, realizacije ili uplate. Dodatno pregledana eFaktura 01/26-024 od 27.05.2026. (1/1), ekskurzija V razreda u Sremske Karlovce 22.05.2026: 127 obračunskih jedinica po 6.975 RSD; ukupno i za plaćanje 885.825 RSD. Ne dokazuje realizaciju, broj učesnika ili isplatu. Dodatno pregledana eFaktura 01/26-018 od 22.05.2026. (1/1): ekskurzija VII razreda u Niš 17–18.05.2026, 91,5 obračunskih jedinica po 18.563 RSD, ukupno i za plaćanje 1.698.514,50 RSD. Ne dokazuje realizaciju, broj učesnika ili uplatu. Dodatno pregledana eFaktura 25-KFJCB1 od 29.06.2025. (1/1), LA VITA TRAVEL DOO ŠABAC, izlet u Tršić, datum prometa 12.06.2025; ukupno i za plaćanje 540.696 RSD. Ne dokazuje realizaciju ili uplatu.",
+      "summary": "Škola je 18.12.2026. u okviru zahteva II-1328 od 06.11.2026. najavila sukcesivnu dostavu finansijske dokumentacije. Pregledana je jedna strana eFakture 001/25-049 od 20.06.2025. za ekskurziju petog razreda u Novi Sad 03.06.2025, dobavljač Trans Jug Travel DOO. Iskazana količina 144,5, jedinična cena 6.397 dinara, umanjenje 9.243,67 dinara, ukupno za plaćanje 915.122,83 dinara. Količina nije dokaz broja učenika; faktura ne dokazuje uplatu ili realizaciju. Ostali prilozi i dostava preko veze čekaju pregled. Pregledana i eFaktura 001/25-048 od 20.06.2025. (1/1): ekskurzija drugog razreda u Valjevo 19.05.2025, količina 131, jedinična cena 5.608 dinara, umanjenje 7.346,48 dinara, za plaćanje 727.301,52 dinara. Ostala dostava je sukcesivna i pregled nije završen. Pregledane i dve fakture od 20.06.2025: 001/25-050 za Resavsku pećinu, šesti razred, 04.06.2025, 627.165 dinara; 001/25-051 za Zlatibor, sedmi razred, 30–31.05.2025, 1.826.144,10 dinara. Ukupno za plaćanje po ova dva dokumenta 2.453.309,10 dinara; ne dokazuje uplatu ili realizaciju. Ostali prilozi čekaju pregled. Faktura 001/25-03 od 10.05.2025. za ekskurziju VIII razreda u Suboticu: ukupno 2.119.831,56 RSD, avans 594.000 RSD, za plaćanje 1.525.831,56 RSD. Pregledane obe strane; nije dokaz uplate ili broja učenika. Dodatno pregledana eFaktura 01/26-008 od 30.04.2026. za ekskurziju VIII razreda u Suboticu 24–25.04.2026: 80 obračunskih jedinica po 19.237 RSD, ukupno 1.538.960 RSD, iskorišćeni avans 800.000 RSD, za plaćanje 738.960 RSD. Pregled 2/2; nije dokaz stvarnog plaćanja ili broja učenika. Dodatno pregledana eFaktura 01/26-058 od 24.06.2026. (1/1), ekskurzija VI razreda u Zrenjanin 05.06.2026: 141 obračunska jedinica po 7.092 RSD, ukupno 999.972 RSD. Nije dokaz stvarnog broja učesnika, realizacije ili uplate. Dodatno pregledana eFaktura 01/26-024 od 27.05.2026. (1/1), ekskurzija V razreda u Sremske Karlovce 22.05.2026: 127 obračunskih jedinica po 6.975 RSD; ukupno i za plaćanje 885.825 RSD. Ne dokazuje realizaciju, broj učesnika ili isplatu. Dodatno pregledana eFaktura 01/26-018 od 22.05.2026. (1/1): ekskurzija VII razreda u Niš 17–18.05.2026, 91,5 obračunskih jedinica po 18.563 RSD, ukupno i za plaćanje 1.698.514,50 RSD. Ne dokazuje realizaciju, broj učesnika ili uplatu. Dodatno pregledana eFaktura 25-KFJCB1 od 29.06.2025. (1/1), LA VITA TRAVEL DOO ŠABAC, izlet u Tršić, datum prometa 12.06.2025; ukupno i za plaćanje 540.696 RSD. Ne dokazuje realizaciju ili uplatu. Dodatno pregledana eFaktura 724-2024 od 19.06.2024. (2/2), ugovor 38/24: šest stavki za izlet, ukupno 129 obračunskih jedinica po 5.445 RSD, faktura 702.405 RSD, iskorišćeni avans 300.000 RSD, za plaćanje 402.405 RSD. Nije dokaz realizacije, broja učesnika ni uplate.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T16:07:53.039Z",
-      "published_at": "2026-12-19T16:07:53.039Z",
+      "reviewed_at": "2026-12-19T17:00:07.142Z",
+      "published_at": "2026-12-19T17:00:07.142Z",
       "documents": [
         {
           "id": "IZV-07004761-001-25-049",
@@ -354,6 +363,15 @@
           "content_kind": "izvod",
           "size_bytes": 488,
           "sha256": "0328ab2e5e5dd1aa7012e28624491eb6675453381cd699e85cb6b32b100d1d5c"
+        },
+        {
+          "id": "IZV-07004761-724-2024",
+          "title": "Faktura 724-2024 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/jelena-cetkovic-faktura-724-2024.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 506,
+          "sha256": "350900758e172ab643e10110b805db807b7f6dd4d163b7fc3ff587443f0bde76"
         }
       ]
     },
@@ -18240,11 +18258,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Obaveštenje 1850/2026 — postupanje po odeljcima A–E",
-      "summary": "Škola navodi da ne izdaje sportske prostore trećim licima, da od 01.09.2023. ne angažuje spoljno fizičko-tehničko obezbeđenje i da nema roditeljskih uplata za tu namenu. Navodi da poseduje analitičke kartice, ali ne i izdvojene pojedinačne račune i evidencije utroška sapuna i toalet papira; za ekskurzije upućuje na dokumentaciju i Portal javnih nabavki. Navodi da nema evidentiranih donacija ili dobrovoljnih roditeljskih uplata u traženom periodu. Akt nosi datum 08.12.2026, dok je poruka primljena 07.12.2026; nesaglasnost nije razjašnjena. Pregledano svih sedam strana akta i tri strane pravilnika o dežurstvu nastavnika. Preostalih 12 MIME priloga i spoljna dostava nisu ovim pregledom obuhvaćeni. Navodi škole nisu nezavisno potvrđeni. Dodatno pregledan pravilnik 1211-23 od 11.09.2023. (4/4) o dežurstvu pomoćno-tehničkog osoblja. Dežurstvo je deo redovnog rada; čl. 10 predviđa posebno pisano rešenje za rad van redovnog vremena uz pravo na prekovremeni rad ili slobodne dane. Ne dokazuje primenu ili obračun. Pregledana tri od 14 MIME priloga; ostaje 11 i spoljna dostava.",
+      "summary": "Škola navodi da ne izdaje sportske prostore trećim licima, da od 01.09.2023. ne angažuje spoljno fizičko-tehničko obezbeđenje i da nema roditeljskih uplata za tu namenu. Navodi da poseduje analitičke kartice, ali ne i izdvojene pojedinačne račune i evidencije utroška sapuna i toalet papira; za ekskurzije upućuje na dokumentaciju i Portal javnih nabavki. Navodi da nema evidentiranih donacija ili dobrovoljnih roditeljskih uplata u traženom periodu. Akt nosi datum 08.12.2026, dok je poruka primljena 07.12.2026; nesaglasnost nije razjašnjena. Pregledano svih sedam strana akta i tri strane pravilnika o dežurstvu nastavnika. Preostalih 12 MIME priloga i spoljna dostava nisu ovim pregledom obuhvaćeni. Navodi škole nisu nezavisno potvrđeni. Dodatno pregledan pravilnik 1211-23 od 11.09.2023. (4/4) o dežurstvu pomoćno-tehničkog osoblja. Dežurstvo je deo redovnog rada; čl. 10 predviđa posebno pisano rešenje za rad van redovnog vremena uz pravo na prekovremeni rad ili slobodne dane. Ne dokazuje primenu ili obračun. Pregledana tri od 14 MIME priloga; ostaje 11 i spoljna dostava. Dodatno pregledan prilog Obrazac evidencije poseta (4/4): prazan obrazac poseta predviđa i upis broja ličnog dokumenta; priložen je i nepopunjen obrazac rasporeda dežurstva pomoćno-tehničkog osoblja. Dokument ne dokazuje stvarne posete ili sprovođenje dežurstva. Operativni bezbednosni detalji nisu objavljeni. Pregledana četiri od 14 MIME priloga; ostaje deset i spoljna dostava.",
       "received_on": "2026-12-07",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T16:07:53.039Z",
-      "published_at": "2026-12-19T16:07:53.039Z",
+      "reviewed_at": "2026-12-19T17:00:07.142Z",
+      "published_at": "2026-12-19T17:00:07.142Z",
       "documents": [
         {
           "id": "IZV-07102895-1850-2026",
@@ -18272,6 +18290,15 @@
           "content_kind": "izvod",
           "size_bytes": 900,
           "sha256": "7ba3bbb178a4156d437e1946d5dbee1c0c983ecb66c6197a0005ed7473e1690d"
+        },
+        {
+          "id": "IZV-07102895-OBRAZAC-POSETE",
+          "title": "Obrazac evidencije poseta — izvod 4/4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/krusevac-vuk-obrazac-evidencije.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 522,
+          "sha256": "56d9217749aefff2addfaf18a82f8b17e88dff6dc7148e2f25f62fc632bce8c0"
         }
       ]
     }
