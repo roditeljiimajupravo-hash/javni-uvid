@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-18T08:31:28Z",
+  "updated_at": "2026-12-19T08:26:23Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -714,12 +714,20 @@
       "sent_at": "2026-12-09T17:29:35.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80454.html",
       "id": "jls:80454",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Opština Titel — odgovor 18.12.2026. (pregledani javni sažetak)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/titel-odgovor-2026-12-18.html",
+          "received_on": "2026-12-18"
+        }
+      ],
+      "note": "Predmet 09-35/2026-IV zaveden 10.12.2026. Dostavljena tri rešenja (02-52/2024-I, 02-30/2025-I, 02-27/2026-I). Rešenje od 08.10.2026. u članu 1 navodi 2025/2026, a član 7 ukida rešenje iz 2025; potrebno je proveriti ispravku. U rešenju iz 2024. datum sednice 08.11. i datum akta 05.11. nisu usklađeni. Za ostale tačke uprava navodi da ne poseduje podatke, uključujući zapisnike i izveštaje; nema planiranih ni utrošenih sredstava po budžetskim odlukama 2024–2026. Ovo nije potvrda da sednica nije bilo. Tačan datum prijema zahteva nije utvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-18"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80462",
@@ -1438,12 +1446,20 @@
       "sent_at": "2026-12-09T17:33:02.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70599.html",
       "id": "jls:70599",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Opština Knić — odgovor 18.12.2026. (pregledani javni sažetak)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/knic-odgovor-2026-12-18.html",
+          "received_on": "2026-12-18"
+        }
+      ],
+      "note": "Predsednica Skupštine opštine navodi da je poslednje rešenje o opštinskom savetu roditelja doneto u maju 2020. (Službeni glasnik opštine Knić 9/2020). Nakon toga savet nije formiran jer ustanove nisu dostavljale predloge. Tri osnovne škole, jedna srednja i jedna predškolska ustanova imaju svoje savete roditelja. Za detaljnije informacije upućuje na ovlašćeno lice opštinske uprave i ustanove. Nisu dostavljene kopije akata niti iscrpan odgovor na sve tačke. Tačan datum prijema zahteva nije utvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-18"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70645",
@@ -3489,12 +3505,20 @@
       "sent_at": "2026-12-09T17:38:11.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70157.html",
       "id": "go:70157",
       "source_url": "https://zemun.rs/kancelarija/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "GO Zemun — odgovor 14.12.2026, dostavljen 18.12. (pregledani javni sažetak)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/zemun-odgovor-2026-12-18.html",
+          "received_on": "2026-12-18"
+        }
+      ],
+      "note": "Predmet 167-56/2026. U potpisanom odgovoru od 14.12.2026. GO Zemun navodi da akt o obrazovanju saveta za 2026/2027. još nije donet jer sednica Skupštine nije održana. Dostavljeni su akti i predlozi za tačke 1–3, uključujući rešenja doneta 01.11.2024. i 03.11.2025, predloge ustanova za 2026/2027. i pravilnik. Za tačke 4–10 organ navodi da ne poseduje dokumentaciju niti zna gde se nalazi. Šest priloga primljeno je u tri poruke; pojedinačni predlozi još nisu u celini pregledani. Tačan datum prijema zahteva nije utvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-18"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70165",
