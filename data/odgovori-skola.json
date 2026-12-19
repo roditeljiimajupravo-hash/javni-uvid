@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:01:12.583Z",
+  "updated_at": "2026-12-19T14:06:24.801Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-4f9f39135a929a5d0bec",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08158789",
+        "name": "Mašinska škola „Pančevo“",
+        "place": "Pančevo",
+        "maticni_broj": "08158789"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 02-2111-26 o produženju roka",
+      "summary": "Škola je 19.12.2026. dostavila obaveštenje 02-2111-26 od 18.12.2026. Navodi da je zahtev 02-2082-26 podnet 14.12.2026. Zbog obima dokumentacije i potrebe zaštite podataka o ličnosti, određuje naknadni rok do 18.01.2027. Tražene informacije o školskom odboru i zaposlenima ovim aktom nisu dostavljene. Pregledane obe strane obaveštenja.",
+      "received_on": "2026-12-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-19T14:06:24.801Z",
+      "published_at": "2026-12-19T14:06:24.801Z",
+      "documents": [
+        {
+          "id": "IZV-08158789-02-2111-26",
+          "title": "Obaveštenje 02-2111-26 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/pancevo-masinska-02-2111-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1071,
+          "sha256": "bf97aa09151159acd5cc58434a0c27dae69dea5609e410d0800516ee9592d45a"
+        }
+      ]
+    },
     {
       "id": "ODG-531668deb0651c9e5ad2",
       "campaign_id": null,
