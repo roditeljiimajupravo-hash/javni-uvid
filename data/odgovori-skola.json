@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:58:44.902Z",
+  "updated_at": "2026-12-19T07:04:54.983Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,62 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-5f77fd938b5347b47763",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07096640",
+        "name": "OŠ „Prota Mateja Nenadović“",
+        "place": "Brankovina",
+        "maticni_broj": "07096640"
+      },
+      "topic": "Ekskurzije, izleti i nastava u prirodi",
+      "title": "Ekskurzija 2025 — finansijska dokumentacija, delimičan pregled",
+      "summary": "U prilogu dostavljenom 09.12.2026. pregledane su prve dve od 11 strana dokumenta o ekskurziji 2025. Kartica glavne knjige 423911 iskazuje tri knjiženja ukupno 577.850 dinara, a kartica 422111 knjiženje dnevnica ekskurzije od 147.520 dinara. Nalog 46 od 27.03.2025. i priloženi prikaz evidencionog računa iskazuju uplatu učenika od 247.100 dinara. Knjiženja iste transakcije ne sabiraju se kao posebne uplate. Preostalih devet strana čeka detaljan pregled; dokument nije dokaz isplate naknada pojedinačnim licima ili poreskog obračuna.",
+      "received_on": "2026-12-09",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-19T07:04:54.983Z",
+      "published_at": "2026-12-19T07:04:54.983Z",
+      "documents": [
+        {
+          "id": "IZV-07096640-EKSKURZIJA2025-1-2",
+          "title": "Ekskurzija 2025 — izvod sa str. 1–2/11",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/brankovina-ekskurzija-2025-str1-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 869,
+          "sha256": "9577371b70256016aec7f775db1defcd391c6b87b4ac8058b9d5870a9e7f281d"
+        }
+      ]
+    },
+    {
+      "id": "ODG-f3b4ab894c413a4752d9",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07029705",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Novi Beograd",
+        "maticni_broj": "07029705"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 2095 — naknadni rok za postupanje",
+      "summary": "Akt od 18.12.2026. sa oznakom 2095 potvrđuje da je zahtev o školskom odboru i obrazovanju zaposlenih zaveden pod brojem 2027/1 od 14.12.2026. Škola navodi oko 1.500 učenika i 135 zaposlenih, obim posla i administrativne dužnosti, te najavljuje postupanje u roku od 40 dana. Ovim aktom tražene isprave nisu dostavljene. Pregledana jedna strana.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-19T07:04:54.983Z",
+      "published_at": "2026-12-19T07:04:54.983Z",
+      "documents": [
+        {
+          "id": "IZV-07029705-2095-20261219",
+          "title": "Obaveštenje 2095 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/branko-novi-beograd-2095.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 584,
+          "sha256": "39cc2f2c830a82765c670df7a3c678fcd3f5fd9fe990e6522c7958edd3bc6e07"
+        }
+      ]
+    },
     {
       "id": "ODG-7faaeffbab0bc9bf05ac",
       "campaign_id": "RIP-SO-ZAP-20261209",
@@ -420,7 +476,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
-      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; preostala dokumentacija zaposlenih još nije pregledana.",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 20 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Objavljen je anonimizovani izvod samo sa te četiri strane; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -459,10 +515,19 @@
           "content_kind": "izvod",
           "size_bytes": 989,
           "sha256": "5765c36967beb14546cd0a958c87b4fc4f2bd950cfb2cf04ae89752937a52741"
+        },
+        {
+          "id": "IZV-07137583-DIPLOME3-17-20",
+          "title": "Diplome 3 — anonimizovani izvod sa str. 17–20/32",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/grdelica-diplome3-str17-20.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 713,
+          "sha256": "5ca292e1c7980a28fb85690fac3484e2ce948ece831d70295349daadaf48cfe2"
         }
       ],
-      "reviewed_at": "2026-12-19T03:05:09.675Z",
-      "published_at": "2026-12-18T21:08:58.072Z"
+      "reviewed_at": "2026-12-19T07:04:54.983Z",
+      "published_at": "2026-12-19T07:04:54.983Z"
     },
     {
       "id": "ODG-c337ee609230253e6060",
