@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T09:01:52.211Z",
+  "updated_at": "2026-12-19T10:04:51.765Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -149,11 +149,11 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Ekskurzija 2025 — finansijska dokumentacija, delimičan pregled",
-      "summary": "U prilogu dostavljenom 09.12.2026. pregledane su prve dve od 11 strana dokumenta o ekskurziji 2025. Kartica glavne knjige 423911 iskazuje tri knjiženja ukupno 577.850 dinara, a kartica 422111 knjiženje dnevnica ekskurzije od 147.520 dinara. Nalog 46 od 27.03.2025. i priloženi prikaz evidencionog računa iskazuju uplatu učenika od 247.100 dinara. Knjiženja iste transakcije ne sabiraju se kao posebne uplate. Dodatno pregledane strane 3–4/11: nalog 57 od 09.04.2025, prikaz evidencionog računa i eFaktura 510651075108 od 02.04.2025. za Intertours DOO Šabac, svi iskazuju 247.100 dinara. Isti iznos se ne sabira kao dodatna transakcija.  dokument nije dokaz isplate naknada pojedinačnim licima ili poreskog obračuna. Dodatno pregledane strane 5–6/11: izveštaj Trezora br. 4 za 22.04.2025. i nalog 63 iskazuju uplatu 210.800 dinara; izveštaj br. 5 za 06.05.2025. i nalog 72 iskazuju plaćanje 210.800 dinara za ekskurziju (Intertours, dokument 510651075108-2). Ne sabirati izvod i knjiženje kao zasebne transakcije. Preostalih pet strana čeka pregled.",
+      "summary": "U prilogu dostavljenom 09.12.2026. pregledane su prve dve od 11 strana dokumenta o ekskurziji 2025. Kartica glavne knjige 423911 iskazuje tri knjiženja ukupno 577.850 dinara, a kartica 422111 knjiženje dnevnica ekskurzije od 147.520 dinara. Nalog 46 od 27.03.2025. i priloženi prikaz evidencionog računa iskazuju uplatu učenika od 247.100 dinara. Knjiženja iste transakcije ne sabiraju se kao posebne uplate. Dodatno pregledane strane 3–4/11: nalog 57 od 09.04.2025, prikaz evidencionog računa i eFaktura 510651075108 od 02.04.2025. za Intertours DOO Šabac, svi iskazuju 247.100 dinara. Isti iznos se ne sabira kao dodatna transakcija.  Dokument nije dokaz isplate naknada pojedinačnim licima ili poreskog obračuna. Dodatno pregledane strane 5–6/11: izveštaj Trezora br. 4 za 22.04.2025. i nalog 63 iskazuju uplatu 210.800 dinara; izveštaj br. 5 za 06.05.2025. i nalog 72 iskazuju plaćanje 210.800 dinara za ekskurziju (Intertours, dokument 510651075108-2). Ne sabirati izvod i knjiženje kao zasebne transakcije.  Na str. 7–11/11 pregledane su eFaktura 510651075108-2 na 210.800 RSD (ranije povezano plaćanje), uplata učenika 198.010 RSD od 20.05.2025, izvod i faktura za 119.950 RSD plaćanja Intertoursu 29.05.2025, i uplata učenika 69.630 RSD od 10.06.2025. Zbirovi prometa knjiženja nisu zasebne uplate. Svih 11 strana ovog PDF priloga sada je pregledano; to nije potvrda potpunosti ukupnog odgovora.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T09:01:52.211Z",
-      "published_at": "2026-12-19T09:01:52.211Z",
+      "reviewed_at": "2026-12-19T10:04:51.765Z",
+      "published_at": "2026-12-19T10:04:51.765Z",
       "documents": [
         {
           "id": "IZV-07096640-EKSKURZIJA2025-1-2",
@@ -181,6 +181,15 @@
           "content_kind": "izvod",
           "size_bytes": 870,
           "sha256": "5f596b27f544aec2c06a8f19ed9eb86d1288bccc124bcb874af3d2ebc1339cf6"
+        },
+        {
+          "id": "IZV-07096640-EKSKURZIJA2025-7-11",
+          "title": "Ekskurzija 2025 — finansijski izvod sa str. 7–11/11",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/brankovina-ekskurzija-2025-str7-11.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1156,
+          "sha256": "68ab7ff44c7c8ca1d8c6698bb1fbe7782d2b35b448e4bb3198228763f58030d2"
         }
       ]
     },
@@ -596,7 +605,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
-      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 28 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Dodatno su pregledane strane 21–24: diploma profesora razredne nastave iz 2008, uverenje o završenim studijama anglistike iz 2019, rešenje o imenovanju za versku nastavu 2026/2027. i uverenje o odbrani završnog rada za stručni naziv master učitelj iz 2017. Objavljeni su anonimizovani izvodi samo iz pregledanih delova; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto. Dodatno pregledane strane 25–28: master filolog (anglistika, 2023), master matematičar (2024), master istoričar (2018) i master ekonomista (finansije i bankarstvo, 2022). Ukupno pregledano 28/32 strana; preostale četiri strane čekaju pregled.",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 28 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Dodatno su pregledane strane 21–24: diploma profesora razredne nastave iz 2008, uverenje o završenim studijama anglistike iz 2019, rešenje o imenovanju za versku nastavu 2026/2027. i uverenje o odbrani završnog rada za stručni naziv master učitelj iz 2017. Objavljeni su anonimizovani izvodi samo iz pregledanih delova; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto. Dodatno pregledane strane 25–28: master filolog (anglistika, 2023), master matematičar (2024), master istoričar (2018) i master ekonomista (finansije i bankarstvo, 2022). Prethodno je bilo pregledano 28/32 strana. Završnim pregledom strana 29–32 utvrđena su uverenja o master studijama anglistike i razredne nastave, potvrda o kvalifikaciji profesora razredne nastave i uverenje o stručnom ispitu iz 2001. Ukupno je pregledano svih 32/32 strana ovog priloga; preostala dokumentacija škole i potpunost dostave proveravaju se odvojeno.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -662,10 +671,19 @@
           "content_kind": "izvod",
           "size_bytes": 815,
           "sha256": "fcd4c3e8969ec2ed0beea41dbc5301b0fc7a8985b219deedd70dc1272fd7fed0"
+        },
+        {
+          "id": "IZV-07137583-DIPLOME3-29-32",
+          "title": "Diplome 3 — anonimizovani izvod sa str. 29–32/32",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/grdelica-diplome3-str29-32.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1192,
+          "sha256": "23299d4739c0ff4dd254ae9586cfbe57c39782971df339ac57a0d4b133a52bb4"
         }
       ],
-      "reviewed_at": "2026-12-19T09:01:52.211Z",
-      "published_at": "2026-12-19T09:01:52.211Z"
+      "reviewed_at": "2026-12-19T10:04:51.765Z",
+      "published_at": "2026-12-19T10:04:51.765Z"
     },
     {
       "id": "ODG-c337ee609230253e6060",
