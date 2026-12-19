@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:07:48.521Z",
+  "updated_at": "2026-12-19T13:01:12.583Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,11 +47,11 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dostava — javna nabavka 01-21, dokumentacija za 2022/23",
-      "summary": "Škola je 18.12.2026. u nastavku ranijeg zahteva o finansijama dostavila numerisane priloge. Pregledane strane 1–4 od 10 priloga 7.1.pdf: izjava komisije o sukobu interesa, odluka 01-302 od 26.09.2022. sa procenom 20.123.000 dinara bez PDV-a i odluka 01-334 od 25.10.2022. o okvirnom sporazumu sa PP Euroturs Niš DOO vrednom 20.123.000 bez PDV-a, odnosno 24.147.600 sa PDV-om. U drugoj odluci procena glasi 20.132.000 dinara; razlika 9.000 dinara nije objašnjena. Okvirni sporazum nije dokaz realizacije ili plaćanja. Ostale strane i potpunost dostave čekaju pregled. Dodatno pregledane strane 1–2/16 priloga 8.2: program VIP Tours od 4.490 RSD i zaseban ugovor 29.03.2022. sa Eurotursom (JN 01-26), čl. 2–3 predviđaju naknadu za povećanu brigu o deci, bez utvrđenog iznosa ili pojedinačne isplate. Nije utvrđena povezanost programa sa ugovorom; ne mešati sa JN 01-21.",
+      "summary": "Škola je 18.12.2026. u nastavku ranijeg zahteva o finansijama dostavila numerisane priloge. Pregledane strane 1–4 od 10 priloga 7.1.pdf: izjava komisije o sukobu interesa, odluka 01-302 od 26.09.2022. sa procenom 20.123.000 dinara bez PDV-a i odluka 01-334 od 25.10.2022. o okvirnom sporazumu sa PP Euroturs Niš DOO vrednom 20.123.000 bez PDV-a, odnosno 24.147.600 sa PDV-om. U drugoj odluci procena glasi 20.132.000 dinara; razlika 9.000 dinara nije objašnjena. Okvirni sporazum nije dokaz realizacije ili plaćanja. Ostale strane i potpunost dostave čekaju pregled. Dodatno pregledane strane 1–2/16 priloga 8.2: program VIP Tours od 4.490 RSD i zaseban ugovor 29.03.2022. sa Eurotursom (JN 01-26), čl. 2–3 predviđaju naknadu za povećanu brigu o deci, bez utvrđenog iznosa ili pojedinačne isplate. Nije utvrđena povezanost programa sa ugovorom; ne mešati sa JN 01-21. Dodatno pregledane str. 3–5/16 priloga 8.2: ugovor za jednodnevne izlete JN 01-26 za I, II i VI razred i aneks JN 01-705 od 29.03.2022. predviđaju naknadu za povećanu brigu o deci uz poreze i doprinose. Datum osnovnog ugovora u aneksu nije popunjen. Program za VIII razred od 11.02.2022. iskazuje cenu 17.350 RSD, uključujući bruto naknadu za brigu o deci. Ne potvrđuje pojedinačne isplate niti realizaciju; str. 6–16 ostaju otvorene.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T12:06:36.088Z",
-      "published_at": "2026-12-19T12:06:36.088Z",
+      "reviewed_at": "2026-12-19T13:01:12.583Z",
+      "published_at": "2026-12-19T13:01:12.583Z",
       "documents": [
         {
           "id": "IZV-07328745-JN-01-21-1-4",
@@ -70,6 +70,15 @@
           "content_kind": "izvod",
           "size_bytes": 755,
           "sha256": "c45813e8753d5ce209fc9abc625b86437843b4788ef63ddf00da3d6b59619d82"
+        },
+        {
+          "id": "IZV-07328745-8-2-3-5",
+          "title": "Prilog 8.2 — ugovor, aneks i program, str. 3–5/16",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/nis-miroslav-antic-8-2-str3-5.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1251,
+          "sha256": "57c78a489035015c6cdb1f4f437d4baedab665fd8d48f1d532065c44f68b0ec9"
         }
       ]
     },
@@ -140,11 +149,11 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dostava II-1469 — finansijska dokumentacija",
-      "summary": "Škola je 18.12.2026. u okviru zahteva II-1328 od 06.11.2026. najavila sukcesivnu dostavu finansijske dokumentacije. Pregledana je jedna strana eFakture 001/25-049 od 20.06.2025. za ekskurziju petog razreda u Novi Sad 03.06.2025, dobavljač Trans Jug Travel DOO. Iskazana količina 144,5, jedinična cena 6.397 dinara, umanjenje 9.243,67 dinara, ukupno za plaćanje 915.122,83 dinara. Količina nije dokaz broja učenika; faktura ne dokazuje uplatu ili realizaciju. Ostali prilozi i dostava preko veze čekaju pregled. Pregledana i eFaktura 001/25-048 od 20.06.2025. (1/1): ekskurzija drugog razreda u Valjevo 19.05.2025, količina 131, jedinična cena 5.608 dinara, umanjenje 7.346,48 dinara, za plaćanje 727.301,52 dinara. Ostala dostava je sukcesivna i pregled nije završen. Pregledane i dve fakture od 20.06.2025: 001/25-050 za Resavsku pećinu, šesti razred, 04.06.2025, 627.165 dinara; 001/25-051 za Zlatibor, sedmi razred, 30–31.05.2025, 1.826.144,10 dinara. Ukupno za plaćanje po ova dva dokumenta 2.453.309,10 dinara; ne dokazuje uplatu ili realizaciju. Ostali prilozi čekaju pregled. Faktura 001/25-03 od 10.05.2025. za ekskurziju VIII razreda u Suboticu: ukupno 2.119.831,56 RSD, avans 594.000 RSD, za plaćanje 1.525.831,56 RSD. Pregledane obe strane; nije dokaz uplate ili broja učenika.",
+      "summary": "Škola je 18.12.2026. u okviru zahteva II-1328 od 06.11.2026. najavila sukcesivnu dostavu finansijske dokumentacije. Pregledana je jedna strana eFakture 001/25-049 od 20.06.2025. za ekskurziju petog razreda u Novi Sad 03.06.2025, dobavljač Trans Jug Travel DOO. Iskazana količina 144,5, jedinična cena 6.397 dinara, umanjenje 9.243,67 dinara, ukupno za plaćanje 915.122,83 dinara. Količina nije dokaz broja učenika; faktura ne dokazuje uplatu ili realizaciju. Ostali prilozi i dostava preko veze čekaju pregled. Pregledana i eFaktura 001/25-048 od 20.06.2025. (1/1): ekskurzija drugog razreda u Valjevo 19.05.2025, količina 131, jedinična cena 5.608 dinara, umanjenje 7.346,48 dinara, za plaćanje 727.301,52 dinara. Ostala dostava je sukcesivna i pregled nije završen. Pregledane i dve fakture od 20.06.2025: 001/25-050 za Resavsku pećinu, šesti razred, 04.06.2025, 627.165 dinara; 001/25-051 za Zlatibor, sedmi razred, 30–31.05.2025, 1.826.144,10 dinara. Ukupno za plaćanje po ova dva dokumenta 2.453.309,10 dinara; ne dokazuje uplatu ili realizaciju. Ostali prilozi čekaju pregled. Faktura 001/25-03 od 10.05.2025. za ekskurziju VIII razreda u Suboticu: ukupno 2.119.831,56 RSD, avans 594.000 RSD, za plaćanje 1.525.831,56 RSD. Pregledane obe strane; nije dokaz uplate ili broja učenika. Dodatno pregledana eFaktura 01/26-008 od 30.04.2026. za ekskurziju VIII razreda u Suboticu 24–25.04.2026: 80 obračunskih jedinica po 19.237 RSD, ukupno 1.538.960 RSD, iskorišćeni avans 800.000 RSD, za plaćanje 738.960 RSD. Pregled 2/2; nije dokaz stvarnog plaćanja ili broja učenika.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T12:06:36.088Z",
-      "published_at": "2026-12-19T12:06:36.088Z",
+      "reviewed_at": "2026-12-19T13:01:12.583Z",
+      "published_at": "2026-12-19T13:01:12.583Z",
       "documents": [
         {
           "id": "IZV-07004761-001-25-049",
@@ -181,6 +190,15 @@
           "content_kind": "izvod",
           "size_bytes": 629,
           "sha256": "b3b3c05a75296ff27ee075aaf8cb32005cc5ac51180718dd09cac2c7ae9c6e4e"
+        },
+        {
+          "id": "IZV-07004761-01-26-008",
+          "title": "Faktura 01/26-008 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/jelena-cetkovic-faktura-01-26-008.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 752,
+          "sha256": "9ad569476c645cd836e02cb577d2c102f76e17a87712f79f5f61948660861775"
         }
       ]
     },
@@ -688,7 +706,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
-      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 28 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Dodatno su pregledane strane 21–24: diploma profesora razredne nastave iz 2008, uverenje o završenim studijama anglistike iz 2019, rešenje o imenovanju za versku nastavu 2026/2027. i uverenje o odbrani završnog rada za stručni naziv master učitelj iz 2017. Objavljeni su anonimizovani izvodi samo iz pregledanih delova; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto. Dodatno pregledane strane 25–28: master filolog (anglistika, 2023), master matematičar (2024), master istoričar (2018) i master ekonomista (finansije i bankarstvo, 2022). Prethodno je bilo pregledano 28/32 strana. Završnim pregledom strana 29–32 utvrđena su uverenja o master studijama anglistike i razredne nastave, potvrda o kvalifikaciji profesora razredne nastave i uverenje o stručnom ispitu iz 2001. Ukupno je pregledano svih 32/32 strana ovog priloga; preostala dokumentacija škole i potpunost dostave proveravaju se odvojeno. Dodatno pregledana strana 1/19 pravilnika 807 od 06.12.2023, donetog nakon saglasnosti ŠO 05.12.2023; uređuje organizaciju, radna mesta i uslove. Preostale strane čekaju pregled.",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 28 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Dodatno su pregledane strane 21–24: diploma profesora razredne nastave iz 2008, uverenje o završenim studijama anglistike iz 2019, rešenje o imenovanju za versku nastavu 2026/2027. i uverenje o odbrani završnog rada za stručni naziv master učitelj iz 2017. Objavljeni su anonimizovani izvodi samo iz pregledanih delova; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto. Dodatno pregledane strane 25–28: master filolog (anglistika, 2023), master matematičar (2024), master istoričar (2018) i master ekonomista (finansije i bankarstvo, 2022). Prethodno je bilo pregledano 28/32 strana. Završnim pregledom strana 29–32 utvrđena su uverenja o master studijama anglistike i razredne nastave, potvrda o kvalifikaciji profesora razredne nastave i uverenje o stručnom ispitu iz 2001. Ukupno je pregledano svih 32/32 strana ovog priloga; preostala dokumentacija škole i potpunost dostave proveravaju se odvojeno. Dodatno pregledana strana 1/19 pravilnika 807 od 06.12.2023, donetog nakon saglasnosti ŠO 05.12.2023; uređuje organizaciju, radna mesta i uslove. Preostale strane čekaju pregled. Dodatno pregledane str. 2–4/19 pravilnika 807: čl. 5–16 uređuju radno vreme, šest izdvojenih odeljenja, grupe poslova i finansijsko-računovodstvena i pomoćno-tehnička radna mesta; čl. 17 započinje uslovima za radni odnos. Ukupno pregledano 4/19; strane 5–19 ostaju otvorene.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -772,10 +790,19 @@
           "content_kind": "izvod",
           "size_bytes": 525,
           "sha256": "041a929227bbf799c9a9d42af638f06c44e77ce053e7b36f89560c51062efcf2"
+        },
+        {
+          "id": "IZV-07137583-PRAVILNIK-807-2-4",
+          "title": "Pravilnik 807 — izvod str. 2–4/19",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/grdelica-pravilnik-807-str2-4.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1136,
+          "sha256": "69eccf69ae1c3f50c0f1e603c0455094358790cd750f0e3346667d0410ecf4ba"
         }
       ],
-      "reviewed_at": "2026-12-19T12:06:36.088Z",
-      "published_at": "2026-12-19T12:06:36.088Z"
+      "reviewed_at": "2026-12-19T13:01:12.583Z",
+      "published_at": "2026-12-19T13:01:12.583Z"
     },
     {
       "id": "ODG-c337ee609230253e6060",
