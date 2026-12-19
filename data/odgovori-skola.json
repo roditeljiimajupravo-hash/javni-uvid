@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T08:06:30.000Z",
+  "updated_at": "2026-12-19T09:01:52.211Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -37,6 +37,34 @@
   ],
   "responses": [
     {
+      "id": "ODG-480073af618800031fe4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066744",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066744"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1899 — naknadni rok do 23.01.2027.",
+      "summary": "Škola je aktom 1899 od 18.12.2026. navela da je zahtev upućen 12.12.2026, a zaveden 14.12.2026. pod brojem 1764. Zbog obima dokumentacije, arhive, zaštite podataka i drugih obaveza najavljuje rok do 23.01.2027. Nudi neposredan uvid i moli izjašnjenje do 30.12.2026, ali navodi da uvid nije uslov i da će postupati bez obzira na izjašnjenje. Pregledane obe strane akta. Tražena dokumentacija ovom porukom nije dostavljena; zakonitost računanja roka nije ocenjena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-19T09:01:52.211Z",
+      "published_at": "2026-12-19T09:01:52.211Z",
+      "documents": [
+        {
+          "id": "IZV-08066744-AKT-1899",
+          "title": "Obaveštenje 1899 — naknadni rok, izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/novi-sad-dositej-obradovic-akt-1899.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 714,
+          "sha256": "673140b3adb4b134a34b5c8248cead2655d3b652e82d49aaf078241747f4b539"
+        }
+      ]
+    },
+    {
       "id": "ODG-0999349a0f09671bc95c",
       "campaign_id": null,
       "school": {
@@ -47,11 +75,11 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dostava II-1469 — finansijska dokumentacija",
-      "summary": "Škola je 18.12.2026. u okviru zahteva II-1328 od 06.11.2026. najavila sukcesivnu dostavu finansijske dokumentacije. Pregledana je jedna strana eFakture 001/25-049 od 20.06.2025. za ekskurziju petog razreda u Novi Sad 03.06.2025, dobavljač Trans Jug Travel DOO. Iskazana količina 144,5, jedinična cena 6.397 dinara, umanjenje 9.243,67 dinara, ukupno za plaćanje 915.122,83 dinara. Količina nije dokaz broja učenika; faktura ne dokazuje uplatu ili realizaciju. Ostali prilozi i dostava preko veze čekaju pregled.",
+      "summary": "Škola je 18.12.2026. u okviru zahteva II-1328 od 06.11.2026. najavila sukcesivnu dostavu finansijske dokumentacije. Pregledana je jedna strana eFakture 001/25-049 od 20.06.2025. za ekskurziju petog razreda u Novi Sad 03.06.2025, dobavljač Trans Jug Travel DOO. Iskazana količina 144,5, jedinična cena 6.397 dinara, umanjenje 9.243,67 dinara, ukupno za plaćanje 915.122,83 dinara. Količina nije dokaz broja učenika; faktura ne dokazuje uplatu ili realizaciju. Ostali prilozi i dostava preko veze čekaju pregled. Pregledana i eFaktura 001/25-048 od 20.06.2025. (1/1): ekskurzija drugog razreda u Valjevo 19.05.2025, količina 131, jedinična cena 5.608 dinara, umanjenje 7.346,48 dinara, za plaćanje 727.301,52 dinara. Ostala dostava je sukcesivna i pregled nije završen.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T08:06:30.000Z",
-      "published_at": "2026-12-19T08:06:30.000Z",
+      "reviewed_at": "2026-12-19T09:01:52.211Z",
+      "published_at": "2026-12-19T09:01:52.211Z",
       "documents": [
         {
           "id": "IZV-07004761-001-25-049",
@@ -61,6 +89,15 @@
           "content_kind": "izvod",
           "size_bytes": 820,
           "sha256": "91d2486571c1b5330ca99d54422be0c10025432ef2be41b38f94c3235c3a28aa"
+        },
+        {
+          "id": "IZV-07004761-001-25-048",
+          "title": "Faktura 001/25-048 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/jelena-cetkovic-faktura-001-25-048.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 554,
+          "sha256": "c35effc10e3bebe8648412183506bcc686793aad5bc5564d00897aa95eb0e160"
         }
       ]
     },
@@ -112,11 +149,11 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Ekskurzija 2025 — finansijska dokumentacija, delimičan pregled",
-      "summary": "U prilogu dostavljenom 09.12.2026. pregledane su prve dve od 11 strana dokumenta o ekskurziji 2025. Kartica glavne knjige 423911 iskazuje tri knjiženja ukupno 577.850 dinara, a kartica 422111 knjiženje dnevnica ekskurzije od 147.520 dinara. Nalog 46 od 27.03.2025. i priloženi prikaz evidencionog računa iskazuju uplatu učenika od 247.100 dinara. Knjiženja iste transakcije ne sabiraju se kao posebne uplate. Dodatno pregledane strane 3–4/11: nalog 57 od 09.04.2025, prikaz evidencionog računa i eFaktura 510651075108 od 02.04.2025. za Intertours DOO Šabac, svi iskazuju 247.100 dinara. Isti iznos se ne sabira kao dodatna transakcija. Preostalih sedam strana čeka detaljan pregled; dokument nije dokaz isplate naknada pojedinačnim licima ili poreskog obračuna.",
+      "summary": "U prilogu dostavljenom 09.12.2026. pregledane su prve dve od 11 strana dokumenta o ekskurziji 2025. Kartica glavne knjige 423911 iskazuje tri knjiženja ukupno 577.850 dinara, a kartica 422111 knjiženje dnevnica ekskurzije od 147.520 dinara. Nalog 46 od 27.03.2025. i priloženi prikaz evidencionog računa iskazuju uplatu učenika od 247.100 dinara. Knjiženja iste transakcije ne sabiraju se kao posebne uplate. Dodatno pregledane strane 3–4/11: nalog 57 od 09.04.2025, prikaz evidencionog računa i eFaktura 510651075108 od 02.04.2025. za Intertours DOO Šabac, svi iskazuju 247.100 dinara. Isti iznos se ne sabira kao dodatna transakcija.  dokument nije dokaz isplate naknada pojedinačnim licima ili poreskog obračuna. Dodatno pregledane strane 5–6/11: izveštaj Trezora br. 4 za 22.04.2025. i nalog 63 iskazuju uplatu 210.800 dinara; izveštaj br. 5 za 06.05.2025. i nalog 72 iskazuju plaćanje 210.800 dinara za ekskurziju (Intertours, dokument 510651075108-2). Ne sabirati izvod i knjiženje kao zasebne transakcije. Preostalih pet strana čeka pregled.",
       "received_on": "2026-12-09",
       "status": "delimicno",
-      "reviewed_at": "2026-12-19T08:06:30.000Z",
-      "published_at": "2026-12-19T08:06:30.000Z",
+      "reviewed_at": "2026-12-19T09:01:52.211Z",
+      "published_at": "2026-12-19T09:01:52.211Z",
       "documents": [
         {
           "id": "IZV-07096640-EKSKURZIJA2025-1-2",
@@ -135,6 +172,15 @@
           "content_kind": "izvod",
           "size_bytes": 841,
           "sha256": "35ff1b4d5a185b10901e158a44df3458eba561806efecb0643e8448eed232f9f"
+        },
+        {
+          "id": "IZV-07096640-EKSKURZIJA2025-5-6",
+          "title": "Ekskurzija 2025 — izvod sa str. 5–6/11",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/brankovina-ekskurzija-2025-str5-6.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 870,
+          "sha256": "5f596b27f544aec2c06a8f19ed9eb86d1288bccc124bcb874af3d2ebc1339cf6"
         }
       ]
     },
@@ -550,7 +596,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Odgovor 830/26 — školski odbor, 74 navedena zaposlena i prateća dokumentacija",
-      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 24 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Dodatno su pregledane strane 21–24: diploma profesora razredne nastave iz 2008, uverenje o završenim studijama anglistike iz 2019, rešenje o imenovanju za versku nastavu 2026/2027. i uverenje o odbrani završnog rada za stručni naziv master učitelj iz 2017. Objavljeni su anonimizovani izvodi samo iz pregledanih delova; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto.",
+      "summary": "Aktom 830/26 od 18.12.2026, na zahtev 819 od 10.12.2026, škola navodi da ima redovni devetočlani školski odbor sa mandatom do 26.06.2027, uz zamenu jednog predstavnika roditelja 30.11.2026. Navodi da poseduje diplome tri predstavnika zaposlenih, ali ne i dokaze o obrazovanju šest predstavnika roditelja i lokalne samouprave. Dopis sadrži numerisan spisak 74 zaposlena na dan 18.12.2026. i navodi da dostavlja obrazovne isprave i pravilnik sa izmenama. Pet strana dopisa pregledano. Pregledan je i zapisnik 539 sa sednice 15.09.2023. (dve strane istog sadržaja): devet prisutnih, jednoglasan izbor predsednika iz reda zaposlenih i zamenika iz reda lokalne samouprave, odobren zahtev KK „Grdelica“ za korišćenje fiskulturne sale. Pregledana je i odluka 355 od 08.07.2025. o izmeni pravilnika o organizaciji i sistematizaciji poslova broj 807 od 06.12.2023, kojom je dodat uslov saglasnosti nadležnog organa tradicionalne crkve ili verske zajednice za prijem nastavnika verske nastave. Preostali prilozi i potpunost dostave čekaju pregled. Pregledano i devet strana priloga sa rešenjima od 27.06.2023. i 30.11.2026, zahtevom škole za zamenu predstavnika roditelja od 14.09.2026. i tri obrazovne isprave. Lični podaci su izostavljeni; dokumentacija zaposlenih je u postupku sukcesivnog pregleda. U prilogu „Diplome 3“ pregledano je ukupno 28 od 32 strane, uključujući četiri dodatne strane 17–20, sa srednjoškolskim ispravama i diplomom profesora razredne nastave iz 2011. godine. Dodatno su pregledane strane 21–24: diploma profesora razredne nastave iz 2008, uverenje o završenim studijama anglistike iz 2019, rešenje o imenovanju za versku nastavu 2026/2027. i uverenje o odbrani završnog rada za stručni naziv master učitelj iz 2017. Objavljeni su anonimizovani izvodi samo iz pregledanih delova; ne potvrđuje autentičnost ili ispunjenost uslova za konkretno radno mesto. Dodatno pregledane strane 25–28: master filolog (anglistika, 2023), master matematičar (2024), master istoričar (2018) i master ekonomista (finansije i bankarstvo, 2022). Ukupno pregledano 28/32 strana; preostale četiri strane čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -607,10 +653,19 @@
           "content_kind": "izvod",
           "size_bytes": 962,
           "sha256": "9cb3e719949403cc1fba5667d764e79249ac27bc70d6a98e01105e0180dc5256"
+        },
+        {
+          "id": "IZV-07137583-DIPLOME3-25-28",
+          "title": "Diplome 3 — anonimizovani izvod sa str. 25–28/32",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/grdelica-diplome3-str25-28.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 815,
+          "sha256": "fcd4c3e8969ec2ed0beea41dbc5301b0fc7a8985b219deedd70dc1272fd7fed0"
         }
       ],
-      "reviewed_at": "2026-12-19T08:06:30.000Z",
-      "published_at": "2026-12-19T08:06:30.000Z"
+      "reviewed_at": "2026-12-19T09:01:52.211Z",
+      "published_at": "2026-12-19T09:01:52.211Z"
     },
     {
       "id": "ODG-c337ee609230253e6060",
@@ -17509,7 +17564,7 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
-      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano.  Pregledano je i rešenje APR BT 2939/2021 od 15.09.2021. o izdavanju licence OTP 82/2021, kategorija B, Bečejprevozu, na tri godine; istorijski dokument ne potvrđuje važenje licence u vreme pojedinačne ekskurzije. Pregledana je i ponuda Bečejprevoza za Hotel Grand, Krupanj, april 2024, šest dana i pet punih pansiona, 27.200 dinara po osobi. U cenu je uračunata dnevnica za brigu o deci od 500 dinara neto po detetu po danu. Predviđeno je deset mesečnih rata i najmanje 20 putnika. Ponuda ne dokazuje realizaciju, isplatu niti poreski obračun. Pregledana je i sama faktura USL.24.988 (2/2 strane), izdata 12.04.2024, sa datumom prometa 10.04.2024. i dve stavke: Krupanj 05–10.04.2024. za 290.274,01 dinara i prethodna usluga za 253.725,99 dinara, ukupno 544.000,00 dinara. Faktura potvrđuje fakturisanje, dok ranije pregledani CRF prikazuje izmirenje. Pregledana i avansna faktura USL.24.3518 (2/2) za Divčibare, mart 2025: izdata 30.12.2024, datum avansa 27.12.2024, ukupno 96.200,00 RSD. Strukturirani prikaz navodi plaćen iznos 0,00 RSD; uplata se mora proveriti odvojeno. Pregledana je i ponuda Bečejprevoza za Maljen, Divčibare, mart–april 2025, 29.600 dinara po osobi (minimum 45 putnika), šest dana i pet punih pansiona. Naknada nastavnicima je uključena, bez izdvojenog iznosa. Ponuda ne dokazuje izbor, realizaciju ni plaćanje. Pregledana je i faktura USL.25.1157 (1/1), izdata 08.05.2025, promet 08.04.2025: Divčibare 03–08.04.2025. 151.900 RSD, prethodne usluge 173.700 RSD, ukupno 325.600 RSD, umanjeno za avans 96.200 RSD iz USL.24.3518, za plaćanje 229.400 RSD. Faktura iskazuje obračun avansa, ne dokazuje samostalno njegovu uplatu. Pregledani su i opšti uslovi putovanja Bečejprevoza od 05.08.2022 (10/10 strana). Ako nije drugačije ugovoreno, predviđaju akontaciju 50% i ostatak 15 dana pre polaska; sadrže posebnu skalu naknade za otkaz celog ugovora za nastavu u prirodi i ekskurzije. Poseban program može predvideti drugačije uslove. Nije potvrđeno da su primenjeni na konkretno putovanje. Tri preostala priloga i potpunost dostave čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano.  Pregledano je i rešenje APR BT 2939/2021 od 15.09.2021. o izdavanju licence OTP 82/2021, kategorija B, Bečejprevozu, na tri godine; istorijski dokument ne potvrđuje važenje licence u vreme pojedinačne ekskurzije. Pregledana je i ponuda Bečejprevoza za Hotel Grand, Krupanj, april 2024, šest dana i pet punih pansiona, 27.200 dinara po osobi. U cenu je uračunata dnevnica za brigu o deci od 500 dinara neto po detetu po danu. Predviđeno je deset mesečnih rata i najmanje 20 putnika. Ponuda ne dokazuje realizaciju, isplatu niti poreski obračun. Pregledana je i sama faktura USL.24.988 (2/2 strane), izdata 12.04.2024, sa datumom prometa 10.04.2024. i dve stavke: Krupanj 05–10.04.2024. za 290.274,01 dinara i prethodna usluga za 253.725,99 dinara, ukupno 544.000,00 dinara. Faktura potvrđuje fakturisanje, dok ranije pregledani CRF prikazuje izmirenje. Pregledana i avansna faktura USL.24.3518 (2/2) za Divčibare, mart 2025: izdata 30.12.2024, datum avansa 27.12.2024, ukupno 96.200,00 RSD. Strukturirani prikaz navodi plaćen iznos 0,00 RSD; uplata se mora proveriti odvojeno. Pregledana je i ponuda Bečejprevoza za Maljen, Divčibare, mart–april 2025, 29.600 dinara po osobi (minimum 45 putnika), šest dana i pet punih pansiona. Naknada nastavnicima je uključena, bez izdvojenog iznosa. Ponuda ne dokazuje izbor, realizaciju ni plaćanje. Pregledana je i faktura USL.25.1157 (1/1), izdata 08.05.2025, promet 08.04.2025: Divčibare 03–08.04.2025. 151.900 RSD, prethodne usluge 173.700 RSD, ukupno 325.600 RSD, umanjeno za avans 96.200 RSD iz USL.24.3518, za plaćanje 229.400 RSD. Faktura iskazuje obračun avansa, ne dokazuje samostalno njegovu uplatu. Pregledani su i opšti uslovi putovanja Bečejprevoza od 05.08.2022 (10/10 strana). Ako nije drugačije ugovoreno, predviđaju akontaciju 50% i ostatak 15 dana pre polaska; sadrže posebnu skalu naknade za otkaz celog ugovora za nastavu u prirodi i ekskurzije. Poseban program može predvideti drugačije uslove. Nije potvrđeno da su primenjeni na konkretno putovanje. Potpunost dostave čeka pregled. Pregledan je i potpisani ugovor 01-464/3 od 30.10.2023. sa Bečejprevoz DOO (3/3 strane): Krupanj, april/maj 2024, šest dana i pet punih pansiona, 20 prijavljenih osoba po 27.200 dinara, ukupno 544.000 dinara; čl. 6 uključuje 500 dinara neto po detetu dnevno za brigu o deci. Ugovor potvrđuje obavezu, ne pojedinačnu isplatu ili poreski obračun. Još dva priloga čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17611,10 +17666,19 @@
           "size_bytes": 725,
           "sha256": "69b572ef25006570868b6c5cc1f3d8fc30d0446ee95ddd5e592f7d544f8a789a",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/bocar-opsti-uslovi.txt"
+        },
+        {
+          "id": "IZV-08020221-UGOVOR-01-464-3",
+          "title": "Ugovor 01-464/3 za Krupanj — izvod 3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/bocar-ugovor-01-464-3-krupanj.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 880,
+          "sha256": "00dc301fadd4c64876511598556748d9447655d9f36a8dc94433af87d68a2a73"
         }
       ],
-      "reviewed_at": "2026-12-19T05:58:44.902Z",
-      "published_at": "2026-12-19T05:58:44.902Z"
+      "reviewed_at": "2026-12-19T09:01:52.211Z",
+      "published_at": "2026-12-19T09:01:52.211Z"
     },
     {
       "id": "ODG-83e3c2b50c22d28b4fae",
