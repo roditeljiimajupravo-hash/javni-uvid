@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T00:59:35.582Z",
+  "updated_at": "2026-12-19T01:01:39.409Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -17386,6 +17386,34 @@
       ],
       "reviewed_at": "2026-12-19T00:59:35.582Z",
       "published_at": "2026-12-19T00:59:35.582Z"
+    },
+    {
+      "id": "ODG-83e3c2b50c22d28b4fae",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07328745",
+        "name": "OŠ „Miroslav Antić“",
+        "place": "Niš (Pantelej)",
+        "maticni_broj": "07328745"
+      },
+      "topic": "Ekskurzije, izleti i nastava u prirodi",
+      "title": "Sukcesivna dostava — zapisnici stručnog veća",
+      "summary": "Škola je 18.12.2026. dostavila pet numerisanih PDF priloga bez propratnog teksta u okviru ranijeg zahteva o školskim finansijama. Pregledan je šestostrani prilog sa zapisnicima stručnog veća: predlozi nastave u prirodi na Kopaoniku za 2022/2023. i 2023/2024, u Guči za 2024/2025. i u Golupcu za 2025/2026. Zapisnik iz 2021. navodi da se za rekreativnu nastavu čeka odluka Ministarstva prosvete. Dokumenti ne potvrđuju realizaciju, cenu ili izbor agencije. Ostali prilozi i potpunost ukupne dostave čekaju pregled; jedan od njih je praktično prazan.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-19T01:01:39.409Z",
+      "published_at": "2026-12-19T01:01:39.409Z",
+      "documents": [
+        {
+          "id": "IZV-07328745-STRUCNO-VECE-20261219",
+          "title": "Zapisnici stručnog veća 2021–2025 — izvod 6/6 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/nis-miroslav-antic-strucno-vece.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 963,
+          "sha256": "5108fb89e815fe7d2f2a91701fe5c7b7b05c52ac19a80fa49590fe37e4d4389f"
+        }
+      ]
     }
   ]
 }
