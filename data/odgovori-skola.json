@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T23:12:19.733Z",
+  "updated_at": "2026-12-19T00:02:19.823Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -17159,7 +17159,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava 1590 — dokumentacija o školskom odboru",
-      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Pregledano i rešenje 01-08 od 09.01.2026. o imenovanju devet članova školskog odbora na četiri godine, bez pojedinačne oznake predlagača ili kvalifikacija. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni.",
+      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Pregledano i rešenje 01-08 od 09.01.2026. o imenovanju devet članova školskog odbora na četiri godine, bez pojedinačne oznake predlagača ili kvalifikacija. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni. Dopis 765 od 22.12.2025. navodi istek prethodnog mandata 08.02.2026. i izbor po tri kandidata iz reda zaposlenih i roditelja; pregledana je jedna dostavljena strana.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17189,10 +17189,19 @@
           "content_kind": "izvod",
           "size_bytes": 697,
           "sha256": "0aedcfeebce10d4cc5b3b67a54b6deab38d106694641d9e00dff4ba4056c764a"
+        },
+        {
+          "id": "IZV-09269550-UGLJARE-765-20261219",
+          "title": "Dopis 765 o imenovanju članova školskog odbora — izvod 1/1 dostavljene strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/ugljare-dopis-765.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 650,
+          "sha256": "419c7a88e5def70fa3ce13b608f146cb772a7d063d9a3c46157d18cb61a9454c"
         }
       ],
-      "reviewed_at": "2026-12-18T22:09:54.066Z",
-      "published_at": "2026-12-18T22:09:54.066Z"
+      "reviewed_at": "2026-12-19T00:02:19.823Z",
+      "published_at": "2026-12-19T00:02:19.823Z"
     },
     {
       "id": "ODG-90b73b16746c8c9cce0a",
@@ -17289,7 +17298,7 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
-      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano. Ostalih 10 priloga i potpunost dostave čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano.  Pregledano je i rešenje APR BT 2939/2021 od 15.09.2021. o izdavanju licence OTP 82/2021, kategorija B, Bečejprevozu, na tri godine; istorijski dokument ne potvrđuje važenje licence u vreme pojedinačne ekskurzije. Ostalih devet priloga i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17328,10 +17337,19 @@
           "content_kind": "izvod",
           "size_bytes": 499,
           "sha256": "046dd67ba4a008b9d51d5a065ce6c638c069ab213d2318bd68c41ed776d24185"
+        },
+        {
+          "id": "IZV-08020221-APR-OTP82-2021-20261219",
+          "title": "Rešenje APR BT 2939/2021 — izvod 3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/bocar-apr-licenca-82-2021.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 607,
+          "sha256": "5a9d8ed4fd79ae72c2f79520a1eb842d00a3796a0213acb7572785c94bd7dacb"
         }
       ],
-      "reviewed_at": "2026-12-18T23:12:19.733Z",
-      "published_at": "2026-12-18T23:12:19.733Z"
+      "reviewed_at": "2026-12-19T00:02:19.823Z",
+      "published_at": "2026-12-19T00:02:19.823Z"
     }
   ]
 }
