@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:01:39.409Z",
+  "updated_at": "2026-12-19T01:58:52.784Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -17104,7 +17104,7 @@
       },
       "topic": "Sportski prostori i dokumentacija škole",
       "title": "Dopuna 1172 — pravo korišćenja školskog i sportskog prostora",
-      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Pregledan je i raspored IV razreda za školsku 2023/2024. godinu (dve strane, prepodnevna i poslepodnevna smena); ne sadrži tražene ukupne brojeve. Pregledan je i raspored I razreda za dve smene (2/2 strane), bez ukupnih brojeva učenika i zaposlenih. Pregledan je i raspored II razreda za prvo polugodište 2023/2024, obe smene (2/2 strane), bez ukupnog broja učenika i zaposlenih. Preostala dva priloga čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Pregledan je i raspored IV razreda za školsku 2023/2024. godinu (dve strane, prepodnevna i poslepodnevna smena); ne sadrži tražene ukupne brojeve. Pregledan je i raspored I razreda za dve smene (2/2 strane), bez ukupnih brojeva učenika i zaposlenih. Pregledan je i raspored II razreda za prvo polugodište 2023/2024, obe smene (2/2 strane), bez ukupnog broja učenika i zaposlenih. Dodatno pregledan raspored III razreda 2023/2024. (1/1 strana), obe smene, sa redovnom, dopunskom i dodatnom nastavom; bez ukupnih brojeva učenika i zaposlenih. Preostali jedan prilog čeka pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17161,10 +17161,19 @@
           "content_kind": "izvod",
           "size_bytes": 503,
           "sha256": "5243f100822b00f5b427ccadfe00f290871e9756dde84c0aceaa08d559abca6b"
+        },
+        {
+          "id": "IZV-08012482-DUBOVAC-1172-RASPORED-III-20261219",
+          "title": "Raspored III razreda 2023/2024 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/dubovac-1172-raspored-iii.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 499,
+          "sha256": "e8b8b676ade767ec0af2bc568bc9d58544977f73b1f1d3beb9ab0956bd8f1def"
         }
       ],
-      "reviewed_at": "2026-12-19T00:59:35.582Z",
-      "published_at": "2026-12-19T00:59:35.582Z"
+      "reviewed_at": "2026-12-19T01:58:52.784Z",
+      "published_at": "2026-12-19T01:58:52.784Z"
     },
     {
       "id": "ODG-f257b26180dcbe92e3c1",
@@ -17177,7 +17186,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava 1590 — dokumentacija o školskom odboru",
-      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Pregledano i rešenje 01-08 od 09.01.2026. o imenovanju devet članova školskog odbora na četiri godine, bez pojedinačne oznake predlagača ili kvalifikacija. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni. Dopis 765 od 22.12.2025. navodi istek prethodnog mandata 08.02.2026. i izbor po tri kandidata iz reda zaposlenih i roditelja; pregledana je jedna dostavljena strana. Dodatno je pregledana jedna dostavljena strana dopisa lokalnoj samoupravi, bez datuma i broja na toj strani: škola traži imenovanje tri predstavnika lokalne samouprave i akt o celokupnom sastavu odbora. Dopis sam ne dokazuje donošenje akta.",
+      "summary": "Škola je 18.12.2026. dostavila devet priloga o formiranju školskog odbora i najavila naknadnu dostavu informacija o zaposlenima i obrazovnih isprava tri člana iz reda nastavnika. U poruci navodi njihove stručne kvalifikacije, bez priloženih dokaza o obrazovanju. Pregledana jedna dostavljena strana zapisnika Saveta roditelja od 12.12.2025. o tajnom izboru tri kandidata. Pregledana su i dva jednolistna priloga zapisnika Nastavničkog veća 750 od 12.12.2025: šest kandidata, dvočlana komisija za brojanje glasova i izbor tri kandidata sa najvećim brojem glasova. Pregledano i rešenje 01-08 od 09.01.2026. o imenovanju devet članova školskog odbora na četiri godine, bez pojedinačne oznake predlagača ili kvalifikacija. Potpun rezultat glasanja nije obuhvaćen izvodom; preostali prilozi, uključujući ranije arhivirani delimično nečitljiv list, ostaju otvoreni. Dopis 765 od 22.12.2025. navodi istek prethodnog mandata 08.02.2026. i izbor po tri kandidata iz reda zaposlenih i roditelja; pregledana je jedna dostavljena strana. Dodatno je pregledana jedna dostavljena strana dopisa lokalnoj samoupravi, bez datuma i broja na toj strani: škola traži imenovanje tri predstavnika lokalne samouprave i akt o celokupnom sastavu odbora. Dopis sam ne dokazuje donošenje akta. Pregledana i početna strana zapisnika Saveta roditelja 751 od 12.12.2025: jednoglasno usvojen dnevni red, navodi se istek mandata 08.02.2026. i tajni izbor tri od četiri kandidata; ishod glasanja nije na ovoj strani.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17225,10 +17234,19 @@
           "content_kind": "izvod",
           "size_bytes": 518,
           "sha256": "12911a1053692d4e9528b9e2352a06d72d22fa3b564763d8530a293eada3dd26"
+        },
+        {
+          "id": "IZV-09269550-UGLJARE-SAVET-751-20261219",
+          "title": "Zapisnik Saveta roditelja 751 — početna strana, izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/ugljare-savet-751.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 488,
+          "sha256": "f13625a89dd2f793e2e85730fbdbff93b4e350b026d3a21a127ab956652bfaab"
         }
       ],
-      "reviewed_at": "2026-12-19T00:59:35.582Z",
-      "published_at": "2026-12-19T00:59:35.582Z"
+      "reviewed_at": "2026-12-19T01:58:52.784Z",
+      "published_at": "2026-12-19T01:58:52.784Z"
     },
     {
       "id": "ODG-90b73b16746c8c9cce0a",
@@ -17325,7 +17343,7 @@
       },
       "topic": "Ekskurzije, izleti i nastava u prirodi",
       "title": "Sukcesivna dopuna — dokumentacija o izletima i nastavi u prirodi",
-      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano.  Pregledano je i rešenje APR BT 2939/2021 od 15.09.2021. o izdavanju licence OTP 82/2021, kategorija B, Bečejprevozu, na tri godine; istorijski dokument ne potvrđuje važenje licence u vreme pojedinačne ekskurzije. Pregledana je i ponuda Bečejprevoza za Hotel Grand, Krupanj, april 2024, šest dana i pet punih pansiona, 27.200 dinara po osobi. U cenu je uračunata dnevnica za brigu o deci od 500 dinara neto po detetu po danu. Predviđeno je deset mesečnih rata i najmanje 20 putnika. Ponuda ne dokazuje realizaciju, isplatu niti poreski obračun. Ostalih osam priloga i potpunost dostave čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu od 14 PDF priloga, nakon najave od 11.12.2026. Pregledana je evidencija Centralnog registra faktura za fakturu USL.25.1157 poverioca Bečejprevoz doo, izdatu 08.04.2025, u iznosu 229.400,00 dinara. Prikaz navodi izmirenje u punom iznosu 16.05.2025. i status izmirena. Ne sadrži opis pojedinačne usluge. Drugi pregledani CRF prikaz za fakturu USL.24.988 istog poverioca, izdatu 10.04.2024, navodi iznos i izmirenje 544.000,00 dinara 08.05.2024, bez opisa usluge. Pregledan je i program agencije Proffis za odmaralište Maljen, šest dana i pet punih pansiona, po ceni od 32.400 dinara po osobi (minimum 40 putnika); u cenu uključena naknada nastavnicima za brigu o deci bez izdvojenog iznosa. Ponuda nije dokaz realizacije ili plaćanja. Dodatno je pregledana ponuda JP Autoprevoz Kikinda za isto odmaralište, šest dana i pet punih pansiona, za 32.150 dinara po osobi (minimum 40 putnika); naknada nastavnicima uključena, bez zasebnog iznosa. Ponuda je 250 dinara po osobi niža od navedene ponude Proffis. Nije utvrđeno koja je ponuda prihvaćena niti da je putovanje realizovano.  Pregledano je i rešenje APR BT 2939/2021 od 15.09.2021. o izdavanju licence OTP 82/2021, kategorija B, Bečejprevozu, na tri godine; istorijski dokument ne potvrđuje važenje licence u vreme pojedinačne ekskurzije. Pregledana je i ponuda Bečejprevoza za Hotel Grand, Krupanj, april 2024, šest dana i pet punih pansiona, 27.200 dinara po osobi. U cenu je uračunata dnevnica za brigu o deci od 500 dinara neto po detetu po danu. Predviđeno je deset mesečnih rata i najmanje 20 putnika. Ponuda ne dokazuje realizaciju, isplatu niti poreski obračun. Pregledana je i sama faktura USL.24.988 (2/2 strane), izdata 12.04.2024, sa datumom prometa 10.04.2024. i dve stavke: Krupanj 05–10.04.2024. za 290.274,01 dinara i prethodna usluga za 253.725,99 dinara, ukupno 544.000,00 dinara. Faktura potvrđuje fakturisanje, dok ranije pregledani CRF prikazuje izmirenje. Sedam preostalih priloga i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17382,10 +17400,19 @@
           "content_kind": "izvod",
           "size_bytes": 651,
           "sha256": "dc48b292ea4dd13793bed9818b4c812ed87773a22db77b8448f48a47285876ee"
+        },
+        {
+          "id": "IZV-08020221-USL-24-988-FAKTURA-20261219",
+          "title": "Faktura USL.24.988 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/bocar-usl-24-988-faktura.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 584,
+          "sha256": "2275b07a995297b916da87e3cc3d089f55523b0185471faf974a1fc29687da1a"
         }
       ],
-      "reviewed_at": "2026-12-19T00:59:35.582Z",
-      "published_at": "2026-12-19T00:59:35.582Z"
+      "reviewed_at": "2026-12-19T01:58:52.784Z",
+      "published_at": "2026-12-19T01:58:52.784Z"
     },
     {
       "id": "ODG-83e3c2b50c22d28b4fae",
