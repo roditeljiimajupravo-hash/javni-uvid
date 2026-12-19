@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:03:45.301Z",
+  "updated_at": "2026-12-19T15:06:40.501Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -18190,6 +18190,43 @@
           "content_kind": "izvod",
           "size_bytes": 1099,
           "sha256": "f819e7e8dd7ade25cf3322cc7f896df100d938306ba776d0676c863c5c956312"
+        }
+      ]
+    },
+    {
+      "id": "ODG-ac2796a0793d42c23eaf",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07102895",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Kruševac",
+        "maticni_broj": "07102895"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Obaveštenje 1850/2026 — postupanje po odeljcima A–E",
+      "summary": "Škola navodi da ne izdaje sportske prostore trećim licima, da od 01.09.2023. ne angažuje spoljno fizičko-tehničko obezbeđenje i da nema roditeljskih uplata za tu namenu. Navodi da poseduje analitičke kartice, ali ne i izdvojene pojedinačne račune i evidencije utroška sapuna i toalet papira; za ekskurzije upućuje na dokumentaciju i Portal javnih nabavki. Navodi da nema evidentiranih donacija ili dobrovoljnih roditeljskih uplata u traženom periodu. Akt nosi datum 08.12.2026, dok je poruka primljena 07.12.2026; nesaglasnost nije razjašnjena. Pregledano svih sedam strana akta i tri strane pravilnika o dežurstvu nastavnika. Preostalih 12 MIME priloga i spoljna dostava nisu ovim pregledom obuhvaćeni. Navodi škole nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-07",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-19T15:06:40.501Z",
+      "published_at": "2026-12-19T15:06:40.501Z",
+      "documents": [
+        {
+          "id": "IZV-07102895-1850-2026",
+          "title": "Obaveštenje 1850/2026 — izvod iz svih 7 strana",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/krusevac-vuk-karadzic-1850-2026.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1261,
+          "sha256": "8a0f5f5dbf1bbaf2f3a4a4d7ea72f24b177917b63032e8e4997982222cfabac6"
+        },
+        {
+          "id": "IZV-07102895-DEZURSTVO-1-2023",
+          "title": "Pravilnik o dežurstvu nastavnika — izvod iz 3/3 strane",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/krusevac-vuk-karadzic-dezurstvo.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 637,
+          "sha256": "5d7004e113ee9a2539f35fa3109f0b06233b6ec3f6cd452d1ebfaa69d9d6fecb"
         }
       ]
     }
