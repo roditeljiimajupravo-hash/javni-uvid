@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T00:02:19.823Z",
+  "updated_at": "2026-12-19T00:03:51.673Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -17104,7 +17104,7 @@
       },
       "topic": "Sportski prostori i dokumentacija škole",
       "title": "Dopuna 1172 — pravo korišćenja školskog i sportskog prostora",
-      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Pregledan je i raspored IV razreda za školsku 2023/2024. godinu (dve strane, prepodnevna i poslepodnevna smena); ne sadrži tražene ukupne brojeve. Preostala četiri priloga čekaju pregled.",
+      "summary": "Škola je 18.12.2026. dostavila dopunu 1172 sa osam priloga i navela da nije izrađivala posebne dokumente o broju učenika i zaposlenih po tački C8. Pregledan je prilog SPORT.pdf, 3/3 strane: odluka SO Kovin od 23.04.2019. prenosi bez naknade pravo korišćenja zgrade škole (510 m²) i sportske zgrade (780 m²), bez prava svojine; priloženi su i delovi katastarskog izvoda iz 2015. Dodatno pregledano šest kartica konta 426811 za hemijska sredstva za čišćenje (2020, 2021, 2022, 2024, 2025. i deo 2026); u 2025. dugovni promet iznosi 244.821,94 dinara, a u prikazanom periodu 2026. 51.342,00 dinara. Knjiženja nisu dokaz pojedinačnih plaćanja ili ukupnih troškova higijene. Pregledan je i osmostrani prilog sa nedeljnim rasporedima V–VIII razreda, sa ponovljenim prikazom ta četiri razreda. Iz njega se ne može pouzdano utvrditi broj učenika ili zaposlenih. Pregledan je i raspored IV razreda za školsku 2023/2024. godinu (dve strane, prepodnevna i poslepodnevna smena); ne sadrži tražene ukupne brojeve. Pregledan je i raspored I razreda za dve smene (2/2 strane), bez ukupnih brojeva učenika i zaposlenih. Preostala tri priloga čekaju pregled.",
       "received_on": "2026-12-18",
       "status": "delimicno",
       "documents": [
@@ -17143,10 +17143,19 @@
           "content_kind": "izvod",
           "size_bytes": 700,
           "sha256": "73a731671aa9e21cef28d0926529f444b261c0d3207536ba64d3a82384cfbac3"
+        },
+        {
+          "id": "IZV-08012482-DUBOVAC-1172-RASPORED-I-20261219",
+          "title": "Raspored nastave I razreda — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-19/dubovac-1172-raspored-i.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 681,
+          "sha256": "61c8b732adf690328656e2a0bed98daa24335051aadd12c4dafc65d66b13a62e"
         }
       ],
-      "reviewed_at": "2026-12-18T22:09:54.066Z",
-      "published_at": "2026-12-18T22:09:54.066Z"
+      "reviewed_at": "2026-12-19T00:03:51.673Z",
+      "published_at": "2026-12-19T00:03:51.673Z"
     },
     {
       "id": "ODG-f257b26180dcbe92e3c1",
