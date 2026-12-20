@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-19T08:26:23Z",
+  "updated_at": "2026-12-20T08:31:56Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -320,7 +320,9 @@
       "id": "jls:80039",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "Odgovor sekretara Skupštine 11.12.2026: od školske 2024/25. opštinski savet roditelja nije formiran ni za jedan nivo obrazovanja; saveti postoje na nivou pojedinačnih ustanova. Dokumenti i izjašnjenje po preostalim tačkama nisu dostavljeni. Tačan datum prijema zahteva nije potvrđen."
+      "note": "Odgovor sekretara Skupštine 11.12.2026: od školske 2024/25. opštinski savet roditelja nije formiran ni za jedan nivo obrazovanja; saveti postoje na nivou pojedinačnih ustanova. Dokumenti i izjašnjenje po preostalim tačkama nisu dostavljeni. Tačan datum prijema zahteva nije potvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-11"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80098",
@@ -543,12 +545,20 @@
       "sent_at": "2026-12-09T17:28:39.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80055.html",
       "id": "jls:80055",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Odgovor 15.12.2026 — pregledani javni sažetak",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/bac-odgovor-2026-12-15.html",
+          "received_on": "2026-12-15"
+        }
+      ],
+      "note": "Odgovor 15.12.2026, akt 037-1-42/2026-IV-03. Sedam PDF priloga: odluke donete 22.11.2024, 12.12.2025. i 01.12.2026. i predlozi ustanova. Skupština ne poseduje dokumentaciju o radu iz ostalih tačaka; to ne dokazuje da sednica nije bilo. Potpunost pojedinačnih predloga u proveri; datum prijema zahteva neutvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-15"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80063",
@@ -1706,7 +1716,9 @@
           "received_on": "2026-12-10"
         }
       ],
-      "note": "Dana 10.12.2026. primljena dva rešenja o imenovanju saveta, za 2025/26. i 2026/27. U aktu iz 2025. naslov i tačka II navode 2025/26, a tačka I 2024/25. Za obe godine navedeno osam ustanova. Nisu dostavljeni ostali traženi dokumenti niti je potvrđen tačan datum prijema zahteva."
+      "note": "Dana 10.12.2026. primljena dva rešenja o imenovanju saveta, za 2025/26. i 2026/27. U aktu iz 2025. naslov i tačka II navode 2025/26, a tačka I 2024/25. Za obe godine navedeno osam ustanova. Nisu dostavljeni ostali traženi dokumenti niti je potvrđen tačan datum prijema zahteva.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-10"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70785",
@@ -2338,12 +2350,20 @@
       "sent_at": "2026-12-09T17:35:29.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70467.html",
       "id": "jls:70467",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Odgovor 15.12.2026 — pregledani javni sažetak",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/gadzin-han-odgovor-2026-12-15.html",
+          "received_on": "2026-12-15"
+        }
+      ],
+      "note": "Dopis Skupštine opštine 15.12.2026. potvrđuje da za 2024, 2025. i 2026. nisu donete odluke o obrazovanju lokalnog saveta roditelja, jer nisu dobijeni predlozi ovlašćenih predlagača. Ostale tačke nisu pojedinačno razjašnjene. Datum prijema zahteva neutvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-15"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70513",
