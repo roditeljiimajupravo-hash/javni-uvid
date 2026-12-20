@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:00:10.301Z",
+  "updated_at": "2026-12-20T05:03:50.349Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-0d3ccb146069729cc8c2",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07029756",
+        "name": "OŠ „Ratko Mitrović“",
+        "place": "Novi Beograd",
+        "maticni_broj": "07029756"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-1735 — produženje roka",
+      "summary": "Akt 01-1735 od 18.12.2026. odnosi se na zahtev zaveden pod 01-1680 od 14.12.2026. Škola navodi elektronski prijem zahteva 11.12.2026. i najavljuje odgovor najkasnije 22.01.2027, zbog obima dokumentacije, pregleda dosijea, anonimizacije, digitalizacije i redovnih poslova na kraju polugodišta i godine. Tražene informacije ovim aktom nisu dostavljene. Pregledane obe strane; zakonitost roka nije utvrđena.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-20T05:03:50.349Z",
+      "published_at": "2026-12-20T05:03:50.349Z",
+      "documents": [
+        {
+          "id": "IZV-07029756-01-1735",
+          "title": "Obaveštenje 01-1735 — anonimizovani izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-20/ratko-mitrovic-01-1735.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 686,
+          "sha256": "7e95ec226f846fdc7a040923c73ee8d7862bac0c29cb6d650856169204f08484"
+        }
+      ]
+    },
     {
       "id": "ODG-12d7b9ffe3e010a2681d",
       "campaign_id": null,
