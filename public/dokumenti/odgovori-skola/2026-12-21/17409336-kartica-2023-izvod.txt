@@ -1,0 +1,12 @@
+Sedma beogradska gimnazija; KIR kartica kupca dostavljena uz akt 2515.
+Obuhvat: jedna strana, od prvog datuma 18.01.2023. do poslednjih prikazanih knjiženja 25.01.2024. Urednički izvod iz odabranih finansijskih redova; identitet zakupca izostavljen.
+Datum | račun | opis | duguje | potražuje | saldo (RSD)
+18.01.2023 | 1 | zakup decembar | 41.660,00 | — | 41.660,00
+18.01.2023 | 2 | struja decembar | 6.645,60 | — | 48.305,60
+18.01.2023 | 3 | gas decembar | 24.330,60 | — | 72.636,20
+05.06.2023 | 24 | zakup balon sale maj | 41.660,00 | — | 145.250,80
+05.06.2023 | 25 | struja maj | 46.005,20 | — | 191.256,00
+07.12.2023 | 48 | potrošnja gasa novembar | 1.710,20 | — | 425.642,20
+25.01.2024 | 19 | izvod 3 | — | 7.337,80 | 418.304,40
+25.01.2024 | 18 | izvod 3 | — | 4.856,40 | 413.448,00
+Kartica pokazuje računovodstvene stavke, ne potvrđuje konačnu naplatu ili aktuelni dug. Oba junska zaduženja treba uporediti sa fakturama i nalozima; izvod ne predstavlja sve redove kartice.
