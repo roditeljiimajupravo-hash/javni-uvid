@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T10:04:29.736Z",
+  "updated_at": "2026-12-21T10:37:57.027Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,70 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-07026641202612210001",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07026641",
+        "name": "Elektrotehnička škola „Zemun“",
+        "place": "Beograd (Zemun)",
+        "maticni_broj": "07026641"
+      },
+      "topic": "Upravljanje i bezbednost učenika",
+      "title": "ETŠ Zemun • Šta je škola dostavila i šta su institucije odgovorile na inicijativu za razrešenje",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "summary": "Ministarstvo prosvete je 21. decembra 2026. prosledilo izjašnjenje gradske inspektorke o ispitu za direktora. U dosadašnjoj prepisci nema odluke ministra o razrešenju. Pet dokumenata ispod ovog pregleda sadrži javne prepise dopisa, saopštenja i izvode iz odgovora i priloga. Broj predmeta je 07-00-1786/2026-03.\n\n1. Zahtevi školi od septembra do novembra\nOd 20. do 22. septembra grupa „Roditelji imaju pravo“ tražila je dokumente o izdavanju sportskih prostora, nabavkama sapuna i toalet papira i fizičko-tehničkom obezbeđenju. Škola je 7. oktobra dostavila odgovor 1538 od 6. oktobra i dokumentaciju o obezbeđenju. Računovodstvo je zbog nedostupnosti arhiva poslalo 50 PDF priloga i devet finansijskih kartica. Grupa je potvrdila prijem i zaključila taj zahtev. Na novi zahtev od 28. oktobra o ekskurzijama, izletima i donacijama škola je 6. novembra odgovorom 1743 uputila na Portal javnih nabavki i ponudila uvid u ostalu dokumentaciju.\n\n2. Inicijativa od 24. novembra\nGrupa je uputila sedam podnesaka zbog angažovanja firme Kuguar Group i statusa školskog odbora. Tražila je vanredni nadzor, proveru isplata i razrešenje direktorke Jelene Radulović ako se utvrdi zakonski osnov. MUP je potvrdio prijem. Ministarstvo prosvete je 26. novembra potvrdilo da je inicijativa zavedena i prosleđena Sektoru za inspekcijske poslove.\n\n3. Dokumenti škole i nalazi MUP-a\nDopuna od 1. decembra sa prilozima na 49 strana ponovo je poslata zbog ograničenja veličine poruke. Obuhvatila je predlog ranijeg odbora za razrešenje od 13. februara 2025, mere iz zapisnika 614-354/2025 i zahtev da se utvrdi po kom aktu privremeni odbor postupa posle 24. maja 2026. Škola je 7. decembra u dve poruke dostavila akte o odboru, obezbeđenju i plaćanju. Grupa je 9. decembra dostavila materijal za sastanak u Ministarstvu.\n\nMUP je 10. decembra dostavio dokumentaciju o nadzoru. Zapisnik 52/25 od 25. februara 2026. nalaže da škola odmah prekine angažovanje firme kojoj je 22. decembra 2025. oduzeta licenca za fizičku zaštitu. Rok od 30 dana odnosio se na druge mere. Kontrolnim zapisnikom 198/26 od 15. maja 2026. MUP je utvrdio da je škola postupila po merama i otklonila nepravilnosti. U aktu o raskidu od 27. februara kao poslednji dan naveden je 8. mart. Za kojih 50 sati u martu je 6. aprila isplaćeno 26.640 dinara? Datum isplate sam po sebi ne utvrđuje dane rada. Grupa je 11. decembra tražila proveru. Budžetska inspekcija je potvrdila zavođenje predstavke.\n\n4. Ispit za direktora\nUz urgenciju od 18. decembra grupa je dostavila dopunu i prijavu od 16. decembra koja citira zapisnik 614-1422/2025. Državna sekretarka Anđelka Mirković saopštila je da taj zapisnik nedostaje među dostavljenim aktima i da je primljene zapisnike prosledila ministru. Prema izjašnjenju inspektorke Ljiljane Šimšić, direktorka je stupila na dužnost 25. jula 2023, prijavila ispit 22. jula 2025. i položila ga 19. septembra 2025. Inspektorka je uzela u obzir datum prijave. Grupa je tražila da Ministarstvo obrazloži uticaj tog datuma na dvogodišnji rok. U prosleđenoj poruci nisu bili priloženi pomenuti skenovi.\n\n5. Osam dopisa od 21. decembra\nGrupa je tražila odluku ministra, odgovor o prilozima i pravnom osnovu, republički nadzor nad postupanjem gradske inspekcije i dokumentaciju o ispitu. Gradu i školi poslati su zasebni zahtevi za zapisnik, budžetskoj inspekciji urgencija, a Zaštitniku građana pritužba zbog mogućeg neblagovremenog i nepotpunog postupanja. Traženih 48 sati za izjašnjenje Ministarstva je predlog podnosilaca. O utvrđivanju odgovornosti odlučuju nadležni organi.",
+      "documents": [
+        {
+          "id": "IZV-07026641-20261221-01",
+          "title": "1. Zahtevi školi i odgovori od septembra do novembra",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ets-zemun-07026641-01.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c67607b4ad4aab9999f1024520a9882077eab9cea90dbbdebeb8ceb6c39ecc2a",
+          "size_bytes": 42724
+        },
+        {
+          "id": "IZV-07026641-20261221-02",
+          "title": "2. Inicijativa za razrešenje i postupanje organa u novembru",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ets-zemun-07026641-02.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f8975ddd68e01c91eeba26e8906afde1d438d9ca788f117adb48069b94d7d0d8",
+          "size_bytes": 20071
+        },
+        {
+          "id": "IZV-07026641-20261221-03",
+          "title": "3. Školski odbor, bezbednost učenika i isplate od 1. do 11. decembra",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ets-zemun-07026641-03.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5a88261c28d2aab016034939cf58a0a6c8f2abfd97778c06bf43d4fe86a805f4",
+          "size_bytes": 27672
+        },
+        {
+          "id": "IZV-07026641-20261221-04",
+          "title": "4. Ispit za direktora i odgovori Ministarstva od 18. i 21. decembra",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ets-zemun-07026641-04.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4bce7c12f19a9e014edd94de053b56956d8e99eaa4fad3974fcb5028b48b217e",
+          "size_bytes": 24558
+        },
+        {
+          "id": "IZV-07026641-20261221-05",
+          "title": "5. Osam dopisa upućenih 21. decembra",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ets-zemun-07026641-05.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9a4f9222b7376b9685b271056f20018c87468ff869f84d70753915c2758d705f",
+          "size_bytes": 21015
+        }
+      ],
+      "published_at": "2026-12-21T10:37:57.027Z",
+      "reviewed_at": "2026-12-21T10:37:57.027Z"
+    },
     {
       "id": "ODG-eb4164642e335c8441c6",
       "campaign_id": "RIP-SO-ZAP-20261209",
