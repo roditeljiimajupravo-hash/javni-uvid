@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T14:08:36.103Z",
+  "updated_at": "2026-12-21T14:15:02.756Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -20206,12 +20206,22 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Najava elektronske dostave po zahtevu 1190",
-      "summary": "Škola 21.12.2026. navodi da je dokumentaciju po zahtevu od 09.12, zavedenom 10.12. pod 1190, poslala preko servisa za razmenu datoteka i diska. U istoj poruci navodi raniji zahtev od 05.11, zaveden 06.11. pod 1075, i dostavu 20.11. Navedeni paketi nisu trajno arhivirani ni sadržinski pregledani u ovom prolazu; tvrdnja o slanju ne potvrđuje mogućnost preuzimanja ni potpunost odgovora. Privatne veze nisu objavljene.",
+      "summary": "Škola 21.12.2026. navodi da je dokumentaciju po zahtevu od 09.12, zavedenom 10.12. pod 1190, poslala preko servisa za razmenu datoteka i diska. U istoj poruci navodi raniji zahtev od 05.11, zaveden 06.11. pod 1075, i dostavu 20.11. Navedeni paketi nisu trajno arhivirani ni sadržinski pregledani u ovom prolazu; tvrdnja o slanju ne potvrđuje mogućnost preuzimanja ni potpunost odgovora. Privatne veze nisu objavljene. Dopuna od 21.12.2026: škola ispravlja obaveštenje 1225/2026, navodi da se odnosi na zahtev 1190 (školski odbor i zaposleni), a ne prethodni zahtev. Ispravljeni akt (1/1) nudi uvid 29.12. od 8 do 14 časova; polje ukupnog troška nije popunjeno. Škola tvrdi da je oba zahteva u celini elektronski ispunila i da po potrebi može ponoviti dostavu za 1075. Sadržaj svih paketa i potpunost nisu potvrđeni.",
       "received_on": "2026-12-21",
       "status": "primljeno",
-      "reviewed_at": "2026-12-21T13:08:51.182Z",
-      "published_at": "2026-12-21T13:08:51.182Z",
-      "documents": []
+      "reviewed_at": "2026-12-21T14:15:02.756Z",
+      "published_at": "2026-12-21T14:15:02.756Z",
+      "documents": [
+        {
+          "id": "IZV-07696949-1225-ispravka-20261221",
+          "title": "Anonimizovani izvod — ispravljeno obaveštenje 1225/2026 (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07696949-1225-ispravka-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ff1fd56888a99803c210382a673c97974bd07d60e9454cdae1215ebc12ed1778",
+          "size_bytes": 627
+        }
+      ]
     },
     {
       "id": "ODG-07029748-843-20261221",
