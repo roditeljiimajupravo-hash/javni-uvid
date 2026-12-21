@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:06:04.632Z",
+  "updated_at": "2026-12-21T18:02:53.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -20690,6 +20690,24 @@
           "size_bytes": 1875
         }
       ]
+    },
+    {
+      "id": "ODG-08066990-917-1-26-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08066990",
+        "name": "Osnovna muzička škola „Josip Slavenski“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066990"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 917-1/26 — produženje roka do 25.01.2027.",
+      "summary": "Akt 917-1/26 od 21.12.2026. potvrđuje da je zahtev RIP-SO-ZAP-20261209-08066990 zaveden 14.12.2026. pod brojem 917/26. Škola, pozivajući se na član 16. stav 4. Zakona o slobodnom pristupu informacijama od javnog značaja, navodi produženje roka na 40 dana od prijema urednog zahteva, najkasnije do 25.01.2027. Kao razlog navodi obim kadrovske i statusne dokumentacije, pregled personalnih dosijea, razdvajanje informacija i zaštitu podataka o ličnosti, uz redovno funkcionisanje škole. Najavljuje pripremu i dostavu tražene dokumentacije u navedenom roku i na traženi način. Ovim aktom tražene informacije i obrazovne isprave nisu dostavljene. Pregledana cela strana (1/1); objavljuje se samo anonimizovani sažetak. Zakonitost najavljenog roka nije nezavisno ocenjena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T18:02:53.000Z",
+      "published_at": "2026-12-21T18:02:53.000Z",
+      "documents": []
     }
   ]
 }
