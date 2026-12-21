@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-21T08:33:00Z",
+  "updated_at": "2026-12-21T08:38:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -1269,12 +1269,20 @@
       "sent_at": "2026-12-09T17:32:09.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70394.html",
       "id": "jls:70394",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Veliko Gradište — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/veliko-gradiste-odgovor-2026-12-21.html",
+          "received_on": "2026-12-18"
+        }
+      ],
+      "note": "Akt 005469435 2026 07837 004 007 041 001 od 17.12.2026. navodi imenovanja za sve tri školske godine, konstitutivni zapisnik i poslovnik, ali izostanak drugih sednica i inicijativa. Uprava navodi da obezbeđuje uslove i službenika. Potpunost priloga još se proverava.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-18"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70475",
@@ -1769,12 +1777,20 @@
       "sent_at": "2026-12-09T17:33:39.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70840.html",
       "id": "jls:70840",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Negotin — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/negotin-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Zbirni odgovor 041-114/2026-IV/07 od 21.12.2026. navodi da uprava ne poseduje tražene informacije; služba skupštine i budžetsko odeljenje u priloženim odgovorima navode izostanak imenovanja odnosno formiranja saveta za 2024/25–2026/27. Budžetsko odeljenje navodi da nisu predviđena sredstva za savet 2024–2026. Ranija dokumentacija još nije upoređena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70319",
@@ -3671,12 +3687,20 @@
       "sent_at": "2026-12-09T17:38:27.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70211.html",
       "id": "go:70211",
       "source_url": "https://rakovica.rs/servis-gradjana/zahtev-za-pristup-informaciji-od-javnog-znacaja/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Rakovica — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/rakovica-odgovor-2026-12-21.html",
+          "received_on": "2026-12-17"
+        }
+      ],
+      "note": "Dopis V-55/sl./2026 od 15.12.2026, dostavljen 17.12, izričito navodi da GO Rakovica nema formiran opštinski savet roditelja za 2024/25, 2025/26 i 2026/27. Nema predloga saveta roditelja ustanova niti odluka direktora upućenih skupštini; nema akata po preostalim tačkama zahteva.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-17"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70220",
