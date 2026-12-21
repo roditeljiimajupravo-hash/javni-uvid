@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T19:09:05.837Z",
+  "updated_at": "2026-12-21T20:04:43.342Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 801,
-      "confirmed_responses": 30,
+      "confirmed_responses": 31,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -19965,11 +19965,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 841 — sastav školskog odbora i navodi o nestručno zastupljenoj nastavi",
-      "summary": "Akt 841 od 21.12.2026. odgovara na zahtev 820 od 09.12.2026. Navodi devet članova školskog odbora i njihova obrazovanja; opisuje tajno glasanje na nastavničkom veću i javno glasanje na savetu roditelja, a način izbora predstavnika lokalne samouprave škola kaže da ne zna. Škola navodi dostavu zapisnika, rešenja o imenovanju, skeniranih diploma i licenci, kadrovske evidencije i pravilnika. Posebno navodi nestručnu zastupljenost: matematika 0,88 od 5,33 sistematizovana radna mesta, tehnika i tehnologija 0,50 od 3,90, fizičko i zdravstveno vaspitanje 1,00 od 3,50 (nema master, zamena do 60 dana), defektolog 0,50 sa osnovnim studijama i upisanim masterom. Četiri nastavnika su prema aktu održala čas za licencu u prethodna dva meseca. Pregledane obe strane odgovora. Primljeno 21 Gmail priloga i dodatne Drive veze; pojedinačna dokumenta, potpunost i eventualni zakonski izuzeci još nisu pregledani. Navodi škole nisu nezavisno potvrđeni.",
+      "summary": "Akt 841 od 21.12.2026. odgovara na zahtev 820 od 09.12.2026. Navodi devet članova školskog odbora i njihova obrazovanja; opisuje tajno glasanje na nastavničkom veću i javno glasanje na savetu roditelja, a način izbora predstavnika lokalne samouprave škola kaže da ne zna. Škola navodi dostavu zapisnika, rešenja o imenovanju, skeniranih diploma i licenci, kadrovske evidencije i pravilnika. Posebno navodi nestručnu zastupljenost: matematika 0,88 od 5,33 sistematizovana radna mesta, tehnika i tehnologija 0,50 od 3,90, fizičko i zdravstveno vaspitanje 1,00 od 3,50 (nema master, zamena do 60 dana), defektolog 0,50 sa osnovnim studijama i upisanim masterom. Četiri nastavnika su prema aktu održala čas za licencu u prethodna dva meseca. Pregledane obe strane odgovora. Primljeno 21 Gmail priloga i dodatne Drive veze; pojedinačna dokumenta se sukcesivno pregledaju; potpunost i eventualni zakonski izuzeci još nisu utvrđeni. Navodi škole nisu nezavisno potvrđeni.\nDopuna: Pregledano rešenje Skupštine opštine Lajkovac 06-159/24-II od 29.11.2024. (1/1): devet članova, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, mandat četiri godine. Ne potvrđuje kasnije izmene ili obrazovanje članova.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-21T12:08:26.054Z",
-      "published_at": "2026-12-21T12:08:26.054Z",
+      "reviewed_at": "2026-12-21T20:04:43.342Z",
+      "published_at": "2026-12-21T20:04:43.342Z",
       "documents": [
         {
           "id": "IZV-07134231-841-20261221",
@@ -19979,6 +19979,15 @@
           "content_kind": "izvod",
           "sha256": "d3c14de51aebec00f4f6184cceb6ec4be50f4bca06ec901f954f1806150d895f",
           "size_bytes": 1680
+        },
+        {
+          "id": "IZV-07134231-06-159-24-izvod",
+          "title": "Anonimizovani izvod — Rešenje 06-159/24-II o imenovanju odbora (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07134231-06-159-24-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4deba87c9e0484de534d75a4e362a7cdbf1b167474f612871feff04ee032793a",
+          "size_bytes": 591
         }
       ]
     },
@@ -20077,11 +20086,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 1185 — delimičan odgovor o odboru i zaposlenima",
-      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.\nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Preostale fascikle tada nisu bile u celini pregledane. Dopuna: Folder 3, pregledane strane 1–2 od 10. Sednica Nastavničkog veća 30.03.2026, prisutan 21 od 27 članova; predlog predstavnika zaposlenih na dnevnom redu, ishod još nije pregledan. Usvojeni programi ekskurzija I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; realizacija nije potvrđena.\nDopuna: Folder 5-2, strane 1–2 od 22. Ugovor 748/2 od 31.08.2026. navodi nastavnika razredne nastave, master učitelja, angažovanje bez konkursa na određeno od 01.09.2026. sa 100% norme, najkasnije do 31. avgusta tekuće školske godine. Osnovica 8.328,86 RSD, koeficijent 19,10. Stvarni obračun/isplata i zakonitost angažovanja nisu potvrđeni. Preostalih 20 strana nije pregledano.\nDopuna: Folder 4, pregled svih šest strana spiska na dan 14.12.2026: 35 numerisanih redova sa podacima o radnom mestu, predmetu, odnosu i obrazovanju; pojedini redovi imaju više stavki. Za jednu stavku koja obuhvata matematiku i tehniku i tehnologiju navedeno je srednje stručno obrazovanje (elektrotehnička škola). Ovo nije nezavisna potvrda nestručnosti, autentičnosti diploma ili zakonitosti angažovanja.",
+      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.\nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Preostale fascikle tada nisu bile u celini pregledane. Dopuna: Folder 3, pregledane strane 1–2 od 10. Sednica Nastavničkog veća 30.03.2026, prisutan 21 od 27 članova; predlog predstavnika zaposlenih na dnevnom redu, ishod je naknadno pregledan. Usvojeni programi ekskurzija I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; realizacija nije potvrđena.\nDopuna: Folder 5-2, strane 1–2 od 22. Ugovor 748/2 od 31.08.2026. navodi nastavnika razredne nastave, master učitelja, angažovanje bez konkursa na određeno od 01.09.2026. sa 100% norme, najkasnije do 31. avgusta tekuće školske godine. Osnovica 8.328,86 RSD, koeficijent 19,10. Stvarni obračun/isplata i zakonitost angažovanja nisu potvrđeni. Preostalih 20 strana nije pregledano.\nDopuna: Folder 4, pregled svih šest strana spiska na dan 14.12.2026: 35 numerisanih redova sa podacima o radnom mestu, predmetu, odnosu i obrazovanju; pojedini redovi imaju više stavki. Za jednu stavku koja obuhvata matematiku i tehniku i tehnologiju navedeno je srednje stručno obrazovanje (elektrotehnička škola). Ovo nije nezavisna potvrda nestručnosti, autentičnosti diploma ili zakonitosti angažovanja.\nDopuna: Dodatno pregledane strane 3–4/10 Foldera 3: tajno glasanje za predstavnike zaposlenih, četiri kandidata sa 20, 19, 19 i 4 glasa; usvojen predlog prva tri. Razmotren aneks godišnjeg plana o ekskurzijama i izbor udžbenika IV/VIII na četiri godine. Glasački listići i strane 5–10 još nisu pregledani.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-21T18:13:13.000Z",
-      "published_at": "2026-12-21T18:13:13.000Z",
+      "reviewed_at": "2026-12-21T20:04:43.342Z",
+      "published_at": "2026-12-21T20:04:43.342Z",
       "documents": [
         {
           "id": "IZV-08057079-1185-20261221",
@@ -20127,6 +20136,15 @@
           "content_kind": "izvod",
           "sha256": "605e5019ae0dc94060cc9637b139c18fbcafffee14e9f2932b70927c4125a8f4",
           "size_bytes": 953
+        },
+        {
+          "id": "IZV-08057079-folder3-str3-4-izvod",
+          "title": "Anonimizovani izvod — Zapisnik NV 5-2025/26 — ishod glasanja, strane 3–4/10",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08057079-folder3-str3-4-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "cfd20588611bc83bc8ae3584a6037ec3ef5b7a9f921d85f4df0c0e836741eae4",
+          "size_bytes": 971
         }
       ]
     },
@@ -20390,11 +20408,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava podataka o zaposlenima i školskom odboru",
-      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. Ostala rešenja i obrazovne isprave nisu u celini provereni.\nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.",
+      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. Ostala rešenja i obrazovne isprave nisu u celini provereni.\nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nDopuna: Pregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-21T19:09:05.837Z",
-      "published_at": "2026-12-21T18:13:13.000Z",
+      "reviewed_at": "2026-12-21T20:04:43.342Z",
+      "published_at": "2026-12-21T20:04:43.342Z",
       "documents": [
         {
           "id": "IZV-07174608-kadrovska-tabela-20261221",
@@ -20440,6 +20458,15 @@
           "content_kind": "izvod",
           "sha256": "1a900f4b5c45c9f91fadc51329e0ba6a5274ee67385a787681024d865dd16131",
           "size_bytes": 644
+        },
+        {
+          "id": "IZV-07174608-imenovanje-20240214-izvod",
+          "title": "Anonimizovani izvod — Rešenje o imenovanju 14.02.2024. (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07174608-imenovanje-20240214-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1eaf689f717011db42f6ea81de2842f1e39265f8e33fea69c6eb3bfe17f1d0bb",
+          "size_bytes": 704
         }
       ]
     },
@@ -20799,6 +20826,71 @@
       "reviewed_at": "2026-12-21T18:02:53.000Z",
       "published_at": "2026-12-21T18:02:53.000Z",
       "documents": []
+    },
+    {
+      "id": "ODG-08055211-obavestenje-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08055211",
+        "name": "OŠ „Veljko Vlahović“",
+        "place": "Novi Sad",
+        "maticni_broj": "08055211"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka, neposrednom uvidu i mogućim troškovima",
+      "summary": "Škola je 21.12.2026. dostavila obaveštenje o naknadnom roku, uz navod da je zahtev primljen 14.12.2026. Obrazlaže obim arhivske i kadrovske dokumentacije, zaštitu podataka i mali administrativni kapacitet. Nudi besplatan neposredni uvid, koji nije uslov za dalje postupanje. Navodi 30 RSD po strani skeniranja i najavljuje poseban obračun i depozit, bez konkretnog iznosa. U izvorniku je krajnji datum doslovno 25.01.2026, iako je prijem naveden 14.12.2026. Čak i 25.01.2027. bilo bi 42 dana posle navedenog prijema; nameravani datum nije potvrđen. Moguća je ranija sukcesivna dostava. Pregledane sve tri strane; tražene isprave nisu dostavljene ovim obaveštenjem. Zakonitost roka i naknade nije utvrđena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T20:04:43.342Z",
+      "published_at": "2026-12-21T20:04:43.342Z",
+      "documents": [
+        {
+          "id": "IZV-08055211-obavestenje-20261221-izvod",
+          "title": "Anonimizovani izvod — Obaveštenje o produženju roka, neposrednom uvidu i mogućim troškovima (3/3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08055211-obavestenje-20261221-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "b6da5e260cabad625b78e7ec10b326349e27c37e09d240171a2f1440913dac74",
+          "size_bytes": 1274
+        }
+      ]
+    },
+    {
+      "id": "ODG-07191260-324-1-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07191260",
+        "name": "OŠ „Jovan Dučić“",
+        "place": "Dedevci",
+        "maticni_broj": "07191260"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 324/1 — obaveštenje o sukcesivnoj dostavi",
+      "summary": "Akt 324/1 od 21.12.2026. po zahtevu 310/1 od 10.12.2026. Škola najavljuje sukcesivnu dostavu u više poruka. Navodi da poseduje obrazovne isprave predstavnika zaposlenih, a ne i tražene podatke/dokaze predstavnika roditelja i lokalne samouprave. Upućuje na godišnji plan 2026/27 i pravilnik 387 od 23.08.2018. sa izmenom 346/2 od 11.09.2023. Nudi uvid 8–13 časova, uz doslovni datum 18.01.2026, koji prethodi zahtevu; 18.01.2027. jeste ponedeljak, ali datum nije potvrđen. Navodi da pravo na elektronske kopije nije isključeno. Pregledan osnovni akt (3/3); potpunost ostalih priloga, autentičnost isprava i zakonitost nisu utvrđeni.\nDopuna: Pregledan dokument o sastavu odbora (5/5): zapisnici NV 75/2 od 20.02.2023. i SR 86/2 od 27.02.2023, rešenje 02-35/2023-I od 23.05.2023. (devet članova na četiri godine) i zapisnik 240/1 od 26.06.2023. (osam prisutnih; jednoglasni izbor predsednice iz zaposlenih i potpredsednice iz lokalne samouprave). Ne potvrđuje kasnije izmene sastava.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T20:04:43.342Z",
+      "published_at": "2026-12-21T20:04:43.342Z",
+      "documents": [
+        {
+          "id": "IZV-07191260-324-1-izvod",
+          "title": "Anonimizovani izvod — Akt 324/1 — obaveštenje o sukcesivnoj dostavi (3/3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07191260-324-1-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "11957eefa7c9a2e3927bcf4aefde31f543fc95d332b51ec284916383b54167c5",
+          "size_bytes": 1004
+        },
+        {
+          "id": "IZV-07191260-odbor-2023-izvod",
+          "title": "Anonimizovani izvod — Sastav i imenovanje odbora — zapisnici i rešenje (5/5)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07191260-odbor-2023-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fafb86e9096bbbacedeac21fb3f49da4372b5c0a22710d74047766b9b4107376",
+          "size_bytes": 1254
+        }
+      ]
     }
   ]
 }
