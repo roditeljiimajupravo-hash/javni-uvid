@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:14:32.243Z",
+  "updated_at": "2026-12-21T07:19:05.836Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -19207,11 +19207,11 @@
         "maticni_broj": "08024863"
       },
       "topic": "Školski odbori i zaposleni",
-      "title": "Obaveštenje o nemogućnosti postupanja u roku od 15 dana — prilog nije dostupan",
-      "summary": "Škola u službenoj poruci od 21.12.2026, u niti zahteva 01-4633/2026, navodi da u prilogu dostavlja obaveštenje o razlozima zbog kojih nije u mogućnosti da postupi po zahtevu u roku od 15 dana. U primljenoj poruci nije utvrđen dostupan prilog. Razlozi, eventualni novi rok i sadržina obaveštenja nisu potvrđeni. Ova poruka ne predstavlja dostavu traženih dokumenata i ne povećava broj škola sa sadržinskim odgovorom na kampanju.",
+      "title": "Akt 01-4734/2026 — obaveštenje o produženju roka",
+      "summary": "Škola je 21.12.2026. prvo poslala obaveštenje bez dostupnog priloga, a potom istog dana dostavila akt 01-4734/2026 od 21.12.2026. po zahtevu 01-4633/2026 od 12.12.2026. Škola se poziva na član 16 stav 4 Zakona o slobodnom pristupu informacijama od javnog značaja; kao razloge navodi više od 80 zaposlenih, potrebu zaštite podataka o ličnosti, predstojeće praznike i povećan obim posla. Najavljuje postupanje u roku od 40 dana od prijema zahteva; konkretan kalendarski datum nije naveden. Pregledana cela strana akta. Navodi škole i pravovremenost produženja nisu nezavisno potvrđeni. Tražena dokumentacija nije dostavljena ovim obaveštenjem; javni izvod u pripremi. Ne povećava broj škola sa sadržinskim odgovorom na kampanju.",
       "received_on": "2026-12-21",
       "status": "primljeno",
-      "reviewed_at": "2026-12-21T07:14:32.243Z",
+      "reviewed_at": "2026-12-21T07:19:05.836Z",
       "published_at": "2026-12-21T07:14:32.243Z",
       "documents": []
     }
