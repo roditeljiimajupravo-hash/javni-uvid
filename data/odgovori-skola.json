@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:02:28.741Z",
+  "updated_at": "2026-12-21T17:01:23.688Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 801,
-      "confirmed_responses": 29,
+      "confirmed_responses": 30,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -20606,6 +20606,34 @@
           "content_kind": "izvod",
           "sha256": "97543d9f94f572a68a6f4496f1f8febfa7526b3db5b06a352c222a7a84c87dd9",
           "size_bytes": 1004
+        }
+      ]
+    },
+    {
+      "id": "ODG-07029764-1947-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07029764",
+        "name": "OŠ „Duško Radović“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07029764"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1947 — delimični podaci o odboru i zaposlenima, ponuđen uvid",
+      "summary": "Akt 1947 od 18.12.2026, primljen 21.12, po zahtevu 1899 zavedenom 14.12. Navodi devet članova odbora (tri iz svake grupe), imenovanje 13.09.2023. i tri zamene 2024. Za tri člana iz reda zaposlenih navodi NOKS 7.1; za šest predstavnika roditelja i lokalne samouprave nema podatke ni dokaze o obrazovanju. Dostavljena tabela radnih mesta i obrazovanja sa 78 numerisanih redova (ponovljeno ime; nije broj jedinstvenih lica). Škola navodi da čuva ugovore, overene kopije diploma i dokaze o licencama ili mentorstvu u papiru, da nema rešenja o priznavanju stranih isprava jer nije bilo potrebe, niti prepisku ili potvrde o proveri verodostojnosti isprava, i da nije pokretala takve postupke. Navodi da nema adekvatnu opremu ni posebno obučena lica. Nudi neposredni uvid 28–29.12.2026. od 9 do 10 časova uz naknadni obračun nužnih troškova bez navedenog iznosa. Pregledan akt 9/9; diplome, licence, ugovori i zasebna rešenja nisu dostavljeni uz akt. Potpunost, autentičnost isprava i pravna opravdanost nisu potvrđeni.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T17:01:23.688Z",
+      "published_at": "2026-12-21T17:01:23.688Z",
+      "documents": [
+        {
+          "id": "IZV-07029764-1947-20261221",
+          "title": "Anonimizovani izvod — akt 1947 (9/9)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07029764-1947-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "2aa3b96ec32a829bb1c981cf8534055f5d4980e9b3cf1f775948daa16b498b4f",
+          "size_bytes": 1875
         }
       ]
     }
