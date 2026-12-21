@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:07:34.607Z",
+  "updated_at": "2026-12-21T12:08:41.501Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 801,
-      "confirmed_responses": 21,
+      "confirmed_responses": 22,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -19860,6 +19860,174 @@
       "reviewed_at": "2026-12-21T11:07:34.607Z",
       "published_at": "2026-12-21T11:07:34.607Z",
       "documents": []
+    },
+    {
+      "id": "ODG-560bfc7cd3887b76a569",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07115962",
+        "name": "OŠ „Đura Jakšić“",
+        "place": "Paraćin",
+        "maticni_broj": "07115962"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1108 — produženje roka i poziv na neposredni uvid",
+      "summary": "Akt 1108 od 21.12.2026. odnosi se na zahtev o školskom odboru i zaposlenima primljen i zaveden 15.12.2026. pod 1098. Škola navodi obim dokumentacije, proveru evidencija i zaštitu podataka, određuje naknadni rok do 23.01.2027, odnosno do 25.01.2027. kao prvog narednog radnog dana. Poziva na neposredan uvid 30.12.2026. od 9 do 12 časova radi preciziranja kopija. Navodi cene 3 RSD/A4 i 6 RSD/A3, obračun skeniranja prema troškovniku i depozit od 50% ako troškovi pređu 500 RSD; konkretan iznos nije obračunat. Pregledane sve tri strane; tražena dokumentacija nije dostavljena. Opravdanost roka i troškova nije nezavisno utvrđena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T12:08:26.054Z",
+      "published_at": "2026-12-21T12:08:26.054Z",
+      "documents": [
+        {
+          "id": "IZV-07115962-1108-20261221",
+          "title": "Anonimizovani izvod — Akt 1108 — produženje roka i poziv na neposredni uvid (3/3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07115962-1108-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "63747de1208feec750c3b6719fc1cd4107572f409844372fd127e4f73c9be400",
+          "size_bytes": 1131
+        }
+      ]
+    },
+    {
+      "id": "ODG-4af028cd59dae10fda34",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07161581",
+        "name": "OŠ „Sveti vladika Nikolaj“",
+        "place": "Bradarac",
+        "maticni_broj": "07161581"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1524-01/26 — produženje roka do 25.01.2027.",
+      "summary": "Akt 1524-01/26 od 21.12.2026. navodi zahtev zaveden 15.12.2026. pod 1499-01/26. Škola obrazlaže da su dokumenti u papirnim registratorima, dosijeima i arhivi, da su potrebni izdvajanje, zaštita podataka, fotokopiranje, skeniranje i tehnička priprema, kao i da je primila druge zahteve. Određuje rok do 40 dana od prijema, najkasnije 25.01.2027; posebno obaveštenje o troškovima tek najavljuje. Pregledana cela strana; traženi podaci nisu dostavljeni, a opravdanost roka i troškova nije nezavisno potvrđena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T12:08:26.054Z",
+      "published_at": "2026-12-21T12:08:26.054Z",
+      "documents": [
+        {
+          "id": "IZV-07161581-1524-01-26-20261221",
+          "title": "Anonimizovani izvod — Akt 1524-01/26 — produženje roka do 25.01.2027. (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07161581-1524-01-26-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "54cf570475416d4a0a3c500a4ded3788cdcd6a3e2f353329dea752158fbf0c6b",
+          "size_bytes": 867
+        }
+      ]
+    },
+    {
+      "id": "ODG-245842e3ec07af1627b3",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07134231",
+        "name": "OŠ „Mile Dubljević“",
+        "place": "Lajkovac (Varoš)",
+        "maticni_broj": "07134231"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 841 — sastav školskog odbora i navodi o nestručno zastupljenoj nastavi",
+      "summary": "Akt 841 od 21.12.2026. odgovara na zahtev 820 od 09.12.2026. Navodi devet članova školskog odbora i njihova obrazovanja; opisuje tajno glasanje na nastavničkom veću i javno glasanje na savetu roditelja, a način izbora predstavnika lokalne samouprave škola kaže da ne zna. Škola navodi dostavu zapisnika, rešenja o imenovanju, skeniranih diploma i licenci, kadrovske evidencije i pravilnika. Posebno navodi nestručnu zastupljenost: matematika 0,88 od 5,33 sistematizovana radna mesta, tehnika i tehnologija 0,50 od 3,90, fizičko i zdravstveno vaspitanje 1,00 od 3,50 (nema master, zamena do 60 dana), defektolog 0,50 sa osnovnim studijama i upisanim masterom. Četiri nastavnika su prema aktu održala čas za licencu u prethodna dva meseca. Pregledane obe strane odgovora. Primljeno 21 Gmail priloga i dodatne Drive veze; pojedinačna dokumenta, potpunost i eventualni zakonski izuzeci još nisu pregledani. Navodi škole nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T12:08:26.054Z",
+      "published_at": "2026-12-21T12:08:26.054Z",
+      "documents": [
+        {
+          "id": "IZV-07134231-841-20261221",
+          "title": "Anonimizovani izvod — Akt 841 — sastav školskog odbora i navodi o nestručno zastupljenoj nastavi (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07134231-841-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d3c14de51aebec00f4f6184cceb6ec4be50f4bca06ec901f954f1806150d895f",
+          "size_bytes": 1680
+        }
+      ]
+    },
+    {
+      "id": "ODG-949b4c06277f36682d9b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07151292",
+        "name": "Prva kragujevačka gimnazija",
+        "place": "Kragujevac",
+        "maticni_broj": "07151292"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 02-2661 — naknadni rok, JISP i diplome članova odbora",
+      "summary": "Akt 02-2661 od 21.12.2026. navodi da je mejl pročitan 15.12, zahtev zaveden 16.12. pod 02-2615. Škola upućuje na ranije ponuđeni uvid i navodi da redovno ažurira JISP, uključujući ugovore, rešenja, diplome i potvrde o stručnom ispitu zaposlenih. Navodi da imenovanje školskog odbora vrši skupština lokalne zajednice i da diplome članova odbora, uključujući roditelje, nisu u nadležnosti škole. Zbog obima materijala i potrebe prikupljanja, pregleda i skeniranja najavljuje 40 dana od prijema, a kao krajnji datum navodi 18.01.2027. Pregledane tri strane, uključujući prepis tačaka zahteva. Datum roka prenet je kako je naveden, bez nezavisnog utvrđivanja; traženi dokumenti nisu dostavljeni.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T12:08:26.054Z",
+      "published_at": "2026-12-21T12:08:26.054Z",
+      "documents": [
+        {
+          "id": "IZV-07151292-02-2661-20261221",
+          "title": "Anonimizovani izvod — Akt 02-2661 — naknadni rok, JISP i diplome članova odbora (3/3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07151292-02-2661-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f50b432af2274e9bdfacc40d3ab57bae198b53e1c7c9bb68661d437b020f5ede",
+          "size_bytes": 1168
+        }
+      ]
+    },
+    {
+      "id": "ODG-fa99a3b8ea01bcf28e58",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07160631",
+        "name": "Poljoprivredna škola sa domom učenika „Sonja Marinković“",
+        "place": "Požarevac",
+        "maticni_broj": "07160631"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 4474 — naknadni rok od 40 dana",
+      "summary": "Akt 4474 od 18.12.2026, dostavljen 21.12.2026, navodi elektronski prijem i zavođenje zahteva 15.12.2026. pod brojem 4410. Škola obrazlaže obim papirne dokumentacije, izdvajanje, proveru, zaštitu podataka, skeniranje i tehničku pripremu. Poziva se na član 16 stav 4 i određuje rok od 40 dana od prijema, bez pojedinačnog kalendarskog datuma u aktu. Pregledana cela strana. Traženi podaci nisu dostavljeni, a opravdanost produženja nije nezavisno potvrđena. Isti akt primljen je i na drugom sandučetu; obrađen jednom.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T12:08:26.054Z",
+      "published_at": "2026-12-21T12:08:26.054Z",
+      "documents": [
+        {
+          "id": "IZV-07160631-4474-20261221",
+          "title": "Anonimizovani izvod — Akt 4474 — naknadni rok od 40 dana (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07160631-4474-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8e9f5bca2d3fbbd26048ced6806d19bd78b41da7872154b620aba79de46e924b",
+          "size_bytes": 789
+        }
+      ]
+    },
+    {
+      "id": "ODG-030bde8aa8a241b72bf2",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17686518",
+        "name": "Medicinska škola „Dva heroja“",
+        "place": "Novi Pazar",
+        "maticni_broj": "17686518"
+      },
+      "topic": "Dokumentacija o savetodavnim uslugama",
+      "title": "Akt 4671 — obračun troškova 1.140 RSD i zahtev za depozit",
+      "summary": "Akt 4671 od 21.12.2026. odnosi se na raniji zahtev o ugovoru 2019 od 26.06.2026, dostavljen 09.12. i zaveden 10.12. pod 4587, ne na kampanju o kvalifikacijama. Škola obračunava 38 strana po 30 RSD, ukupno 1.140 RSD, i traži depozit od 50% (570 RSD po obračunu). Traži dokaz o uplati u roku od pet dana od prijema, uz navod da će u suprotnom smatrati da je podnosilac odustao. Nudi neposredan uvid 25.12.2026. od 9 do 10 časova. Pregledane obe strane; tražena ugovorna i finansijska dokumentacija ovim aktom nije dostavljena. Obračun i zakonitost zahteva za uplatu nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T12:08:26.054Z",
+      "published_at": "2026-12-21T12:08:26.054Z",
+      "documents": [
+        {
+          "id": "IZV-17686518-4671-20261221",
+          "title": "Anonimizovani izvod — Akt 4671 — obračun troškova 1.140 RSD i zahtev za depozit (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/17686518-4671-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d348c022146cbd9602fe5f24453efd96a860371bbb5acaf5defe00783aad7783",
+          "size_bytes": 914
+        }
+      ]
     }
   ]
 }
