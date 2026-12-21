@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T10:48:04.027Z",
+  "updated_at": "2026-12-21T11:07:34.607Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,8 +8,8 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 800,
-      "confirmed_responses": 19,
+      "confirmed_sent": 801,
+      "confirmed_responses": 21,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -19620,6 +19620,246 @@
       "documents": [],
       "reviewed_at": "2026-12-21T10:04:29.736Z",
       "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-f82a28c3e549f92a06da",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07104324",
+        "name": "Stručna škola „Sveti Sava“",
+        "place": "Bujanovac",
+        "maticni_broj": "07104324"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1402 — produženje roka i depozit 18.150 RSD",
+      "summary": "Akt 1402 od 21.12.2026, za zahtev 1350 od 09.12.2026. Škola navodi 70 zaposlenih, devet članova odbora, oko 1.100 papirnih strana i jednog sekretara. Najavljuje rok do 19.01.2027. Obračunava fotokopiranje za anonimizaciju 3.300 RSD i skeniranje 33.000 RSD, ukupno 36.300 RSD, uz depozit 18.150 RSD. Nudi besplatan neposredan uvid i traži statut ili izvod iz APR-a ako se traži oslobođenje kao udruženje za zaštitu ljudskih prava. Traženi podaci nisu dostavljeni ovim aktom. Obračun i pravni osnov nisu nezavisno ocenjeni.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": [
+        {
+          "id": "IZV-07104324-1402-20261221",
+          "title": "Anonimizovani izvod — Obaveštenje 1402 — produženje roka i depozit 18.150 RSD (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07104324-1402-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3920390dc8a81193385216db970613a19ec7429556adda08feebd07931c55195",
+          "size_bytes": 997
+        }
+      ]
+    },
+    {
+      "id": "ODG-1f34e594c82e6e2afc65",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08006369",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Pančevo",
+        "maticni_broj": "08006369"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1137 — naknadni rok i nedostupan JISP",
+      "summary": "Akt 1137 od 21.12.2026, za zahtev primljen 13.12. i zaveden 14.12. pod 1117. Škola navodi obim kadrovske dokumentacije, zaštitu podataka i da više od nedelju dana nema pristup Jedinstvenom informacionom sistemu prosvete (JISP), u kojem je, po navodu škole, značajan deo dokumentacije o obrazovanju zaposlenih, uključujući diplome i licence. Najavljuje rok do 22.01.2027. Ovim aktom tražena dokumentacija nije dostavljena; stanje JISP-a nije nezavisno potvrđeno.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": [
+        {
+          "id": "IZV-08006369-1137-20261221",
+          "title": "Anonimizovani izvod — Obaveštenje 1137 — naknadni rok i nedostupan JISP (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08006369-1137-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "77edb3fb2daeb2399f66ccd7d427a4d42f13b579a87cfef29ae7be7752893c0b",
+          "size_bytes": 725
+        }
+      ]
+    },
+    {
+      "id": "ODG-7a492dfbff540e11a0bb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08970343",
+        "name": "Gimnazija i stručna škola „Dositej Obradović“",
+        "place": "Novi Kneževac",
+        "maticni_broj": "08970343"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 36/9-2026 — 252 strane i depozit 3.780 RSD",
+      "summary": "Akt 36/9-2026 od 21.12.2026. navodi elektronski prijem 11.12. u 22:21 i zavođenje 14.12. pod 36/8-2026. Škola navodi da dokumente o odboru i zaposlenima ima u papirnom obliku: 252 strane (5 rešenja o imenovanju, 1 akt o izboru predsednika, 73 diplome, 4 rešenja o priznavanju stranih isprava, 23 licence, 146 ugovora o radu — broj strana). Traži 7.560 RSD za skeniranje, depozit 3.780 RSD u roku od osam dana od prijema obaveštenja, nudi neposredni uvid 28.12.2026. u 10 časova. Najavljuje dostavu do 19.01.2027. nakon uplate ili utvrđenog osnova oslobođenja. Navodi da će bez uplate i dokaza smatrati da je podnosilac odustao. Pravni osnov i obračun nisu nezavisno ocenjeni.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": [
+        {
+          "id": "IZV-08970343-36-9-2026-20261221",
+          "title": "Anonimizovani izvod — Akt 36/9-2026 — 252 strane i depozit 3.780 RSD (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08970343-36-9-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7dd4d61330f81ea9b847605a2f026a7cc59162c05e73446b42e19a6f2d2eec1e",
+          "size_bytes": 1077
+        }
+      ]
+    },
+    {
+      "id": "ODG-499eae849d93afa6dac4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07115946",
+        "name": "OŠ „Radoje Domanović“",
+        "place": "Paraćin",
+        "maticni_broj": "07115946"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1128 — naknadni rok do 25.01.2027. i poziv na uvid",
+      "summary": "Akt 1128 od 18.12.2026, dostavljen 21.12. Škola navodi prijem 14.12. u 22:43 i zavođenje 15.12. pod 1121. Zbog obima dokumentacije i zaštite podataka najavljuje 24.01.2027, odnosno 25.01.2027. kao prvi naredni radni dan. Nudi besplatan uvid 29.12.2026. od 9 do 12 časova. Navodi tarife 3 RSD za A4 i 6 RSD za A3, troškove digitalizacije prema troškovniku, i depozit 50% ako zbir premaši 500 RSD. Nije dostavila konkretan obračun niti tražene podatke. Računanje roka i osnov naknade nisu ocenjeni.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": [
+        {
+          "id": "IZV-07115946-1128-20261221",
+          "title": "Anonimizovani izvod — Obaveštenje 1128 — naknadni rok do 25.01.2027. i poziv na uvid (3/3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07115946-1128-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "eddc7d993d563ae2c3848e99d782a4198a8b42cd66e0dfc9c2ea00ca87ca1861",
+          "size_bytes": 877
+        }
+      ]
+    },
+    {
+      "id": "ODG-6789d377383392e5370c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09015051",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Lepina",
+        "maticni_broj": "09015051"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 626 — tri rešenja o školskom odboru i najava dodatnog roka",
+      "summary": "Akt 626 od 21.12.2026. za zahtev 610 od 11.12. Škola dostavlja rešenja privremenog organa opštine Lipljan 020-75 od 24.01.2023, 020-145 od 05.02.2026. i 020-1731 od 04.12.2026. Prvo imenuje devet članova (po tri iz lokalne samouprave, roditelja i zaposlenih), drugo imenuje novog člana iz reda roditelja, treće razrešava i imenuje predstavnika lokalne samouprave. Škola navodi istek mandata 24.01.2027, da nema dokaze obrazovanja članova iz reda roditelja i lokalne samouprave, a ima za zaposlene članove. Zbog višesatnih isključenja električne energije i obima posla traži do 40 dana od dostavljanja zahteva. Dostava je delimična; obrazovne isprave nisu pregledane.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": [
+        {
+          "id": "IZV-09015051-626-20261221",
+          "title": "Anonimizovani izvod — Akt 626 — tri rešenja o školskom odboru i najava dodatnog roka (8/8)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/09015051-626-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d3a587e326ce8a96058e849f6d754e0be178389c2b55a6eea887da3eeeadd1d5",
+          "size_bytes": 1330
+        }
+      ]
+    },
+    {
+      "id": "ODG-583236f3551c1c1e9a07",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08123934",
+        "name": "Poljoprivredno-tehnički srednjoškolski centar „Besedeš Jožef“",
+        "place": "Kanjiža",
+        "maticni_broj": "08123934"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Odgovor 9/2026-26/2 — sastav odbora i dokumentacija zaposlenih",
+      "summary": "U odgovoru od 21.12.2026. škola navodi da je zahtev 9/2026-26/2 elektronski primljen 09.12. Navodi devet članova odbora u tri grupe po tri i da ne poseduje podatke o obrazovanju članova iz reda roditelja i lokalne samouprave. Dostavlja sedam priloga i veze ka dokazima o obrazovanju zaposlenih i sistematizaciji. Pregledano dvojezično rešenje SO Kanjiža 004184421 2026 od 01.10.2026. o razrešenju dva i imenovanju dva predstavnika roditelja do isteka mandata odbora imenovanog 28.11.2024. Preostalih šest priloga i povezani dokumenti još nisu sadržinski pregledani. Dostava je delimično pregledana, bez zaključka o potpunosti ili kvalifikacijama.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": [
+        {
+          "id": "IZV-08123934-004184421-2026-20261221",
+          "title": "Anonimizovani izvod — Odgovor 9/2026-26/2 — sastav odbora i dokumentacija zaposlenih (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08123934-004184421-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "23bcaed3f2f748da2c7a29eb91ac98affaa593de6f43cd9af41f6a08589a0a90",
+          "size_bytes": 781
+        }
+      ]
+    },
+    {
+      "id": "ODG-2013c7e78cad749daab4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07506597",
+        "name": "Gimnazija u Obrenovcu",
+        "place": "Obrenovac",
+        "maticni_broj": "07506597"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Zahtev za naknadni rok — nedostupna arhiva",
+      "summary": "U poruci od 18.12.2026, ponovo prosleđenoj 21.12, škola navodi da je zahtev zaveden 14.12. pod 864. Navodi da je sanitarna inspekcija 04.11.2026. zatvorila zgradu, da radovi na krovu traju i da nema pristup arhivi i tekućoj dokumentaciji. Traži odlaganje do 40 dana i najavljuje odgovor do 22.01.2027. Navodi o stanju zgrade nisu nezavisno potvrđeni. Traženi podaci nisu dostavljeni.",
+      "received_on": "2026-12-18",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9d91d921491b12003ca7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17806343",
+        "name": "OŠ „Dragan Lukić“",
+        "place": "Novi Beograd",
+        "maticni_broj": "17806343"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Molba za odlaganje postupanja",
+      "summary": "Škola je 21.12.2026. mejlom zatražila odlaganje postupanja po zahtevu o školskom odboru i zaposlenima, navodeći oznaku zahteva. Nije navela konkretan naknadni rok, obrazloženje ni delovodni broj; dokumentacija nije dostavljena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-f5651783ef7965d7904a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07109946",
+        "name": "OŠ „Knezova Raškovića“",
+        "place": "Božetići",
+        "maticni_broj": "07109946"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Najavljena dostava dokumentacije — zahtev 1048",
+      "summary": "Škola je 21.12.2026. potvrdila da je zahtev zaveden 11.12. pod brojem 1048 i dostavila tri priloga i tri veze ka dokumentima, uključujući akte o školskom odboru, odluke i pravilnik o sistematizaciji. Sadržaj dokumenata i potpunost odgovora još nisu pregledani; privatne veze nisu objavljene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d6d1b719591ab2a6ca73",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08012172",
+        "name": "OŠ „Žarko Zrenjanin“",
+        "place": "Skorenovac",
+        "maticni_broj": "08012172"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Naknadna dostava dokumentacije o obrazovanju zaposlenih",
+      "summary": "Škola je 21.12.2026. navela da dostavlja traženu dokumentaciju o obrazovanju zaposlenih. Poruka sadrži pet priloga, uključujući spisak zaposlenih i četiri PDF dokumenta. Sadržinski pregled i privatno arhiviranje ove grupe nisu završeni. Dostava se nadovezuje na raniji odgovor o školskom odboru; potpunost nije utvrđena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T11:07:34.607Z",
+      "published_at": "2026-12-21T11:07:34.607Z",
+      "documents": []
     }
   ]
 }
