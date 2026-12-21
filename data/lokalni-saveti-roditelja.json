@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-20T08:31:56Z",
+  "updated_at": "2026-12-21T08:33:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -68,12 +68,20 @@
       "sent_at": "2026-12-09T17:26:57.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80241.html",
       "id": "jls:80241",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Mali Iđoš — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/mali-idjos-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Akt 037-22/2026-03 od 10.12, dostavljen 21.12. Rešenja i predlozi dostavljeni; odgovor za konstitutivne sednice navodi zapisnike jedne škole, ne nužno lokalnog saveta. Navodi izostanak sednica i zahteva za sazivanje; nema izveštaja, inicijativa ni javnih obaveštenja. Potpunost priloga u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80438",
@@ -648,12 +656,20 @@
       "sent_at": "2026-12-09T17:28:52.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80136.html",
       "id": "jls:80136",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Žabalj — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/zabalj-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Akt 037-67/2026-I od 21.12. Rešenja za sve tri godine; savet nije održavao sednice, nema konstitutivnih zapisnika, poslovnika, planova ni izveštaja. Dva RAR priloga nisu pregledana.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80390",
@@ -2860,12 +2876,20 @@
       "sent_at": "2026-12-09T17:37:05.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-79057.html",
       "id": "jls:79057",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Vranje — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/vranje-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Dopis 11.12, obaveštenje 14.12, ponovljena dostava 21.12. Rešenja i zapisnici konstitutivnih sednica 04.11.2024 i 04.11.2025; za 2026/27 konstitutivna sednica zakazana prema dopisu. Ostalu dokumentaciju o radu organ ne poseduje; to ne dokazuje izostanak sednica. Potpunost u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90034",
