@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:58:13.000Z",
+  "updated_at": "2026-12-21T06:06:28.416Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -19130,6 +19130,34 @@
           "content_kind": "izvod",
           "sha256": "e3c8bf2f6b3efa96d3954e9b5bac6f253849931e25365676d8c292e42c620a64",
           "size_bytes": 496
+        }
+      ]
+    },
+    {
+      "id": "ODG-e2268bf3aa31978b4a93",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08018731",
+        "name": "OŠ „Čeh Karolj“",
+        "place": "Ada",
+        "maticni_broj": "08018731"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Akt 574-4/2026 — odgovor na raniji zahtev, pregled sportskih prostora u toku",
+      "summary": "Škola je 07.12.2026. dostavila akt 574-4/2026 na raniji zahtev od 28.10.2026, zaveden 29.10.2026. pod 574-1/2026. Zaglavlje akta nosi datum 07.11.2026, a službeni mejl navodi 07.12.2026; razlika nije razjašnjena. U pregledanim delovima akta (str. 1 i 5–8/28) škola navodi saglasnost Opštinskog veća Ade 020-5-36/2023-03 od 30.03.2023. za izdavanje školskih prostora u zakup i procenu veštaka od 31.03.2023. Za fiskulturnu salu navodi da nije pokrenula postupak niti zaključila ugovor o zakupu, jer su lokalni klubovi i udruženja posle nastave besplatno organizovali sportske treninge učenika. Navodi da nema posebnih odluka o besplatnom korišćenju, evidencija stvarno korišćenih termina, fakturisanja ni naplate, posebnih evidencija prihoda, pravila ustupanja ni posebnih polisa za ustupanje sportskih prostora. Upućuje na opšte školske pravilnike. Ovo su navodi škole, ne nezavisna potvrda odsustva prihoda, korišćenja ili zakonitosti. Ostale strane i prateća dokumentacija još se proveravaju; dostava i pregled nisu označeni kao potpuni. Ne odnosi se na kampanju o školskim odborima i zaposlenima.",
+      "received_on": "2026-12-07",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T06:06:28.416Z",
+      "published_at": "2026-12-21T06:06:28.416Z",
+      "documents": [
+        {
+          "id": "IZV-08018731-AKT-574-4-STR-1-5-8",
+          "title": "Akt 574-4/2026 — sportski prostori, izvod str. 1 i 5–8/28",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ada-574-4-2026-str-1-5-8.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1989,
+          "sha256": "2d383907147404a0ad8cf8dd30b022bcb303d074fe335820c89829c648e6e0cc"
         }
       ]
     }
