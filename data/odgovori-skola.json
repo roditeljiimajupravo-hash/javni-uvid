@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T09:02:54.930Z",
+  "updated_at": "2026-12-21T10:04:29.736Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 800,
-      "confirmed_responses": 17,
+      "confirmed_responses": 19,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -19371,6 +19371,182 @@
       "reviewed_at": "2026-12-21T09:02:54.930Z",
       "published_at": "2026-12-21T09:02:54.930Z",
       "documents": []
+    },
+    {
+      "id": "ODG-0eb17d24461fb0e22aab",
+      "title": "Akt 335 — ispravka oznake zahteva i produženje roka",
+      "school": {
+        "id": "MB-07032463",
+        "name": "Železnička tehnička škola",
+        "place": "Beograd (Palilula)",
+        "maticni_broj": "07032463"
+      },
+      "summary": "Škola je 21.12.2026. dostavila ispravljeno obaveštenje 335 od istog dana. Potvrđuje da je zahtev RIP-SO-ZAP-20261209-07032463 dostavljen 13.12.2026. u 16:44, a zaveden 14.12. pod 328. Navodi da rok računa od prvog radnog dana i određuje krajnji datum 25.01.2027. Poziva se na obim dokumentacije, skeniranje i zaštitu podataka; najavljuje elektronsku dostavu. Pregledane obe strane ispravljenog akta. Dokumentacija nije dostavljena, a računanje roka i opravdanost produženja nisu nezavisno utvrđeni.",
+      "status": "primljeno",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-21",
+      "documents": [
+        {
+          "id": "IZV-07032463-335",
+          "title": "Anonimizovani izvod — Akt 335 — ispravka oznake zahteva i produženje roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/zeleznicka-tehnicka-335-ispravka.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fcec9b9f4db0c7491919b15162333d246d1733a9cdb218068fa6d44723eb2b4c",
+          "size_bytes": 481
+        }
+      ],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-5be043a6fbe4f0815264",
+      "title": "Akt 2384 — produženje roka do 23.01.2027.",
+      "school": {
+        "id": "MB-08066604",
+        "name": "OŠ „Ivan Gundulić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08066604"
+      },
+      "summary": "Škola je 21.12.2026. dostavila akt 2384 od istog dana po zahtevu primljenom 14.12.2026. i zavedenom pod 2345. Poziva se na član 16 stav 3 i navodi krajnji datum 23.01.2027. Razlozi su obim dokumentacije školskog odbora i zaposlenih, prikupljanje, pregled, skeniranje i anonimizacija. Pregledana cela strana akta; dokumentacija nije dostavljena ovim obaveštenjem. Opravdanost i pravovremenost produženja nisu nezavisno utvrđene.",
+      "status": "primljeno",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-21",
+      "documents": [
+        {
+          "id": "IZV-08066604-2384",
+          "title": "Anonimizovani izvod — Akt 2384 — produženje roka do 23.01.2027.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/ivan-gundulic-novi-sad-2384.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a08a689ddf55feb752a47fe9934fb3d17f736c498dd44845f020894b096f3d31",
+          "size_bytes": 408
+        }
+      ],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-c1b59be3dd89cc0c58a8",
+      "title": "Obaveštenje od 18.12.2026. — rok 23.01.2027.",
+      "school": {
+        "id": "MB-08006458",
+        "name": "Škola za osnovno i srednje obrazovanje „Mara Mandić“",
+        "place": "Pančevo",
+        "maticni_broj": "08006458"
+      },
+      "summary": "Škola je 21.12.2026. dostavila dvostrano obaveštenje od 18.12.2026. po zahtevu od 14.12.2026. o školskom odboru i zaposlenima. Poziva se na član 16 stav 4, navodi obim dokumentacije, izdvajanje, pregled radi zaštite podataka i skeniranje; određuje krajnji datum 23.01.2027. Najavljuje obaveštenje o uvidu, dostavu kopije ili odgovarajuće rešenje. Pregledane obe strane. Tražena dokumentacija nije dostavljena; opravdanost i pravovremenost produženja nisu nezavisno utvrđene.",
+      "status": "primljeno",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-21",
+      "documents": [
+        {
+          "id": "IZV-08006458-rok-18",
+          "title": "Anonimizovani izvod — Obaveštenje od 18.12.2026. — rok 23.01.2027.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/mara-mandic-pancevo-rok-18.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9e47969fa3390b2f42a0b9c4d78abf6bdcafc691d3513b72512799522ffcb281",
+          "size_bytes": 421
+        }
+      ],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-84b9a493a7ea6d6cab76",
+      "title": "Akt 610-237-26 — dostava dokumentacije o školskom odboru i zaposlenima",
+      "school": {
+        "id": "MB-08020809",
+        "name": "OŠ „Gligorije Popov“",
+        "place": "Rusko Selo",
+        "maticni_broj": "08020809"
+      },
+      "summary": "Škola je 21.12.2026. uz akt 610-237-26 po zahtevu RIP-SO-ZAP-20261209-08020809 dostavila 11 direktnih priloga i vezu do dodatnog paketa. Pregledan spisak članova školskog odbora za 2026/2027: devet članova, po tri predstavnika lokalne samouprave, zaposlenih i roditelja; predsednik je među predstavnicima zaposlenih. Preostali prilozi i paket nisu sadržinski pregledani niti je potvrđeno trajno privatno arhiviranje. Ne može se utvrditi potpunost dostave ili potvrditi kvalifikacije na osnovu ovog spiska.",
+      "status": "delimicno",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-21",
+      "documents": [
+        {
+          "id": "IZV-08020809-610-237-26",
+          "title": "Anonimizovani izvod — Akt 610-237-26 — dostava dokumentacije o školskom odboru i zaposlenima",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/gligorije-popov-sastav-so.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ed0282897f52256c7ac71ac0bc0f373a924d086fd56adf10fc26ba4a140acb11",
+          "size_bytes": 438
+        }
+      ],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-a7d9ba8de09e8e962f44",
+      "title": "Drugi deo odgovora na zahtev I-335 — kvalifikaciona struktura",
+      "school": {
+        "id": "MB-07134223",
+        "name": "OŠ „Dimitrije Tucović“",
+        "place": "Jabučje",
+        "maticni_broj": "07134223"
+      },
+      "summary": "Škola je 21.12.2026. dostavila drugi deo odgovora na zahtev I-335 od 09.12.2026, sa šest direktnih priloga: tri paketa skeniranih diploma, pravilnik o sistematizaciji, kvalifikaciona struktura i tabela zaposlenih. Poziva na neposredni uvid radnim danom 08–13 časova. Pregledane obe strane kvalifikacione strukture: iskazano 35 zaposlenih (28 u nastavi, sedam van nastave), ukupno 26,87 izvršilaca po punoj normi. Ostali prilozi nisu sadržinski pregledani; potpunost i trajno privatno arhiviranje nisu potvrđeni. Podaci ne predstavljaju nezavisnu proveru diploma.",
+      "status": "delimicno",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "topic": "Školski odbori i zaposleni",
+      "received_on": "2026-12-21",
+      "documents": [
+        {
+          "id": "IZV-07134223-I-335-deo2",
+          "title": "Anonimizovani izvod — Drugi deo odgovora na zahtev I-335 — kvalifikaciona struktura",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/dimitrije-tucovic-jabucje-kvalifikaciona-struktura.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e8387ad7388e7b37ba8a5b72866c53b5851acb841e7b3638ea5c77e4d090e68c",
+          "size_bytes": 590
+        }
+      ],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-44e2d69c5f84ed49347f",
+      "school": {
+        "id": "MB-07021291",
+        "name": "Zemunska gimnazija",
+        "place": "Beograd (Zemun)",
+        "maticni_broj": "07021291"
+      },
+      "title": "Odgovor na proveru prijema — zahtev za ponovnu dostavu",
+      "summary": "Škola je 21.12.2026. odgovorila na proveru prijema zahteva RIP-Z2-07021291-20261028, poslatog 05.11.2026. za ekskurzije, izlete i donacije. Navodi da su službeni mejlovi od 25.09. do 19.11. izbrisani i da ih nije moguće vratiti, pa nema uvid u zahtev i moli za ponovno slanje. Datum prijema i broj zavođenja prvobitnog zahteva nisu potvrđeni. Tehnički navodi škole nisu nezavisno utvrđeni; dokumentacija nije dostavljena.",
+      "status": "primljeno",
+      "campaign_id": null,
+      "topic": "Ekskurzije, izleti i donacije",
+      "received_on": "2026-12-21",
+      "documents": [],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
+    },
+    {
+      "id": "ODG-ff3e90958a9a94febba1",
+      "school": {
+        "id": "MB-07002971",
+        "name": "Škola za negu lepote",
+        "place": "Beograd (Voždovac)",
+        "maticni_broj": "07002971"
+      },
+      "title": "Predmet 02-325/26 — odgovor na proveru dostave",
+      "summary": "Škola je 21.12.2026. po ranijem zahtevu RIP-Z2-07002971-20261028 navela da zbog obima dokumentacije i opterećenja računovodstva nije odgovorila. Navodi da je račun škole od marta 2026. u blokadi zbog izvršiteljskih postupaka za troškove prevoza, da ne organizuje ekskurzije i da su donacije uglavnom materijalne (šamponi, boje za kosu i slično). Najavljuje da će pokušati naknadno da dostavi podatke bez određenog datuma i navodi da je spremna da snosi posledice nepostupanja. Navodi nisu nezavisno potvrđeni; finansijske isprave nisu dostavljene ovom porukom.",
+      "status": "delimicno",
+      "campaign_id": null,
+      "topic": "Ekskurzije, izleti i donacije",
+      "received_on": "2026-12-21",
+      "documents": [],
+      "reviewed_at": "2026-12-21T10:04:29.736Z",
+      "published_at": "2026-12-21T10:04:29.736Z"
     }
   ]
 }
