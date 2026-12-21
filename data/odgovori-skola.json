@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T13:09:01.590Z",
+  "updated_at": "2026-12-21T14:08:36.103Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 801,
-      "confirmed_responses": 26,
+      "confirmed_responses": 27,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -19688,11 +19688,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 36/9-2026 — 252 strane i depozit 3.780 RSD",
-      "summary": "Akt 36/9-2026 od 21.12.2026. navodi elektronski prijem 11.12. u 22:21 i zavođenje 14.12. pod 36/8-2026. Škola navodi da dokumente o odboru i zaposlenima ima u papirnom obliku: 252 strane (5 rešenja o imenovanju, 1 akt o izboru predsednika, 73 diplome, 4 rešenja o priznavanju stranih isprava, 23 licence, 146 ugovora o radu — broj strana). Traži 7.560 RSD za skeniranje, depozit 3.780 RSD u roku od osam dana od prijema obaveštenja, nudi neposredni uvid 28.12.2026. u 10 časova. Najavljuje dostavu do 19.01.2027. nakon uplate ili utvrđenog osnova oslobođenja. Navodi da će bez uplate i dokaza smatrati da je podnosilac odustao. Pravni osnov i obračun nisu nezavisno ocenjeni.",
+      "summary": "Akt 36/9-2026 od 21.12.2026. navodi elektronski prijem 11.12. u 22:21 i zavođenje 14.12. pod 36/8-2026. Škola navodi da dokumente o odboru i zaposlenima ima u papirnom obliku: 252 strane (5 rešenja o imenovanju, 1 akt o izboru predsednika, 73 diplome, 4 rešenja o priznavanju stranih isprava, 23 licence, 146 ugovora o radu — broj strana). Traži 7.560 RSD za skeniranje, depozit 3.780 RSD u roku od osam dana od prijema obaveštenja, nudi neposredni uvid 28.12.2026. u 10 časova. Najavljuje dostavu do 19.01.2027. nakon uplate ili utvrđenog osnova oslobođenja. Navodi da će bez uplate i dokaza smatrati da je podnosilac odustao. Pravni osnov i obračun nisu nezavisno ocenjeni.\nDopuna 36/11-2026 od 21.12.2026. (2/2): škola navodi da ne poseduje podatke o obrazovanju predstavnika roditelja i lokalne samouprave u odboru. Ostaje pri obračunu i depozitu, uvidu 28.12. i stavu o odustanku bez dokaza o uplati; preostala naknada u roku osam dana od dostave. Nije potvrđen pravni osnov.",
       "received_on": "2026-12-21",
       "status": "primljeno",
-      "reviewed_at": "2026-12-21T11:07:34.607Z",
-      "published_at": "2026-12-21T11:07:34.607Z",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
       "documents": [
         {
           "id": "IZV-08970343-36-9-2026-20261221",
@@ -19702,6 +19702,15 @@
           "content_kind": "izvod",
           "sha256": "7dd4d61330f81ea9b847605a2f026a7cc59162c05e73446b42e19a6f2d2eec1e",
           "size_bytes": 1077
+        },
+        {
+          "id": "IZV-08970343-36-11-2026-20261221",
+          "title": "Anonimizovani izvod — Akt 36/11-2026 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08970343-36-11-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "1a0d5183d5ba2ed9f281c2612a11cc25aaaccad34f9e74925ad44f9058057d1a",
+          "size_bytes": 855
         }
       ]
     },
@@ -20040,11 +20049,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 1185 — delimičan odgovor o odboru i zaposlenima",
-      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.",
+      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.\nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Ostalih pet fascikli nisu u celini pregledane.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-21T13:08:51.182Z",
-      "published_at": "2026-12-21T13:08:51.182Z",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
       "documents": [
         {
           "id": "IZV-08057079-1185-20261221",
@@ -20054,6 +20063,15 @@
           "content_kind": "izvod",
           "sha256": "23b1db9a4ea6b1312ffc9cb046381ecefa001f9ee95525f58a1236029134981e",
           "size_bytes": 794
+        },
+        {
+          "id": "IZV-08057079-folder1-20261221",
+          "title": "Anonimizovani izvod — Folder 1 — rešenje i odluka, izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08057079-folder1-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "46b085f585eb794bf8a23e13fbc0a22f863bb9cfff072c4bd2946c157cc8b350",
+          "size_bytes": 628
         }
       ]
     },
@@ -20193,6 +20211,144 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-21T13:08:51.182Z",
       "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07029748-843-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07029748",
+        "name": "OŠ „Milan Rakić“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07029748"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje po zahtevu 843 — uvid i naknada",
+      "summary": "Škola u poruci od 21.12.2026. za zahtev 843 od 14.12. navodi da poseduje tražene informacije, poziva na preciziranje ili neposredan uvid 22.12. od 8.30 do 12.30 i 23.12. od 14 do 17 časova. Navodi da će neopravdan izostanak smatrati odustankom i navodi tarife 3 RSD/A4 i 30 RSD po strani za pretvaranje u elektronski oblik, bez konkretnog obračuna. Traženi dokumenti nisu dostavljeni. Opravdanost uslova nije nezavisno ocenjena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07161263-1449-1-26-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07161263",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Požarevac",
+        "maticni_broj": "07161263"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1449-1/26 — naknadni rok",
+      "summary": "Akt od 21.12.2026. navodi prijem zahteva 15.12.2026. u 18:46, obim dokumentacije i potrebu pronalaženja, obrade i skeniranja. Škola određuje rok ne duži od 40 dana od prijema urednog zahteva. Pregledana cela strana; dokumenti nisu dostavljeni, zakonitost roka nije ocenjena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
+      "documents": [
+        {
+          "id": "IZV-07161263-1449-1-26-20261221",
+          "title": "Anonimizovani izvod — Akt 1449-1/26 — izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07161263-1449-1-26-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "36016ef6184e9c709375131efcf277af7cde9daf49640aee4bcd1d1f44551aa2",
+          "size_bytes": 554
+        }
+      ]
+    },
+    {
+      "id": "ODG-07277717-1479-20261221",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07277717",
+        "name": "OŠ „Đura Jakšić“",
+        "place": "Kragujevac",
+        "maticni_broj": "07277717"
+      },
+      "topic": "Školske finansije i ekskurzije",
+      "title": "Akt 1479 — ispravka veza i navodi o video-nadzoru",
+      "summary": "Dopunom 1479 od 21.12.2026. po zahtevu 1247 od 06.11. i dopuni 1478 škola ispravlja akt 1450. Dostavlja ispravljenu vezu za higijenu 2024 (C1–C5, C7–C8) i veze za ekskurzije 2023/24. Za B4 navodi da je u 2025. planirala sredstva za održavanje video-nadzora, ali ih nije angažovala, pa nije bilo plaćanja ni računa. Pregledane obe strane; povezani dokumenti i finansijski navodi nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
+      "documents": [
+        {
+          "id": "IZV-07277717-1479-20261221",
+          "title": "Anonimizovani izvod — Akt 1479 — izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07277717-1479-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "175edc72a39dd73a76459263bfd6199621c648573276f8c2662d1ea219c8656a",
+          "size_bytes": 646
+        }
+      ]
+    },
+    {
+      "id": "ODG-07174608-2686-dostava-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174608",
+        "name": "OŠ „Nadežda Petrović“",
+        "place": "Sićevo",
+        "maticni_broj": "07174608"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava podataka o zaposlenima i školskom odboru",
+      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
+      "documents": [
+        {
+          "id": "IZV-07174608-kadrovska-tabela-20261221",
+          "title": "Anonimizovani izvod — Kadrovska tabela — anonimizovani agregirani izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07174608-kadrovska-tabela-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "54732c1a35d4dda9f3b640f27f2b91a04525c3c0184f65510dae4f46a86d29d0",
+          "size_bytes": 675
+        }
+      ]
+    },
+    {
+      "id": "ODG-07004052-01-208-20261221",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004052",
+        "name": "MŠ „Davorin Jenko“",
+        "place": "Beograd (Rakovica)",
+        "maticni_broj": "07004052"
+      },
+      "topic": "Studijsko putovanje i takmičenja",
+      "title": "Potvrda prijema zahteva 01-208/2026",
+      "summary": "Škola je 21.12.2026. potvrdila zavođenje zahteva o studijskom putovanju i takmičenju pod brojem 01-208/2026. Najavljuje dostavu u zakonskom roku osim podataka za koje navodi da su ranije već dostavljeni. Ovom porukom nisu dostavljeni novi dokumenti; objavljen samo anonimizovani sažetak.",
+      "received_on": "2026-12-21",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07002955-2583-20261221",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07002955",
+        "name": "OŠ „Mihailo Petrović Alas“",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07002955"
+      },
+      "topic": "Upravljanje školom i finansijska dokumentacija",
+      "title": "Potvrda zavođenja i prosleđivanja predstavke 2583/2026",
+      "summary": "Škola navodi da je predstavku o zakupu sale i obezbeđenju primila 19.12.2026. u 10.40, zavela 21.12. pod brojem 2583/2026 i prosledila direktoru i članovima školskog odbora. Dostavljen je PDF prilog koji još nije sadržinski pregledan. Nema potvrde da je odbor razmotrio predstavku ili doneo odluku.",
+      "received_on": "2026-12-21",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-21T14:08:36.103Z",
+      "published_at": "2026-12-21T14:08:36.103Z",
       "documents": []
     }
   ]
