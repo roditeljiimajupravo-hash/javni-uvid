@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:01:59.422Z",
+  "updated_at": "2026-12-21T16:02:28.741Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -20486,6 +20486,126 @@
           "content_kind": "izvod",
           "sha256": "a8155fb03daa32edafce4ba04c3fc573743b2457ca8de29a484ad41481f07a87",
           "size_bytes": 1176
+        }
+      ]
+    },
+    {
+      "id": "ODG-07087381-01-336-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07087381",
+        "name": "OŠ „Kneginja Milica“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07087381"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Akt 01-336 — produženje roka i obraćanje Povereniku",
+      "summary": "Akt 01-336 od 21.12.2026. navodi zahtev dostavljen elektronski 11.12. u 22:19, veliki broj dokumenata i potrebu provere eventualnih ograničenja pristupa. Škola produžava rok do 40 dana od prijema urednog zahteva. Dopis 01-335 od 21.12. navodi prijem 14.12. i zavođenje 01-332; od Poverenika traži mišljenje o opravdanosti otkrivanja podataka o fizičkim licima. Pregledana oba akta (1+1 strana); priložena potvrda o prijemu pošiljke još nije sadržinski pregledana. Odgovor Poverenika nije dostavljen; tražene kvalifikacije nisu dostavljene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T16:02:28.741Z",
+      "published_at": "2026-12-21T16:02:28.741Z",
+      "documents": [
+        {
+          "id": "IZV-07087381-01-336-20261221",
+          "title": "Anonimizovani izvod — obaveštenje 01-336 (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07087381-01-336-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "487026c4a6d97fdf670effae107f0a4733a52f6f3e6bb828ed3a717f202d35d5",
+          "size_bytes": 757
+        },
+        {
+          "id": "IZV-07087381-01-335-20261221",
+          "title": "Anonimizovani izvod — dopis Povereniku 01-335 (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07087381-01-335-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "297bc0aa08e0b791799485a69ab36b894bba34590803eec16df0064e60d39c0d",
+          "size_bytes": 527
+        }
+      ]
+    },
+    {
+      "id": "ODG-07060467-01-791-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07060467",
+        "name": "OŠ „Laza Kostić“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07060467"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Akt 01-791 — produženje roka do 23.01.2027.",
+      "summary": "Akt 01-791 od 21.12.2026. odnosi se na zahtev zaveden pod 01-756 od 14.12.2026. Škola produžava rok do 23.01.2027, pozivajući se na član 16 stav 4. Kao razloge navodi obim dokumentacije, broj zaposlenih, proveru sadržaja, anonimizaciju i skeniranje. Nudi besplatan neposredni uvid u dogovorenom terminu radi preciziranja traženih kopija; najavljuje elektronsku dostavu. Pregledane obe strane obaveštenja; traženi dokumenti o kvalifikacijama nisu dostavljeni.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T16:02:28.741Z",
+      "published_at": "2026-12-21T16:02:28.741Z",
+      "documents": [
+        {
+          "id": "IZV-07060467-01-791-20261221",
+          "title": "Anonimizovani izvod — akt 01-791 (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07060467-01-791-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3184d214cc178bfecc677782a02463ba06b09daec16f5e8126344ed661f7b938",
+          "size_bytes": 773
+        }
+      ]
+    },
+    {
+      "id": "ODG-07271107-ponovljena-dostava-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07271107",
+        "name": "OŠ „Kadinjača“",
+        "place": "Loznica",
+        "maticni_broj": "07271107"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje o ranijoj elektronskoj dostavi",
+      "summary": "U odgovoru od 21.12.2026. na zahtev RIP-SO-ZAP-20261209-07271107 škola navodi da je dokumentaciju po ranijem zahtevu dostavila 09.12, a po zahtevu o odboru i zaposlenima 15.12.2026. Upućuje na zajedničku elektronsku fasciklu i moli za potvrdu prijema kompletne dokumentacije. Sadržaj fascikle nije bio dostupan za pregled u ovom prolazu; potpunost i trajno arhiviranje nisu potvrđeni. Privatna veza nije objavljena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T16:02:28.741Z",
+      "published_at": "2026-12-21T16:02:28.741Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-17409336-2515-20261221",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17409336",
+        "name": "Sedma beogradska gimnazija",
+        "place": "Beograd (Zvezdara)",
+        "maticni_broj": "17409336"
+      },
+      "topic": "Zakup sportske sale i školske finansije",
+      "title": "Akt 2515 — zakup balon sale, knjiženja i ispravka akta",
+      "summary": "Akt 2515 od 21.12.2026. po zahtevu 2507: škola navodi da račun 24/23 za maj 2023. predstavlja zakup 41.660 RSD, a račun 25/23 od 46.005,20 RSD zbir zakupa i struje 4.345,20 RSD (340 kWh × 12,78 RSD). U dostavljenoj kartici oba iznosa su zadužena 05.06.2023, drugi pod opisom struja maj; potrebno je razjasniti knjiženja, bez zaključka o duploj naplati. Škola nije pronašla druge tražene isprave za decembar 2023/2024, niti obračun ili ispravu o usaglašavanju razlike od 80 RSD za 2025. Navodi prenos obaveze prema Hygiene Sistems od 111.587,30 RSD iz 2022. u 2023. i izmirenje u januaru 2023. Za izveštaj 194/1 od 11.02.2026. ispravlja oznaku odluke na 117/2 od 04.02.2026. umesto 655 od 12.03.2026, što opisuje kao tehničku grešku. Pregledan akt 3/3 i kartica 1/1; dva naloga za knjiženje još čekaju pregled. Navodi o plaćanju i pravna ocena nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T16:02:28.741Z",
+      "published_at": "2026-12-21T16:02:28.741Z",
+      "documents": [
+        {
+          "id": "IZV-17409336-2515-20261221",
+          "title": "Anonimizovani izvod — odgovor 2515 (3/3)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/17409336-2515-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "264df7a7a3d82e0d78c439bb0b7378114fc0cd37a3b9898f2dc82b77dd5a8631",
+          "size_bytes": 1145
+        },
+        {
+          "id": "IZV-17409336-kartica-2023-20261221",
+          "title": "Anonimizovani izvod — kartica zakupca (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/17409336-kartica-2023-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "97543d9f94f572a68a6f4496f1f8febfa7526b3db5b06a352c222a7a84c87dd9",
+          "size_bytes": 1004
         }
       ]
     }
