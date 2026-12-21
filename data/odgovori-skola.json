@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:07:25.000Z",
+  "updated_at": "2026-12-21T04:11:07.356Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -47,11 +47,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Akt 01-456/1 — odgovor i sukcesivna dostava finansijske dokumentacije",
-      "summary": "Akt 01-456/1 od 18.12.2026. odgovara na raniji zahtev RIP-Z1-07101023-20261028 od 05.11.2026, a ne na kampanju o kvalifikacijama. Škola navodi da nema fiskulturnu salu ni fizičko-tehničko obezbeđenje; za higijenu upućuje na račune, ugovore i izvode. Za 2025/26 navodi 180 učenika i 41 zaposlenog. Navodi da 2021/22 nije bilo ekskurzija i izleta; za naredne godine upućuje na Portal javnih nabavki i priloge, a za 2025/26 i 2026/27 navodi direktne uplate roditelja agencijama. Ne poseduje kopije pojedinačnih ugovora roditelja i agencija. Za stare saglasnosti navodi rok čuvanja od godinu dana. Donacije STRUCTURA CONCEPT DOO: 2022. roba 130.000 RSD, 2023. sedam vaučera po 12.000 RSD (84.000 RSD). Pregledane sve tri strane akta i jedna strana plana javnih nabavki 2024, verzija 1, usvojena 31.01.2024: ekskurzije I–VIII razreda procenjene na 2.000.000 RSD (400.000 za I–IV i 1.600.000 za V–VIII), otvoreni postupak. Plan ne dokazuje ugovor, plaćanje ni realizaciju; navodi škole nisu nezavisno potvrđeni. Dokumentacija je dostavljena sukcesivno, alternativna Drive dostava je delimično privatno arhivirana; preostali dokumenti i potpunost odgovora još se proveravaju.",
+      "summary": "Akt 01-456/1 od 18.12.2026. odgovara na raniji zahtev RIP-Z1-07101023-20261028 od 05.11.2026, a ne na kampanju o kvalifikacijama. Škola navodi da nema fiskulturnu salu ni fizičko-tehničko obezbeđenje; za higijenu upućuje na račune, ugovore i izvode. Za 2025/26 navodi 180 učenika i 41 zaposlenog. Navodi da 2021/22 nije bilo ekskurzija i izleta; za naredne godine upućuje na Portal javnih nabavki i priloge, a za 2025/26 i 2026/27 navodi direktne uplate roditelja agencijama. Ne poseduje kopije pojedinačnih ugovora roditelja i agencija. Za stare saglasnosti navodi rok čuvanja od godinu dana. Donacije STRUCTURA CONCEPT DOO: 2022. roba 130.000 RSD, 2023. sedam vaučera po 12.000 RSD (84.000 RSD). Pregledane sve tri strane akta i jedna strana plana javnih nabavki 2024, verzija 1, usvojena 31.01.2024: ekskurzije I–VIII razreda procenjene na 2.000.000 RSD (400.000 za I–IV i 1.600.000 za V–VIII), otvoreni postupak. Plan ne dokazuje ugovor, plaćanje ni realizaciju; navodi škole nisu nezavisno potvrđeni. Dokumentacija je dostavljena sukcesivno, alternativna Drive dostava je delimično privatno arhivirana; preostali dokumenti i potpunost odgovora još se proveravaju.\nJN 2/24: ugovor partije I zaveden 16.10.2024, Bagdala Travel DOO, Kruševac, ekskurzija I–IV razreda, odluka 01-244/1 od 26.09.2024. Ugovorena fiksna cena 2.250 RSD po učeniku sa i bez PDV-a; ukupna zavisi od konačnog spiska. Plaćanje nakon realizacije i poslednje rate, 45 dana od konačne fakture; komisijski izveštaj u roku 10 dana; kazna 0,5% dnevno do 10%, menica 10% vrednosti bez PDV-a. Pregled 6/6. Izjava 01-239/1 od 24.09.2024. (1/1) dva predstavnika naručioca o odsustvu sukoba interesa; poziva se na odluku 01-225/1 od 09.09.2024. Izjava nije nezavisna potvrda odsustva sukoba; ugovor ne dokazuje konačan broj putnika, ukupnu vrednost realizacije ili isplatu.",
       "received_on": "2026-12-18",
       "status": "delimicno",
-      "reviewed_at": "2026-12-21T03:07:25.000Z",
-      "published_at": "2026-12-21T03:07:25.000Z",
+      "reviewed_at": "2026-12-21T04:11:07.356Z",
+      "published_at": "2026-12-21T04:11:07.356Z",
       "documents": [
         {
           "id": "IZV-07101023-AKT-01-456-1",
@@ -70,6 +70,24 @@
           "content_kind": "izvod",
           "sha256": "99bee253fc05335cf0df5517db66b9ee0bb08f5ae3223d14721a29bd06931b43",
           "size_bytes": 628
+        },
+        {
+          "id": "IZV-07101023-JN-2-24-UGOVOR-I",
+          "title": "JN 2/24 — ugovor partija I, Bagdala Travel, izvod 6/6",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/vitanovac-ugovor-partija-I.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8fd2e0f97bd8f1fc56d60f18aca6799c8b621f5ec9ed462f083b266bf82201bd",
+          "size_bytes": 1341
+        },
+        {
+          "id": "IZV-07101023-JN-2-24-SUKOB-INTERESA",
+          "title": "Izjava 01-239/1 — odsustvo sukoba interesa, izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/vitanovac-izjava-sukob-interesa.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "9b2d8604ff658714c06b082c249ae8e1cd9d80bd87ceead21e970d6265d2e405",
+          "size_bytes": 745
         }
       ]
     },
