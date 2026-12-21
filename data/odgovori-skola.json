@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:04:00.000Z",
+  "updated_at": "2026-12-21T03:07:25.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,43 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-9c5750df3b7892039961",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07101023",
+        "name": "OŠ „Milunka Savić“",
+        "place": "Vitanovac",
+        "maticni_broj": "07101023"
+      },
+      "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
+      "title": "Akt 01-456/1 — odgovor i sukcesivna dostava finansijske dokumentacije",
+      "summary": "Akt 01-456/1 od 18.12.2026. odgovara na raniji zahtev RIP-Z1-07101023-20261028 od 05.11.2026, a ne na kampanju o kvalifikacijama. Škola navodi da nema fiskulturnu salu ni fizičko-tehničko obezbeđenje; za higijenu upućuje na račune, ugovore i izvode. Za 2025/26 navodi 180 učenika i 41 zaposlenog. Navodi da 2021/22 nije bilo ekskurzija i izleta; za naredne godine upućuje na Portal javnih nabavki i priloge, a za 2025/26 i 2026/27 navodi direktne uplate roditelja agencijama. Ne poseduje kopije pojedinačnih ugovora roditelja i agencija. Za stare saglasnosti navodi rok čuvanja od godinu dana. Donacije STRUCTURA CONCEPT DOO: 2022. roba 130.000 RSD, 2023. sedam vaučera po 12.000 RSD (84.000 RSD). Pregledane sve tri strane akta i jedna strana plana javnih nabavki 2024, verzija 1, usvojena 31.01.2024: ekskurzije I–VIII razreda procenjene na 2.000.000 RSD (400.000 za I–IV i 1.600.000 za V–VIII), otvoreni postupak. Plan ne dokazuje ugovor, plaćanje ni realizaciju; navodi škole nisu nezavisno potvrđeni. Dokumentacija je dostavljena sukcesivno, alternativna Drive dostava je delimično privatno arhivirana; preostali dokumenti i potpunost odgovora još se proveravaju.",
+      "received_on": "2026-12-18",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T03:07:25.000Z",
+      "published_at": "2026-12-21T03:07:25.000Z",
+      "documents": [
+        {
+          "id": "IZV-07101023-AKT-01-456-1",
+          "title": "Akt 01-456/1 — anonimizovani izvod 3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/vitanovac-01-456-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "593f721899646b0e7754d4d4693e35cf314ff3e439f04ace6f9a3b0cfdb80722",
+          "size_bytes": 1640
+        },
+        {
+          "id": "IZV-07101023-PLAN-JN-2024",
+          "title": "Plan javnih nabavki 2024 — ekskurzije, izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/vitanovac-plan-jn-2024-ekskurzije.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "99bee253fc05335cf0df5517db66b9ee0bb08f5ae3223d14721a29bd06931b43",
+          "size_bytes": 628
+        }
+      ]
+    },
     {
       "id": "ODG-0d3ccb146069729cc8c2",
       "campaign_id": "RIP-SO-ZAP-20261209",
