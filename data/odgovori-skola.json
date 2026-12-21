@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T21:07:41.545Z",
+  "updated_at": "2026-12-21T22:05:03.165Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,8 +8,8 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 801,
-      "confirmed_responses": 31,
+      "confirmed_sent": 802,
+      "confirmed_responses": 32,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -20436,11 +20436,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava podataka o zaposlenima i školskom odboru",
-      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. Ostala rešenja i obrazovne isprave nisu u celini provereni.\nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nDopuna: Pregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.\nDopuna: rešenje 638-74-3/2026-02 od 11.06.2026. (1/1) imenuje predstavnika roditelja i stavlja van snage rešenje 235-36-8/2026-02 od 18.03.2026; prijem škole 18.06.2026. Ne potvrđuje kasnije izmene.",
+      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. Ostala rešenja i obrazovne isprave nisu u celini provereni.\nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nDopuna: Pregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.\nDopuna: rešenje 638-74-3/2026-02 od 11.06.2026. (1/1) imenuje predstavnika roditelja i stavlja van snage rešenje 235-36-8/2026-02 od 18.03.2026; prijem škole 18.06.2026. Ne potvrđuje kasnije izmene.\nDopuna: rešenje 1168-20-3/2026-02 od 25.11.2026. (1/1) razrešava jednog predstavnika lokalne samouprave na osnovu predloga od 30.07.2026; škola primila 03.12.2026. Ne dokazuje imenovanje zamene.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-21T21:07:41.545Z",
-      "published_at": "2026-12-21T20:04:43.342Z",
+      "reviewed_at": "2026-12-21T22:05:03.165Z",
+      "published_at": "2026-12-21T22:05:03.165Z",
       "documents": [
         {
           "id": "IZV-07174608-kadrovska-tabela-20261221",
@@ -20504,6 +20504,15 @@
           "content_kind": "izvod",
           "sha256": "7a470fae7fdce20150b4715cfc16f9822793d7ced524d8c59190997d41b82a07",
           "size_bytes": 615
+        },
+        {
+          "id": "IZV-07174608-razresenje-20261125-izvod",
+          "title": "Anonimizovani izvod — Rešenje 1168-20-3/2026-02 o razrešenju (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07174608-razresenje-20261125-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f1adf40a0658d69c2ee1191e1e39af43e906bc247417f8a153692c1ec0ee091d",
+          "size_bytes": 761
         }
       ]
     },
@@ -20937,6 +20946,99 @@
           "size_bytes": 1254
         }
       ]
+    },
+    {
+      "id": "ODG-07404611-660-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07404611",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Mali Zvornik",
+        "maticni_broj": "07404611"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 660 — sastav odbora i delimičan odgovor",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "summary": "Akt 660 od 21.12.2026. po zahtevu 616 od 14.12.2026. Škola navodi da poseduje podatke o obrazovanju i dokaze za članove odbora iz reda zaposlenih, ne i za ostale članove. Upućuje na godišnji plan rada i sistematizaciju na sajtu škole; za dokumenta o obrazovanju zaposlenih nudi lični uvid sredom i petkom u januaru, 8–14 časova, uz najavu sedam dana ranije. U poruci navodi elektronsku dostavu dokumenata kojima raspolaže; stvarno primljena dva PDF priloga. Rešenje od 25.09.2026. imenuje devet članova odbora, po tri iz svake grupe, na četiri godine. Pregledane sve tri strane oba priloga. Ostale tražene isprave i zakonitost uslova uvida nisu potvrđene.",
+      "documents": [
+        {
+          "id": "IZV-07404611-660-izvod",
+          "title": "Anonimizovani izvod — Akt 660 — izvod iz odgovora (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07404611-660-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8e024172d6f9324ca255269539aef2a9cb7ba587973d522a90860df34dd41858",
+          "size_bytes": 972
+        },
+        {
+          "id": "IZV-07404611-imenovanje-20260925-izvod",
+          "title": "Anonimizovani izvod — Rešenje o imenovanju odbora 25.09.2026. (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07404611-imenovanje-20260925-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f53c046f284b6b7b8813126b1aa63499289883516a59724db4d287752ef7855f",
+          "size_bytes": 778
+        }
+      ],
+      "published_at": "2026-12-21T22:05:03.165Z",
+      "reviewed_at": "2026-12-21T22:05:03.165Z"
+    },
+    {
+      "id": "ODG-07173873-02-53-13-26-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07173873",
+        "name": "Škola za osnovno i srednje obrazovanje „Carica Jelena“",
+        "place": "Niš (Palilula)",
+        "maticni_broj": "07173873"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 02-53-13/26 — naknadni rok i nesaglasnost datuma",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "summary": "Obaveštenje 02-53-13/26 dostavljeno 21.12.2026. U zaglavlju je doslovno datum 04.12.2026, ali tekst navodi prijem zahteva 13.12.2026. i zavođenje 02-53-12/26 od 14.12.2026. Stvarni datum sastavljanja nije utvrđen. Zbog obima dokumentacije, pregleda dosijea, anonimizacije, digitalizacije i redovnih poslova navodi naknadni rok 40 dana, odnosno 23.01.2027. Pregledana jedna strana; tražene informacije nisu dostavljene, a pravilnost računanja roka nije utvrđena.",
+      "documents": [
+        {
+          "id": "IZV-07173873-02-53-13-26-izvod",
+          "title": "Anonimizovani izvod — Obaveštenje 02-53-13/26 — izvod (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/07173873-02-53-13-26-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "84bc79cac1223c47c2433d3c9157de8713555fdf1793eb05787bf3b7981bc97c",
+          "size_bytes": 825
+        }
+      ],
+      "published_at": "2026-12-21T22:05:03.165Z",
+      "reviewed_at": "2026-12-21T22:05:03.165Z"
+    },
+    {
+      "id": "ODG-08963568-831-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08963568",
+        "name": "Srednja škola „MC Vision Academy“",
+        "place": "Novi Sad",
+        "maticni_broj": "08963568"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 831 — produženje roka do 22.01.2027.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "summary": "Akt 831 od 21.12.2026. navodi zahtev od 14.12.2026. zaveden pod 819, produženje na 40 dana od prijema i najkasniji datum 22.01.2027. Obrazlaže obim dokumentacije, pregled personalnih dosijea i akata odbora, zaštitu podataka, digitalizaciju i redovne poslove na kraju polugodišta. Poziva se na član 16 stav 3. Pregledana jedna strana; traženi podaci nisu dostavljeni i zakonitost roka nije nezavisno ocenjena.",
+      "documents": [
+        {
+          "id": "IZV-08963568-831-izvod",
+          "title": "Anonimizovani izvod — Obaveštenje 831 — izvod (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08963568-831-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "bedfec3595d076456bd027f0580045c7058aaaa56d6f757139966f451208203c",
+          "size_bytes": 781
+        }
+      ],
+      "published_at": "2026-12-21T22:05:03.165Z",
+      "reviewed_at": "2026-12-21T22:05:03.165Z"
     }
   ]
 }
