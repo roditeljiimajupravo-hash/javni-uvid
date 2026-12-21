@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:08:41.501Z",
+  "updated_at": "2026-12-21T13:09:01.590Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 801,
-      "confirmed_responses": 22,
+      "confirmed_responses": 26,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -20028,6 +20028,172 @@
           "size_bytes": 914
         }
       ]
+    },
+    {
+      "id": "ODG-8f263586d679b9768990",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08057079",
+        "name": "OŠ „4. oktobar“",
+        "place": "Glogonj",
+        "maticni_broj": "08057079"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1185 — delimičan odgovor o odboru i zaposlenima",
+      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": [
+        {
+          "id": "IZV-08057079-1185-20261221",
+          "title": "Anonimizovani izvod — Akt 1185 — delimičan odgovor o odboru i zaposlenima",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08057079-1185-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "23b1db9a4ea6b1312ffc9cb046381ecefa001f9ee95525f58a1236029134981e",
+          "size_bytes": 794
+        }
+      ]
+    },
+    {
+      "id": "ODG-f29ec7f054d937ae8710",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08043361",
+        "name": "Elektrotehnička škola „Mihajlo Pupin“",
+        "place": "Novi Sad",
+        "maticni_broj": "08043361"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 6391/1 — najava dostave i depozit od 19.650 RSD",
+      "summary": "Akt 6391/1 od 21.12.2026. po zahtevu 6251/1 od 14.12. Škola najavljuje rok od 40 dana i navodi 239 zaposlenih (208 nastavnih i 31 nenastavni). Navodi da poseduje akte imenovanja odbora i obrazovne dokaze predstavnika zaposlenih, ali ne i predstavnika roditelja/lokalne samouprave. Obračun: 208 × 6 i 31 × 2 strane, ukupno 1.310 strana po 30 RSD, odnosno 39.300 RSD; traži depozit 19.650 RSD. Najavljuje dostavu postojećih evidencija, diploma, licenci, pravilnika i eventualne dokumentacije o proverama; elektronski postojeći dokumenti se ne uključuju u trošak, konačni obračun prema stvarnom obimu. Pregledan akt (3/3 strane); najavljena dokumentacija nije dostavljena ovim aktom. Opravdanost roka i naknade nije nezavisno utvrđena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": [
+        {
+          "id": "IZV-08043361-6391-1-20261221",
+          "title": "Anonimizovani izvod — Akt 6391/1 — najava dostave i depozit od 19.650 RSD",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08043361-6391-1-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d4af8d9e3da2a980775598283f1f5a5015816147dbbddbae8e175e5838d47359",
+          "size_bytes": 813
+        }
+      ]
+    },
+    {
+      "id": "ODG-7fcec37dfc105265ae93",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08005168",
+        "name": "Osnovna i srednja škola sa domom učenika „Petro Kuzmjak“",
+        "place": "Ruski Krstur",
+        "maticni_broj": "08005168"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 01-870 — podaci o školskom odboru i najavljena dopuna",
+      "summary": "Akt 01-870 od 21.12.2026. po zahtevu primljenom 10.12. Škola upućuje na Službeni list opštine Kula 11 od 29.06.2023. za imenovanje odbora. Navodi da ne poseduje podatke o obrazovanju predstavnika roditelja i lokalne samouprave, a za predstavnike zaposlenih navodi tri kvalifikacije: master profesor jezika i književnosti, master učitelj i više teološke studije. Dokazi najavljeni naknadno prema aktu 01-851 od 16.12. Za zaposlene upućuje na godišnji plan i pravilnik na sajtu škole; dodatna dokumentacija tek najavljena. Pregledana cela strana; navedeni spoljni izvori i kvalifikacije nisu nezavisno provereni.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": [
+        {
+          "id": "IZV-08005168-01-870-20261221",
+          "title": "Anonimizovani izvod — Akt 01-870 — podaci o školskom odboru i najavljena dopuna",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/08005168-01-870-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "83c3e682cfdff80ee403bcecf72b263b439829088aabec025fbe697c6486712b",
+          "size_bytes": 657
+        }
+      ]
+    },
+    {
+      "id": "ODG-77544e54992e121b646b",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17220144",
+        "name": "Osnovna muzička škola „Konstantin Babić“",
+        "place": "Kladovo",
+        "maticni_broj": "17220144"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1230 — odgovor o odboru i dokumentaciji zaposlenih",
+      "summary": "Akt 1230 od 21.12.2026. po zahtevu 1185 od 09.12. Škola navodi akt imenovanja odbora 204 od 20.04.2023, izmene 728 od 13.10.2025. i 982 od 08.10.2026, kao i izbor predsednika 232-1 od 08.05.2023. Navodi da ne poseduje obrazovne podatke/dokaze za predstavnike roditelja i lokalne samouprave, a za zaposlene ih uključuje u dokumentaciju zaposlenih. Navodi godišnji plan 2026/27, datume zasnivanja radnog odnosa, vrstu ugovora i puno radno vreme, 18 diploma, sedam licenci i pravilnik 894 od 15.09.2026. Nudi neposredan uvid 23–30.12. od 8 do 16 časova. Pregledan osnovni akt (4/4 strane); prateća arhiva nije pregledana i navodi o njenom sadržaju nisu potvrđeni. Zbog zaštite privatnosti objavljen samo anonimizovani sažetak.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-21504047bd5119db3954",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09004572",
+        "name": "OŠ „Zenuni“",
+        "place": "Brod",
+        "maticni_broj": "09004572"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava pravilnika i dokumenata o odboru i zaposlenima",
+      "summary": "Poruka od 21.12.2026. sadrži pravilnik o organizaciji i sistematizaciji, dokument o članovima školskog odbora i dokument o zaposlenima. Pravilnik 610-252/26 od 31.08.2026. navodi saglasnost odbora 14.09.2026. i predviđene poslove i norme. U pregledanim delovima navedeno je deset predmetnih nastavnika, od kojih osam sa 100%, jedan sa 106,25% i jedan sa 125%. Navedene norme uključuju matematiku 125%, srpski 135%, engleski 125%, fiziku 37,5%, hemiju 25% i informatiku 31,25%. Sistematizacija nije dokaz stvarno stečenih kvalifikacija. Pregledan deo pravilnika (strane 1, 2, 4, 5, 7, 8 i 18 od 18); dva druga dokumenta nisu sadržinski pregledana. Dostava je delimično pregledana.",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": [
+        {
+          "id": "IZV-09004572-610-252-26-20261221",
+          "title": "Anonimizovani izvod — Dostava pravilnika i dokumenata o odboru i zaposlenima",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/09004572-610-252-26-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "6aebca3a69ae0ea5f0d93319600b5856959ab9e1438bc89d09350d08a845e19d",
+          "size_bytes": 732
+        }
+      ]
+    },
+    {
+      "id": "ODG-539c21dcf30a9f4904f1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07194072",
+        "name": "OŠ „Rastko Nemanjić“",
+        "place": "Deževa",
+        "maticni_broj": "07194072"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Najava dostave do 20.01.2027.",
+      "summary": "Škola je 21.12.2026. zatražila produženje roka do 20.01.2027. navodeći prikupljanje dokumentacije i probleme sa skenerom. Poruka se izričito odnosi na zahtev o odboru i zaposlenima; traženi dokumenti nisu priloženi. Opravdanost produženja nije nezavisno utvrđena.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ec916bfe0d1506e8ee00",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07696949",
+        "name": "OŠ „Desanka Maksimović“",
+        "place": "Gornji Milanovac",
+        "maticni_broj": "07696949"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Najava elektronske dostave po zahtevu 1190",
+      "summary": "Škola 21.12.2026. navodi da je dokumentaciju po zahtevu od 09.12, zavedenom 10.12. pod 1190, poslala preko servisa za razmenu datoteka i diska. U istoj poruci navodi raniji zahtev od 05.11, zaveden 06.11. pod 1075, i dostavu 20.11. Navedeni paketi nisu trajno arhivirani ni sadržinski pregledani u ovom prolazu; tvrdnja o slanju ne potvrđuje mogućnost preuzimanja ni potpunost odgovora. Privatne veze nisu objavljene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T13:08:51.182Z",
+      "published_at": "2026-12-21T13:08:51.182Z",
+      "documents": []
     }
   ]
 }
