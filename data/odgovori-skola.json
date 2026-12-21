@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:07:15.801Z",
+  "updated_at": "2026-12-21T09:02:54.930Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -19240,6 +19240,136 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-21T07:19:05.836Z",
       "published_at": "2026-12-21T07:14:32.243Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-6552be976d5bdd31d70a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07215312",
+        "name": "Gimnazija „Svetozar Marković“",
+        "place": "Niš (Palilula)",
+        "maticni_broj": "07215312"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 01-4254/26 — obaveštenje o naknadnom roku",
+      "summary": "Škola je 21.12.2026. dostavila akt 01-4254/26 od 18.12.2026. na zahtev zaveden 14.12.2026. pod brojem 01-4187/26. Navodi veliki broj zaposlenih, obim dokumentacije, neophodnost pojedinačnog pregleda radi zaštite podataka i redovne poslove na kraju polugodišta i godine. Određuje rok do 40 dana od prijema zahteva, najkasnije 22.01.2027. Pregledana cela strana obaveštenja. Tražena dokumentacija nije dostavljena ovim aktom; pravovremenost i opravdanost produženja nisu nezavisno utvrđene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T09:02:54.930Z",
+      "published_at": "2026-12-21T09:02:54.930Z",
+      "documents": [
+        {
+          "id": "IZV-07215312-AKT-01-4254-26",
+          "title": "Anonimizovani izvod — Akt 01-4254/26 — obaveštenje o naknadnom roku",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/svetozar-markovic-nis-01-4254-26.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3966efa733dae9ad24a4fdc0fc3587efdb021a31cf2cfc456ff01528fc052df3",
+          "size_bytes": 693
+        }
+      ]
+    },
+    {
+      "id": "ODG-59c2d1227172809e2f40",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08920249",
+        "name": "Srednja škola „Dositej Obradović“",
+        "place": "Novi Sad",
+        "maticni_broj": "08920249"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 240 — naknadni rok do 21.01.2027.",
+      "summary": "Škola je 21.12.2026. dostavila akt 240 od istog dana. Zahtev od 12.12.2026. zaveden je 14.12.2026. pod 234. Škola navodi obim i prirodu dokumentacije, broj lica, pregled dosijea, zaštitu podataka, digitalizaciju i druge poslove na kraju godine. Poziva se na član 16 stav 3 i najavljuje dostavu najkasnije 21.01.2027. Pregledana cela strana akta; ovo je obaveštenje o roku, ne dostava traženih podataka. Opravdanost i pravovremenost produženja nisu nezavisno potvrđene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T09:02:54.930Z",
+      "published_at": "2026-12-21T09:02:54.930Z",
+      "documents": [
+        {
+          "id": "IZV-08920249-AKT-240",
+          "title": "Anonimizovani izvod — Akt 240 — naknadni rok do 21.01.2027.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/dositej-obradovic-novi-sad-240.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "49b617a5c9e7f0b2ac319d87b6e178b2b8534d139fead595af07be9b1a915e31",
+          "size_bytes": 721
+        }
+      ]
+    },
+    {
+      "id": "ODG-9c135a99b9a0775b9434",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174446",
+        "name": "OŠ „Kralj Petar I“",
+        "place": "Niš (Palilula)",
+        "maticni_broj": "07174446"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 610-1091/2-2026-04 — produženje roka",
+      "summary": "Škola je 21.12.2026. dostavila akt 610-1091/2-2026-04 od istog dana po zahtevu dostavljenom 13.12.2026. i zavedenom 14.12.2026. pod 01/1091-1. Navodi obim dokumentacije, anonimizaciju, skeniranje i povećan obim poslova; pristup personalnim dosijeima ima, prema aktu, jedno ovlašćeno lice. Određuje naknadni rok najkasnije do 22.01.2027. i najavljuje elektronsku dostavu. Pregledana cela strana akta. Traženi podaci još nisu dostavljeni ovim aktom; opravdanost i pravovremenost produženja nisu nezavisno utvrđene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T09:02:54.930Z",
+      "published_at": "2026-12-21T09:02:54.930Z",
+      "documents": [
+        {
+          "id": "IZV-07174446-AKT-610-1091-2",
+          "title": "Anonimizovani izvod — Akt 610-1091/2-2026-04 — produženje roka",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/kralj-petar-i-nis-610-1091-2.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "60ae8a85ddf1e35f7d073e25baf1f8ba1f15ae62c1bb1c82007b3eae87ee4c26",
+          "size_bytes": 761
+        }
+      ]
+    },
+    {
+      "id": "ODG-08ef99ed2701962f60a8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07172427",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Pirot",
+        "maticni_broj": "07172427"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 01-255/1 — produženje roka do 22.01.2027.",
+      "summary": "Škola je 21.12.2026. dostavila akt 01-255/1 od 18.12.2026. po zahtevu 01-255 od 14.12.2026. Navodi više stotina isprava iz personalnih dosijea i dokumentacije o školskom odboru, uključujući diplome, licence i dokaze o stručnim ispitima, kao i potrebu anonimizacije. Poziva se na član 16 stav 3 i navodi rok najkasnije do 22.01.2027. Pregledana cela strana akta. Tražena dokumentacija nije dostavljena ovim obaveštenjem; pravovremenost i opravdanost produženja nisu nezavisno utvrđene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T09:02:54.930Z",
+      "published_at": "2026-12-21T09:02:54.930Z",
+      "documents": [
+        {
+          "id": "IZV-07172427-AKT-01-255-1",
+          "title": "Anonimizovani izvod — Akt 01-255/1 — produženje roka do 22.01.2027.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-21/vuk-karadzic-pirot-01-255-1.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ea47fb6696dfff6dba954cfcd6e13a8284202225f701112deca4a430234529e0",
+          "size_bytes": 721
+        }
+      ]
+    },
+    {
+      "id": "ODG-3a8dc21bbd7bcff0e7b1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08901627",
+        "name": "Srednja stručna škola „Krug“",
+        "place": "Novi Sad",
+        "maticni_broj": "08901627"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje o produženju roka po zahtevu 426",
+      "summary": "Škola je 21.12.2026. u odgovoru na zahtev od 12.12.2026, zaveden 14.12.2026. pod brojem 426, navela da ne može postupiti u roku od 15 dana i traži produženje na 40 dana od prijema zahteva. Konkretan krajnji datum nije naveden. Ovaj sažetak prenosi tekst službenog mejla; traženi podaci nisu sadržani u tekstu obaveštenja, a eventualni prilog ostaje za zaseban pregled. Opravdanost i pravovremenost produženja nisu nezavisno utvrđene.",
+      "received_on": "2026-12-21",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-21T09:02:54.930Z",
+      "published_at": "2026-12-21T09:02:54.930Z",
       "documents": []
     }
   ]
