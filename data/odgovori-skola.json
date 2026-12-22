@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:09:32.212Z",
+  "updated_at": "2026-12-22T03:01:54.603Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,7 +8,7 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 849,
+      "confirmed_sent": 864,
       "confirmed_responses": 34,
       "request_documents": [
         {
@@ -20002,11 +20002,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 841 — sastav školskog odbora i navodi o nestručno zastupljenoj nastavi",
-      "summary": "Akt 841 od 21.12.2026. odgovara na zahtev 820 od 09.12.2026. Navodi devet članova školskog odbora i njihova obrazovanja; opisuje tajno glasanje na nastavničkom veću i javno glasanje na savetu roditelja, a način izbora predstavnika lokalne samouprave škola kaže da ne zna. Škola navodi dostavu zapisnika, rešenja o imenovanju, skeniranih diploma i licenci, kadrovske evidencije i pravilnika. Posebno navodi nestručnu zastupljenost: matematika 0,88 od 5,33 sistematizovana radna mesta, tehnika i tehnologija 0,50 od 3,90, fizičko i zdravstveno vaspitanje 1,00 od 3,50 (nema master, zamena do 60 dana), defektolog 0,50 sa osnovnim studijama i upisanim masterom. Četiri nastavnika su prema aktu održala čas za licencu u prethodna dva meseca. Pregledane obe strane odgovora. Primljeno 21 Gmail priloga i dodatne Drive veze; pojedinačna dokumenta se sukcesivno pregledaju; potpunost i eventualni zakonski izuzeci još nisu utvrđeni. Navodi škole nisu nezavisno potvrđeni.\nDopuna: Pregledano rešenje Skupštine opštine Lajkovac 06-159/24-II od 29.11.2024. (1/1): devet članova, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, mandat četiri godine. Ne potvrđuje kasnije izmene ili obrazovanje članova.\nDopuna: pregledana izmena sistematizacije 674/7 od 15.09.2026. (3/3). Ukupno u tabeli 116,11 radnih mesta, ne broj osoba. Matematika 5,24 i tehnika i tehnologija 3,70 u ovoj izmeni, naspram 5,33 i 3,90 u aktu 841; razlike 0,09 i 0,20 zahtevaju razjašnjenje (nije utvrđeno da li postoje kasnije izmene). Fizičko 3,50 u oba izvora.\nDopuna: dostavljeni izvod zapisnika 901 od 05.12.2024. (1/1) konstatuje devet imenovanih i sedam prisutnih članova; jednoglasno izabrani predsednik, zamenik i zapisničar. Navodi jednoglasne odluke o podršci predlogu finansijskog plana 2025. i otpisu bibliotečkih knjiga. Prilozi tih odluka nisu u izvodu.\nDopuna: pregledan zapisnik Nastavničkog veća od 30.08.2024. (4/4). Na početku 88 nastavnika i stručnih saradnika; pri izboru predstavnika zaposlenih u proširenom sastavu glasao 101 član. Pet kandidata dobilo 77, 75, 66, 32 i 25 glasova, dva listića nevažeća. Izabrana prva tri kandidata. Kvorum i zakonitost izbora nisu nezavisno provereni.\nDopuna: pregledan rukopisni zapisnik SR (3/3), datum u tekstu i prijemnom pečatu 11.09.2024, iako naziv fajla navodi 2025. Pod tačkom 2 navedena tri predložena roditeljska predstavnika za odbor, bez rezultata glasanja u prikazanom tekstu. Zapisnik navodi jednoglasnu saglasnost na plan ekskurzija 2024/25. Sam zapisnik ne potvrđuje imenovanje odbora.",
+      "summary": "Akt 841 od 21.12.2026. odgovara na zahtev 820 od 09.12.2026. Navodi devet članova školskog odbora i njihova obrazovanja; opisuje tajno glasanje na nastavničkom veću i javno glasanje na savetu roditelja, a način izbora predstavnika lokalne samouprave škola kaže da ne zna. Škola navodi dostavu zapisnika, rešenja o imenovanju, skeniranih diploma i licenci, kadrovske evidencije i pravilnika. Posebno navodi nestručnu zastupljenost: matematika 0,88 od 5,33 sistematizovana radna mesta, tehnika i tehnologija 0,50 od 3,90, fizičko i zdravstveno vaspitanje 1,00 od 3,50 (nema master, zamena do 60 dana), defektolog 0,50 sa osnovnim studijama i upisanim masterom. Četiri nastavnika su prema aktu održala čas za licencu u prethodna dva meseca. Pregledane obe strane odgovora. Primljeno 21 Gmail priloga i dodatne Drive veze; pojedinačna dokumenta se sukcesivno pregledaju; potpunost i eventualni zakonski izuzeci još nisu utvrđeni. Navodi škole nisu nezavisno potvrđeni.\nDopuna: Pregledano rešenje Skupštine opštine Lajkovac 06-159/24-II od 29.11.2024. (1/1): devet članova, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, mandat četiri godine. Ne potvrđuje kasnije izmene ili obrazovanje članova.\nDopuna: pregledana izmena sistematizacije 674/7 od 15.09.2026. (3/3). Ukupno u tabeli 116,11 radnih mesta, ne broj osoba. Matematika 5,24 i tehnika i tehnologija 3,70 u ovoj izmeni, naspram 5,33 i 3,90 u aktu 841; razlike 0,09 i 0,20 zahtevaju razjašnjenje (nije utvrđeno da li postoje kasnije izmene). Fizičko 3,50 u oba izvora.\nDopuna: dostavljeni izvod zapisnika 901 od 05.12.2024. (1/1) konstatuje devet imenovanih i sedam prisutnih članova; jednoglasno izabrani predsednik, zamenik i zapisničar. Navodi jednoglasne odluke o podršci predlogu finansijskog plana 2025. i otpisu bibliotečkih knjiga. Prilozi tih odluka nisu u izvodu.\nDopuna: pregledan zapisnik Nastavničkog veća od 30.08.2024. (4/4). Na početku 88 nastavnika i stručnih saradnika; pri izboru predstavnika zaposlenih u proširenom sastavu glasao 101 član. Pet kandidata dobilo 77, 75, 66, 32 i 25 glasova, dva listića nevažeća. Izabrana prva tri kandidata. Kvorum i zakonitost izbora nisu nezavisno provereni.\nDopuna: pregledan rukopisni zapisnik SR (3/3), datum u tekstu i prijemnom pečatu 11.09.2024, iako naziv fajla navodi 2025. Pod tačkom 2 navedena tri predložena roditeljska predstavnika za odbor, bez rezultata glasanja u prikazanom tekstu. Zapisnik navodi jednoglasnu saglasnost na plan ekskurzija 2024/25. Sam zapisnik ne potvrđuje imenovanje odbora.\nDopuna: pregledana diploma (1/1) Filozofskog fakulteta Univerziteta u Beogradu: završene studije psihologije 16.06.2004, stručni naziv diplomirani psiholog, diploma izdata 22.06.2004. Autentičnost, sadašnje radno mesto, licenca i uslovi za rad nisu nezavisno utvrđeni.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T02:09:32.212Z",
-      "published_at": "2026-12-22T02:09:32.212Z",
+      "reviewed_at": "2026-12-22T03:01:54.603Z",
+      "published_at": "2026-12-22T03:01:54.603Z",
       "documents": [
         {
           "id": "IZV-07134231-841-20261221",
@@ -20061,6 +20061,15 @@
           "content_kind": "izvod",
           "sha256": "12820d0e719aede289a5efc7c1cc82a632525f46cd48466a49bbda62b14bbfba",
           "size_bytes": 948
+        },
+        {
+          "id": "IZV-07134231-psiholog-diploma-2004-20261222",
+          "title": "Anonimizovani izvod — obrazovna isprava za psihologa (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07134231-psiholog-diploma-2004-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a39be661869cf72a412145bf19371bbe049d4d268eec3bec6103e571a12fe1b7",
+          "size_bytes": 512
         }
       ]
     },
@@ -20993,11 +21002,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 324/1 — obaveštenje o sukcesivnoj dostavi",
-      "summary": "Akt 324/1 od 21.12.2026. po zahtevu 310/1 od 10.12.2026. Škola najavljuje sukcesivnu dostavu u više poruka. Navodi da poseduje obrazovne isprave predstavnika zaposlenih, a ne i tražene podatke/dokaze predstavnika roditelja i lokalne samouprave. Upućuje na godišnji plan 2026/27 i pravilnik 387 od 23.08.2018. sa izmenom 346/2 od 11.09.2023. Nudi uvid 8–13 časova, uz doslovni datum 18.01.2026, koji prethodi zahtevu; 18.01.2027. jeste ponedeljak, ali datum nije potvrđen. Navodi da pravo na elektronske kopije nije isključeno. Pregledan osnovni akt (3/3); potpunost ostalih priloga, autentičnost isprava i zakonitost nisu utvrđeni.\nDopuna: Pregledan dokument o sastavu odbora (5/5): zapisnici NV 75/2 od 20.02.2023. i SR 86/2 od 27.02.2023, rešenje 02-35/2023-I od 23.05.2023. (devet članova na četiri godine) i zapisnik 240/1 od 26.06.2023. (osam prisutnih; jednoglasni izbor predsednice iz zaposlenih i potpredsednice iz lokalne samouprave). Ne potvrđuje kasnije izmene sastava.\nDopuna: obaveštenje Ministarstva 152-00-00616/2022-13 od 15.05.2024. (1/1) potvrđuje prema svom tekstu položen ispit 14.05.2024. i služi do izdavanja licence. Akt je adresiran na OŠ „Sveti Sava“, Kraljevo; dostavljen je uz predmet OŠ „Jovan Dučić“. Veza sa sadašnjim radnim mestom, izdavanje licence i autentičnost nisu nezavisno potvrđeni.\nDopuna: pregledana jedna diploma (1/1), izdata 01.03.2018. u Leposaviću: specijalističke strukovne studije drugog stepena, Finansijsko poslovanje, 60 ESPB, završene 20.10.2017, stručni naziv specijalista strukovni ekonomista. Dokument ne utvrđuje sadašnje radno mesto, ispunjenost uslova ni autentičnost.",
+      "summary": "Akt 324/1 od 21.12.2026. po zahtevu 310/1 od 10.12.2026. Škola najavljuje sukcesivnu dostavu u više poruka. Navodi da poseduje obrazovne isprave predstavnika zaposlenih, a ne i tražene podatke/dokaze predstavnika roditelja i lokalne samouprave. Upućuje na godišnji plan 2026/27 i pravilnik 387 od 23.08.2018. sa izmenom 346/2 od 11.09.2023. Nudi uvid 8–13 časova, uz doslovni datum 18.01.2026, koji prethodi zahtevu; 18.01.2027. jeste ponedeljak, ali datum nije potvrđen. Navodi da pravo na elektronske kopije nije isključeno. Pregledan osnovni akt (3/3); potpunost ostalih priloga, autentičnost isprava i zakonitost nisu utvrđeni.\nDopuna: Pregledan dokument o sastavu odbora (5/5): zapisnici NV 75/2 od 20.02.2023. i SR 86/2 od 27.02.2023, rešenje 02-35/2023-I od 23.05.2023. (devet članova na četiri godine) i zapisnik 240/1 od 26.06.2023. (osam prisutnih; jednoglasni izbor predsednice iz zaposlenih i potpredsednice iz lokalne samouprave). Ne potvrđuje kasnije izmene sastava.\nDopuna: obaveštenje Ministarstva 152-00-00616/2022-13 od 15.05.2024. (1/1) potvrđuje prema svom tekstu položen ispit 14.05.2024. i služi do izdavanja licence. Akt je adresiran na OŠ „Sveti Sava“, Kraljevo; dostavljen je uz predmet OŠ „Jovan Dučić“. Veza sa sadašnjim radnim mestom, izdavanje licence i autentičnost nisu nezavisno potvrđeni.\nDopuna: pregledana jedna diploma (1/1), izdata 01.03.2018. u Leposaviću: specijalističke strukovne studije drugog stepena, Finansijsko poslovanje, 60 ESPB, završene 20.10.2017, stručni naziv specijalista strukovni ekonomista. Dokument ne utvrđuje sadašnje radno mesto, ispunjenost uslova ni autentičnost.\nDopuna: pregledano 7/7 strana dostavljenog odabranog dela GPR 2026/27, broj 214/1. Odluka odbora od 07.09.2026. u tački 1 navodi izveštaj o realizaciji za 2026/27, a obrazloženje prethodnu godinu; nije potvrđeno da li je greška u pisanju. Tabele: 21 red nastavnog osoblja (16 na neodređeno, 5 na određeno), 16 redova vannastavnog (12 na neodređeno, 4 na određeno); postoje ponovljene osobe pa zbir nije broj zaposlenih. Nisu potvrđene diplome ni uslovi za rad.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T02:09:32.212Z",
-      "published_at": "2026-12-22T02:09:32.212Z",
+      "reviewed_at": "2026-12-22T03:01:54.603Z",
+      "published_at": "2026-12-22T03:01:54.603Z",
       "documents": [
         {
           "id": "IZV-07191260-324-1-izvod",
@@ -21034,6 +21043,15 @@
           "content_kind": "izvod",
           "sha256": "67825e371e2edf703d8f1e2b67a8d59e62c183f97f03292d64ba3eb7e8aee269",
           "size_bytes": 659
+        },
+        {
+          "id": "IZV-07191260-gpr-kadrovi-20261222",
+          "title": "Anonimizovani izvod — godišnji plan rada i kadrovski podaci (7/7)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07191260-gpr-2026-27-kadrovski-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8ef7997acba6c8fb372d0db83160f98d30e31be8fa7d77992f53b4cebeb5fda3",
+          "size_bytes": 1212
         }
       ]
     },
@@ -21196,11 +21214,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Akt 1831/26 — odgovor o školskim finansijama i dokumentaciji",
-      "summary": "Akt 1831/26 od 21.12.2026. po ranijem zahtevu 1681/26 od 10.11.2026, ne po novoj kampanji. Škola navodi da nema fiskulturnu salu, da sportske prostore nije ustupala i da nema organizovano fizičko-tehničko obezbeđenje. Za higijenu navodi račune i dokaze plaćanja, bez posebnih zbirnih pregleda. Na 30.09.2025. navodi 215 učenika i 140 zaposlenih. Za ekskurzije postoji unutrašnja nesaglasnost: u obrazloženju D7, D8 i D10 navodi delimično posedovanje, a u završnom popisu D1–D11 da dokumente ne poseduje. Za donacije navodi dokumentaciju o računarskoj opremi i da nije bilo uplata roditelja. Pregledano svih pet strana akta; dodatni PDF-ovi, konkretni iznosi i potpunost nisu provereni.",
+      "summary": "Akt 1831/26 od 21.12.2026. po ranijem zahtevu 1681/26 od 10.11.2026, ne po novoj kampanji. Škola navodi da nema fiskulturnu salu, da sportske prostore nije ustupala i da nema organizovano fizičko-tehničko obezbeđenje. Za higijenu navodi račune i dokaze plaćanja, bez posebnih zbirnih pregleda. Na 30.09.2025. navodi 215 učenika i 140 zaposlenih. Za ekskurzije postoji unutrašnja nesaglasnost: u obrazloženju D7, D8 i D10 navodi delimično posedovanje, a u završnom popisu D1–D11 da dokumente ne poseduje. Za donacije navodi dokumentaciju o računarskoj opremi i da nije bilo uplata roditelja. Pregledano svih pet strana akta; dodatni PDF-ovi, konkretni iznosi i potpunost nisu provereni.\nDopuna: pregledana strana 1/9 dokumentacije oblasti E: otpremnica KING ICT 8002427 od 19.09.2022. navodi Ministarstvo prosvete kao naručioca i školu kao primaoca dve računarske konfiguracije sa monitorima i elektronskim licencama. Cena nije navedena; otpremnica nije dokaz plaćanja ili donacije. Strane 2–9 i ostali prilozi nisu provereni.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T02:09:32.212Z",
-      "published_at": "2026-12-22T02:09:32.212Z",
+      "reviewed_at": "2026-12-22T03:01:54.603Z",
+      "published_at": "2026-12-22T03:01:54.603Z",
       "documents": [
         {
           "id": "IZV-09002359-1831-26-20261222",
@@ -21210,6 +21228,15 @@
           "content_kind": "izvod",
           "sha256": "76ed8f5ed210b886adf93ac82159a4029e3fb706bcecadf0befc1cb3e1d975e6",
           "size_bytes": 1233
+        },
+        {
+          "id": "IZV-09002359-oblast-e-8002427-20261222",
+          "title": "Anonimizovani izvod — oblast E, otpremnica 8002427 (1/9)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/09002359-oblast-e-otpremnica-8002427.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4ec878c9a9058a08286f1e77007a8739ff138be385a35eff330891432d576131",
+          "size_bytes": 698
         }
       ]
     },
