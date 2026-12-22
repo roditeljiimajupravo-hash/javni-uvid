@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:59:14.261Z",
+  "updated_at": "2026-12-22T15:17:57.001Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -140,7 +140,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 238/2026 — obrazovanje odbora i zaposlenih",
-      "summary": "Akt 238/2026 od 22.12.2026. po zahtevu 228/2026 primljenom 14.12.2026. Navodi obrazovanje devet članova odbora, a diplome poseduje samo za predstavnike zaposlenih. Za zaposlene dostavlja podatke o obrazovanju, dok navodi da su diplome svih zaposlenih dostupne Ministarstvu u JISP-u; upućuje na ustanove koje su ih izdale i nudi uvid radnim danom 8–12. Dostavljeno šest PDF priloga, od kojih je pregledan dopis 3/3; pet ostalih čeka pregled. Potpunost i autentičnost nisu potvrđene.",
+      "summary": "Akt 238/2026 od 22.12.2026. po zahtevu 228/2026 primljenom 14.12.2026. Navodi obrazovanje devet članova odbora, a diplome poseduje samo za predstavnike zaposlenih. Za zaposlene dostavlja podatke o obrazovanju, dok navodi da su diplome svih zaposlenih dostupne Ministarstvu u JISP-u; upućuje na ustanove koje su ih izdale i nudi uvid radnim danom 8–12. Dostavljeno šest PDF priloga, od kojih je pregledan dopis 3/3; pet ostalih tada je čekalo pregled. Potpunost i autentičnost nisu potvrđene.\nDopuna: rešenje SO Odžaci 02-114/2026-II od 22.06.2026 (1/1), devet članova, po tri iz svake grupe, mandat četiri godine od 02.07.2026. Obrazloženje: predlog škole 17.05.2026. i odborničke grupe „ALEKSANDAR VUČIĆ-ODŽACI SUTRA“ 11.06.2026. za predstavnike lokalne samouprave. Četiri preostala priloga čekaju pregled; kasnije izmene i obrazovanje nisu potvrđeni.",
       "received_on": "2026-12-22",
       "status": "delimicno",
       "documents": [
@@ -152,10 +152,19 @@
           "content_kind": "izvod",
           "sha256": "9da23c6916b0aa7cd6a222cfd76c3f9689b4a166ef3c784dd193d1cf5880a44c",
           "size_bytes": 954
+        },
+        {
+          "id": "IZV-08007489-02-114-2026-20261222",
+          "title": "Rešenje 02-114/2026-II — anonimizovani izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/08007489-resenje-02-114-2026-izvod-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "452843a1cb2938fa670b830d8dc2441fc0c84d95559f067fac45580f4bab6446",
+          "size_bytes": 686
         }
       ],
-      "reviewed_at": "2026-12-22T13:09:09.015Z",
-      "published_at": "2026-12-22T13:09:09.015Z"
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z"
     },
     {
       "id": "ODG-07004478-1703-20261222",
@@ -20501,11 +20510,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 1185 — delimičan odgovor o odboru i zaposlenima",
-      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.\nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Preostale fascikle tada nisu bile u celini pregledane. Dopuna: Folder 3, pregledane strane 1–2 od 10. Sednica Nastavničkog veća 30.03.2026, prisutan 21 od 27 članova; predlog predstavnika zaposlenih na dnevnom redu, ishod je naknadno pregledan. Usvojeni programi ekskurzija I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; realizacija nije potvrđena.\nDopuna: Folder 5-2, strane 1–2 od 22. Ugovor 748/2 od 31.08.2026. navodi nastavnika razredne nastave, master učitelja, angažovanje bez konkursa na određeno od 01.09.2026. sa 100% norme, najkasnije do 31. avgusta tekuće školske godine. Osnovica 8.328,86 RSD, koeficijent 19,10. Stvarni obračun/isplata i zakonitost angažovanja nisu potvrđeni. Preostalih 20 strana nije pregledano.\nDopuna: Folder 4, pregled svih šest strana spiska na dan 14.12.2026: 35 numerisanih redova sa podacima o radnom mestu, predmetu, odnosu i obrazovanju; pojedini redovi imaju više stavki. Za jednu stavku koja obuhvata matematiku i tehniku i tehnologiju navedeno je srednje stručno obrazovanje (elektrotehnička škola). Ovo nije nezavisna potvrda nestručnosti, autentičnosti diploma ili zakonitosti angažovanja.\nDopuna: Dodatno pregledane strane 3–4/10 Foldera 3: tajno glasanje za predstavnike zaposlenih, četiri kandidata sa 20, 19, 19 i 4 glasa; usvojen predlog prva tri. Razmotren aneks godišnjeg plana o ekskurzijama i izbor udžbenika IV/VIII na četiri godine. Strane 5–10 naknadno pregledane; glasački listići nisu provereni.\nDopuna: Folder 3, strane 5–10/10 — zapisnik Saveta roditelja 31.03.2026, 12 prisutnih, dva opravdano odsutna. Jednoglasna saglasnost za ekskurzije I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; predlog bruto naknade 900 RSD po detetu i danu na teret roditelja. Tajno glasanje: tri predložena predstavnika roditelja sa po 12 glasova. Predlog nije dokaz imenovanja, naknada nije dokaz isplate. Folder 3 pregledan 10/10, prateći listići i ostali folderi nisu time provereni.\nDopuna 22.12: akt 1185/2 od 21.12.2026. navodi dostavu pravilnika za 2026/2027 (tačka 6); ne traži troškove skeniranja i kopiranja. Pregledan propratni akt, str. 1/23,\nDopuna: str. 2/23 — uvod pravilnika navodi saglasnost ŠO br. 887 od 15.09.2026; čl. 1–3 uređuju grupe poslova, broj izvršilaca, normu i uslove rada. Pregledano 1–2/23, 3–23 otvorene; nije dokaz stvarnog kadrovskog stanja.",
+      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.\nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Preostale fascikle tada nisu bile u celini pregledane. Dopuna: Folder 3, pregledane strane 1–2 od 10. Sednica Nastavničkog veća 30.03.2026, prisutan 21 od 27 članova; predlog predstavnika zaposlenih na dnevnom redu, ishod je naknadno pregledan. Usvojeni programi ekskurzija I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; realizacija nije potvrđena.\nDopuna: Folder 5-2, strane 1–2 od 22. Ugovor 748/2 od 31.08.2026. navodi nastavnika razredne nastave, master učitelja, angažovanje bez konkursa na određeno od 01.09.2026. sa 100% norme, najkasnije do 31. avgusta tekuće školske godine. Osnovica 8.328,86 RSD, koeficijent 19,10. Stvarni obračun/isplata i zakonitost angažovanja nisu potvrđeni. Preostalih 20 strana tada nije bilo pregledano.\nDopuna: Folder 4, pregled svih šest strana spiska na dan 14.12.2026: 35 numerisanih redova sa podacima o radnom mestu, predmetu, odnosu i obrazovanju; pojedini redovi imaju više stavki. Za jednu stavku koja obuhvata matematiku i tehniku i tehnologiju navedeno je srednje stručno obrazovanje (elektrotehnička škola). Ovo nije nezavisna potvrda nestručnosti, autentičnosti diploma ili zakonitosti angažovanja.\nDopuna: Dodatno pregledane strane 3–4/10 Foldera 3: tajno glasanje za predstavnike zaposlenih, četiri kandidata sa 20, 19, 19 i 4 glasa; usvojen predlog prva tri. Razmotren aneks godišnjeg plana o ekskurzijama i izbor udžbenika IV/VIII na četiri godine. Strane 5–10 naknadno pregledane; glasački listići nisu provereni.\nDopuna: Folder 3, strane 5–10/10 — zapisnik Saveta roditelja 31.03.2026, 12 prisutnih, dva opravdano odsutna. Jednoglasna saglasnost za ekskurzije I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; predlog bruto naknade 900 RSD po detetu i danu na teret roditelja. Tajno glasanje: tri predložena predstavnika roditelja sa po 12 glasova. Predlog nije dokaz imenovanja, naknada nije dokaz isplate. Folder 3 pregledan 10/10, prateći listići i ostali folderi nisu time provereni.\nDopuna 22.12: akt 1185/2 od 21.12.2026. navodi dostavu pravilnika za 2026/2027 (tačka 6); ne traži troškove skeniranja i kopiranja. Pregledan propratni akt, str. 1/23,\nDopuna: str. 2/23 — uvod pravilnika navodi saglasnost ŠO br. 887 od 15.09.2026; čl. 1–3 uređuju grupe poslova, broj izvršilaca, normu i uslove rada. Pregledano 1–2/23, 3–23 otvorene; nije dokaz stvarnog kadrovskog stanja.\nDopuna: Folder 5-2, str. 3–4/22, ugovor 237/2 od 10.04.2023. — nastavnik razredne nastave, master učitelj, 100%, na određeno po konkursu radi zamene odsutnog zaposlenog imenovanog za direktora, najduže do 31.12.2026; osnovica 6.151,97 RSD i koeficijent 17,32. Ugovor nije dokaz isplate ili zakonitosti. Pregledano 1–4/22; 5–22 otvorene.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T11:03:49.408Z",
-      "published_at": "2026-12-22T11:03:49.408Z",
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z",
       "documents": [
         {
           "id": "IZV-08057079-1185-20261221",
@@ -20587,6 +20596,15 @@
           "content_kind": "izvod",
           "sha256": "fe9c221668c22c6698ccaac0824766e6a623462d7bb1b80abb35a5dac173fee0",
           "size_bytes": 812
+        },
+        {
+          "id": "IZV-08057079-UG237-2-20261222",
+          "title": "Folder 5-2 — ugovor 237/2, str. 3–4/22",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/08057079-folder5-2-str3-4-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d9d50bc6f4d055c3b383d740c01d464b0d718036fdd0fb8cfc2afd777615a766",
+          "size_bytes": 677
         }
       ]
     },
@@ -20859,11 +20877,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava podataka o zaposlenima i školskom odboru",
-      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. \nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nDopuna: Pregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.\nDopuna: rešenje 638-74-3/2026-02 od 11.06.2026. (1/1) imenuje predstavnika roditelja i stavlja van snage rešenje 235-36-8/2026-02 od 18.03.2026; prijem škole 18.06.2026. Ne potvrđuje kasnije izmene.\nDopuna: rešenje 1168-20-3/2026-02 od 25.11.2026. (1/1) razrešava jednog predstavnika lokalne samouprave na osnovu predloga od 30.07.2026; škola primila 03.12.2026. Ne dokazuje imenovanje zamene.\nDopuna: rešenje 1168-20-4/2026-02 od 25.11.2026. (1/1) dokumentuje imenovanje predstavnika lokalne samouprave do isteka preostalog mandata; prijem škole 03.12.2026. pod 2647. Time je dostavljeno i rešenje o imenovanju, ali obrazovanje i kasnije izmene nisu utvrđeni.\nDopuna: sistematizacija, str. 1–4/54. Uvod navodi saglasnosti sindikata i odbora od 22.08.2023; čl. 8–9 određuju godišnje utvrđivanje broja izvršilaca i pet grupa radnih mesta. Datum donošenja, izmene i usklađenost kadrovskog stanja nisu ocenjeni.\nDopuna: pregledan obrazac datiran 29.03.2026. (1/1); u rubrici školska sprema navedeno diplomirani ekonomista, rubrika zvanje prazna, označen radni odnos. Obrazac nije diploma niti dokaz imenovanja.\nDopuna: pregledano šest obrazaca (6/6) iz marta 2026. sa navedenim obrazovanjem/zvanjima: građevinski tehničar za visokogradnju, diplomirani ekonomista, diplomirani filolog, SSS/veterinarski tehničar, master i stolar/prerađivač finalnih proizvoda od drveta. Obrasci nisu diplome, dokaz imenovanja ili potvrda aktuelnog sastava odbora.\nDopuna: pravilnik, str. 5–8/54, čl. 16–27 (27 delimično): direktor — licenca, ispit i 8 godina rada, izuzetno 10; nastavničko pedagoško-psihološko-metodičko obrazovanje najmanje 30 bodova; sekretar — pravne nauke i licenca; računovodstvo — 180 ESPB odnosno predviđeni izuzeci. Navedeni su i uslovi za pomoćne poslove i konkursni postupak. Odredbe ne potvrđuju aktuelnost ni ispunjenost uslova.\nDopuna: str. 9–12/54, čl. 28–38 (38 delimično): licenca, pripravnički staž do dve godine, suspenzija do šest meseci, oduzimanje, stručno usavršavanje 1–2 godine i andragoški asistent na 12 meseci; opisi poslova direktora/pomoćnika i šest vrsta nastavnih mesta. \nDopuna: str. 13–14/54, nastavak čl. 38, čl. 39–40 i početak čl. 41: predmetna nastava do stavke 21, 13 nastavnih mesta u obrazovanju odraslih, pedagog, psiholog, bibliotekar i andragoški asistent; opis rada predškolskog vaspitača. Popis nije broj zaposlenih. \nDopuna: str. 15–16/54, završetak čl. 41, čl. 42 i početak 43 — opisi poslova vaspitača, razredne (uključujući kombinovana odeljenja) i predmetne nastave, individualizacija, IOP, mentorstvo, evidencije, timovi, izleti po nalogu direktora. \nDopuna: str. 17–18/54 — nastavnički poslovi i čl. 44, tačke 1–21 (pedagog): IOP, savetovanje, usavršavanje, zaštita od nasilja, upis, profesionalna orijentacija i saradnja sa institucijama. \nDopuna: str. 19–20/54 — čl. 45 t. 1–18, poslovi psihologa (IOP, prevencija, savetovanje, upis, profesionalna orijentacija i saradnja); čl. 46 t. 1–10, bibliotekar (fond, nabavka, katalogizacija, programi, arhiva, udžbenici). Str. 21–22: bibliotekar (revizija fonda), čl. 47 (andragoški asistent) i 48 (sekretar, zakonitost rada, nabavke, izbor direktora). Pregledano 1–22/54; 23–54 otvorene. Opisi ne dokazuju izvršavanje poslova ili stručnost pojedinaca.",
+      "summary": "Škola 21.12.2026. navodi dostavu celokupne dokumentacije: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. \npregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nrešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nPregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.\nrešenje 638-74-3/2026-02 od 11.06.2026. (1/1) imenuje predstavnika roditelja i stavlja van snage rešenje 235-36-8/2026-02 od 18.03.2026; prijem škole 18.06.2026. Ne potvrđuje kasnije izmene.\nrešenje 1168-20-3/2026-02 od 25.11.2026. (1/1) razrešava jednog predstavnika lokalne samouprave na osnovu predloga od 30.07.2026; škola primila 03.12.2026. Ne dokazuje imenovanje zamene.\nrešenje 1168-20-4/2026-02 od 25.11.2026. (1/1) dokumentuje imenovanje predstavnika lokalne samouprave do isteka preostalog mandata; prijem škole 03.12.2026. pod 2647. Time je dostavljeno i rešenje o imenovanju, ali obrazovanje i kasnije izmene nisu utvrđeni.\nsistematizacija, str. 1–4/54. Uvod navodi saglasnosti sindikata i odbora od 22.08.2023; čl. 8–9 određuju godišnje utvrđivanje broja izvršilaca i pet grupa radnih mesta. Datum donošenja, izmene i usklađenost kadrovskog stanja nisu ocenjeni.\npregledan obrazac datiran 29.03.2026. (1/1); u rubrici školska sprema navedeno diplomirani ekonomista, rubrika zvanje prazna, označen radni odnos. Obrazac nije diploma niti dokaz imenovanja.\npregledano šest obrazaca (6/6) iz marta 2026. sa navedenim obrazovanjem/zvanjima: građevinski tehničar za visokogradnju, diplomirani ekonomista, diplomirani filolog, SSS/veterinarski tehničar, master i stolar/prerađivač finalnih proizvoda od drveta. Obrasci nisu diplome, dokaz imenovanja ili potvrda aktuelnog sastava odbora.\npravilnik, str. 5–8/54, čl. 16–27 (27 delimično): direktor — licenca, ispit i 8 godina rada, izuzetno 10; nastavničko pedagoško-psihološko-metodičko obrazovanje najmanje 30 bodova; sekretar — pravne nauke i licenca; računovodstvo — 180 ESPB odnosno predviđeni izuzeci. Navedeni su i uslovi za pomoćne poslove i konkursni postupak. Odredbe ne potvrđuju aktuelnost ni ispunjenost uslova.\nstr. 9–12/54, čl. 28–38 (38 delimično): licenca, pripravnički staž do dve godine, suspenzija do šest meseci, oduzimanje, stručno usavršavanje 1–2 godine i andragoški asistent na 12 meseci; opisi poslova direktora/pomoćnika i šest vrsta nastavnih mesta. \nstr. 13–14/54, nastavak čl. 38, čl. 39–40 i početak čl. 41: predmetna nastava do stavke 21, 13 nastavnih mesta u obrazovanju odraslih, pedagog, psiholog, bibliotekar i andragoški asistent; opis rada predškolskog vaspitača. Popis nije broj zaposlenih. \nstr. 15–16/54, završetak čl. 41, čl. 42 i početak 43 — opisi poslova vaspitača, razredne (uključujući kombinovana odeljenja) i predmetne nastave, individualizacija, IOP, mentorstvo, evidencije, timovi, izleti po nalogu direktora. \nstr. 17–18/54 — nastavnički poslovi i čl. 44, tačke 1–21 (pedagog): IOP, savetovanje, usavršavanje, zaštita od nasilja, upis, profesionalna orijentacija i saradnja sa institucijama. \nstr. 19–20/54 — čl. 45 t. 1–18, poslovi psihologa (IOP, prevencija, savetovanje, upis, profesionalna orijentacija i saradnja); čl. 46 t. 1–10, bibliotekar (fond, nabavka, katalogizacija, programi, arhiva, udžbenici). Str. 21–22: bibliotekar (revizija fonda), čl. 47 (andragoški asistent) i 48 (sekretar, zakonitost rada, nabavke, izbor direktora). Str. 23–24: čl. 49 (20 poslova šefa računovodstva), čl. 50 (15 poslova referenta): izveštaji, knjiženja, usaglašavanje, fakture, elektronska plaćanja. Pregledano 1–24/54; 25–54 otvorene. Opisi nisu dokaz izvršavanja poslova ili stručnosti.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T13:09:09.015Z",
-      "published_at": "2026-12-22T13:09:09.015Z",
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z",
       "documents": [
         {
           "id": "IZV-07174608-kadrovska-tabela-20261221",
@@ -21035,6 +21053,15 @@
           "content_kind": "izvod",
           "sha256": "6caaec88b0bc6283af52b1b3edfa7a0ef5ce076e9a4245e753f07351cebe545b",
           "size_bytes": 984
+        },
+        {
+          "id": "IZV-07174608-SIST-23-24-20261222",
+          "title": "Sistematizacija — računovodstvo, str. 23–24/54",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07174608-sist-str23-24-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "f21dbf7df8f827e63d2768d195c0aaabc4a63f9b73b78bdc1077966523d419da",
+          "size_bytes": 772
         }
       ]
     },
@@ -21085,11 +21112,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava podataka o odboru i zaposlenima",
-      "summary": "U poruci od 21.12.2026. škola navodi kvalifikacije tri člana odbora (doktor stomatologije, organizator zdravstvene nege i profesor francuskog jezika) i deset stavki zaposlenih sa radnim mestima i datumima početka rada. Dostavljena četiri PDF priloga. U pregledanoj odluci o imenovanju (1/1 strana) navodi se devet članova, po tri iz reda osnivača, zaposlenih i roditelja, sa četvorogodišnjim mandatom; na toj strani nije vidljiv datum donošenja odluke. Pregledano i obrazloženje odluke (1/1), koje se poziva na čl. 114 st. 2 i 117 st. 1 Zakona i čl. 40 Statuta. Škola smatra da nema zakonskih smetnji za imenovanje; to nije nezavisno potvrđeno. Dva PDF paketa obrazovnih isprava tada nisu bila obuhvaćena javnim sadržinskim pregledom. Nije potvrđena potpunost odgovora ili verodostojnost isprava.\nDopuna: pregledan paket obrazovnih isprava odbora (3/3). Prikazane su diplome za doktora stomatologije (2007), organizatora zdravstvene nege (2009, 240 ESPB) i profesora francuskog jezika i književnosti (2004), sve sa Univerziteta u Novom Sadu. Drugi paket zaposlenih nije obuhvaćen tim pregledom. Autentičnost nije nezavisno proverena.\nDopuna: iz paketa zaposlenih pregledane str. 1–2/10: diploma teologa (2018, 180 ESPB) i uverenje o sticanju zvanja master profesora fizičkog vaspitanja i sporta (09.07.2021), koje nije sama diploma. Strane 3–4 naknadno pregledane: sadržinski duplikati diploma za profesora francuskog jezika i organizatora zdravstvene nege iz paketa odbora; nisu ponovo objavljene. Nisu nezavisno potvrđeni autentičnost, angažovanje ili ispunjenost uslova za rad.\nDopuna 22.12: škola navodi da nema diplome šest članova odbora iz reda osnivača i roditelja. Dostavljeni su spisak i sistematizacija, zatim dva dodatna PDF priloga i podaci o tri zaposlena (zubni tehničar na vežbama, administrativni radnik sa obrazovanjem trgovinskog tehničara i spremačica sa obrazovanjem hemijskog tehničara). Sadržaj novih priloga, autentičnost i uslovi rada nisu još provereni.\nDopuna: str. 5/10 paketa zaposlenih sadržinski ponavlja već pregledanu diplomu doktora stomatologije iz 2007. iz paketa odbora; nije ponovo objavljena.\nDopuna: str. 6/10 — diploma master pedagoga (Univerzitet u Novom Sadu, Filozofski fakultet), master studije 60 ESPB, završetak 14.10.2024, izdavanje 30.12.2024. Autentičnost i uslovi rada nisu nezavisno utvrđeni. Pregledano 1–6/10; 7–10 otvorene.",
+      "summary": "U poruci od 21.12.2026. škola navodi kvalifikacije tri člana odbora (doktor stomatologije, organizator zdravstvene nege i profesor francuskog jezika) i deset stavki zaposlenih sa radnim mestima i datumima početka rada. Dostavljena četiri PDF priloga. U pregledanoj odluci o imenovanju (1/1 strana) navodi se devet članova, po tri iz reda osnivača, zaposlenih i roditelja, sa četvorogodišnjim mandatom; na toj strani nije vidljiv datum donošenja odluke. Pregledano i obrazloženje odluke (1/1), koje se poziva na čl. 114 st. 2 i 117 st. 1 Zakona i čl. 40 Statuta. Škola smatra da nema zakonskih smetnji za imenovanje; to nije nezavisno potvrđeno. Dva PDF paketa obrazovnih isprava tada nisu bila obuhvaćena javnim sadržinskim pregledom. Nije potvrđena potpunost odgovora ili verodostojnost isprava.\nDopuna: pregledan paket obrazovnih isprava odbora (3/3). Prikazane su diplome za doktora stomatologije (2007), organizatora zdravstvene nege (2009, 240 ESPB) i profesora francuskog jezika i književnosti (2004), sve sa Univerziteta u Novom Sadu. Drugi paket zaposlenih nije obuhvaćen tim pregledom. Autentičnost nije nezavisno proverena.\nDopuna: iz paketa zaposlenih pregledane str. 1–2/10: diploma teologa (2018, 180 ESPB) i uverenje o sticanju zvanja master profesora fizičkog vaspitanja i sporta (09.07.2021), koje nije sama diploma. Strane 3–4 naknadno pregledane: sadržinski duplikati diploma za profesora francuskog jezika i organizatora zdravstvene nege iz paketa odbora; nisu ponovo objavljene. Nisu nezavisno potvrđeni autentičnost, angažovanje ili ispunjenost uslova za rad.\nDopuna 22.12: škola navodi da nema diplome šest članova odbora iz reda osnivača i roditelja. Dostavljeni su spisak i sistematizacija, zatim dva dodatna PDF priloga i podaci o tri zaposlena (zubni tehničar na vežbama, administrativni radnik sa obrazovanjem trgovinskog tehničara i spremačica sa obrazovanjem hemijskog tehničara). Sadržaj novih priloga, autentičnost i uslovi rada nisu još provereni.\nDopuna: str. 5/10 paketa zaposlenih sadržinski ponavlja već pregledanu diplomu doktora stomatologije iz 2007. iz paketa odbora; nije ponovo objavljena.\nDopuna: str. 6/10 — diploma master pedagoga (Univerzitet u Novom Sadu, Filozofski fakultet), master studije 60 ESPB, završetak 14.10.2024, izdavanje 30.12.2024. Autentičnost i uslovi rada nisu nezavisno utvrđeni. Str. 7–8/10: diploma diplomiranog ekonomiste (marketing menadžment, 2010) i diplomiranog filologa (engleski jezik i književnost, 240 ESPB, 2023), Univerzitet u Novom Sadu. Autentičnost i ispunjenost uslova rada nisu nezavisno potvrđeni. Pregledano 1–8/10; 9–10 otvorene.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T11:03:49.408Z",
-      "published_at": "2026-12-22T11:03:49.408Z",
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z",
       "documents": [
         {
           "id": "IZV-08862290-odluka-odbor-20261221",
@@ -21135,6 +21162,15 @@
           "content_kind": "izvod",
           "sha256": "01080ea14ba0e30735d5a2c8f6eefad731507b507c2f3d1c22a3433a5167b145",
           "size_bytes": 597
+        },
+        {
+          "id": "IZV-08862290-DIP-7-8-20261222",
+          "title": "Obrazovne isprave — ekonomista i filolog, str. 7–8/10",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/08862290-diplome-str7-8-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "10110281f374aeae39eb7c7ecb3bac76f80b6dd650fbcc6e98e604d81f51c6e3",
+          "size_bytes": 603
         }
       ]
     },
@@ -21727,11 +21763,11 @@
       },
       "topic": "Sportski prostori, FTO, higijena, ekskurzije i donacije",
       "title": "Akt 1831/26 — odgovor o školskim finansijama i dokumentaciji",
-      "summary": "Akt 1831/26 od 21.12.2026. po ranijem zahtevu 1681/26 od 10.11.2026, ne po novoj kampanji. Škola navodi da nema fiskulturnu salu, da sportske prostore nije ustupala i da nema organizovano fizičko-tehničko obezbeđenje. Za higijenu navodi račune i dokaze plaćanja, bez posebnih zbirnih pregleda. Na 30.09.2025. navodi 215 učenika i 140 zaposlenih. Za ekskurzije postoji unutrašnja nesaglasnost: u obrazloženju D7, D8 i D10 navodi delimično posedovanje, a u završnom popisu D1–D11 da dokumente ne poseduje. Za donacije navodi dokumentaciju o računarskoj opremi i da nije bilo uplata roditelja. Pregledano svih pet strana akta; dodatni PDF-ovi, konkretni iznosi i potpunost nisu provereni.\nDopuna: pregledana strana 1/9 dokumentacije oblasti E: otpremnica KING ICT 8002427 od 19.09.2022. navodi Ministarstvo prosvete kao naručioca i školu kao primaoca dve računarske konfiguracije sa monitorima i elektronskim licencama. Cena nije navedena; otpremnica nije dokaz plaćanja ili donacije. Strane 2–9 i ostali prilozi nisu provereni.\nDopuna: pregledane strane 1–3/26 oblasti A. Dokument opštine iz 2020. za matičnu lokaciju navodi jednu zgradu, nultu površinu zgrada u zakupu i izdavanju, nula fiskulturnih sala i bazena i jedan sportski teren površine 100 (jedinica nije označena). Za odeljenje Ajnovce navedene nulte površine zgrada u zakupu i izdavanju. Ne potvrđuje današnje stanje, ugovore ili plaćanja; dalji pregled naveden u dopunama.\nDopuna: oblast C, strane 1–3/74 — račun 24/2020 od 07.12.2020. DOO „Nikola“, Ranilug, 91.000 RSD za higijenu; stavka kesa iskazana 6.842 umesto 6.840 prema množenju. Ugovor o asignaciji istog datuma predviđa uplatu 91.000 RSD; trezorski izvod 14 za 08.12.2020. prikazuje višestruke stavke 91.000 RSD i dnevni promet po 273.000 RSD na obe strane. To nije dokaz višestrukog plaćanja; konačni primalac i knjiženja zahtevaju usaglašavanje. Strane 4–74 ostaju otvorene.\nDopuna: oblast A, PDF str. 4–5/26 (štampane 5 i 7): jedan sportski teren površine 100 (jedinica nije označena), druga polja prazna; izdvojeno odeljenje Bosce navodi 0 površine zgrada u zakupu i izdavanju. Prazno polje nije nula. Aktuelno stanje nije potvrđeno.\nDopuna: oblast A, PDF str. 6–7/26 (štampane 8–9): jedan sportski teren površine 100, ostala brojčana polja o prostorijama i salama prazna; navedene kancelarija, ostava, šupa, magacin i zbornica. Grejanje/obroci bez upisa; odeljenje 3 u Bušincu označeno kao planinska lokacija. Prazno nije nula; aktuelno stanje nije potvrđeno. \nDopuna: oblast A, PDF str. 8/26 (štampana 10): broj i površina fiskulturnih sala i bazena 0, jedan sportski teren površine 100 (jedinica nije označena); ostala polja uglavnom prazna. Prazno nije nula. \nDopuna 22.12.2026: škola izričito navodi da ne poseduje dokumentaciju D7, D8 i D10; prethodni navod o delimičnom posedovanju pripisuje nenamernoj grešci pri unosu teksta. Nudi ispravku pisanog obrazloženja. To je naknadno izjašnjenje škole, ne nezavisna potvrda nepostojanja dokumenata.\nDopuna: oblast A, str. 9/26 (štampana 12) — izdvojeno odeljenje 4, Berivojce, planinska lokacija; tabele o zgradama, zakupu, dvorištu i prostorijama bez vrednosti. Prazno nije nula. Pregledano 1–9/26.\nDopuna: oblast A, str. 10–11/26 (štampane 13–14): jedan sportski teren površine 100 (jedinica neoznačena), rubrike ostalih prostora, grejanja i obroka prazne; odeljenje 5 Bratilovce, planinska lokacija, 0 površine zgrada koje izdaje u zakup, ostala polja o zgradama, dvorištu i učionicama prazna. Prazno nije nula. Pregledano 1–11/26; 12–26 otvorene.\nDopuna: oblast A, PDF str. 12–13/26 (štampane 15–16): broj i površina sala/bazena 0, jedan sportski teren površine 30 (jedinica neoznačena); druga polja prostorija, grejanja i obroka prazna. Prazno nije nula. Pregledano 1–13/26; 14–26 otvorene.",
+      "summary": "Akt 1831/26 od 21.12.2026. po ranijem zahtevu 1681/26 od 10.11.2026, ne po novoj kampanji. Škola navodi da nema fiskulturnu salu, da sportske prostore nije ustupala i da nema organizovano fizičko-tehničko obezbeđenje. Za higijenu navodi račune i dokaze plaćanja, bez posebnih zbirnih pregleda. Na 30.09.2025. navodi 215 učenika i 140 zaposlenih. Za ekskurzije postoji unutrašnja nesaglasnost: u obrazloženju D7, D8 i D10 navodi delimično posedovanje, a u završnom popisu D1–D11 da dokumente ne poseduje. Za donacije navodi dokumentaciju o računarskoj opremi i da nije bilo uplata roditelja. Pregledano svih pet strana akta; dodatni PDF-ovi, konkretni iznosi i potpunost nisu provereni.\nDopuna: pregledana strana 1/9 dokumentacije oblasti E: otpremnica KING ICT 8002427 od 19.09.2022. navodi Ministarstvo prosvete kao naručioca i školu kao primaoca dve računarske konfiguracije sa monitorima i elektronskim licencama. Cena nije navedena; otpremnica nije dokaz plaćanja ili donacije. Strane 2–9 i ostali prilozi nisu provereni.\nDopuna: pregledane strane 1–3/26 oblasti A. Dokument opštine iz 2020. za matičnu lokaciju navodi jednu zgradu, nultu površinu zgrada u zakupu i izdavanju, nula fiskulturnih sala i bazena i jedan sportski teren površine 100 (jedinica nije označena). Za odeljenje Ajnovce navedene nulte površine zgrada u zakupu i izdavanju. Ne potvrđuje današnje stanje, ugovore ili plaćanja; dalji pregled naveden u dopunama.\nDopuna: oblast C, strane 1–3/74 — račun 24/2020 od 07.12.2020. DOO „Nikola“, Ranilug, 91.000 RSD za higijenu; stavka kesa iskazana 6.842 umesto 6.840 prema množenju. Ugovor o asignaciji istog datuma predviđa uplatu 91.000 RSD; trezorski izvod 14 za 08.12.2020. prikazuje višestruke stavke 91.000 RSD i dnevni promet po 273.000 RSD na obe strane. To nije dokaz višestrukog plaćanja; konačni primalac i knjiženja zahtevaju usaglašavanje. Strane 4–74 ostaju otvorene.\nDopuna: oblast A, PDF str. 4–5/26 (štampane 5 i 7): jedan sportski teren površine 100 (jedinica nije označena), druga polja prazna; izdvojeno odeljenje Bosce navodi 0 površine zgrada u zakupu i izdavanju. Prazno polje nije nula. Aktuelno stanje nije potvrđeno.\nDopuna: oblast A, PDF str. 6–7/26 (štampane 8–9): jedan sportski teren površine 100, ostala brojčana polja o prostorijama i salama prazna; navedene kancelarija, ostava, šupa, magacin i zbornica. Grejanje/obroci bez upisa; odeljenje 3 u Bušincu označeno kao planinska lokacija. Prazno nije nula; aktuelno stanje nije potvrđeno. \nDopuna: oblast A, PDF str. 8/26 (štampana 10): broj i površina fiskulturnih sala i bazena 0, jedan sportski teren površine 100 (jedinica nije označena); ostala polja uglavnom prazna. Prazno nije nula. \nDopuna 22.12.2026: škola izričito navodi da ne poseduje dokumentaciju D7, D8 i D10; prethodni navod o delimičnom posedovanju pripisuje nenamernoj grešci pri unosu teksta. Nudi ispravku pisanog obrazloženja. To je naknadno izjašnjenje škole, ne nezavisna potvrda nepostojanja dokumenata.\nDopuna: oblast A, str. 9/26 (štampana 12) — izdvojeno odeljenje 4, Berivojce, planinska lokacija; tabele o zgradama, zakupu, dvorištu i prostorijama bez vrednosti. Prazno nije nula. Pregledano 1–9/26.\nDopuna: oblast A, str. 10–11/26 (štampane 13–14): jedan sportski teren površine 100 (jedinica neoznačena), rubrike ostalih prostora, grejanja i obroka prazne; odeljenje 5 Bratilovce, planinska lokacija, 0 površine zgrada koje izdaje u zakup, ostala polja o zgradama, dvorištu i učionicama prazna. Prazno nije nula. Pregledano 1–11/26; 12–26 otvorene.\nDopuna: oblast A, PDF str. 12–13/26 (štampane 15–16): broj i površina sala/bazena 0, jedan sportski teren površine 30 (jedinica neoznačena); druga polja prostorija, grejanja i obroka prazna. Prazno nije nula. Pregledano 1–13/26; 14–26 otvorene.\nDopuna: oblast A, str. 14–15/26 — tabele rasporeda časova za matičnu lokaciju (školska 2023/24, 34 numerisana reda) i Bosce (23 reda), po sedam termina radnim danima. Broj redova nije broj zaposlenih, raspored ne dokazuje realizaciju niti današnje stanje. Pregledano 1–15/26; 16–26 otvorene.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T13:09:09.015Z",
-      "published_at": "2026-12-22T13:09:09.015Z",
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z",
       "documents": [
         {
           "id": "IZV-09002359-1831-26-20261222",
@@ -21822,6 +21858,15 @@
           "content_kind": "izvod",
           "sha256": "f0623c896a3be0e1db4c6204104d570d8307076a36ee2f3d142bd46ea6627c6c",
           "size_bytes": 536
+        },
+        {
+          "id": "IZV-09002359-A-14-15-20261222",
+          "title": "Oblast A — rasporedi časova, str. 14–15/26",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/09002359-oblast-a-str14-15-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "3e22a6ea509915e6dabbc822b0caa35de2d2d643b36d836e47aa01d1e1fba99c",
+          "size_bytes": 532
         }
       ]
     },
@@ -22387,6 +22432,61 @@
       "status": "delimicno",
       "reviewed_at": "2026-12-22T13:59:14.261Z",
       "published_at": "2026-12-22T13:59:14.261Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-17409336-2511-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17409336",
+        "name": "Sedma beogradska gimnazija",
+        "place": "Beograd (Zvezdara)",
+        "maticni_broj": "17409336"
+      },
+      "topic": "Ekskurzije, fakture i avansi",
+      "title": "Odgovor po zahtevu 2511 — fakture i neusaglašeni avansi",
+      "summary": "Škola je 22.12.2026. dostavila odgovor po zahtevu 2511 od 21.12.2026. i 18 PDF priloga. Navodi pet elektronskih faktura BEOSONIC, istu ekskurziju označenu kao Kopaonik/Brzeće i pretpostavljenu grešku agencije pri povezivanju avansa A-379-2024 i A-380-2024 (po 300.000 RSD): prvi je prema školi trebalo povezati sa F-215-2025, drugi sa F-214-2025. Navodi da su F-48-2023 i F-50-2023 stornirane. Naknadna poruka istog dana navodi da škola ne poseduje isprave o ispravci, preknjižavanju i usaglašavanju avansa niti dodatne dokaze o knjiženju storniranih faktura. Ponovo dostavljena F-214-2025, pregledano 6/6 strana: ekskurzija prvog razreda, Niš, ukupno 1.921.392 RSD, iskorišćeni avansi 1.882.178 RSD, ostatak 39.214 RSD; A-379-2024 od 300.000 RSD i dalje je povezan sa F-214-2025. Pregledan i odgovor 2/2. Navodi i faktura nisu dokaz pogrešne isplate niti izvršene ispravke; ostali prilozi nisu u celini pregledani u ovom prolazu.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z",
+      "documents": [
+        {
+          "id": "IZV-17409336-2511-20261222",
+          "title": "Odgovor po zahtevu 2511 — anonimizovani izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/17409336-2511-izvod-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "96db34876f6a5b1270680dfa1363d90614a1207738af438e7364d62bcafd25eb",
+          "size_bytes": 725
+        },
+        {
+          "id": "IZV-17409336-F214-2025-20261222",
+          "title": "F-214-2025 — anonimizovani izvod 6/6",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/17409336-f214-2025-ponovna-dostava-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "499b17d7d8b8fa635c5d6be4e840874b2913c9cb5a85b744dd5fdeeb92543289",
+          "size_bytes": 705
+        }
+      ]
+    },
+    {
+      "id": "ODG-07195168-1571-26-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07195168",
+        "name": "Gimnazija",
+        "place": "Novi Pazar",
+        "maticni_broj": "07195168"
+      },
+      "topic": "Dobavljač Next-Technology",
+      "title": "Zahtev 1571/26 — ponuđen neposredan uvid",
+      "summary": "Gimnazija Novi Pazar je 22.12.2026. potvrdila zavođenje zahteva od 07.12.2026. pod brojem 1571/26, koji se odnosi na račune, izbor dobavljača i dokaze o uslugama Next-Technology od 01.01.2020. do prijema zahteva. Nudi neposredan uvid bez naknade 30.12.2026. u 14 časova i navodi da će tek utvrditi kojim dokumentima raspolaže. Elektronske kopije i sadržinski odgovor o pojedinačnim nabavkama nisu dostavljeni. Ovo nije odgovor na kampanju o školskim odborima i zaposlenima.",
+      "received_on": "2026-12-22",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-22T15:17:57.001Z",
+      "published_at": "2026-12-22T15:17:57.001Z",
       "documents": []
     }
   ]
