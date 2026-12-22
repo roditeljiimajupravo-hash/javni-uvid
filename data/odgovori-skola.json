@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T07:06:38.794Z",
+  "updated_at": "2026-12-22T08:18:09.165Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 866,
-      "confirmed_responses": 34,
+      "confirmed_responses": 37,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -20716,10 +20716,10 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava podataka o odboru i zaposlenima",
-      "summary": "U poruci od 21.12.2026. škola navodi kvalifikacije tri člana odbora (doktor stomatologije, organizator zdravstvene nege i profesor francuskog jezika) i deset stavki zaposlenih sa radnim mestima i datumima početka rada. Dostavljena četiri PDF priloga. U pregledanoj odluci o imenovanju (1/1 strana) navodi se devet članova, po tri iz reda osnivača, zaposlenih i roditelja, sa četvorogodišnjim mandatom; na toj strani nije vidljiv datum donošenja odluke. Pregledano i obrazloženje odluke (1/1), koje se poziva na čl. 114 st. 2 i 117 st. 1 Zakona i čl. 40 Statuta. Škola smatra da nema zakonskih smetnji za imenovanje; to nije nezavisno potvrđeno. Dva PDF paketa obrazovnih isprava tada nisu bila obuhvaćena javnim sadržinskim pregledom. Nije potvrđena potpunost odgovora ili verodostojnost isprava.\nDopuna: pregledan paket obrazovnih isprava odbora (3/3). Prikazane su diplome za doktora stomatologije (2007), organizatora zdravstvene nege (2009, 240 ESPB) i profesora francuskog jezika i književnosti (2004), sve sa Univerziteta u Novom Sadu. Drugi paket zaposlenih nije obuhvaćen tim pregledom. Autentičnost nije nezavisno proverena.\nDopuna: iz paketa zaposlenih pregledane str. 1–2/10: diploma teologa (2018, 180 ESPB) i uverenje o sticanju zvanja master profesora fizičkog vaspitanja i sporta (09.07.2021), koje nije sama diploma. Strane 3–4 naknadno pregledane: sadržinski duplikati diploma za profesora francuskog jezika i organizatora zdravstvene nege iz paketa odbora; nisu ponovo objavljene. Ukupno pregledano 1–4/10; strane 5–10 otvorene. Nisu nezavisno potvrđeni autentičnost, angažovanje ili ispunjenost uslova za rad.",
+      "summary": "U poruci od 21.12.2026. škola navodi kvalifikacije tri člana odbora (doktor stomatologije, organizator zdravstvene nege i profesor francuskog jezika) i deset stavki zaposlenih sa radnim mestima i datumima početka rada. Dostavljena četiri PDF priloga. U pregledanoj odluci o imenovanju (1/1 strana) navodi se devet članova, po tri iz reda osnivača, zaposlenih i roditelja, sa četvorogodišnjim mandatom; na toj strani nije vidljiv datum donošenja odluke. Pregledano i obrazloženje odluke (1/1), koje se poziva na čl. 114 st. 2 i 117 st. 1 Zakona i čl. 40 Statuta. Škola smatra da nema zakonskih smetnji za imenovanje; to nije nezavisno potvrđeno. Dva PDF paketa obrazovnih isprava tada nisu bila obuhvaćena javnim sadržinskim pregledom. Nije potvrđena potpunost odgovora ili verodostojnost isprava.\nDopuna: pregledan paket obrazovnih isprava odbora (3/3). Prikazane su diplome za doktora stomatologije (2007), organizatora zdravstvene nege (2009, 240 ESPB) i profesora francuskog jezika i književnosti (2004), sve sa Univerziteta u Novom Sadu. Drugi paket zaposlenih nije obuhvaćen tim pregledom. Autentičnost nije nezavisno proverena.\nDopuna: iz paketa zaposlenih pregledane str. 1–2/10: diploma teologa (2018, 180 ESPB) i uverenje o sticanju zvanja master profesora fizičkog vaspitanja i sporta (09.07.2021), koje nije sama diploma. Strane 3–4 naknadno pregledane: sadržinski duplikati diploma za profesora francuskog jezika i organizatora zdravstvene nege iz paketa odbora; nisu ponovo objavljene. Ukupno pregledano 1–4/10; strane 5–10 otvorene. Nisu nezavisno potvrđeni autentičnost, angažovanje ili ispunjenost uslova za rad.\nDopuna 22.12: škola navodi da nema diplome šest članova odbora iz reda osnivača i roditelja. Dostavljeni su spisak i sistematizacija, zatim dva dodatna PDF priloga i podaci o tri zaposlena (zubni tehničar na vežbama, administrativni radnik sa obrazovanjem trgovinskog tehničara i spremačica sa obrazovanjem hemijskog tehničara). Sadržaj novih priloga, autentičnost i uslovi rada nisu još provereni.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T07:06:38.794Z",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
       "published_at": "2026-12-22T06:05:55.759Z",
       "documents": [
         {
@@ -21213,7 +21213,7 @@
       "title": "Obaveštenje 02-53-13/26 — naknadni rok i nesaglasnost datuma",
       "received_on": "2026-12-21",
       "status": "primljeno",
-      "summary": "Obaveštenje 02-53-13/26 dostavljeno 21.12.2026. U zaglavlju je doslovno datum 04.12.2026, ali tekst navodi prijem zahteva 13.12.2026. i zavođenje 02-53-12/26 od 14.12.2026. Stvarni datum sastavljanja nije utvrđen. Zbog obima dokumentacije, pregleda dosijea, anonimizacije, digitalizacije i redovnih poslova navodi naknadni rok 40 dana, odnosno 23.01.2027. Pregledana jedna strana; tražene informacije nisu dostavljene, a pravilnost računanja roka nije utvrđena.",
+      "summary": "Obaveštenje 02-53-13/26 dostavljeno 21.12.2026. U zaglavlju je doslovno datum 04.12.2026, ali tekst navodi prijem zahteva 13.12.2026. i zavođenje 02-53-12/26 od 14.12.2026. Stvarni datum sastavljanja nije utvrđen. Zbog obima dokumentacije, pregleda dosijea, anonimizacije, digitalizacije i redovnih poslova navodi naknadni rok 40 dana, odnosno 23.01.2027. Pregledana jedna strana; tražene informacije nisu dostavljene, a pravilnost računanja roka nije utvrđena.\nDopuna 22.12: škola potvrđuje da će dokumentaciju dostaviti elektronski u roku iz obaveštenja. Time dokumentacija još nije dostavljena.",
       "documents": [
         {
           "id": "IZV-07173873-02-53-13-26-izvod",
@@ -21226,7 +21226,7 @@
         }
       ],
       "published_at": "2026-12-21T22:05:03.165Z",
-      "reviewed_at": "2026-12-21T22:05:03.165Z"
+      "reviewed_at": "2026-12-22T08:18:09.165Z"
     },
     {
       "id": "ODG-08963568-831-20261221",
@@ -21467,6 +21467,200 @@
       ],
       "published_at": "2026-12-22T07:06:38.794Z",
       "reviewed_at": "2026-12-22T07:06:38.794Z"
+    },
+    {
+      "id": "ODG-07129203-923-2026-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07129203",
+        "name": "OŠ „12. septembar“",
+        "place": "Negotin",
+        "maticni_broj": "07129203"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 923/2026 — sukcesivna dostava i stručni uslovi",
+      "summary": "Akt 923/2026 od 22.12.2026. na zahtev 904/2026 primljen 11.12.2026. Škola navodi da ne poseduje pojedinačne akte o predlaganju/izboru članova odbora iz lokalne samouprave, niti podatke ili dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Navodi da su pojedini zaposleni na radnim mestima defektologa nastavnika u posebnim uslovima angažovani na određeno vreme bez defektološkog obrazovanja, uz obrazloženje da nema odgovarajućih kandidata; za pojedine zaposlene čeka se poziv Ministarstva za ispit za licencu. Pravni osnov i ispunjenost uslova nisu nezavisno provereni. Pregledane obe strane akta. Primljene sukcesivne poruke; u dve poruke koje najavljuju četvrti deo nastavničkog paketa i dokumente izdvojenog odeljenja/administracije nisu vidljivi prilozi. Sadržaj ZIP paketa i potpunost dostave čekaju pregled.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": [
+        {
+          "id": "IZV-07129203-923-2026-20261222",
+          "title": "Anonimizovani izvod — Akt 923/2026 — sukcesivna dostava i stručni uslovi",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07129203-923-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "ce531fbeff64e23145f597ceaf5673d1c7661e3159b1a55a2fd4cba90294bde6",
+          "size_bytes": 1148
+        }
+      ]
+    },
+    {
+      "id": "ODG-07191006-1051-2026-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07191006",
+        "name": "OŠ „Dragan Marinković“",
+        "place": "Adrani",
+        "maticni_broj": "07191006"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Odgovor o školskom odboru, zaposlenima i sistematizaciji",
+      "summary": "Škola je 22.12.2026. dostavila četvorostrani odgovor na zahtev 996/2026 primljen 10.12.2026. Navodi kvalifikacije tri predstavnika lokalne samouprave, ali bez kopija diploma i detaljnih podataka o ustanovi i studijama; za tri predstavnika roditelja nema podatke o stručnoj spremi. Za tri predstavnika zaposlenih navodi obrazovanje i prateće isprave. U aktu su navedena radna mesta i datumi/vrste angažovanja 32 lica. Dostavljena je veza ka dokumentaciji; pristup spisku fajlova potvrđen, pojedinačne isprave i potpunost još nisu proverene. Pregledane sve četiri strane odgovora; autentičnost i ispunjenost stručnih uslova nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": [
+        {
+          "id": "IZV-07191006-1051-2026-20261222",
+          "title": "Anonimizovani izvod — Odgovor o školskom odboru, zaposlenima i sistematizaciji",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07191006-1051-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "885e48c730edea7ab58740eda435e4211680884bafcacd6afd58d10d4b2fcaf8",
+          "size_bytes": 1444
+        }
+      ]
+    },
+    {
+      "id": "ODG-17856669-656-2026-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17856669",
+        "name": "OŠ „Kraljica Marija“",
+        "place": "Ovča",
+        "maticni_broj": "17856669"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Zahtev 656 — 251 strana i depozit od 3.765 dinara",
+      "summary": "Škola je 22.12.2026. dostavila dvostrani akt koji se poziva na zahtev zaveden pod brojem 656 od 14.12.2026, dok u predmetu navodi prijem 22.09.2026; ranija potvrda istog broja navodi prijem 14.12.2026. Navodi da poseduje dokumentaciju o imenovanju i predlaganju odbora, dokaze o obrazovanju samo predstavnika zaposlenih, ugovore sa 55 zaposlenih i rešenje o premeštaju direktora, kao i diplome i dokaze o stručnom ispitu. Traži 7.530 dinara za 251 stranu i depozit 3.765 dinara u roku osam dana od prijema; neplaćanje smatra odustankom. Nudi uvid 25.12.2026. od 9 do 12. Tražene kopije nisu dostavljene tim aktom. Zakonitost obračuna i uslovljavanja nije utvrđena.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": [
+        {
+          "id": "IZV-17856669-656-2026-20261222",
+          "title": "Anonimizovani izvod — Zahtev 656 — 251 strana i depozit od 3.765 dinara",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/17856669-656-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "97ddd15c16609e5904df293507ea972c945dc7a979061445985436834d3c9638",
+          "size_bytes": 976
+        }
+      ]
+    },
+    {
+      "id": "ODG-07174381-01-790-2026-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07174381",
+        "name": "OŠ „Car Konstantin“",
+        "place": "Niš (Medijana)",
+        "maticni_broj": "07174381"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 01-790/2026 — produženje i nesaglasni datumi",
+      "summary": "Obaveštenje primljeno 22.12.2026. navodi datum akta 25.12.2026. (kasniji od prijema) i zahtev zaveden 01-790/2026 od 21.12.2026. Škola navodi više od 100 personalnih dosijea i jednog zaposlenog koji obavlja ove poslove. Na prvoj strani rok 29.01.2027, na drugoj 29.01.2026; stvarni rok iz akta nije nedvosmislen. Nudi neposredan uvid radnim danima 10–13 i navodi da će nastaviti postupanje bez obzira na izbor uvida. Pregledane obe strane. Tačan izvorni zahtev još nije jednoznačno povezan sa novom kampanjom, pa se zapis ne računa u nju. Traženi dokumenti nisu dostavljeni.",
+      "received_on": "2026-12-22",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": [
+        {
+          "id": "IZV-07174381-01-790-2026-20261222",
+          "title": "Anonimizovani izvod — Obaveštenje 01-790/2026 — produženje i nesaglasni datumi",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07174381-01-790-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "82d6a7490edbf0cb597d3dc10c4e6847d1619a3ff03d84b514a0ed5e7056efc2",
+          "size_bytes": 785
+        }
+      ]
+    },
+    {
+      "id": "ODG-07348746-1873-2026-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07348746",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Novi Pazar",
+        "maticni_broj": "07348746"
+      },
+      "topic": "Javne nabavke i finansije",
+      "title": "Akt 1873 — odgovor o dobavljaču 3DGraphicCenter",
+      "summary": "Akt 1873 od 18.12.2026. na zahtev od 08.12.2026, primljen 22.12.2026. Škola navodi da dobavljač 3DGraphicCenter Furniture Concepts, čija je pretežna delatnost 3109 (proizvodnja ostalog nameštaja), obavlja i usluge štampe, poseduje opremu i evidenciju osposobljenosti. Navodi da nabavne cene opreme nisu prikazane zbog poslovne tajne, da je za ponuđača saznala preko portala i upitom na adrese ponuđača, da nema postojeću evidenciju drugih dobavljača o ugovorima/narudžbenicama i da je ugovor objavljen sa zakašnjenjem zbog propusta. Negira dupliranje ugovora. Pregledane obe strane odgovora; tri poruke sadrže 48 PDF priloga ukupno, čiji sadržaj i eventualni duplikati još nisu provereni. Navodi nisu nezavisna potvrda zakonitosti, kapaciteta ili izvršenja.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": [
+        {
+          "id": "IZV-07348746-1873-2026-20261222",
+          "title": "Anonimizovani izvod — Akt 1873 — odgovor o dobavljaču 3DGraphicCenter",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07348746-1873-2026-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e8497f8bb277aeb4c8e5c74fd409a052625dda4294269ac9103adfd426c9648a",
+          "size_bytes": 1054
+        }
+      ]
+    },
+    {
+      "id": "ODG-08031312-899-1-dostava-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08031312",
+        "name": "OŠ „Dositej Obradović“",
+        "place": "Bela Crkva",
+        "maticni_broj": "08031312"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Najavljena višedelna dostava akta 899/1 i dokumenata",
+      "summary": "U poruci od 22.12.2026. škola navodi odgovor 899/1 od 21.12.2026. na zahtev 899 od 10.12.2026. i najavljuje sukcesivnu dostavu rešenja o imenovanju, diploma članova odbora iz reda zaposlenih, diploma zaposlenih, licenci i sistematizacije sa izmenama. Prva poruka sadrži RAR arhivu od 15.597.231 bajtova označenu kao diplome zaposlenih; njen sadržaj nije dostupan za pregled putem trenutnog alata. Ostali akti i prateće isprave još nisu potvrđeni; ne označava se kao potpuna dostava.",
+      "received_on": "2026-12-22",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-08012148-dostava-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08012148",
+        "name": "OŠ „Bora Radić“",
+        "place": "Bavanište",
+        "maticni_broj": "08012148"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava veze ka dokumentaciji o odboru i zaposlenima",
+      "summary": "Škola je 22.12.2026. dostavila vezu ka dokumentaciji. Potvrđen pristup spisku osam tematskih foldera i tri DOCX dokumenta u korenu; pregledan prateći odgovor u kojem za tačke 1–5 upućuje na priloge, a za tačku 6 na dokumenta na zvaničnom sajtu škole. Pojedinačne isprave i potpunost sadržaja foldera nisu proverene. Privatna veza nije objavljena.",
+      "received_on": "2026-12-22",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-09009736-naknadni-rok-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09009736",
+        "name": "OŠ „Janko Jovićević“",
+        "place": "Goraždevac",
+        "maticni_broj": "09009736"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Najava naknadnog roka zbog uslova rada",
+      "summary": "Škola je 22.12.2026. navela probleme sa internet konekcijom i strujom i otežane uslove rada u Goraždevcu. Najavljuje odgovor u roku koji ne prelazi 40 dana od prijema zahteva, za koji navodi 14.12.2026. Prema evidenciji odlazna poruka poslata je 14.12.2026. uveče. Sadržinski podaci i dokumentacija ovim mejlom nisu dostavljeni.",
+      "received_on": "2026-12-22",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-22T08:18:09.165Z",
+      "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": []
     }
   ]
 }
