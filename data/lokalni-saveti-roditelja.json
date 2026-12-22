@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-21T08:38:00Z",
+  "updated_at": "2026-12-22T08:33:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -683,12 +683,20 @@
       "sent_at": "2026-12-09T17:29:26.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80390.html",
       "id": "jls:80390",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Opština Srbobran — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/srbobran-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Akt od 21.12.2026, broj 005385942 2026 08910 001 000 041 001 04 003. Imenovanja za tri godine; izričito potvrđen izostanak sednica 2024–2026, zahteva za sazivanje, izveštaja, inicijativa i obaveštenja. Obezbeđeni prostor i služba; bez utroška sredstava. Pet PDF priloga; potpunost u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80411",
@@ -3506,14 +3514,22 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:38:03.000Z",
-      "received_at": null,
-      "deadline": null,
-      "response_status": "not_received",
+      "received_at": "2026-12-09",
+      "deadline": "2026-12-24",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70114.html",
       "id": "go:70114",
       "source_url": "https://vracar.rs/javnost-rada/informacije-od-javnog-znacaja/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Gradska opština Vračar (Beograd) — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/vracar-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Akt 920/1-40/2026-VIII od 17.12, primljen 21.12; potvrđen prijem zahteva 09.12. Deset PDF, rešenja i predlozi za tri godine, pravilnik, dokumenti označeni kao konstitutivna i druga sednica 2024/25. Potpunost skenova u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70122",
@@ -3966,12 +3982,20 @@
       "sent_at": "2026-12-09T17:39:23.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-71358.html",
       "id": "go:71358",
       "source_url": "https://vranjska-banja.rs/kontakt/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Gradska opština Vranjska Banja (Vranje) — pregledani sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/vranjska-banja-odgovor-2026-12-21.html",
+          "received_on": "2026-12-21"
+        }
+      ],
+      "note": "Akt 229/2026-01 od 21.12. GO navodi da poslovi obrazovanja nisu preneti na nju i da je savet jedinstven na nivou Grada Vranja, sa predstavnicima ustanova GO. Nema dokumente po svih 10 tačaka; upućuje na Grad Vranje. U mejlu navodi prosleđivanje Povereniku po čl. 19; zaseban dokaz nije pregledan. Nije dokaz neformiranja saveta.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-21"
     },
     {
       "request_id": "RIP-LSR-20261209-MP",
