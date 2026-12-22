@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:13:16.164Z",
+  "updated_at": "2026-12-22T21:23:30.777Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -93,11 +93,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Obaveštenje 1064 — sukcesivna dostava o odboru i zaposlenima",
-      "summary": "Akt 1064 od 22.12.2026. po zahtevu od 09.12.2026, zavedenom 1040 od 10.12.2026. Škola navodi sukcesivnu dostavu dokumenata o odboru, kadrovske evidencije, diploma, uverenja, licenci i sistematizacije u dva dela. Dokumentaciju o obrazovanju članova odbora poseduje za predstavnike zaposlenih, ne i za predstavnike roditelja i lokalne samouprave. Nudi neposredan uvid 29.12.2026. od 9 do 12; navodi 3 RSD po A4, 6 RSD po A3, 30 RSD po skeniranoj strani i druge tarife, bez utvrđenog ukupnog iznosa; navodi uplatu ako prelazi 500 RSD. Zakonitost troškova nije ocenjena. U zasebnoj poruci istog dana pet priloga o odboru. Pregledan akt 2/2 i dopis 323 od 06.04.2023 (1/1): prethodno imenovanje 24.05.2019, istek mandata u maju 2023, predlozi po tri predstavnika roditelja i zaposlenih. U tekstu datum sednice Nastavničkog veća 20.03.2023, u završnom popisu 20.02.2023; proveriti zapisnik. Dopis nije dokaz imenovanja/aktuelnog sastava. Ostali prilozi, autentičnost i potpunost nisu pregledani u celini.\nDopuna: rešenje Skupštine grada Kraljeva 02-37/2023-I od 23.05.2023 (1/1) utvrđuje prestanak mandata prethodnih devet članova i imenuje devet novih, po tri iz svake grupe, na četiri godine. Navodi zanimanja predstavnika lokalne samouprave i zaposlenih, ne i roditelja. Kasnije izmene i sadašnji sastav nisu potvrđeni.",
+      "summary": "Akt 1064 od 22.12.2026. po zahtevu od 09.12.2026, zavedenom 1040 od 10.12.2026. Škola navodi sukcesivnu dostavu dokumenata o odboru, kadrovske evidencije, diploma, uverenja, licenci i sistematizacije u dva dela. Dokumentaciju o obrazovanju članova odbora poseduje za predstavnike zaposlenih, ne i za predstavnike roditelja i lokalne samouprave. Nudi neposredan uvid 29.12.2026. od 9 do 12; navodi 3 RSD po A4, 6 RSD po A3, 30 RSD po skeniranoj strani i druge tarife, bez utvrđenog ukupnog iznosa; navodi uplatu ako prelazi 500 RSD. Zakonitost troškova nije ocenjena. U zasebnoj poruci istog dana pet priloga o odboru. Pregledan akt 2/2 i dopis 323 od 06.04.2023 (1/1): prethodno imenovanje 24.05.2019, istek mandata u maju 2023, predlozi po tri predstavnika roditelja i zaposlenih. U tekstu datum sednice Nastavničkog veća 20.03.2023, u završnom popisu 20.02.2023; proveriti zapisnik. Dopis nije dokaz imenovanja/aktuelnog sastava. Ostali prilozi, autentičnost i potpunost nisu pregledani u celini.\nDopuna: rešenje Skupštine grada Kraljeva 02-37/2023-I od 23.05.2023 (1/1) utvrđuje prestanak mandata prethodnih devet članova i imenuje devet novih, po tri iz svake grupe, na četiri godine. Navodi zanimanja predstavnika lokalne samouprave i zaposlenih, ne i roditelja. Kasnije izmene i sadašnji sastav nisu potvrđeni.\nDopuna: pregledan jedan PDF (2/2) sa diplomama iz matematike, osnovne studije 240 ESPB i master 60 ESPB; nije proverena autentičnost kod izdavaoca, licenca niti usklađenost sa radnim mestom. Izvod bez identiteta i ličnih podataka.",
       "received_on": "2026-12-22",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T21:13:16.164Z",
-      "published_at": "2026-12-22T21:13:16.164Z",
+      "reviewed_at": "2026-12-22T21:23:30.777Z",
+      "published_at": "2026-12-22T21:23:30.777Z",
       "documents": [
         {
           "id": "IZV-07100922-1064-20261222",
@@ -125,6 +125,15 @@
           "content_kind": "izvod",
           "sha256": "1f466ef274d6a51485ae4597a7f40b433b2e06fb077108c1709832a7533dae34",
           "size_bytes": 1052
+        },
+        {
+          "id": "IZV-07100922-obrazovanje-matematika-20261222",
+          "title": "Dostavljene obrazovne isprave — matematika (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07100922-obrazovanje-matematika-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "fce68373a0db7811bd429c9bde8688a359d3946f35012c66e62d1e5a2fdb3892",
+          "size_bytes": 674
         }
       ]
     },
@@ -20684,11 +20693,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 1185 — delimičan odgovor o odboru i zaposlenima",
-      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. Dostava je delimično proverena.\nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Preostale fascikle tada nisu bile u celini pregledane. Dopuna: Folder 3, pregledane strane 1–2 od 10. Sednica Nastavničkog veća 30.03.2026, prisutan 21 od 27 članova; predlog predstavnika zaposlenih na dnevnom redu, ishod je naknadno pregledan. Usvojeni programi ekskurzija I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; realizacija nije potvrđena.\nDopuna: Folder 5-2, strane 1–2 od 22. Ugovor 748/2 od 31.08.2026. navodi nastavnika razredne nastave, master učitelja, angažovanje bez konkursa na određeno od 01.09.2026. sa 100% norme, najkasnije do 31. avgusta tekuće školske godine. Osnovica 8.328,86 RSD, koeficijent 19,10. Stvarni obračun/isplata i zakonitost angažovanja nisu potvrđeni. \nDopuna: Folder 4, pregled svih šest strana spiska na dan 14.12.2026: 35 numerisanih redova sa podacima o radnom mestu, predmetu, odnosu i obrazovanju; pojedini redovi imaju više stavki. Za jednu stavku koja obuhvata matematiku i tehniku i tehnologiju navedeno je srednje stručno obrazovanje (elektrotehnička škola). Ovo nije nezavisna potvrda nestručnosti, autentičnosti diploma ili zakonitosti angažovanja.\nDopuna: Dodatno pregledane strane 3–4/10 Foldera 3: tajno glasanje za predstavnike zaposlenih, četiri kandidata sa 20, 19, 19 i 4 glasa; usvojen predlog prva tri. Razmotren aneks godišnjeg plana o ekskurzijama i izbor udžbenika IV/VIII na četiri godine. Strane 5–10 naknadno pregledane; glasački listići nisu provereni.\nDopuna: Folder 3, strane 5–10/10 — zapisnik Saveta roditelja 31.03.2026, 12 prisutnih, dva opravdano odsutna. Jednoglasna saglasnost za ekskurzije I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; predlog bruto naknade 900 RSD po detetu i danu na teret roditelja. Tajno glasanje: tri predložena predstavnika roditelja sa po 12 glasova. Predlog nije dokaz imenovanja, naknada nije dokaz isplate. Folder 3 pregledan 10/10, prateći listići i ostali folderi nisu time provereni.\nDopuna 22.12: akt 1185/2 od 21.12.2026. navodi dostavu pravilnika za 2026/2027 (tačka 6); ne traži troškove skeniranja i kopiranja. Pregledan propratni akt, str. 1/23,\nDopuna: str. 2/23 — uvod pravilnika navodi saglasnost ŠO br. 887 od 15.09.2026; čl. 1–3 uređuju grupe poslova, broj izvršilaca, normu i uslove rada. Pregledano 1–2/23, 3–23 otvorene; nije dokaz stvarnog kadrovskog stanja.\nDopuna: Folder 5-2, str. 3–4/22, ugovor 237/2 od 10.04.2023. — nastavnik razredne nastave, master učitelj, 100%, na određeno po konkursu radi zamene odsutnog zaposlenog imenovanog za direktora, najduže do 31.12.2026; osnovica 6.151,97 RSD i koeficijent 17,32.  \nDopuna: Folder 5-2, 5–6/22, ugovor 757/2 od 31.08.2026. — profesor srpske književnosti i jezika, nastavnik građanskog vaspitanja 15%, bez konkursa od 01.09.2026. do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije do 31. avgusta školske godine; dnevno 1,2 i nedeljno 6 sati; osnovica 8.328,86 RSD, koef. 19,10. \nDopuna: Folder 5-2, str. 7–8/22 — ugovor 751/2 od 31.08.2026, diplomirani geograf, nastavnik geografije 65%, od 01.09.2026. na određeno bez konkursa do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije do 31. avgusta tekuće školske godine; 5,2/26 sati dnevno/nedeljno, osnovica 8.328,86 RSD, koef. 19,10. \nDopuna: Folder 5-2, str. 9–10/22 — ugovor 752/2 od 31.08.2026, master profesor fizičkog vaspitanja i sporta, nastavnik fizičkog i zdravstvenog vaspitanja 100%, bez konkursa na određeno od 01.09.2026. do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije do 31. avgusta tekuće školske godine; 8/40 sati, osnovica 8.328,86 RSD, koef. 19,10.  \nDopuna: Folder 5-2, str. 11–12/22, ugovor 746/2 od 31.08.2026, master hemičar (VII), hemija 40%, bez konkursa na određeno od 01.09.2026. do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije 31. avgusta tekuće školske godine; 3,2/16 sati, osnovica 8.328,86 RSD, koef. 19,10, +0,4% po godini staža, budžet RS. Navedeni ugovori ne dokazuju isplate ili zakonitost. Pregled 1–12/22; 13–22 otvorene.",
+      "summary": "Akt 1185 od 21.12.2026. po zahtevu zavedenom 14.12. pod 1156. Škola navodi devet članova odbora, po tri predstavnika zaposlenih, roditelja i lokalne samouprave, imenovanih 15.07.2026. na četiri godine. Dokaze o obrazovanju poseduje za predstavnike zaposlenih, ne i za ostale dve grupe. Navodi dostavu dokumentacije u označenim folderima: imenovanja i izbor predsednika, zapisnici, tabela obrazovanja zaposlenih, diplome, licence/ispiti i ugovori na određeno. Ne zahteva naknadu kopiranja i skeniranja. Škola iznosi stav o ovlašćenju podnosioca za nadzor zakonitosti; taj stav nije nezavisno ocenjen. Pregledan osnovni akt (3/3 strane); dodatni paketi nisu u celini pregledani. \nPregled Folder 1 (2/2) potvrđuje rešenje Skupštine grada Pančeva 15.07.2026, devet članova na četiri godine, prijemni pečat 685 od 27.07.2026. Odlukom 732 od 27.08.2026. jednoglasno izabrana predsednica iz reda zaposlenih. Dopuna: Folder 3, pregledane strane 1–2 od 10. Sednica Nastavničkog veća 30.03.2026, prisutan 21 od 27 članova; predlog predstavnika zaposlenih na dnevnom redu, ishod je naknadno pregledan. Usvojeni programi ekskurzija I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; realizacija nije potvrđena.\nDopuna: Folder 5-2, strane 1–2 od 22. Ugovor 748/2 od 31.08.2026. navodi nastavnika razredne nastave, master učitelja, angažovanje bez konkursa na određeno od 01.09.2026. sa 100% norme, najkasnije do 31. avgusta tekuće školske godine. Osnovica 8.328,86 RSD, koeficijent 19,10. \nDopuna: Folder 4, pregled svih šest strana spiska na dan 14.12.2026: 35 numerisanih redova sa podacima o radnom mestu, predmetu, odnosu i obrazovanju; pojedini redovi imaju više stavki. Za jednu stavku koja obuhvata matematiku i tehniku i tehnologiju navedeno je srednje stručno obrazovanje (elektrotehnička škola). Ovo nije nezavisna potvrda nestručnosti, autentičnosti diploma ili zakonitosti angažovanja.\nDopuna: Dodatno pregledane strane 3–4/10 Foldera 3: tajno glasanje za predstavnike zaposlenih, četiri kandidata sa 20, 19, 19 i 4 glasa; usvojen predlog prva tri. Razmotren aneks godišnjeg plana o ekskurzijama i izbor udžbenika IV/VIII na četiri godine. Strane 5–10 naknadno pregledane; glasački listići nisu provereni.\nDopuna: Folder 3, strane 5–10/10 — zapisnik Saveta roditelja 31.03.2026, 12 prisutnih, dva opravdano odsutna. Jednoglasna saglasnost za ekskurzije I–IV Aranđelovac, V–VII Palić, VIII Zlatibor; predlog bruto naknade 900 RSD po detetu i danu na teret roditelja. Tajno glasanje: tri predložena predstavnika roditelja sa po 12 glasova. Predlog nije dokaz imenovanja, naknada nije dokaz isplate. Folder 3 pregledan 10/10, prateći listići i ostali folderi nisu time provereni.\nDopuna 22.12: akt 1185/2 od 21.12.2026. navodi dostavu pravilnika za 2026/2027 (tačka 6); ne traži troškove skeniranja i kopiranja. Pregledan propratni akt, str. 1/23,\nDopuna: str. 2/23 — uvod pravilnika navodi saglasnost ŠO br. 887 od 15.09.2026; čl. 1–3 uređuju grupe poslova, broj izvršilaca, normu i uslove rada. Pregledano 1–2/23, 3–23 otvorene; nije dokaz stvarnog kadrovskog stanja.\nDopuna: Folder 5-2, str. 3–4/22, ugovor 237/2 od 10.04.2023. — nastavnik razredne nastave, master učitelj, 100%, na određeno po konkursu radi zamene odsutnog zaposlenog imenovanog za direktora, najduže do 31.12.2026; osnovica 6.151,97 RSD i koeficijent 17,32.  \nDopuna: Folder 5-2, 5–6/22, ugovor 757/2 od 31.08.2026. — profesor srpske književnosti i jezika, nastavnik građanskog vaspitanja 15%, bez konkursa od 01.09.2026. do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije do 31. avgusta školske godine; dnevno 1,2 i nedeljno 6 sati; osnovica 8.328,86 RSD, koef. 19,10. \nDopuna: Folder 5-2, str. 7–8/22 — ugovor 751/2 od 31.08.2026, diplomirani geograf, nastavnik geografije 65%, od 01.09.2026. na određeno bez konkursa do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije do 31. avgusta tekuće školske godine; 5,2/26 sati dnevno/nedeljno, osnovica 8.328,86 RSD, koef. 19,10. \nDopuna: Folder 5-2, str. 9–10/22 — ugovor 752/2 od 31.08.2026, master profesor fizičkog vaspitanja i sporta, nastavnik fizičkog i zdravstvenog vaspitanja 100%, bez konkursa na određeno od 01.09.2026. do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije do 31. avgusta tekuće školske godine; 8/40 sati, osnovica 8.328,86 RSD, koef. 19,10.  \nDopuna: Folder 5-2, str. 11–12/22, ugovor 746/2 od 31.08.2026, master hemičar (VII), hemija 40%, bez konkursa na određeno od 01.09.2026. do preuzimanja/odluke po konkursu nakon saglasnosti komisije, najkasnije 31. avgusta tekuće školske godine; 3,2/16 sati, osnovica 8.328,86 RSD, koef. 19,10, +0,4% po godini staža, budžet RS.\nFolder 5-2, str. 13–14/22: ugovor 766/2 od 31.08.2026, veroučitelj, diplomirani teolog (VI), 40%, 3,2/16 sati, od 01.09.2026 do 31.08.2027. ili izmene rešenja; poziva se na rešenje od 01.09.2026, posle datuma ugovora. Osnovica 8.328,86, koef. 16,40. Pregled 1–14/22; 15–22 otvorene. Zakonitost i isplate nisu potvrđene.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T19:10:04.368Z",
-      "published_at": "2026-12-22T17:06:30.654Z",
+      "reviewed_at": "2026-12-22T21:23:30.777Z",
+      "published_at": "2026-12-22T21:23:30.777Z",
       "documents": [
         {
           "id": "IZV-08057079-1185-20261221",
@@ -20815,6 +20824,15 @@
           "content_kind": "izvod",
           "sha256": "76b98678108e3e0ec507fac5831f3c904b6f9ffe77e23461816c2a426c2d02d2",
           "size_bytes": 777
+        },
+        {
+          "id": "IZV-08057079-folder5-2-str13-14-20261222",
+          "title": "Folder 5-2 — ugovor 766/2 (str. 13–14/22)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/08057079-folder5-2-str13-14-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "c4864dab76107454707136cee61cdbf42024170f48c32749384b4871a3cdbbca",
+          "size_bytes": 707
         }
       ]
     },
@@ -22745,11 +22763,11 @@
       },
       "topic": "Ekskurzije, fakture i avansi",
       "title": "Odgovor po zahtevu 2511 — fakture i neusaglašeni avansi",
-      "summary": "Škola je 22.12.2026. dostavila odgovor po zahtevu 2511 od 21.12.2026. i 18 PDF priloga. Navodi pet elektronskih faktura BEOSONIC, istu ekskurziju označenu kao Kopaonik/Brzeće i pretpostavljenu grešku agencije pri povezivanju avansa A-379-2024 i A-380-2024 (po 300.000 RSD): prvi je prema školi trebalo povezati sa F-215-2025, drugi sa F-214-2025. Navodi da su F-48-2023 i F-50-2023 stornirane. Naknadna poruka istog dana navodi da škola ne poseduje isprave o ispravci, preknjižavanju i usaglašavanju avansa niti dodatne dokaze o knjiženju storniranih faktura. Ponovo dostavljena F-214-2025, pregledano 6/6 strana: ekskurzija prvog razreda, Niš, ukupno 1.921.392 RSD, iskorišćeni avansi 1.882.178 RSD, ostatak 39.214 RSD; A-379-2024 od 300.000 RSD i dalje je povezan sa F-214-2025. Pregledan i odgovor 2/2. Navodi i faktura nisu dokaz pogrešne isplate niti izvršene ispravke; ostali prilozi nisu u celini pregledani u ovom prolazu.",
+      "summary": "Škola je 22.12.2026. dostavila odgovor po zahtevu 2511 od 21.12.2026. i 18 PDF priloga. Navodi pet elektronskih faktura BEOSONIC, istu ekskurziju označenu kao Kopaonik/Brzeće i pretpostavljenu grešku agencije pri povezivanju avansa A-379-2024 i A-380-2024 (po 300.000 RSD): prvi je prema školi trebalo povezati sa F-215-2025, drugi sa F-214-2025. Navodi da su F-48-2023 i F-50-2023 stornirane. Naknadna poruka istog dana navodi da škola ne poseduje isprave o ispravci, preknjižavanju i usaglašavanju avansa niti dodatne dokaze o knjiženju storniranih faktura. Ponovo dostavljena F-214-2025, pregledano 6/6 strana: ekskurzija prvog razreda, Niš, ukupno 1.921.392 RSD, iskorišćeni avansi 1.882.178 RSD, ostatak 39.214 RSD; A-379-2024 od 300.000 RSD i dalje je povezan sa F-214-2025. Pregledan i odgovor 2/2. Navodi i faktura nisu dokaz pogrešne isplate niti izvršene ispravke; ostali prilozi nisu u celini pregledani u ovom prolazu.\nDopuna: F-215-2025 (2/2) za drugi razred, Kopaonik: 2.169.288 RSD, avansi 2.049.025,90, ostatak 120.262,10; povezan A-380-2024 od 300.000 RSD, suprotno navodu škole o A-379-2024. Nije dokaz izvršene ispravke ili isplate.\nF-171-2025 (2/2): četvrti razred, Italija, promet 08.10.2024, izdavanje 02.07.2025, ukupno 5.804.865 RSD, avansi 5.212.928, ostatak 591.937; A-381-2024 700.000 RSD. Plaćanje nije potvrđeno.",
       "received_on": "2026-12-22",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T15:17:57.001Z",
-      "published_at": "2026-12-22T15:17:57.001Z",
+      "reviewed_at": "2026-12-22T21:23:30.777Z",
+      "published_at": "2026-12-22T21:23:30.777Z",
       "documents": [
         {
           "id": "IZV-17409336-2511-20261222",
@@ -22768,6 +22786,24 @@
           "content_kind": "izvod",
           "sha256": "499b17d7d8b8fa635c5d6be4e840874b2913c9cb5a85b744dd5fdeeb92543289",
           "size_bytes": 705
+        },
+        {
+          "id": "IZV-17409336-F215-2025-20261222",
+          "title": "F-215-2025 — propratna dokumentacija fakture (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/17409336-f215-2025-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "7d6909ffddb840126222fe2973806d52c52104cdb22710814faf549998f724bb",
+          "size_bytes": 768
+        },
+        {
+          "id": "IZV-17409336-F171-2025-20261222",
+          "title": "F-171-2025 — propratna dokumentacija fakture (2/2)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/17409336-f171-2025-20261222.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "811af701b3ef2bd96f897b71b0a006213e9137c1b1e9bb88947c0648299d2776",
+          "size_bytes": 770
         }
       ]
     },
