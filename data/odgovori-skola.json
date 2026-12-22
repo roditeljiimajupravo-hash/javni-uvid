@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:03:05.174Z",
+  "updated_at": "2026-12-22T01:07:58.532Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -8,8 +8,8 @@
       "topic": "Upravljanje i stručne kvalifikacije",
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
-      "confirmed_sent": 822,
-      "confirmed_responses": 32,
+      "confirmed_sent": 836,
+      "confirmed_responses": 33,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -20472,11 +20472,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dostava podataka o zaposlenima i školskom odboru",
-      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. Ostala rešenja i obrazovne isprave nisu u celini provereni.\nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nDopuna: Pregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.\nDopuna: rešenje 638-74-3/2026-02 od 11.06.2026. (1/1) imenuje predstavnika roditelja i stavlja van snage rešenje 235-36-8/2026-02 od 18.03.2026; prijem škole 18.06.2026. Ne potvrđuje kasnije izmene.\nDopuna: rešenje 1168-20-3/2026-02 od 25.11.2026. (1/1) razrešava jednog predstavnika lokalne samouprave na osnovu predloga od 30.07.2026; škola primila 03.12.2026. Ne dokazuje imenovanje zamene.\nDopuna: rešenje 1168-20-4/2026-02 od 25.11.2026. (1/1) dokumentuje imenovanje predstavnika lokalne samouprave do isteka preostalog mandata; prijem škole 03.12.2026. pod 2647. Time je dostavljeno i rešenje o imenovanju, ali obrazovanje i kasnije izmene nisu utvrđeni.\nDopuna: pregledane prve četiri od 54 strane pravilnika o sistematizaciji. Uvod navodi saglasnosti sindikata i odbora od 22.08.2023; čl. 8–9 određuju godišnje utvrđivanje broja izvršilaca i pet grupa radnih mesta. Strane 5–54, datum donošenja, izmene i usklađenost kadrovskog stanja nisu ocenjeni.",
+      "summary": "Škola 21.12.2026. navodi da dostavlja celokupnu dokumentaciju: kadrovske podatke, podatke o školskom odboru i sistematizaciju; primljeno 13 priloga i dodatne privatne veze. Pregledana kadrovska tabela Data: 64 numerisana reda (ne nužno različita lica), od toga 34 sa ugovorom na neodređeno, 24 na određeno do preuzimanja/odluke po konkursu, 2 zamene preko 60 dana, 2 do 60 dana, 1 direktor, 1 verska nastava. Ostali prilozi i veze nisu u celini pregledani; potpunost, autentičnost diploma i ispunjenost uslova nisu potvrđeni. Dopuna: pregledan zaseban spisak odbora (1/1 strana), devet stavki, predsednik sa verifikacijom mandata 28.02.2024. i istekom 28.02.2028, četiri navedene zamene članova. Dopuna: pregledan obrazac o novoimenovanim članovima (1/1) od 16.06.2026, za jedno lice navedena viša školska sprema i zvanje inženjer prehrambene tehnologije. Obrazac nije diploma niti dokaz imenovanja. Ostala rešenja i obrazovne isprave nisu u celini provereni.\nDopuna: pregledano rešenje Skupštine grada Niša 06-838/2024-37-15-02 od 11.10.2024. (1/1). Suprotno nazivu datoteke, radi se o razrešenju jednog predstavnika zaposlenih (odlazak u penziju) i jednog predstavnika roditelja (prestanak osnova imenovanja). Navodi prethodno imenovanje 14.02.2024; prijemni pečat 17.10.2024, 2861. Ovo rešenje ne potvrđuje imenovanje zamena.\nDopuna: rešenje Skupštine grada Niša 235-36-7/2026-02 od 18.03.2026. razrešava jednog predstavnika roditelja. Obrazloženje navodi predlog Saveta roditelja od 12.02.2026. zbog prestanka osnova imenovanja; prethodno imenovanje 14.02.2024. Nije dokaz imenovanja zamene.\nDopuna: Pregledano prvobitno rešenje o imenovanju odbora Skupštine grada Niša od 14.02.2024. (1/1), devet članova na četiri godine, prijem 344 od 26.02.2024. Kasnije izmene ostaju zasebne.\nDopuna: rešenje 638-74-3/2026-02 od 11.06.2026. (1/1) imenuje predstavnika roditelja i stavlja van snage rešenje 235-36-8/2026-02 od 18.03.2026; prijem škole 18.06.2026. Ne potvrđuje kasnije izmene.\nDopuna: rešenje 1168-20-3/2026-02 od 25.11.2026. (1/1) razrešava jednog predstavnika lokalne samouprave na osnovu predloga od 30.07.2026; škola primila 03.12.2026. Ne dokazuje imenovanje zamene.\nDopuna: rešenje 1168-20-4/2026-02 od 25.11.2026. (1/1) dokumentuje imenovanje predstavnika lokalne samouprave do isteka preostalog mandata; prijem škole 03.12.2026. pod 2647. Time je dostavljeno i rešenje o imenovanju, ali obrazovanje i kasnije izmene nisu utvrđeni.\nDopuna: pregledane prve četiri od 54 strane pravilnika o sistematizaciji. Uvod navodi saglasnosti sindikata i odbora od 22.08.2023; čl. 8–9 određuju godišnje utvrđivanje broja izvršilaca i pet grupa radnih mesta. Strane 5–54, datum donošenja, izmene i usklađenost kadrovskog stanja nisu ocenjeni.\nDopuna: pregledan obrazac datiran 29.03.2026. (1/1); u rubrici školska sprema navedeno diplomirani ekonomista, rubrika zvanje prazna, označen radni odnos. Obrazac nije diploma niti dokaz imenovanja.",
       "received_on": "2026-12-21",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T00:03:05.174Z",
-      "published_at": "2026-12-21T22:05:03.165Z",
+      "reviewed_at": "2026-12-22T01:07:58.532Z",
+      "published_at": "2026-12-22T01:07:58.532Z",
       "documents": [
         {
           "id": "IZV-07174608-kadrovska-tabela-20261221",
@@ -20567,6 +20567,15 @@
           "content_kind": "izvod",
           "sha256": "53086b6cdfd6a1dfff452b27c0b15817c163d0ca024c998e3fb0ff6b7d7fc67a",
           "size_bytes": 1486
+        },
+        {
+          "id": "IZV-07174608-obrazac-20260329-20261222",
+          "title": "Anonimizovani izvod — obrazovni podaci iz obrasca od 29.03.2026. (1/1)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07174608-obrazac-20260329-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "79190beed9421ddddd29c9ef434443f687fa35ad51ed824cebbb0855a57a665e",
+          "size_bytes": 513
         }
       ]
     },
@@ -21120,6 +21129,43 @@
       "reviewed_at": "2026-12-21T23:09:57.764Z",
       "published_at": "2026-12-21T23:09:57.764Z",
       "documents": []
+    },
+    {
+      "id": "ODG-07137559-784-2-20261221",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07137559",
+        "name": "OŠ „Petar Tasić“",
+        "place": "Leskovac",
+        "maticni_broj": "07137559"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 784/2 — delimičan odgovor o školskom odboru",
+      "received_on": "2026-12-21",
+      "status": "delimicno",
+      "summary": "Akt 784/2 od 18.12.2026. dostavljen 21.12.2026. Škola navodi da za tri predstavnika roditelja ne zna stručnu spremu, a za tri predstavnika lokalne samouprave navodi zvanja bez dokaza koje poseduje. Za tri predstavnika zaposlenih dostavljeni su jedno uverenje o diplomiranju i dve diplome: dva profesora razredne nastave i jedan profesor srpskog jezika i književnosti. Mandat prema aktu traje do 27.06.2027. Dokumentacija o zaposlenima je u pripremi. U uvodu akta naveden je prijem 09.12.2026, a u obaveštenju 18.12.2026; centralna evidencija potvrđuje slanje 10.12.2026. Datumi nisu usaglašeni i stvarni datum prijema zahteva nije utvrđen. Pregledane četiri od četiri strane prvog PDF-a i prve dve od 11 strana drugog PDF-a: imenovanje devet članova odbora 27.06.2023. i razrešenje jednog predstavnika zaposlenih 16.11.2023. Preostalih devet strana čeka pregled. Potpunost dostave, važeći sastav odbora i autentičnost isprava nisu nezavisno potvrđeni.",
+      "documents": [
+        {
+          "id": "IZV-07137559-784-2-20261222",
+          "title": "Anonimizovani izvod — akt 784/2 i tri obrazovne isprave (4/4)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07137559-784-2-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "11586c5c30797184da8809fd02cf4a71155f3137fa4966e33e0e1ee84ec1dc12",
+          "size_bytes": 1309
+        },
+        {
+          "id": "IZV-07137559-resenja-str1-2-20261222",
+          "title": "Anonimizovani izvod — imenovanje i razrešenje članova odbora, strane 1–2/11",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07137559-resenja-str1-2-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "59862de73fb1e3628cc744c2a3b33b1047b0b5c1965e04ac74aae285b4fa6296",
+          "size_bytes": 897
+        }
+      ],
+      "reviewed_at": "2026-12-22T01:07:58.532Z",
+      "published_at": "2026-12-22T01:07:58.532Z"
     }
   ]
 }
