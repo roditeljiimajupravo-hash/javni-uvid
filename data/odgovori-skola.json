@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T08:18:09.165Z",
+  "updated_at": "2026-12-22T09:01:26.820Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -9,7 +9,7 @@
       "prepared_on": "2026-12-09",
       "sending_status": "u_toku",
       "confirmed_sent": 866,
-      "confirmed_responses": 37,
+      "confirmed_responses": 42,
       "request_documents": [
         {
           "id": "SO-ZAP-OBRAZAC-1",
@@ -20424,11 +20424,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Najava elektronske dostave po zahtevu 1190",
-      "summary": "Škola 21.12.2026. navodi da je dokumentaciju po zahtevu od 09.12, zavedenom 10.12. pod 1190, poslala preko servisa za razmenu datoteka i diska. U istoj poruci navodi raniji zahtev od 05.11, zaveden 06.11. pod 1075, i dostavu 20.11. Navedeni paketi nisu trajno arhivirani ni sadržinski pregledani u ovom prolazu; tvrdnja o slanju ne potvrđuje mogućnost preuzimanja ni potpunost odgovora. Privatne veze nisu objavljene. Dopuna od 21.12.2026: škola ispravlja obaveštenje 1225/2026, navodi da se odnosi na zahtev 1190 (školski odbor i zaposleni), a ne prethodni zahtev. Ispravljeni akt (1/1) nudi uvid 29.12. od 8 do 14 časova; polje ukupnog troška nije popunjeno. Škola tvrdi da je oba zahteva u celini elektronski ispunila i da po potrebi može ponoviti dostavu za 1075. Sadržaj svih paketa i potpunost nisu potvrđeni.",
+      "summary": "Škola 21.12.2026. navodi da je dokumentaciju po zahtevu od 09.12, zavedenom 10.12. pod 1190, poslala preko servisa za razmenu datoteka i diska. U istoj poruci navodi raniji zahtev od 05.11, zaveden 06.11. pod 1075, i dostavu 20.11. Prvobitno paketi nisu bili trajno arhivirani ni sadržinski pregledani. Dana 22.12. ponovljena dostava arhive preko diska i servisa za prenos; kopija arhive od 2.433.999.120 bajtova privatno je sačuvana uz identičan SHA-256 izvora i kopije. Sadržaj arhive i potpunost odgovora nisu potvrđeni. Privatne veze nisu objavljene. Dopuna od 21.12.2026: škola ispravlja obaveštenje 1225/2026, navodi da se odnosi na zahtev 1190 (školski odbor i zaposleni), a ne prethodni zahtev. Ispravljeni akt (1/1) nudi uvid 29.12. od 8 do 14 časova; polje ukupnog troška nije popunjeno. Škola tvrdi da je oba zahteva u celini elektronski ispunila i da po potrebi može ponoviti dostavu za 1075. Sadržaj svih paketa i potpunost nisu potvrđeni.",
       "received_on": "2026-12-21",
       "status": "primljeno",
-      "reviewed_at": "2026-12-21T14:15:02.756Z",
-      "published_at": "2026-12-21T14:15:02.756Z",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
       "documents": [
         {
           "id": "IZV-07696949-1225-ispravka-20261221",
@@ -21479,11 +21479,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Akt 923/2026 — sukcesivna dostava i stručni uslovi",
-      "summary": "Akt 923/2026 od 22.12.2026. na zahtev 904/2026 primljen 11.12.2026. Škola navodi da ne poseduje pojedinačne akte o predlaganju/izboru članova odbora iz lokalne samouprave, niti podatke ili dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Navodi da su pojedini zaposleni na radnim mestima defektologa nastavnika u posebnim uslovima angažovani na određeno vreme bez defektološkog obrazovanja, uz obrazloženje da nema odgovarajućih kandidata; za pojedine zaposlene čeka se poziv Ministarstva za ispit za licencu. Pravni osnov i ispunjenost uslova nisu nezavisno provereni. Pregledane obe strane akta. Primljene sukcesivne poruke; u dve poruke koje najavljuju četvrti deo nastavničkog paketa i dokumente izdvojenog odeljenja/administracije nisu vidljivi prilozi. Sadržaj ZIP paketa i potpunost dostave čekaju pregled.",
+      "summary": "Akt 923/2026 od 22.12.2026. na zahtev 904/2026 primljen 11.12.2026. Škola navodi da ne poseduje pojedinačne akte o predlaganju/izboru članova odbora iz lokalne samouprave, niti podatke ili dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Navodi da su pojedini zaposleni na radnim mestima defektologa nastavnika u posebnim uslovima angažovani na određeno vreme bez defektološkog obrazovanja, uz obrazloženje da nema odgovarajućih kandidata; za pojedine zaposlene čeka se poziv Ministarstva za ispit za licencu. Pravni osnov i ispunjenost uslova nisu nezavisno provereni. Pregledane obe strane akta. U ranijim sukcesivnim porukama najavljeni prilozi nisu bili vidljivi. U naknadnim porukama 22.12. potvrđen je prijem pet ZIP priloga: izdvojeno odeljenje Kladovo, administrativno osoblje i delovi IV, V i VI matične škole. Škola šesti deo navodi kao poslednji za matičnu školu. Sadržaj ZIP paketa i potpunost dostave čekaju pregled.",
       "received_on": "2026-12-22",
       "status": "delimicno",
-      "reviewed_at": "2026-12-22T08:18:09.165Z",
-      "published_at": "2026-12-22T08:18:09.165Z",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
       "documents": [
         {
           "id": "IZV-07129203-923-2026-20261222",
@@ -21660,6 +21660,182 @@
       "status": "potvrda_prijema",
       "reviewed_at": "2026-12-22T08:18:09.165Z",
       "published_at": "2026-12-22T08:18:09.165Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07113382-561-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07113382",
+        "name": "OŠ „Svetolik Ranković“",
+        "place": "Aranđelovac",
+        "maticni_broj": "07113382"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 561 — školski odbor, zaposleni i neposredan uvid",
+      "summary": "Akt 561 od 22.12.2026. na zahtev primljen 09.12. i zaveden 10.12. pod brojem 550. Škola navodi da je devetočlani odbor imenovan 26.08.2026, bez naknadnih izmena, na četiri godine. Poseduje dokaze o obrazovanju tri predstavnika zaposlenih, ne i šest predstavnika roditelja i lokalne samouprave. Navodi da poseduje dokaze o obrazovanju i stručnim ispitima zaposlenih, dostavlja spisak i sistematizaciju; za dokumentaciju u dosijeima nudi uvid 28.12.2026. od 10 do 14 časova. Pregledane obe strane akta; ostala četiri PDF priloga i potpunost čekaju pregled.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": [
+        {
+          "id": "IZV-07113382-561-20261222",
+          "title": "Anonimizovani izvod — Akt 561 — školski odbor, zaposleni i neposredan uvid",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07113382-561-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4ed89372d4a99ebff7c8f00dfa6d6e8367e2c2a9f8fc24b920e7672f54d0952d",
+          "size_bytes": 1086
+        }
+      ]
+    },
+    {
+      "id": "ODG-07191910-805-806-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07191910",
+        "name": "OŠ „Desanka Maksimović“",
+        "place": "Novi Pazar",
+        "maticni_broj": "07191910"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akti 805/2026 i 806/2026 — odbor, uvid i trošak",
+      "summary": "Akti 805/2026 i 806/2026 od 22.12.2026. izričito se odnose na novu kampanju; naveden broj predmeta 785/2026, dok je ranija potvrda navela 758/2026. Škola navodi da ne poseduje podatke o obrazovanju i kvalifikacijama članova odbora; za kadrovske isprave nudi neposredan uvid 25.12.2026. od 10 do 14 časova i upućuje na JISP. Troškovnik za skeniranje pet strana iznosi 150 dinara (5 × 30). Pregledane sve tri strane; drugi PDF sa rešenjem i zapisnicima čeka pregled. Zakonitost troška i načina dostave nije utvrđena.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": [
+        {
+          "id": "IZV-07191910-805-806-20261222",
+          "title": "Anonimizovani izvod — Akti 805/2026 i 806/2026 — odbor, uvid i trošak",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07191910-805-806-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "479d85798abf4164e0ef27750801582fc15cc8b0f53f734a3075bc6d4ff81663",
+          "size_bytes": 1039
+        }
+      ]
+    },
+    {
+      "id": "ODG-07177291-zaposleni-601-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07177291",
+        "name": "OŠ „Ivo Andrić“",
+        "place": "Pranjani",
+        "maticni_broj": "07177291"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dostava po zahtevu 601 — spisak zaposlenih i prilozi",
+      "summary": "Škola 22.12.2026. dostavlja šest priloga i vezu ka diplomama u nastavku zahteva 601 od 10.12.2026. Pregledane sve tri strane spiska zaposlenih za decembar 2026: 61 numerisana stavka sa radnim mestom i navedenim vrstama angažovanja; dokument ne sadrži potpune podatke o obrazovanju po osobi. Ostali prilozi i veza čekaju sadržinski pregled. Škola navodi mogućnost nenamernih propusta. Potpunost i ispunjenost stručnih uslova nisu potvrđeni.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": [
+        {
+          "id": "IZV-07177291-zaposleni-601-20261222",
+          "title": "Anonimizovani izvod — Dostava po zahtevu 601 — spisak zaposlenih i prilozi",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07177291-zaposleni-601-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "de75952f6435fcb5eff7631a77926f6d9c7dbf59da9f9a13d8b4ad77a650567f",
+          "size_bytes": 909
+        }
+      ]
+    },
+    {
+      "id": "ODG-07049846-992-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07049846",
+        "name": "OŠ „Ivan Milutinović“",
+        "place": "Višnjica, Beograd",
+        "maticni_broj": "07049846"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 992 — potvrda posedovanja i neposredan uvid",
+      "summary": "U aktu 992 od 22.12.2026. škola potvrđuje da poseduje dokumentaciju o sastavu i imenovanju odbora, podatke i dokaze o obrazovanju zaposlenih u obimu u kojem su u dosijeima i evidenciji, kao i važeći pravilnik. Zbog obima papirnih dosijea nudi neposredan uvid radnim danima od 8 do 14 časova u sekretarijatu. Ovim aktom ne dostavlja tražene elektronske kopije. Pregledana jedina strana; zakonitost načina dostave nije utvrđena.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": [
+        {
+          "id": "IZV-07049846-992-20261222",
+          "title": "Anonimizovani izvod — Akt 992 — potvrda posedovanja i neposredan uvid",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07049846-992-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "4ce2c10fb95ccf24f3d5ffed1ff7ce11fade7eaa691a596c723e48002d41912c",
+          "size_bytes": 748
+        }
+      ]
+    },
+    {
+      "id": "ODG-07306709-448-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07306709",
+        "name": "Srednja škola",
+        "place": "Mali Zvornik",
+        "maticni_broj": "07306709"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 448 — podaci o odboru i neposredan uvid",
+      "summary": "Akt 448 od 22.12.2026. na zahtev 415 od 14.12.2026. Škola navodi da ima rešenje o imenovanju odbora i odluku o izboru predsednika, kao i dokaze o obrazovanju članova iz reda zaposlenih, ali ne poseduje podatke ili dokaze o obrazovanju predstavnika roditelja i lokalne samouprave. Izričito navodi da službena prepiska o proveri verodostojnosti obrazovnih isprava ne postoji jer provere nisu sprovođene. Za kadrovske dosijee nudi uvid sredom i petkom od 8 do 14 časova uz najavu sedam radnih dana ranije. Pregledane obe strane; dva preostala priloga i javne veze čekaju pregled.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": [
+        {
+          "id": "IZV-07306709-448-20261222",
+          "title": "Anonimizovani izvod — Akt 448 — podaci o odboru i neposredan uvid",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/07306709-448-izvod.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "0a1cfa098d9768700d11b97c803a48245a02ed6f7568ec9cd0d6a4face3e8259",
+          "size_bytes": 1052
+        }
+      ]
+    },
+    {
+      "id": "ODG-09018255-662-prijem-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09018255",
+        "name": "OŠ „Miladin Mitić“",
+        "place": "Laplje Selo",
+        "maticni_broj": "09018255"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda zavođenja zahteva 662",
+      "summary": "Škola je 22.12.2026. potvrdila prijem mejla i navela zavođenje zahteva pod brojem 662 od 21.12.2026. Datum zavođenja je navod škole; u citiranoj poruci slanje je 22.12.2026. Nesaglasnost nije razrešena. Tražene informacije ovom potvrdom nisu dostavljene.",
+      "received_on": "2026-12-22",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07463669-uvid-Z2-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07463669",
+        "name": "OŠ „Branko Radičević“",
+        "place": "Velika Moštanica",
+        "maticni_broj": "07463669"
+      },
+      "topic": "Ekskurzije, izleti i donacije",
+      "title": "Ponovljena ponuda neposrednog uvida 31.12.2026.",
+      "summary": "U odgovoru od 22.12.2026. na proveru prijema ranijeg zahteva od 28.10.2026. za ekskurzije, izlete i donacije, škola ponavlja poziv na neposredan uvid 31.12.2026. u 7.30 časova. Nije navela broj zavođenja ni dostavila elektronske kopije u toj poruci.",
+      "received_on": "2026-12-22",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-22T09:01:26.820Z",
+      "published_at": "2026-12-22T09:01:26.820Z",
       "documents": []
     }
   ]
