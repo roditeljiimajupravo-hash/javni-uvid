@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:09:09.015Z",
+  "updated_at": "2026-12-22T13:59:14.261Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -75,7 +75,7 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Zahtev 1300 — sukcesivna dostava odbora i zaposlenih",
-      "summary": "Škola 22.12.2026. dostavlja pet priloga o odboru po zahtevu zavedenom 1300 od 10.12.2026, a potom 19 priloga o zaposlenima i prvom delu diploma; najavljuje nastavak. Pregledana odluka 910 od 15.09.2026. (1/1): jednoglasno verifikovan četvorogodišnji mandat devet članova (po tri predstavnika zaposlenih, roditelja i lokalne samouprave), na osnovu rešenja Skupštine opštine Inđija 020-178/2026-I od 10.09.2026. Ostali prilozi, obrazovanje i potpunost nisu pregledani.",
+      "summary": "Škola 22.12.2026. dostavlja pet priloga o odboru po zahtevu zavedenom 1300 od 10.12.2026, a potom 19 priloga o zaposlenima i prvom delu diploma; najavljuje nastavak. Pregledana odluka 910 od 15.09.2026. (1/1): jednoglasno verifikovan četvorogodišnji mandat devet članova (po tri predstavnika zaposlenih, roditelja i lokalne samouprave), na osnovu rešenja Skupštine opštine Inđija 020-178/2026-I od 10.09.2026. Ostali prilozi, obrazovanje i potpunost nisu pregledani. Dodatno 22.12.2026. primljena su tri dela dokumenata o obrazovanju zaposlenih (22, 15 i 15 PDF priloga) i sedam PDF delova sistematizacije, ukupno još 59 priloga u četiri poruke. Pregledane obe strane izmene pravilnika broj 932 od 16.09.2026, koja dodaje čl. 33 (pomoćni nastavnik) i čl. 34 (pomoćnik direktora); navodi saglasnost odbora 15.09, objavu 16.09. i stupanje na snagu 24.09.2026. Pregledana je i jedna potvrda iz paketa o zaposlenima; zbog zaštite ličnih podataka nije objavljena kao pojedinačan dokument. Ostali prilozi i potpunost čekaju pregled.",
       "received_on": "2026-12-22",
       "status": "delimicno",
       "documents": [
@@ -87,10 +87,19 @@
           "content_kind": "izvod",
           "sha256": "52c3b95e1da6ecbd1fe915d4731de3bcf250395434ad448671fd41778f7b0fe4",
           "size_bytes": 479
+        },
+        {
+          "id": "IZV-08004056-932-20261222",
+          "title": "Izmena sistematizacije 932 — anonimizovani izvod 2/2",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/08004056-932-1500.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1019,
+          "sha256": "df14ec0ccd8f911f2eabc543194b66816d438aebf4ebb05df77cd103927df859"
         }
       ],
-      "reviewed_at": "2026-12-22T13:09:09.015Z",
-      "published_at": "2026-12-22T13:09:09.015Z"
+      "reviewed_at": "2026-12-22T13:59:14.261Z",
+      "published_at": "2026-12-22T13:59:14.261Z"
     },
     {
       "id": "ODG-07106939-02-2843-20261222",
@@ -22268,6 +22277,116 @@
       "status": "primljeno",
       "reviewed_at": "2026-12-22T09:01:26.820Z",
       "published_at": "2026-12-22T09:01:26.820Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-17409336-2523-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-17409336",
+        "name": "Sedma beogradska gimnazija",
+        "place": "Beograd (Zvezdara)",
+        "maticni_broj": "17409336"
+      },
+      "topic": "Zakup sportske sale i školske finansije",
+      "title": "Akt 2523 — izjašnjenje o neusaglašenim knjiženjima",
+      "summary": "Akt 2523 od 22.12.2026. povodom odgovora 2515 i zahteva 2507: škola navodi da je dostavila svu raspoloživu dokumentaciju. Za ranije sporna knjiženja navodi da su rukovodeće i računovodstvene poslove tada obavljala druga lica, da je tadašnji šef računovodstva penzionisan, a tadašnji direktor više nije zaposlen. Škola navodi da nema dodatnih isprava o stornu, korekciji ili usaglašavanju knjiženja niti drugih isprava koje bi pouzdano objasnile nesaglasnosti. Nije razjašnjena razlika 170,02 RSD između dve stavke naloga 29 i iznosa iz prethodnog odgovora, niti da li je iznos 46.005,20 RSD zbirno ili posebno zaduženje na kartici zakupca. Pregledana jedina strana dopisa; nema nezavisne potvrde dvostrukog knjiženja ili plaćanja.",
+      "received_on": "2026-12-22",
+      "status": "ne_poseduje",
+      "reviewed_at": "2026-12-22T13:59:14.261Z",
+      "published_at": "2026-12-22T13:59:14.261Z",
+      "documents": [
+        {
+          "id": "IZV-17409336-2523-20261222",
+          "title": "Akt 2523 — anonimizovani izvod 1/1",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/17409336-2523-1500.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 801,
+          "sha256": "1bc1719614c27c04c86c5cea76851666b70ef9580aa031f225aabf743e1f851b"
+        }
+      ]
+    },
+    {
+      "id": "ODG-09002391-1834-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-09002391",
+        "name": "OŠ „Veljko Dugošević“",
+        "place": "Ranilug",
+        "maticni_broj": "09002391"
+      },
+      "topic": "Školske finansije i dokumentacija",
+      "title": "Rešenje 1834/26 — obustava zbog neuplate depozita",
+      "summary": "Rešenjem 1834/26 od 22.12.2026. škola obustavlja postupak po zahtevu 1713/26 primljenom 10.11.2026. Navodi da je dokumentacija u papirnom obliku: 343 strane po 30 RSD, ukupno 10.290 RSD, depozit 5.145 RSD po obaveštenju 1780/26 od 08.12.2026. i rok za uplatu do 15.12.2026. Navodi da je bio ponuđen neposredni uvid 14–18.12.2026. Pravna pouka: žalba Povereniku u roku od 15 dana od dostavljanja, bez administrativne takse. Pregledane sve tri strane. Tražena dokumentacija nije dostavljena; zakonitost obustave i naknade nije utvrđena.",
+      "received_on": "2026-12-22",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-22T13:59:14.261Z",
+      "published_at": "2026-12-22T13:59:14.261Z",
+      "documents": [
+        {
+          "id": "IZV-09002391-1834-20261222",
+          "title": "Rešenje 1834/26 — anonimizovani izvod 3/3",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-22/09002391-1834-1500.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "size_bytes": 1044,
+          "sha256": "4022d60944c0b00b42a819bb41d767a824b24c7b078131c271224b70edcf9a9a"
+        }
+      ]
+    },
+    {
+      "id": "ODG-07115458-01-1470-20261222",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07115458",
+        "name": "OŠ „Svetozar Marković“",
+        "place": "Rekovac",
+        "maticni_broj": "07115458"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda prijema — 01-1470",
+      "summary": "Škola je 22.12.2026. potvrdila prijem zahteva o školskom odboru i zaposlenima, zavedenog pod brojem 01-1470 od 22.12.2026. Tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-22",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-22T13:59:14.261Z",
+      "published_at": "2026-12-22T13:59:14.261Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07021275-01-1478-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07021275",
+        "name": "Medicinska škola „Nadežda Petrović“",
+        "place": "Beograd (Zemun)",
+        "maticni_broj": "07021275"
+      },
+      "topic": "Fizičko-tehničko obezbeđenje",
+      "title": "Potvrda prijema — 01-1478",
+      "summary": "Škola je 22.12.2026. potvrdila prijem novog zahteva od 21.12.2026. o obračunu FTO, zavedenog pod brojem 01-1478. Tražena dokumentacija nije dostavljena.",
+      "received_on": "2026-12-22",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-22T13:59:14.261Z",
+      "published_at": "2026-12-22T13:59:14.261Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-07021283-799-20261222",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07021283",
+        "name": "Muzička škola „Kosta Manojlović“",
+        "place": "Beograd (Zemun)",
+        "maticni_broj": "07021283"
+      },
+      "topic": "Ekskurzije i donacije",
+      "title": "Akt 799 — dopuna odgovora o obračunu ekskurzije i donacijama",
+      "summary": "U aktu 799 od 22.12.2026. po zahtevu od 21.12.2026. škola navodi da je ukupno uplaćeno 940.500 RSD za putovanje na Srebrno jezero 25–28.04.2022, da je iz Đačkog fonda plaćeno 58.000 RSD za podršku učenicima i da je agencija obezbedila dva besplatna mesta. Priloženi pregled faktura prikazuje iznos 957.000 RSD sa statusom otkazan i dve izmirene stavke ukupno 940.500 RSD. Škola ispravlja godinu takmičenja iz 2026. u 2024. (22–26.04.2024); navodi donacije iz 2023. i 2024. ukupno 132.000 RSD. Za instrumente i pribor navodi donacije od 156.126,76 RSD, nabavku od 156.799,96 RSD i pokriće razlike 673,20 RSD iz Đačkog fonda. Navodi da korišćeni donirani instrumenti nemaju evidentiranu vrednost zbog starosti i da je u ugovoru 163 od 28.03.2022. greškom naveden datum preuzimanja 28.10.2020. Pregledano šest strana PDF paketa, uključujući prethodni akt 720. Dodatna dokumentacija o sapunu i toalet papiru dostavljena je putem privremene veze i nije pregledana. Objavljuje se samo anonimizovani sažetak; finansijski navodi nisu nezavisno potvrđeni.",
+      "received_on": "2026-12-22",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-22T13:59:14.261Z",
+      "published_at": "2026-12-22T13:59:14.261Z",
       "documents": []
     }
   ]
