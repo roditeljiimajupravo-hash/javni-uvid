@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-26T09:00:37.300Z",
+  "updated_at": "2026-12-26T09:02:42.517Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -194,12 +194,14 @@
       "sent_at": "2026-12-09T17:27:22.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80373.html",
       "id": "jls:80373",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "22.12.2026. primljen odgovor opštine sa pet priloga, među kojima su izveštaj koordinatora lokalnog saveta, predlog plana rada, spisak predstavnika i izveštaj o formiranju saveta. Pregled priloga i ocena potpunosti u toku. Tačan datum prijema zahteva kod organa nije utvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-22"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80012",
@@ -1446,12 +1448,14 @@
       "sent_at": "2026-12-09T17:32:51.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70912.html",
       "id": "jls:70912",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "22.12.2026. primljen odgovor opštinske uprave sa prilozima, među kojima su rešenja o obrazovanju i imenovanju lokalnog saveta za 2024, 2025. i 2026. godinu. Pregled i ocena potpunosti u toku. Tačan datum prijema zahteva kod organa nije utvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-22"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-79049",
@@ -2577,12 +2581,14 @@
       "sent_at": "2026-12-09T17:35:49.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70548.html",
       "id": "jls:70548",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "24.12.2026. evidentiran odgovor organa: dostavljena rešenja o imenovanju i izjašnjenje da se saveti nisu sastajali; prema aktu organa druga tražena dokumentacija ne postoji. Potpunost još nije ocenjena; tačan datum prijema zahteva nije utvrđen.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-24"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70688",
@@ -3608,12 +3614,14 @@
       "sent_at": "2026-12-09T17:38:08.000Z",
       "received_at": "2026-12-09",
       "deadline": "2026-12-24",
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70149.html",
       "id": "go:70149",
       "source_url": "https://zvezdara.rs/javnost-rada/informator-o-radu/",
       "documents": [],
-      "note": "Potvrda 10.12.2026: zahtev zaveden 09.12.2026. kod Uprave i Skupštine GO, prosleđen nadležnim odeljenjima. Redovni rok 24.12.2026. uz proveru eventualnog produženja; sadržinski odgovor nije dostavljen."
+      "note": "Zahtev zaveden 09.12.2026; 22.12.2026. dostavljen odgovor za predmet 041-122/26 i prilozi u više poruka, uključujući rešenja o imenovanju, poslovnik, predloge ustanova i zapisnike. Pregled i ocena potpunosti u toku; odgovor za drugi evidentirani predmet proverava se odvojeno.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-09"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70157",
@@ -4057,12 +4065,14 @@
       "sent_at": "2026-12-09T17:24:37.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-MP.html",
       "id": "central:mp",
       "source_url": "https://prosveta.gov.rs/o-ministarstvu/javnost-u-radu/informacije-od-javnog-znacaja/",
       "documents": [],
-      "note": ""
+      "note": "22.12.2026. primljen odgovor Ministarstva prosvete 07-00-001976/2026-01 i prilog. Ministarstvo navodi da ne vodi tražene evidencije i da nije sprovodilo navedene neposredne nadzore; dostavljen akt iz 2017. Odgovor na tačku 6 nije nedvosmislen zbog ponovljene numeracije; potpunost u proveri.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-22"
     },
     {
       "request_id": "RIP-LSR-20261209-MDULS",
