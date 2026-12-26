@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-22T08:33:00Z",
+  "updated_at": "2026-12-26T08:37:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -22,12 +22,14 @@
       "sent_at": "2026-12-09T17:26:51.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-79014.html",
       "id": "jls:79014",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "22.12.2026. Sekretarijat za obrazovanje navodi da formiranje opštinskih saveta nije u njegovoj nadležnosti; ovo ne dokazuje da saveti ne postoje.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-22"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80071",
@@ -114,12 +116,14 @@
       "sent_at": "2026-12-09T17:27:03.000Z",
       "received_at": "2026-12-09",
       "deadline": "2026-12-24",
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80144.html",
       "id": "jls:80144",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "Prijem potvrđen 11.12.2026; iz prosleđene poruke Skupštine vidi se da je zahtev bio kod organa najkasnije 09.12.2026. u 18:31. Najavljena dostava i zatraženo produženje zbog obima posla, bez konkretnog naknadnog roka; produženje nije potvrđeno. Dokumenata nema."
+      "note": "Prijem potvrđen 11.12.2026; iz prosleđene poruke Skupštine vidi se da je zahtev bio kod organa najkasnije 09.12.2026. u 18:31. Najavljena dostava i zatraženo produženje zbog obima posla, bez konkretnog naknadnog roka; produženje nije potvrđeno. Dokumenata nema. | 25.12.2026. organ dostavlja hronološke odluke, izričito navodi da je odgovor delimičan; potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-25"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80152",
@@ -344,12 +348,20 @@
       "sent_at": "2026-12-09T17:27:44.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80098.html",
       "id": "jls:80098",
       "source_url": "https://belacrkva.rs/kontakt/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Pregledani javni sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/bela-crkva-odgovor-2026-12-26.html",
+          "received_on": "2026-12-25"
+        }
+      ],
+      "note": "Rešenja 24.10.2024, 17.03.2026. i 17.12.2026; prema organu nema konstituisanja, sednica, izveštaja ni inicijativa u posmatranom periodu; posebna sredstva nisu planirana/utrošena. Glavni akt pregledan; potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-25"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80128",
@@ -401,12 +413,20 @@
       "sent_at": "2026-12-09T17:28:17.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80225.html",
       "id": "jls:80225",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Pregledani javni sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/kovin-odgovor-2026-12-26.html",
+          "received_on": "2026-12-25"
+        }
+      ],
+      "note": "Akt 041-92/2026-IV: organ dostavlja rešenja i dva zapisnika (februar i april 2026); glavni akt pregledan, potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-25"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80292",
@@ -501,7 +521,9 @@
       "id": "jls:80233",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "25.12.2026. organ potvrđuje interno prosleđivanje zahteva i najavljuje odgovor narednih dana bez određenog datuma; dokumenti nisu dostavljeni.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-25"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80306",
@@ -792,14 +814,16 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:29:42.000Z",
-      "received_at": null,
+      "received_at": "2026-12-10",
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-89010.html",
       "id": "jls:89010",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Akt 900/2026-1 od 24.12, primljen 26.12.2026. Prema organu, savet nije obrazovan niti su imenovani članovi u tri posmatrane godine; dostava tačaka 3 i 9, neposedovanje ostalih navedenih dokumenata. Najavljeno prosleđivanje Povereniku, izvršenje nije potvrđeno. Potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-26"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80179",
@@ -1066,14 +1090,16 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:31:40.000Z",
-      "received_at": null,
+      "received_at": "2026-12-09",
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70793.html",
       "id": "jls:70793",
       "source_url": "https://malizvornik.ls.gov.rs/informacije-od-javnog-znacaja/",
       "documents": [],
-      "note": ""
+      "note": "Akt od 23.12, primljen 24.12: 2024/25 imenovan savet 20.12.2024; 2025/26 nije imenovan; za 2026/27 postupak u toku. Potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-24"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71269",
@@ -1304,12 +1330,20 @@
       "sent_at": "2026-12-09T17:32:11.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70475.html",
       "id": "jls:70475",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Pregledani javni sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/golubac-odgovor-2026-12-26.html",
+          "received_on": "2026-12-25"
+        }
+      ],
+      "note": "Akt 013-41/2026: prema organu, poslednje imenovanje 19.09.2023, nakon toga savet nije obrazovan; predlog dostavila predškolska ustanova. Potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-25"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70521",
@@ -1869,12 +1903,14 @@
       "sent_at": "2026-12-09T17:33:59.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71129.html",
       "id": "jls:71129",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "24.12.2026. organ navodi tri rešenja o imenovanju i neposedovanje ostale dokumentacije; potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-24"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70041",
@@ -2352,12 +2388,14 @@
       "sent_at": "2026-12-09T17:35:22.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71196.html",
       "id": "jls:71196",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; zatraženo ponovno dostavljanje 25.12, dokumenti nisu preuzeti.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-22"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70025",
@@ -3324,14 +3362,22 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:37:44.000Z",
-      "received_at": null,
+      "received_at": "2026-12-09",
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90158.html",
       "id": "jls:90158",
       "source_url": "https://www.leposavic.net/kontakti/",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Pregledani javni sažetak odgovora",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/leposavic-odgovor-2026-12-26.html",
+          "received_on": "2026-12-22"
+        }
+      ],
+      "note": "Akt 02-23/1: zahtev primljen 09.12, zaveden 10.12. Organ navodi da savet nije formiran tokom posmatranog perioda i da je većina škola dostavila predloge. Pregled ostatka priloga otvoren.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-22"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90271",
@@ -3879,12 +3925,14 @@
       "sent_at": "2026-12-09T17:39:11.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-71285.html",
       "id": "go:71285",
       "source_url": "https://www.ni.rs/gradske-opstine/",
       "documents": [],
-      "note": ""
+      "note": "24.12.2026. primljen odgovor sa tri skenirana priloga; sadržinska provera i potpunost otvoreni.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-24"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-71307",
@@ -4028,12 +4076,14 @@
       "sent_at": "2026-12-09T17:26:44.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-MDULS.html",
       "id": "central:mduls",
       "source_url": "https://mduls.gov.rs/javnost-u-radu/informacije-od-javnog-znacaja/?script=lat",
       "documents": [],
-      "note": ""
+      "note": "24.12.2026. primljen akt 005383643 2026 14800 005 005 041 001 sa prilozima, među kojima je dokumentacija o postupanju po predstavkama. Glavni akt pregledan; potpunost i ostali prilozi otvoreni.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-24"
     },
     {
       "request_id": "RIP-LSR-20261209-KIM",
