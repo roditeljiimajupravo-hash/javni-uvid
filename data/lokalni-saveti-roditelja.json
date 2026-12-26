@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-26T08:37:00Z",
+  "updated_at": "2026-12-26T09:00:37.300Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -93,8 +93,8 @@
       "parent_name": "",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "pending_resend",
-      "sent_at": "2026-12-09T17:26:59.000Z",
+      "sending_status": "sent",
+      "sent_at": "2026-12-26T08:59:30.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
@@ -102,7 +102,7 @@
       "id": "jls:80438",
       "source_url": "https://subotica.ls.gov.rs/cat_team/predsednistvo/",
       "documents": [],
-      "note": "12.12.2026. potvrđena nedostava zbog nedostupnosti servera. Potvrđen alternativni službeni kontakt 13.12; čeka ponovno slanje. Prijem nije potvrđen."
+      "note": "12.12.2026. potvrđena nedostava zbog nedostupnosti servera. Potvrđen alternativni službeni kontakt 13.12. Prijem nije potvrđen. 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80144",
@@ -1404,8 +1404,8 @@
       "parent_name": "",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "pending_resend",
-      "sent_at": "2026-12-09T17:32:19.000Z",
+      "sending_status": "sent",
+      "sent_at": "2026-12-26T09:00:08.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
@@ -1413,7 +1413,7 @@
       "id": "jls:70696",
       "source_url": "https://kucevo.rs/lokalna-samouprava/radno-vreme-adresa-kontakt/",
       "documents": [],
-      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa Skupštine opštine; ponovno slanje još nije izvršeno."
+      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa Skupštine opštine; . 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70807",
@@ -2034,8 +2034,8 @@
       "parent_name": "",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "pending_resend",
-      "sent_at": "2026-12-09T17:34:22.000Z",
+      "sending_status": "sent",
+      "sent_at": "2026-12-26T09:00:10.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
@@ -2043,7 +2043,7 @@
       "id": "jls:70980",
       "source_url": "https://prijepolje.ls.gov.rs/servisi/pristup-informacijama-od-javnog-znacaja",
       "documents": [],
-      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa za pristup informacijama; ponovno slanje još nije izvršeno."
+      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa za pristup informacijama; . 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71072",
@@ -2053,8 +2053,8 @@
       "parent_name": "",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "pending_resend",
-      "sent_at": "2026-12-09T17:34:25.000Z",
+      "sending_status": "sent",
+      "sent_at": "2026-12-26T09:00:12.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
@@ -2062,7 +2062,7 @@
       "id": "jls:71072",
       "source_url": "https://sjenica.rs/informacije-od-javnog-znacaja/",
       "documents": [],
-      "note": "12.12.2026. potvrđena nedostava — nepostojeće sanduče. Potvrđen alternativni službeni kontakt 13.12; čeka ponovno slanje. Prijem nije potvrđen."
+      "note": "12.12.2026. potvrđena nedostava — nepostojeće sanduče. Potvrđen alternativni službeni kontakt 13.12. Prijem nije potvrđen. 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71234",
@@ -3942,8 +3942,8 @@
       "parent_name": "Niš",
       "coverage_group": "local",
       "contact_status": "verified",
-      "sending_status": "pending_resend",
-      "sent_at": "2026-12-09T17:39:14.000Z",
+      "sending_status": "sent",
+      "sent_at": "2026-12-26T09:00:15.000Z",
       "received_at": null,
       "deadline": null,
       "response_status": "not_received",
@@ -3951,7 +3951,7 @@
       "id": "go:71307",
       "source_url": "https://www.pantelej.org.rs/kontakt/",
       "documents": [],
-      "note": "12.12.2026. potvrđena nedostava — puno sanduče. Potvrđen alternativni službeni kontakt 13.12; čeka ponovno slanje. Prijem nije potvrđen."
+      "note": "12.12.2026. potvrđena nedostava — puno sanduče. Potvrđen alternativni službeni kontakt 13.12. Prijem nije potvrđen. 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
     },
     {
       "request_id": "RIP-LSR-20261209-GO-71315",
