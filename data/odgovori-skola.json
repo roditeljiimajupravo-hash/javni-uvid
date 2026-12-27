@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:23:30.777Z",
+  "updated_at": "2026-12-27T16:29:31.000Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,290 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-12c234fb60c4bd802a00",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07174632",
+        "name": "Umetnička škola",
+        "place": "Niš",
+        "maticni_broj": "07174632"
+      },
+      "topic": "Sportski prostor i obezbeđenje",
+      "title": "Višenamenski teren od 316 m² i ponuda besplatnog uvida",
+      "summary": "U odgovoru na zahtev od 6. novembra škola navodi da u dvorištu ima jedan višenamenski teren površine 316 m², koji koristi isključivo za nastavu i koji nikada nije izdavala u zakup. Prema odgovoru, škola nema fiskulturnu salu ni druge sportske objekte i nije organizovala fizičko-tehničko obezbeđenje. Za preostalu dokumentaciju ponudila je besplatan uvid u svojim prostorijama uz prethodnu najavu. Pregled dostavljenih dokumenata još traje.",
+      "received_on": "2026-12-26",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": [
+        {
+          "id": "IZV-07174632-sportski-teren-20261227",
+          "title": "Odgovor škole o sportskom terenu — izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/07174632-sportski-teren.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "8e8c50a9dfaefddbbcd5e1b19a19ad687993765964a40168a09b4a0eab2d20a2",
+          "size_bytes": 423
+        }
+      ]
+    },
+    {
+      "id": "ODG-86cf2891c114407f37c8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-18827689",
+        "name": "Srednja škola „Desanka Bogavac“",
+        "place": "Mladenovac",
+        "maticni_broj": "18827689"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Ispravka 100-41/2026 — najavljena dostava do 20. januara 2027.",
+      "summary": "Škola je aktom od 25. decembra potvrdila da je zahtev primila i zavela 11. decembra pod brojem 100-39/2026. U obaveštenju 100-40/2026 prvobitno je navela 31. januar 2027. Sada najavljuje da će do 20. januara elektronski dostaviti dostupnu dokumentaciju ili odluku o ograničenju pristupa. Uz ispravku nije dostavila traženu dokumentaciju. Škola navodi da dopis ne predstavlja saglasnost podnosioca sa produženjem. Valjanost produženja ovde nije ocenjena.",
+      "received_on": "2026-12-26",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": [
+        {
+          "id": "IZV-18827689-ispravka-100-41-20261227",
+          "title": "Ispravka 100-41/2026 od 25. decembra 2026. — izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/18827689-ispravka-100-41.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "68670cc32bfd7852f3bf2f70cd12f225f61dc371c71d3ba89553109e4dbb9b8b",
+          "size_bytes": 486
+        }
+      ]
+    },
+    {
+      "id": "ODG-c5b5427e8e7ceccd5fb1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08878943",
+        "name": "Srednja škola „Profesor Kosta Vujić“",
+        "place": "Novi Sad",
+        "maticni_broj": "08878943"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Odgovor 3625 — sastav školskog odbora i stručne kvalifikacije",
+      "summary": "Škola se poziva na zahtev od 12. decembra. Uz odgovor je dostavila još sedam PDF dokumenata, među kojima su rešenje o imenovanju članova školskog odbora, odluka o izboru predsednika, tabela zaposlenih, dokumentacija o obrazovanju i licencama i pravilnik o sistematizaciji. Škola navodi da od predstavnika roditelja ne traži diplome na uvid. Potpunost dokaza o kvalifikacijama i važenje dostavljene verzije pravilnika još nisu potvrđeni.",
+      "received_on": "2026-12-26",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": [
+        {
+          "id": "IZV-08878943-odgovor-3625-20261227",
+          "title": "Odgovor 3625 od 26. decembra 2026. — izvod iz tačke 4",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/08878943-odgovor-3625.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "e92b20a822afe988e3a5b2ac75d061462459903f62b609363276d8ba47416c1e",
+          "size_bytes": 348
+        }
+      ]
+    },
+    {
+      "id": "ODG-21979d44a87316cf87a4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Dokumentacija za školsku 2026/27. godinu · 14:40:02",
+      "summary": "Škola je poslala šest priloga. Popis obuhvata delove ugovora za školsku 2026/27. i dokumentaciju o ekskurzijama i rekreativnoj nastavi.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-9aef418ab27cc4bab262",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Rekreativna nastava i ekskurzija za školsku 2025/26. godinu · 14:37:38",
+      "summary": "Škola je poslala osam priloga i tri veze ka dokumentima. Među dokumentima su zapisnik školskog odbora od 12. septembra 2025. i dva ugovora iz javne nabavke 4/2025. U oba ugovora član 9 predviđa dodatno osiguranje učenika. Ugovorene obaveze same po sebi ne potvrđuju da su usluge izvršene ili plaćene.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": [
+        {
+          "id": "IZV-07284373-rekreativna-4-2025-20261227",
+          "title": "Rekreativna nastava — izvod iz člana 9 ugovora, nabavka 4/2025",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/07284373-rekreativna-4-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "bfb142ffc22442f92e0795ee3e772dcd96ac862615eceabe6369eeda9e3e4c32",
+          "size_bytes": 404
+        },
+        {
+          "id": "IZV-07284373-ekskurzija-4-2025-20261227",
+          "title": "Ekskurzija — izvod iz člana 9 ugovora, nabavka 4/2025",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/07284373-ekskurzija-4-2025.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d4a2010919d2a392bb6a38dde6bf40bb872e13f311894c46d72f28aacceaf045",
+          "size_bytes": 378
+        }
+      ]
+    },
+    {
+      "id": "ODG-e769b3252aa65a6785fb",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Dokumentacija za školsku 2024/25. godinu · 14:32:29",
+      "summary": "Dostava sadrži materijale Saveta roditelja i Školskog odbora i devet paketa označenih kao delovi ugovora. Ukupno je primljeno 11 priloga.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-63c1764bd6c3c563eaa1",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Dokumentacija za školsku 2023/24. godinu · 14:30:30",
+      "summary": "Škola je poslala 22 priloga. Popis obuhvata materijale o postupku nabavke, obrasce i delove ugovora. Broj priloga ne pokazuje koliko je putovanja realizovano.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d28c71da28c003608a3c",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Dokumentacija za školsku 2022/23. godinu · 14:28:19",
+      "summary": "U ovoj poruci evidentirano je 17 priloga, među kojima su odluke, zapisnici, konkursna dokumentacija i delovi ugovora. Jedan paket još nije otvoren.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8fc0a2824ff7ed2738ec",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Obezbeđenje i nabavka sredstava za higijenu · 14:21:59",
+      "summary": "Dostava sadrži 20 direktnih priloga, među njima pozive za dostavljanje ponuda i ugovore. Tri skena dostavljena vezama istovetna su prilozima iz druge poruke iste škole.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-20606c7ca616747e08ce",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07284373",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Surdulica",
+        "maticni_broj": "07284373"
+      },
+      "topic": "Dostave dokumentacije po zahtevu 1697",
+      "title": "Sportski prostor i protokol o saradnji · 14:17:12",
+      "summary": "Škola je poslala pet priloga, uključujući sliku označenu kao fiskulturna sala, katastarsku dokumentaciju i paket označen kao protokol o saradnji.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-81c944f7a1c378eb30c3",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07168381",
+        "name": "Stručna hemijska i tekstilna škola",
+        "place": "Šabac",
+        "maticni_broj": "07168381"
+      },
+      "topic": "Sportski prostor, obezbeđenje, donacije i higijena",
+      "title": "Odgovor 1286 i provera zbira za sapun i toalet-papir",
+      "summary": "U zasebnoj dostavi u 09:24 škola se poziva na zahtev 1254 od 6. novembra. Navodi da fiskulturnu salu nije izdavala trećim licima i da nema fizičko-tehničko obezbeđenje. Za traženi period navodi jednu donaciju, po ugovoru 1578 od 13. oktobra 2023. U tabeli nabavki završna formula sabira godišnje iznose od 2022. do 2026. i daje 260.929,00 dinara. Zbir svih sedam godišnjih redova iznosi 309.106,30 dinara. Razlika od 48.177,30 dinara odgovara iznosima za 2020. i 2021. Provera formule ne utvrđuje stvarnu potrošnju niti nepravilnost u plaćanju.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": [
+        {
+          "id": "IZV-07168381-odgovor-1286-20261227",
+          "title": "Odgovor 1286 od 18. novembra 2026. — sažeti izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/07168381-odgovor-1286.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "870c8b46fc58a92cbcc0ff41ea1f8d2894ce6bc95946266b0068988821ece08e",
+          "size_bytes": 548
+        },
+        {
+          "id": "IZV-07168381-tabela-1286-20261227",
+          "title": "Nabavke higijenskih sredstava — izvod iz tabele i računica",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-27/07168381-tabela-1286.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "5f5243f6d6f76ac80f617a515425aae9056decd93270279fec57863966c1b9d8",
+          "size_bytes": 901
+        }
+      ]
+    },
+    {
+      "id": "ODG-d11e3e7d9de020dd02bf",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07168381",
+        "name": "Stručna hemijska i tekstilna škola",
+        "place": "Šabac",
+        "maticni_broj": "07168381"
+      },
+      "topic": "Dokumentacija o ekskurzijama",
+      "title": "Devet zapisnika, četiri izveštaja i šest planova",
+      "summary": "Škola je 19. novembra u 09:21 dostavila 19 dokumenata preko veza. Među njima je devet zapisnika Nastavničkog veća, četiri dokumenta sa izveštajima i šest sa planovima i programima. Iz samih planova ne može se utvrditi koja su putovanja realizovana.",
+      "received_on": "2026-11-19",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-27T16:28:11.000Z",
+      "published_at": "2026-12-27T16:29:31.000Z",
+      "documents": []
+    },
     {
       "id": "ODG-08733295-226-2026-3-20261222",
       "campaign_id": "RIP-SO-ZAP-20261209",
