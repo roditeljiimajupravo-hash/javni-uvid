@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T20:35:59.786Z",
+  "updated_at": "2026-12-28T16:09:56.878Z",
   "campaigns": [
     {
       "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,530 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-ef10dc1939dbe9a6e9ca",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07127103",
+        "name": "OŠ „Goran Ostojić“",
+        "place": "Jagodina",
+        "maticni_broj": "07127103"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 01-2293 o troškovima i depozitu",
+      "summary": "OŠ „Goran Ostojić“ u Jagodini u aktu 01-2293 od 24. decembra navodi da je zahtev o školskom odboru i zaposlenima primila 9. decembra i zavela pod brojem 01-2187. Škola navodi 134 stranice za pretvaranje u elektronski oblik, obračun od 4.020 dinara i depozit od 2.010 dinara uz rok od osam dana od prijema obaveštenja. Elektronska dostava akta primljena je 28. decembra.",
+      "received_on": "2026-12-28",
+      "status": "troskovi",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-5cad9e67088a96ceaf51",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07021291",
+        "name": "Zemunska gimnazija",
+        "place": "Beograd (Zemun)",
+        "maticni_broj": "07021291"
+      },
+      "topic": "Uvid u dokumentaciju",
+      "title": "Akt 669 nudi neposredan uvid",
+      "summary": "Zemunska gimnazija u aktu 669 od 28. decembra povodom zahteva 668 navodi da tražene informacije sadrži veći broj dokumenata. Predlaže neposredan uvid u školi kako bi podnosilac izdvojio dokumente čije kopije traži.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-cf57418566ca666c2edc",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-06009719",
+        "name": "Gimnazija „Patrijarh Pavle“",
+        "place": "Beograd (Rakovica)",
+        "maticni_broj": "06009719"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 01-355/26 o produženju roka",
+      "summary": "Gimnazija „Patrijarh Pavle“ u aktu 01-355/26 od 28. decembra navodi da je zahtev zavela 22. decembra pod brojem 01-345/26. Zbog obima dokumentacije i pripreme podataka najavljuje postupanje najkasnije 1. februara 2027.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-dbac41dc18130ac37daf",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08007543",
+        "name": "OŠ „Nestor Žučni“",
+        "place": "Lalić",
+        "maticni_broj": "08007543"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 309/2026 o troškovima skeniranja",
+      "summary": "OŠ „Nestor Žučni“ u Laliću u aktu 309/2026 od 24. decembra navodi da je pripremila odgovor od 104 strane. Obračunava 3.120 dinara i traži depozit od 1.560 dinara pre elektronske dostave. Obaveštenje je primljeno 28. decembra.",
+      "received_on": "2026-12-28",
+      "status": "troskovi",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [
+        {
+          "id": "IZV-08007543-309-20261228",
+          "title": "Obaveštenje 309/2026 od 24. decembra — izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-28/08007543-obavestenje-309.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "d40e4d597fa2f873b1c957dc51df6dd7eba8cd16692afdb03ecc660bce025c52",
+          "size_bytes": 417
+        }
+      ],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-89a8c14313c8e7ce9c03",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07351909",
+        "name": "Mašinsko-elektrotehnička škola",
+        "place": "Priboj",
+        "maticni_broj": "07351909"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje o roku za zahtev 1027",
+      "summary": "Mašinsko-elektrotehnička škola u Priboju potvrđuje prijem zahteva 22. decembra i navodi delovodni broj 1027. U obaveštenju od 28. decembra najavljuje dostavu najkasnije u roku od 40 dana od prijema zbog obima i obrade dokumentacije.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-de7b0175a6dbf6b7efa3",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17869388",
+        "name": "OŠ „Ćamil Sijarić“",
+        "place": "Novi Pazar",
+        "maticni_broj": "17869388"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Dopuna 486/2026 o dokumentaciji i depozitu",
+      "summary": "OŠ „Ćamil Sijarić“ u Novom Pazaru u aktu 486/2026 od 28. decembra navodi da je uputila na objavljeni sastav školskog odbora i pravilnik o sistematizaciji. Navodi da je izbor predsednika evidentiran u papirnom zapisniku. Škola navodi 152 dokumenta od po jedne strane u papirnom obliku, obračun od 4.560 dinara i depozit od 2.280 dinara. Besplatan neposredan uvid ostaje moguć prema odgovoru škole.",
+      "received_on": "2026-12-28",
+      "status": "troskovi",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-7da4ac7b6e0f937ec02a",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004311",
+        "name": "Srednja muzička škola „Mokranjac“",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07004311"
+      },
+      "topic": "Evidencija radnog angažovanja",
+      "title": "Dopuna tačke 4 o evidenciji radnog angažovanja",
+      "summary": "MŠ „Mokranjac“ 28. decembra navodi da 2020. i 2021. tokom rada na daljinu nije mogla da vodi redovnu evidenciju fizičkog prisustva. Navodi da ne vodi zasebnu evidenciju prisustva i angažovanja u traženom obliku i upućuje na računovodstvenu dokumentaciju i ISKRA za obračun zarada, kao i na evidenciju realizacije nastave u esDnevniku, koji joj je prema dopuni tada bio nedostupan.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-93a8f51dd2b57b66136b",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07001894",
+        "name": "Osnovna muzička škola „Stanislav Binički“",
+        "place": "Beograd (Savski Venac)",
+        "maticni_broj": "07001894"
+      },
+      "topic": "Troškovi kopiranja i uvid",
+      "title": "Akt 718 o uvidu i depozitu od 113.750 dinara",
+      "summary": "MŠ „Stanislav Binički“ u aktu 718 od 28. decembra, po zahtevu 637, ponudila je besplatan neposredan uvid 29. ili 30. decembra. Za elektronske kopije navodi obračun za 6.500 strana po 35 dinara, ukupno 227.500 dinara, uz depozit od 113.750 dinara. Objavljeni iznosi su iz obračuna škole.",
+      "received_on": "2026-12-28",
+      "status": "troskovi",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-14aeb1fc143b32df9a70",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17468588",
+        "name": "Osnovna muzička škola „Dr Dragutin Gostuški“",
+        "place": "Pirot",
+        "maticni_broj": "17468588"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Akt 01-335 o školskom odboru i zaposlenima",
+      "summary": "Muzička škola u Pirotu u aktu 01-335 od 28. decembra navodi da poseduje rešenje o imenovanju i izvod iz zapisnika konstitutivne sednice. Navodi da dokaze o obrazovanju članova odbora poseduje za predstavnike zaposlenih, a da podatke o obrazovanju zaposlenih čuva u ispravama u personalnim dosijeima. Navodi i dostavu kadrovske evidencije, dokaza i akta o sistematizaciji. Prateća dokumentacija proverava se odvojeno.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-8d0e9d734bd5b27e60cc",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07174551",
+        "name": "OŠ „Ivan Goran Kovačić“",
+        "place": "Niška Banja",
+        "maticni_broj": "07174551"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola navodi da je omogućila pristup dokumentaciji",
+      "summary": "OŠ „Ivan Goran Kovačić“ u Niškoj Banji je 28. decembra navela da je dokumentaciju o školskom odboru i zaposlenima zbog obima poslala preko dva servisa, uz rok pristupa od tri dana. Potpunost dostave se proverava po dokumentima.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-42516beea077d9019eb8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07004532",
+        "name": "Mašinska škola „Radoje Dakić“",
+        "place": "Beograd (Rakovica)",
+        "maticni_broj": "07004532"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola potvrdila prijem i navela broj 1512",
+      "summary": "Mašinska škola „Radoje Dakić“ je 28. decembra potvrdila da je zahtev o školskom odboru i zaposlenima primljen i zaveden 22. decembra pod brojem 1512.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-dc587cbcca27f8f81848",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07001843",
+        "name": "OŠ „Radojka Lakić“",
+        "place": "Beograd (Savski Venac)",
+        "maticni_broj": "07001843"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola zatražila produženje roka",
+      "summary": "OŠ „Radojka Lakić“ je 28. decembra navela da će dostaviti dokumentaciju i zatražila produženje roka zbog obaveza na kraju polugodišta. U poruci nije naveden konkretan rok.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-cd790040f1ec29ffca52",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07575122",
+        "name": "Ekonomsko-trgovinska škola",
+        "place": "Prijepolje",
+        "maticni_broj": "07575122"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 1048 o produženju roka",
+      "summary": "Ekonomsko-trgovinska škola u Prijepolju u aktu 1048 od 28. decembra potvrđuje da je zahtev primila 22. decembra. Zbog pregleda dokumentacije o školskom odboru i zaposlenima i zaštite podataka, najavljuje elektronski odgovor najkasnije 1. februara 2027.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [
+        {
+          "id": "IZV-07575122-1048-20261228",
+          "title": "Obaveštenje 1048 od 28. decembra 2026. — izvod",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-28/07575122-obavestenje-1048.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod",
+          "sha256": "a8e0ac1e283d732d4c126afb927692c0a9af72dbb0b62289f7de019f984b75a4",
+          "size_bytes": 429
+        }
+      ],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-c98c784ff989f80a7a78",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07160054",
+        "name": "OŠ „Radomir Lazić“",
+        "place": "Azanja",
+        "maticni_broj": "07160054"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola potvrdila prijem i navela broj 1916",
+      "summary": "OŠ „Radomir Lazić“ je 28. decembra potvrdila prijem zahteva i navela delovodni broj 1916 od 28. decembra 2026.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-4ed8576cf6d4e25d30a7",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07121016",
+        "name": "OŠ „14. oktobar“",
+        "place": "Draginac",
+        "maticni_broj": "07121016"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Ispravljen datum do kog je moguć uvid",
+      "summary": "OŠ „14. oktobar“ u Dragincu je u dopuni od 28. decembra navela da je uvid moguć od 28. decembra 2026. do 8. januara 2027.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-6c9c72547771ba4aa235",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07121016",
+        "name": "OŠ „14. oktobar“",
+        "place": "Draginac",
+        "maticni_broj": "07121016"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola ponudila uvid u dokumentaciju",
+      "summary": "OŠ „14. oktobar“ u Dragincu je 28. decembra ponudila uvid u dokumentaciju. U prvoj poruci je kao kraj perioda bio upisan 8. januar 2021. Škola je datum ispravila u zasebnoj poruci istog dana.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-fdb262798f9dd118d2de",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07151209",
+        "name": "OŠ „Sreten Mladenović“",
+        "place": "Desimirovac",
+        "maticni_broj": "07151209"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Ispravka roka iz obaveštenja 1084-1",
+      "summary": "OŠ „Sreten Mladenović“ je 28. decembra ispravila godinu u obaveštenju 1084-1 od 22. decembra. Ispravljeni datum koji škola navodi je 23. januar 2027. Škola navodi da ostali delovi obaveštenja važe.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-d9dec31b1e8ebd5bced8",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08170649",
+        "name": "Ekonomsko-trgovinska škola „Vuk Karadžić“",
+        "place": "Stara Pazova",
+        "maticni_broj": "08170649"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Potvrda prijema i zavođenja 777",
+      "summary": "Škola je 28. decembra potvrdila prijem poruke i navela da je zahtev o školskom odboru i zaposlenima zaveden pod brojem 777.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-acb2389529b95ab9ac74",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07003005",
+        "name": "Prva ekonomska škola",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07003005"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Prva ekonomska škola potvrdila prijem",
+      "summary": "Škola je 28. decembra potvrdila prijem zahteva o školskom odboru i zaposlenima i navela broj 01-694 od 28. decembra 2026.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-7ae6a2f05477c5d5b730",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07002980",
+        "name": "Elektrotehnička škola „Stari Grad“",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07002980"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "ETŠ „Stari Grad“ potvrdila prijem",
+      "summary": "Elektrotehnička škola „Stari Grad“ je 28. decembra potvrdila prijem zahteva o školskom odboru i zaposlenima i navela delovodni broj 1326.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-9cdf03702fc7b68f1a5a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08015627",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Martinci",
+        "maticni_broj": "08015627"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola potvrdila zavođenje 833/2026",
+      "summary": "OŠ „Jovan Jovanović Zmaj“ u Martincima je 28. decembra navela da je zahtev o školskom odboru i zaposlenima zaveden pod brojem 833/2026.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-999dd8483190c9b6571c",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08195269",
+        "name": "Medicinska škola „Draginja Nikšić“",
+        "place": "Sremska Mitrovica",
+        "maticni_broj": "08195269"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Potvrda 10-176/26-1 o prijemu zahteva",
+      "summary": "Medicinska škola „Draginja Nikšić“ u potvrdi 10-176/26-1 od 28. decembra navodi da je zahtev o školskom odboru i zaposlenima primljen i zaveden istog dana pod brojem 10-176/26.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-9740bbc9c03cb24f1fab",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09018310",
+        "name": "Medicinska škola „Priština“",
+        "place": "Laplje Selo",
+        "maticni_broj": "09018310"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Naknadno saopšten delovodni broj 668",
+      "summary": "Škola je u zasebnoj poruci navela da je zahtev o školskom odboru i zaposlenima zaveden pod brojem 668 od 28. decembra 2026.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-87197b5ff88211c1c7f4",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07094108",
+        "name": "OŠ „Branko Ćopić“",
+        "place": "Beograd (Rakovica)",
+        "maticni_broj": "07094108"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 1401-2/26 o produženju roka",
+      "summary": "Škola u aktu 1401-2/26 od 28. decembra, za zahtev 1401-1/26 zaveden 22. decembra, navodi rok od 40 dana od prijema. U aktu je kao krajnji datum odštampano 31. januar 2026, pre datuma samog akta. Datum ostaje za razjašnjenje.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-7f4624caafad3e69bb37",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09018310",
+        "name": "Medicinska škola „Priština“",
+        "place": "Laplje Selo",
+        "maticni_broj": "09018310"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Škola traži produženje roka na 40 dana",
+      "summary": "Medicinska škola „Priština“ navodi da je poruku pronašla 28. decembra u neželjenoj pošti. Traži da se rok računa od tog dana i da se zbog obima dokumentacije produži na 40 dana.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-334af5f1e05e9b590c63",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-08062781",
+        "name": "Srednja poljoprivredno-prehrambena",
+        "place": "Sombor",
+        "maticni_broj": "08062781"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Potvrda prijema i zavođenja 01-0995",
+      "summary": "Škola je 28. decembra potvrdila prijem zahteva o školskom odboru i zaposlenima i navela da ga je zavela pod brojem 01-0995.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-0db119587c4e78957360",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07017758",
+        "name": "OŠ „Dragan Kovačević“",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07017758"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Obaveštenje 1193 o produženju roka",
+      "summary": "Škola je 28. decembra dostavila obaveštenje 1193 za zahtev zaveden istog dana pod brojem 1188. U obaveštenju navodi da joj zbog obima dokumentacije, pregleda i zaštite podataka treba dodatno vreme i najavljuje odgovor do 5. februara 2027.",
+      "received_on": "2026-12-28",
+      "status": "produzen_rok",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
+    {
+      "id": "ODG-4e96e580a3638bb2331d",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08009031",
+        "name": "OŠ „Jovan Mikić“",
+        "place": "Subotica",
+        "maticni_broj": "08009031"
+      },
+      "topic": "Sukcesivna dostava",
+      "title": "Škola dostavila vezu do dokumentacije",
+      "summary": "OŠ „Jovan Mikić“ je 28. decembra poslala vezu do direktorijuma u kojem se, prema poruci škole, nalaze tražene informacije. Pregled pojedinačnih dokumenata i potpunost dostave ostaju otvoreni.",
+      "received_on": "2026-12-28",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-28T16:09:56.878Z",
+      "documents": [],
+      "published_at": "2026-12-28T16:09:56.878Z"
+    },
     {
       "id": "ODG-849ce68ef9409034e169",
       "campaign_id": "RIP-SO-ZAP-20261209",
