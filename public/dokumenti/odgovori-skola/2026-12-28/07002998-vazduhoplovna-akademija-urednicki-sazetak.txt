@@ -20,3 +20,5 @@ Rokovi se računaju od dokazano urednog prijema; redovan FOI je 15 dana, a žalb
 
 Prepiska i raniji zapisi: https://www.nazadatku.rs/prepiska/?institution=MB-07002998
 Ovo je urednički sažetak proverenih službenih akata i potvrđeno poslatih dopisa, nije originalni službeni akt. Privatni kontakti, podaci izvora i interni linkovi nisu objavljeni.
+
+Kompletna javna dokumentacija (osam službenih akata sa uklonjenim potpisima i kompletna prepiska): https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-28/07002998-vazduhoplovna-akademija-javno.zip
