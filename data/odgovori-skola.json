@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T16:19:39.447Z",
+ "updated_at": "2026-12-28T16:20:42.802Z",
  "campaigns": [
   {
    "id": "RIP-SO-ZAP-20261209",
@@ -36,6 +36,24 @@
   }
  ],
  "responses": [
+  {
+   "id": "ODG-f978d6b5f963c33fc20f",
+   "campaign_id": null,
+   "school": {
+    "id": "MB-07004052",
+    "name": "Muzička škola „Davorin Jenko“",
+    "place": "Beograd (Rakovica)",
+    "maticni_broj": "07004052"
+   },
+   "topic": "Studijsko putovanje u Italiju i takmičenje",
+   "title": "Akt 01-213/2026 o naknadnom roku do 4. februara",
+   "summary": "MŠ „Davorin Jenko“ u aktu 01-213/2026 od 28. decembra navodi da je zahtev o studijskom putovanju u Italiju i takmičenju primila 21. decembra i zavela pod brojem 01-208/2026. Zbog obima dokumentacije i obaveza na kraju godine škola navodi naknadni rok do 4. februara 2027. Obaveštenje se odnosi na rok postupanja po tom zahtevu.",
+   "received_on": "2026-12-28",
+   "status": "primljeno",
+   "reviewed_at": "2026-12-28T16:20:42.802Z",
+   "documents": [],
+   "published_at": "2026-12-28T16:20:42.802Z"
+  },
   {
    "id": "ODG-ef10dc1939dbe9a6e9ca",
    "campaign_id": "RIP-SO-ZAP-20261209",
