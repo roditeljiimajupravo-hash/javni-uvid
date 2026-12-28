@@ -49,7 +49,7 @@
       "title": "Obaveštenje 01-2293 o troškovima i depozitu",
       "summary": "OŠ „Goran Ostojić“ u Jagodini u aktu 01-2293 od 24. decembra navodi da je zahtev o školskom odboru i zaposlenima primila 9. decembra i zavela pod brojem 01-2187. Škola navodi 134 stranice za pretvaranje u elektronski oblik, obračun od 4.020 dinara i depozit od 2.010 dinara uz rok od osam dana od prijema obaveštenja. Elektronska dostava akta primljena je 28. decembra.",
       "received_on": "2026-12-28",
-      "status": "troskovi",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -85,7 +85,7 @@
       "title": "Obaveštenje 01-355/26 o produženju roka",
       "summary": "Gimnazija „Patrijarh Pavle“ u aktu 01-355/26 od 28. decembra navodi da je zahtev zavela 22. decembra pod brojem 01-345/26. Zbog obima dokumentacije i pripreme podataka najavljuje postupanje najkasnije 1. februara 2027.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -103,7 +103,7 @@
       "title": "Obaveštenje 309/2026 o troškovima skeniranja",
       "summary": "OŠ „Nestor Žučni“ u Laliću u aktu 309/2026 od 24. decembra navodi da je pripremila odgovor od 104 strane. Obračunava 3.120 dinara i traži depozit od 1.560 dinara pre elektronske dostave. Obaveštenje je primljeno 28. decembra.",
       "received_on": "2026-12-28",
-      "status": "troskovi",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [
         {
@@ -149,7 +149,7 @@
       "title": "Dopuna 486/2026 o dokumentaciji i depozitu",
       "summary": "OŠ „Ćamil Sijarić“ u Novom Pazaru u aktu 486/2026 od 28. decembra navodi da je uputila na objavljeni sastav školskog odbora i pravilnik o sistematizaciji. Navodi da je izbor predsednika evidentiran u papirnom zapisniku. Škola navodi 152 dokumenta od po jedne strane u papirnom obliku, obračun od 4.560 dinara i depozit od 2.280 dinara. Besplatan neposredan uvid ostaje moguć prema odgovoru škole.",
       "received_on": "2026-12-28",
-      "status": "troskovi",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -185,7 +185,7 @@
       "title": "Akt 718 o uvidu i depozitu od 113.750 dinara",
       "summary": "MŠ „Stanislav Binički“ u aktu 718 od 28. decembra, po zahtevu 637, ponudila je besplatan neposredan uvid 29. ili 30. decembra. Za elektronske kopije navodi obračun za 6.500 strana po 35 dinara, ukupno 227.500 dinara, uz depozit od 113.750 dinara. Objavljeni iznosi su iz obračuna škole.",
       "received_on": "2026-12-28",
-      "status": "troskovi",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -239,7 +239,7 @@
       "title": "Škola potvrdila prijem i navela broj 1512",
       "summary": "Mašinska škola „Radoje Dakić“ je 28. decembra potvrdila da je zahtev o školskom odboru i zaposlenima primljen i zaveden 22. decembra pod brojem 1512.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -257,7 +257,7 @@
       "title": "Škola zatražila produženje roka",
       "summary": "OŠ „Radojka Lakić“ je 28. decembra navela da će dostaviti dokumentaciju i zatražila produženje roka zbog obaveza na kraju polugodišta. U poruci nije naveden konkretan rok.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -275,7 +275,7 @@
       "title": "Obaveštenje 1048 o produženju roka",
       "summary": "Ekonomsko-trgovinska škola u Prijepolju u aktu 1048 od 28. decembra potvrđuje da je zahtev primila 22. decembra. Zbog pregleda dokumentacije o školskom odboru i zaposlenima i zaštite podataka, najavljuje elektronski odgovor najkasnije 1. februara 2027.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [
         {
@@ -303,7 +303,7 @@
       "title": "Škola potvrdila prijem i navela broj 1916",
       "summary": "OŠ „Radomir Lazić“ je 28. decembra potvrdila prijem zahteva i navela delovodni broj 1916 od 28. decembra 2026.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -357,7 +357,7 @@
       "title": "Ispravka roka iz obaveštenja 1084-1",
       "summary": "OŠ „Sreten Mladenović“ je 28. decembra ispravila godinu u obaveštenju 1084-1 od 22. decembra. Ispravljeni datum koji škola navodi je 23. januar 2027. Škola navodi da ostali delovi obaveštenja važe.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -375,7 +375,7 @@
       "title": "Potvrda prijema i zavođenja 777",
       "summary": "Škola je 28. decembra potvrdila prijem poruke i navela da je zahtev o školskom odboru i zaposlenima zaveden pod brojem 777.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -393,7 +393,7 @@
       "title": "Prva ekonomska škola potvrdila prijem",
       "summary": "Škola je 28. decembra potvrdila prijem zahteva o školskom odboru i zaposlenima i navela broj 01-694 od 28. decembra 2026.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -411,7 +411,7 @@
       "title": "ETŠ „Stari Grad“ potvrdila prijem",
       "summary": "Elektrotehnička škola „Stari Grad“ je 28. decembra potvrdila prijem zahteva o školskom odboru i zaposlenima i navela delovodni broj 1326.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -429,7 +429,7 @@
       "title": "Škola potvrdila zavođenje 833/2026",
       "summary": "OŠ „Jovan Jovanović Zmaj“ u Martincima je 28. decembra navela da je zahtev o školskom odboru i zaposlenima zaveden pod brojem 833/2026.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -447,7 +447,7 @@
       "title": "Potvrda 10-176/26-1 o prijemu zahteva",
       "summary": "Medicinska škola „Draginja Nikšić“ u potvrdi 10-176/26-1 od 28. decembra navodi da je zahtev o školskom odboru i zaposlenima primljen i zaveden istog dana pod brojem 10-176/26.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -465,7 +465,7 @@
       "title": "Naknadno saopšten delovodni broj 668",
       "summary": "Škola je u zasebnoj poruci navela da je zahtev o školskom odboru i zaposlenima zaveden pod brojem 668 od 28. decembra 2026.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -483,7 +483,7 @@
       "title": "Obaveštenje 1401-2/26 o produženju roka",
       "summary": "Škola u aktu 1401-2/26 od 28. decembra, za zahtev 1401-1/26 zaveden 22. decembra, navodi rok od 40 dana od prijema. U aktu je kao krajnji datum odštampano 31. januar 2026, pre datuma samog akta. Datum ostaje za razjašnjenje.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -501,7 +501,7 @@
       "title": "Škola traži produženje roka na 40 dana",
       "summary": "Medicinska škola „Priština“ navodi da je poruku pronašla 28. decembra u neželjenoj pošti. Traži da se rok računa od tog dana i da se zbog obima dokumentacije produži na 40 dana.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -519,7 +519,7 @@
       "title": "Potvrda prijema i zavođenja 01-0995",
       "summary": "Škola je 28. decembra potvrdila prijem zahteva o školskom odboru i zaposlenima i navela da ga je zavela pod brojem 01-0995.",
       "received_on": "2026-12-28",
-      "status": "primljeno",
+      "status": "potvrda_prijema",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
@@ -537,7 +537,7 @@
       "title": "Obaveštenje 1193 o produženju roka",
       "summary": "Škola je 28. decembra dostavila obaveštenje 1193 za zahtev zaveden istog dana pod brojem 1188. U obaveštenju navodi da joj zbog obima dokumentacije, pregleda i zaštite podataka treba dodatno vreme i najavljuje odgovor do 5. februara 2027.",
       "received_on": "2026-12-28",
-      "status": "produzen_rok",
+      "status": "primljeno",
       "reviewed_at": "2026-12-28T16:09:56.878Z",
       "documents": [],
       "published_at": "2026-12-28T16:09:56.878Z"
