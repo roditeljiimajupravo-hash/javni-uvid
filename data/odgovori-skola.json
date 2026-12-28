@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T16:09:56.878Z",
+ "updated_at": "2026-12-28T16:19:39.447Z",
  "campaigns": [
   {
    "id": "RIP-SO-ZAP-20261209",
@@ -218,11 +218,11 @@
     "maticni_broj": "07174551"
    },
    "topic": "Školski odbor i zaposleni",
-   "title": "Škola navodi da je omogućila pristup dokumentaciji",
-   "summary": "OŠ „Ivan Goran Kovačić“ u Niškoj Banji je 28. decembra navela da je dokumentaciju o školskom odboru i zaposlenima zbog obima poslala preko dva servisa, uz rok pristupa od tri dana. Potpunost dostave se proverava po dokumentima.",
+   "title": "Akt 302/2026 o školskom odboru i zaposlenima",
+   "summary": "OŠ „Ivan Goran Kovačić“ u Niškoj Banji u aktu 302/2026 od 28. decembra navodi prijem zahteva 14. decembra. Navodi dostavu rešenja o imenovanju članova školskog odbora i akta o izboru predsednika. Podatke o obrazovanju članova odbora, prema aktu, poseduje za predstavnike zaposlenih. Škola navodi da je dostavila i kadrovsku tabelu, godišnji plan i kopije dokaza o obrazovanju i stručnim ispitima ili licencama. Nudi neposredan uvid 4. januara 2027. Pojedinačni dokumenti iz paketa proveravaju se odvojeno.",
    "received_on": "2026-12-28",
    "status": "primljeno",
-   "reviewed_at": "2026-12-28T16:09:56.878Z",
+   "reviewed_at": "2026-12-28T16:19:39.447Z",
    "documents": [],
    "published_at": "2026-12-28T16:09:56.878Z"
   },
@@ -552,11 +552,11 @@
     "maticni_broj": "08009031"
    },
    "topic": "Sukcesivna dostava",
-   "title": "Škola dostavila vezu do dokumentacije",
-   "summary": "OŠ „Jovan Mikić“ je 28. decembra poslala vezu do direktorijuma u kojem se, prema poruci škole, nalaze tražene informacije. Pregled pojedinačnih dokumenata i potpunost dostave ostaju otvoreni.",
+   "title": "Knjigovodstveno obrazloženje o zakupu sale i drugim stavkama",
+   "summary": "OŠ „Jovan Mikić“ je 28. decembra dostavila dokumentaciju i obrazloženje računovodstva. Škola navodi da uplate za zakup sale od početka 2025. idu direktno u budžet Srbije. Navodi da nema posebnu evidenciju zaliha i potrošnje sapuna i toalet-papira. Dnevnice starešinama za ekskurzije, prema obrazloženju, isplatila je 2022, a od 2023. naknadu isplaćuju turističke agencije. Škola navodi da su donacije pretežno novčane i namenski evidentirane. Navodi su iz obrazloženja škole. Pojedinačne uplate i prateći dokumenti proveravaju se odvojeno.",
    "received_on": "2026-12-28",
    "status": "primljeno",
-   "reviewed_at": "2026-12-28T16:09:56.878Z",
+   "reviewed_at": "2026-12-28T16:19:39.447Z",
    "documents": [],
    "published_at": "2026-12-28T16:09:56.878Z"
   },
