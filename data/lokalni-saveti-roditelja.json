@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-28T08:25:17.000Z",
+  "updated_at": "2026-12-29T08:35:00Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -518,12 +518,12 @@
       "sent_at": "2026-12-09T17:28:31.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80233.html",
       "id": "jls:80233",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "25.12.2026. organ potvrđuje interno prosleđivanje zahteva i najavljuje odgovor narednih dana bez određenog datuma; dokumenti nisu dostavljeni.",
+      "note": "25.12.2026. potvrđeno interno prosleđivanje. Odgovor 28.12.2026: dostavljeno rešenje od 14.11.2025. o imenovanju saveta za 2025/2026. sa predstavnicima 12 ustanova. Organ navodi da tokom 2024/2025. i 2025/2026. nije bilo sastanaka, akata, izveštaja, predloga ni obaveštenja. Za predloge ustanova i sredstva upućuje na druge službe opštine. Rešenja za preostale godine i potpunost otvoreni.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-25"
     },
@@ -2380,7 +2380,7 @@
           "received_on": "2026-12-15"
         }
       ],
-      "note": "Skupština opštine Trstenik u pozivu od 15.12.2026. potvrđuje dostavljanje zahteva 9.12.2026. i zavođenje 10.12.2026. pod brojem 005389751. Traži preciziranje u roku od osam dana. Tražilac je 17.12.2026. poslao dopunu kojom precizira periode i svih deset tačaka; nema novog zahteva. Prijem dopune još nije potvrđen, rok za odgovor po uređenom zahtevu nije utvrđen. Nema sadržinskog odgovora o savetu.",
+      "note": "Poziv od 15.12. potvrđuje prijem osnovnog zahteva 9.12. i zavođenje 10.12. Dopuna od 17.12. primljena i zavedena 18.12. prema aktu 005389751 od 22.12, dostavljenom 29.12.2026. Za tačke 1–2 organ upućuje na službeni list; za tačku 3 dostavlja predloge škola i dopise, za tačke 4–10 navodi da nema informacija. Predlozi nisu rešenja o imenovanju; potpunost otvorena.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-15"
     },
@@ -2401,7 +2401,7 @@
       "id": "jls:71196",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; zatraženo ponovno dostavljanje 25.12, dokumenti nisu preuzeti.",
+      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-22"
     },
@@ -3108,12 +3108,14 @@
       "sent_at": "2026-12-26T09:08:24.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90301.html",
       "id": "jls:90301",
       "source_url": "https://www.kim.gov.rs/",
       "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "note": "Privremeni organ u odgovoru 28.12.2026. izričito navodi oznaku zahteva i odgovara na svih deset tačaka: prema navodima organa nema obrazovnih ustanova ni uslova za formiranje saveta, imenovanja, sednica, izveštaja, sredstava niti dokumenata o radu. Tačan datum prijema zahteva nije utvrđen; tvrdnje organa nisu nezavisno proverene.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-28"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90310",
@@ -3317,12 +3319,14 @@
       "sent_at": "2026-12-26T09:08:45.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90336.html",
       "id": "jls:90336",
       "source_url": "https://www.kim.gov.rs/",
       "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "note": "Akt 037-413/26 od 28.12.2026. navodi da je lokalni savet ranije bio obrazovan, ali da je arhiva oduzeta prilikom zatvaranja objekta 24.1.2024. i da nakon premeštanja sedišta u Novi Pazar nisu formirani novi saveti, održavane sednice ni sačinjavani planovi ili izveštaji. Organ navodi da ne poseduje dokumente za svih deset tačaka. Datum prijema zahteva neutvrđen; navodi organa nisu nezavisno provereni.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-28"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90026",
