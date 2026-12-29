@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T16:07:16.527Z",
+ "updated_at": "2026-12-29T16:12:37.695Z",
  "campaigns": [
   {
    "id": "APV-DRI-KOMISIJE-20261229",
@@ -79,6 +79,24 @@
   }
  ],
  "responses": [
+  {
+   "id": "ODG-a864fbda7082f59f6674",
+   "campaign_id": "RIP-SO-ZAP-20261209",
+   "school": {
+    "id": "MB-07174624",
+    "name": "Muzička škola u Nišu",
+    "place": "Niš (Medijana)",
+    "maticni_broj": "07174624"
+   },
+   "topic": "Školski odbor i zaposleni",
+   "title": "Odgovor 03-1/1132 o odboru i zaposlenima",
+   "summary": "Muzička škola u Nišu u aktu 03-1/1132 od 24. decembra navodi da dostavlja rešenja o imenovanju i razrešenju članova odbora, tabelu zaposlenih i dokaze o obrazovanju i stručnim uslovima. Za tražene podatke o obrazovanju članova odbora navodi da ih poseduje samo za predstavnike zaposlenih. Upućuje na školski sajt za pravilnik i pregled radnih mesta. U aktu je zahtev 03-1/1101 datiran 11. decembra, a kao datum elektronskog prijema naveden je 24. decembar. Razlika u datumima i potpunost pojedinačnih priloga ostaju za proveru.",
+   "received_on": "2026-12-24",
+   "status": "primljeno",
+   "reviewed_at": "2026-12-29T16:12:37.695Z",
+   "published_at": "2026-12-29T16:12:37.695Z",
+   "documents": []
+  },
   {
    "id": "ODG-0dc75acd7ad386c4c2a4",
    "campaign_id": null,
@@ -23519,10 +23537,10 @@
    },
    "topic": "Školski odbori i zaposleni",
    "title": "Akt 1230 — odgovor o odboru i dokumentaciji zaposlenih",
-   "summary": "Akt 1230 od 21.12.2026. po zahtevu 1185 od 09.12. Škola navodi akt imenovanja odbora 204 od 20.04.2023, izmene 728 od 13.10.2025. i 982 od 08.10.2026, kao i izbor predsednika 232-1 od 08.05.2023. Navodi da ne poseduje obrazovne podatke/dokaze za predstavnike roditelja i lokalne samouprave, a za zaposlene ih uključuje u dokumentaciju zaposlenih. Navodi godišnji plan 2026/27, datume zasnivanja radnog odnosa, vrstu ugovora i puno radno vreme, 18 diploma, sedam licenci i pravilnik 894 od 15.09.2026. Nudi neposredan uvid 23–30.12. od 8 do 16 časova. Pregledan osnovni akt (4/4 strane); prateća arhiva nije pregledana i navodi o njenom sadržaju nisu potvrđeni. Zbog zaštite privatnosti objavljen samo anonimizovani sažetak.",
+   "summary": "Akt 1230 od 21.12.2026. po zahtevu 1185 od 09.12. Škola navodi akt imenovanja odbora 204 od 20.04.2023, izmene 728 od 13.10.2025. i 982 od 08.10.2026, kao i izbor predsednika 232-1 od 08.05.2023. Navodi da ne poseduje obrazovne podatke/dokaze za predstavnike roditelja i lokalne samouprave, a za zaposlene ih uključuje u dokumentaciju zaposlenih. Navodi godišnji plan 2026/27, datume zasnivanja radnog odnosa, vrstu ugovora i puno radno vreme, 18 diploma, sedam licenci i pravilnik 894 od 15.09.2026. Nudi neposredan uvid 23–30.12. od 8 do 16 časova. Pregledan osnovni akt (4/4 strane); ostali dokumenti iz prateće arhive čekaju pojedinačni pregled. Zbog zaštite privatnosti objavljen samo anonimizovani sažetak. U pratećem pravilniku 894 potvrđeno je da je školski odbor dao saglasnost 15. septembra 2026. Članovi 1–4 uređuju opis radnih mesta, određivanje broja izvršilaca i radno vreme.",
    "received_on": "2026-12-21",
    "status": "delimicno",
-   "reviewed_at": "2026-12-21T13:08:51.182Z",
+   "reviewed_at": "2026-12-29T16:12:37.695Z",
    "published_at": "2026-12-21T13:08:51.182Z",
    "documents": []
   },
