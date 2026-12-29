@@ -12,18 +12,11 @@
    "confirmed_responses": 2,
    "request_documents": [
     {
-     "id": "APV-DRI-KOMISIJE-20261229-IZVOR",
-     "title": "Kompletna objava — Javna odgovornost",
-     "url": "https://javnaodgovornost.rs/istrazivanja/apv-ispitne-komisije-2026-12-29",
-     "mime_type": "text/html",
-     "content_kind": "sazetak"
-    },
-    {
-     "id": "APV-DRI-KOMISIJE-20261229-JAVNI-UVID",
-     "title": "Ista objava — Javni uvid",
-     "url": "https://javniuvid.rs/teme/apv-ispitne-komisije-2026-12-29",
-     "mime_type": "text/html",
-     "content_kind": "sazetak"
+     "id": "APV-DRI-KOMISIJE-20261229-SAZETAK",
+     "title": "Ceo pregled — transparentnost ispitnih komisija",
+     "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-29/apv-dri-ispitne-komisije-20261229.txt",
+     "mime_type": "text/plain",
+     "content_kind": "izvod"
     }
    ]
   },
