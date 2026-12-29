@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:05:25Z",
+  "updated_at": "2026-12-29T15:46:11.177Z",
   "campaigns": [
+    {
+      "id": "RIP-SV-20261229",
+      "title": "KO ŠTITI NAŠU DECU? — Snežana Vuković, Mrčajevci i OŠ „Dragan Kovačević“",
+      "topic": "Zaštita učenika i utvrđivanje odgovornosti — šest podnesaka poslato; prijem i odgovori još nisu potvrđeni",
+      "prepared_on": "2026-12-29",
+      "sending_status": "poslato",
+      "confirmed_sent": 6,
+      "confirmed_responses": 0,
+      "request_documents": [
+        {
+          "id": "RIP-SV-20261229-SAOPSTENJE",
+          "title": "Saopštenje i svih šest poslatih podnesaka — javna verzija, 29.12.2026.",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-29/ko-stiti-nasu-decu-2026-12-29.txt",
+          "mime_type": "text/plain",
+          "content_kind": "javna_kopija"
+        }
+      ]
+    },
     {
       "id": "RIP-SO-ZAP-20261209",
       "title": "Školski odbori i zaposleni",
