@@ -1,11 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:37:24.391Z",
+  "updated_at": "2026-12-30T14:32:02.128Z",
   "campaigns": [
+    {
+      "id": "RIP-DRAG-20261230",
+      "title": "OŠ „14. oktobar“, Draginac — dopuna zahteva i inicijativa za nadzor",
+      "topic": "Dve potvrđeno poslate institucionalne radnje i dva naknadna preciziranja obuhvata; prijem i ishod još nisu potvrđeni",
+      "prepared_on": "2026-12-30",
+      "sending_status": "poslato",
+      "confirmed_sent": 2,
+      "confirmed_responses": 0,
+      "request_documents": [
+        {
+          "id": "RIP-DRAG-20261230-PREGLED",
+          "title": "Anonimizovani pregled dva podneska i preciziranja obuhvata",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-30/07121016-draginac-javni-pregled.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod"
+        }
+      ]
+    },
     {
       "id": "RIP-AG-20261230",
       "title": "Aleksinačka gimnazija — upravljanje, zaštita i odgovornost",
-      "topic": "Devet institucionalnih podnesaka, dve potvrde prijema i jedna formalna dopuna; bez utvrđenih nalaza o odgovornosti",
+      "topic": "Devet institucionalnih podnesaka, dve potvrde prijema, formalna dopuna i naknadno pojašnjenje datuma; bez utvrđenih nalaza o odgovornosti",
       "prepared_on": "2026-12-30",
       "sending_status": "poslato",
       "confirmed_sent": 9,
@@ -116,6 +134,132 @@
   ],
   "responses": [
     {
+      "id": "ODG-20814d9c2fce36fe30be",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-09014977",
+        "name": "OŠ „Braća Aksić“",
+        "place": "Lipljan",
+        "maticni_broj": "09014977"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dodatna dokumentacija o obrazovanju i licencama zaposlenih",
+      "summary": "Škola je 30. decembra u devet zasebnih poruka dostavila dodatne dokumente o diplomama i licencama. Primljene poruke evidentirane su odvojeno; pregled svih dokumenata i ocena potpunosti još nisu završeni. Dokumenti sa ličnim podacima nisu javno objavljeni.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-1b1ec19e23306bc8fe7a",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07111231",
+        "name": "OŠ „Svetozar Marković“",
+        "place": "Brodarevo",
+        "maticni_broj": "07111231"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Tri dodatne dostave dokumentacije zaposlenih",
+      "summary": "Škola je 30. decembra poslala tri dodatne poruke sa dokumentacijom zaposlenih, povezane sa ranijim odgovorom. Potpunost dokumentacije i sadržaj priloga još nisu ocenjeni; lični podaci nisu objavljeni.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-3a77b9c92ee41924811e",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07164661",
+        "name": "MŠ „Kosta Manojlović“",
+        "place": "Smederevo",
+        "maticni_broj": "07164661"
+      },
+      "topic": "Roditeljske uplate i osiguranje",
+      "title": "Rešenje 1290 — odgovor o roditeljskom fondu i osiguranju",
+      "summary": "Škola je 30. decembra dostavila rešenje 1290 za zahtev 1056 primljen 4. decembra. U odgovoru navodi da je fond dobrovoljan i navodi iznose za školske godine 2023/24–2026/27: 267.550, 232.700, 592.000 i 127.000 dinara. Navodi i da je osiguranje plaćano iz fonda, a za 2025/26 preko matičnih škola. To su navodi škole; usaglašavanje odluka, finansijskih kartica i polisa predstoji. Ovaj odgovor ne potvrđuje niti isključuje pritisak na roditelje. Ishod prosvetnog nadzora prati se zasebno.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-df83a33440cf69e82298",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07167156",
+        "name": "OŠ „Stevan Sinđelić“",
+        "place": "Veliki Popović",
+        "maticni_broj": "07167156"
+      },
+      "topic": "Pristup informacijama i troškovi",
+      "title": "Akt 1165 — delimični odgovor i zahtev za depozit",
+      "summary": "Škola je 30. decembra dostavila akt 1165 za zahtev 1084 od 10. decembra. Za 92 strane po 30 dinara navodi iznos od 2.760 dinara i depozit od 1.380 dinara u roku od osam dana od prijema. Istog dana poslato je izjašnjenje kojim se zahtev zadržava, traže postojeće elektronske kopije, delimična dostava i obrazloženje nužnih troškova. Prijem izjašnjenja nije potvrđen. Potpunost odgovora i opravdanost konkretnih troškova ostaju otvoreni.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-d9843539a3f5b95599dd",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07125399",
+        "name": "OŠ „Milan Mijalković“",
+        "place": "Jagodina",
+        "maticni_broj": "07125399"
+      },
+      "topic": "Sportski prostori i ekskurzije",
+      "title": "Odgovor o sportskoj sali i najava odvojene dostave",
+      "summary": "Škola navodi da ima samo fiskulturnu salu koja se ne izdaje; dostavila je rasporede i katastarsku dokumentaciju. Za ekskurzije i izlete stigla je zasebna spoljna dostava, čije preuzimanje još nije potvrđeno. Pregled dokumenata i potpunost odgovora ostaju otvoreni.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7376caa04de41cee51ef",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07124490",
+        "name": "OŠ „Jovan Jovanović Zmaj“",
+        "place": "Svilajnac",
+        "maticni_broj": "07124490"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 02-2052 — obaveštenje o produženju roka",
+      "summary": "Škola je 30. decembra dostavila obaveštenje 02-2052. Navodi prijem zahteva 28. decembra i zavođenje pod brojem 02-12039 od 29. decembra, uz najavljeni rok 6. februara 2027. Ovo je obaveštenje o produženju, ne sadržinski odgovor; primenljivost roka tek se proverava.",
+      "received_on": "2026-12-30",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-73293101bcfcbc231a7f",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07102895",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Kruševac",
+        "maticni_broj": "07102895"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Obaveštenje 1945/2026 o zahtevu i produženju roka",
+      "summary": "Škola je 30. decembra poslala dve poruke sa istim dokumentom 1945/2026 o zahtevu i produženju roka. Dokument je u starijem formatu i samo delimično čitljiv. Tačan datum prijema i opravdanost produženja još nisu potvrđeni; sadržinski odgovor nije utvrđen.",
+      "received_on": "2026-12-30",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
+      "documents": []
+    },
+    {
       "id": "ODG-AG-20261225-SO-ZAP",
       "campaign_id": "RIP-SO-ZAP-20261209",
       "school": {
@@ -161,12 +305,12 @@
         "maticni_broj": "07106947"
       },
       "title": "Škola potvrdila prijem i prosleđivanje predsedniku Školskog odbora",
-      "summary": "Škola je 30. decembra dostavila akt 1481, kojim potvrđuje prijem podneska od 30. decembra i zavođenje pod brojem 1480. Navodi da je deo podneska prosleđen predsedniku Školskog odbora; za deo zahteva za informacije tražila je formalnu dopunu. Dopuna je poslata istog dana; prijem dopune i razmatranje na sednici još nisu potvrđeni. Zatraženo je razjašnjenje razlike između datuma u zaglavlju i sadržaju akta.",
+      "summary": "Škola je 30. decembra dostavila akt 1481, kojim potvrđuje prijem podneska od 30. decembra i zavođenje pod brojem 1480. Navodi da je deo podneska prosleđen predsedniku Školskog odbora; za deo zahteva za informacije tražila je formalnu dopunu. Dopuna je poslata istog dana; prijem dopune i razmatranje na sednici još nisu potvrđeni. Zatraženo je razjašnjenje razlike između datuma u zaglavlju i sadržaju akta. U naknadnom pojašnjenju škola je potvrdila tehničku grešku u datumu akta i najavila ispravku; ispravljen akt i razmatranje Školskog odbora još nisu potvrđeni.",
       "topic": "Postupanje Školskog odbora i pristup informacijama",
       "received_on": "2026-12-30",
       "status": "delimicno",
-      "reviewed_at": "2026-12-30T13:37:24.391Z",
-      "published_at": "2026-12-30T13:37:24.391Z",
+      "reviewed_at": "2026-12-30T14:32:02.128Z",
+      "published_at": "2026-12-30T14:32:02.128Z",
       "documents": []
     },
     {
