@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:09:37.590Z",
+  "updated_at": "2026-12-30T13:37:24.391Z",
   "campaigns": [
+    {
+      "id": "RIP-AG-20261230",
+      "title": "Aleksinačka gimnazija — upravljanje, zaštita i odgovornost",
+      "topic": "Devet institucionalnih podnesaka, dve potvrde prijema i jedna formalna dopuna; bez utvrđenih nalaza o odgovornosti",
+      "prepared_on": "2026-12-30",
+      "sending_status": "poslato",
+      "confirmed_sent": 9,
+      "confirmed_responses": 2,
+      "request_documents": [
+        {
+          "id": "RIP-AG-20261230-PREGLED",
+          "title": "Javni anonimizovani pregled svih devet podnesaka i statusa",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-30/07106947-aleksinacka-gimnazija-javni-pregled.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod"
+        }
+      ]
+    },
     {
       "id": "RIP-DR-20261229-07029764",
       "title": "OŠ „Duško Radović“, Novi Beograd — dopuna zahteva i dve inspekcijske inicijative",
@@ -97,6 +115,60 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-AG-20261225-SO-ZAP",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07106947",
+        "name": "Aleksinačka gimnazija",
+        "place": "Aleksinac",
+        "maticni_broj": "07106947"
+      },
+      "title": "Odgovor škole o dokumentaciji članova školskog odbora",
+      "summary": "Škola je 25. decembra navela da ne poseduje kopije diploma, uverenja, delove biografija i podatke o obrazovanju članova školskog odbora. Uz poruku je dostavljeno osam PDF priloga; njihov sadržaj i potpunost odgovora tek treba proveriti. Ovo nije dokaz da članovi ne ispunjavaju uslove.",
+      "topic": "Školski odbor i zaposleni",
+      "received_on": "2026-12-25",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T13:37:24.391Z",
+      "published_at": "2026-12-30T13:37:24.391Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-AG-20261230-POV-07",
+      "campaign_id": "RIP-AG-20261230",
+      "school": {
+        "id": "MB-07106947",
+        "name": "Aleksinačka gimnazija",
+        "place": "Aleksinac",
+        "maticni_broj": "07106947"
+      },
+      "title": "Poverenik potvrdio prijem inicijative",
+      "summary": "Poverenik je 30. decembra potvrdio prijem mejla po inicijativi za proveru zaštite podataka. Nije potvrđeno pokretanje nadzora, zavodni broj niti ishod.",
+      "topic": "Zaštita podataka",
+      "received_on": "2026-12-30",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-30T13:37:24.391Z",
+      "published_at": "2026-12-30T13:37:24.391Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-AG-20261230-1481",
+      "campaign_id": "RIP-AG-20261230",
+      "school": {
+        "id": "MB-07106947",
+        "name": "Aleksinačka gimnazija",
+        "place": "Aleksinac",
+        "maticni_broj": "07106947"
+      },
+      "title": "Škola potvrdila prijem i prosleđivanje predsedniku Školskog odbora",
+      "summary": "Škola je 30. decembra dostavila akt 1481, kojim potvrđuje prijem podneska od 30. decembra i zavođenje pod brojem 1480. Navodi da je deo podneska prosleđen predsedniku Školskog odbora; za deo zahteva za informacije tražila je formalnu dopunu. Dopuna je poslata istog dana; prijem dopune i razmatranje na sednici još nisu potvrđeni. Zatraženo je razjašnjenje razlike između datuma u zaglavlju i sadržaju akta.",
+      "topic": "Postupanje Školskog odbora i pristup informacijama",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T13:37:24.391Z",
+      "published_at": "2026-12-30T13:37:24.391Z",
+      "documents": []
+    },
     {
       "id": "ODG-abedd5c1856aeefbd0f5",
       "campaign_id": null,
