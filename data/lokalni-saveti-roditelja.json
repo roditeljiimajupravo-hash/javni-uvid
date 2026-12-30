@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-30T08:56:49.235Z",
+  "updated_at": "2026-12-30T10:23:20.441Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -1802,14 +1802,20 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-12T13:02:20Z",
-      "received_at": null,
+      "received_at": "2026-12-09",
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70785.html",
       "id": "jls:70785",
       "source_url": "https://majdanpek.rs/informacije_od_znacaja",
-      "documents": [],
-      "note": "Posle ponovnog slanja 12.12.2026. na službeni kontakt, ovlašćeno lice Opštine 14.12.2026. potvrdilo je prijem i navelo broj predmeta. Tačan datum prijema nije izričito naveden; rok još nije utvrđen. Sadržinski odgovor i dokumentacija nisu dostavljeni.",
+      "documents": [
+        {
+          "title": "Odgovor Opštinske uprave 23.12.2026 — pregledani anonimizovani sažetak i nalazi dva akta",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/majdanpek-odgovor-2026-12-23.html",
+          "received_on": "2026-12-23"
+        }
+      ],
+      "note": "Organ u odgovoru od 23.12.2026. izričito navodi dostavu originalnog zahteva Opštinskoj upravi 9.12.2026. Za 2024/25, 2025/26. i 2026/27. navodi da savet nije imenovan i nema zabeleženih aktivnosti. Dostavljeni i pregledani izvodi: Odluka 022-8 od 12.11.2020. (Sl. list 32/2020) i Rešenje 022-11/2020 od 4.3.2021. (Sl. list 5/2021). Nema posebno planiranih sredstava za savet u 2024–2026. Predlozi ustanova periodično su pristizali, ali nisu dostavljeni. 30.12. potvrđen prijem oba priloga; zatražene kopije postojećih predloga te informacija o imenovanju i uslovima rada u 2027. Potpunost otvorena.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-14"
     },
@@ -2403,7 +2409,7 @@
       "id": "jls:71196",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena. 30.12.2026. zatražena tehnička zamena arhive u ZIP ili pojedinačnim PDF/XLSX datotekama; nije novi zahtev i ne menja prvobitni rok. Čeka se dostupna dokumentacija.",
+      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena. 30.12.2026. zatražena tehnička zamena arhive u ZIP ili pojedinačnim PDF/XLSX datotekama; nije novi zahtev i ne menja prvobitni rok. Čeka se dostupna dokumentacija. Provera obe povezane pošte 30.12: bez zamenskog priloga; sadržinski pregled i dalje otvoren.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-22"
     },
