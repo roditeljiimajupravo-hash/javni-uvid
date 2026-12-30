@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:26:56.419Z",
+  "updated_at": "2026-12-30T15:40:08.380Z",
   "campaigns": [
     {
       "id": "RIP-DRAG-20261230",
@@ -134,6 +134,24 @@
   ],
   "responses": [
     {
+      "id": "ODG-8fd30e5b18f296ccbac5",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07232748",
+        "name": "OŠ „Nada Purić“",
+        "place": "Valjevo",
+        "maticni_broj": "07232748"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Potvrđen prijem zahteva i najavljeno produženje roka",
+      "summary": "U aktu 3011 od 30.12.2026. škola potvrđuje da je zahtev primljen 29.12. i zaveden 30.12. pod brojem 2998. Navodi obim dokumentacije kao razlog produženja po članu 16. stav 4. Zakona o slobodnom pristupu informacijama od javnog značaja. U aktu je kao krajnji datum upisano 7.2.2026, što je očigledna greška godine u odnosu na datum prijema; 40. kalendarski dan od prijema je 7.2.2027. (nedelja). Sadržinska dokumentacija još nije dostavljena.",
+      "received_on": "2026-12-30",
+      "status": "produzenje",
+      "reviewed_at": "2026-12-30T15:40:08.380Z",
+      "published_at": "2026-12-30T15:40:08.380Z",
+      "documents": []
+    },
+    {
       "id": "ODG-123dd88f355d98091123",
       "campaign_id": null,
       "school": {
@@ -144,10 +162,10 @@
       },
       "topic": "Zakup, automati, ekskurzije, donacije i upravljanje",
       "title": "Škola traži pojašnjenje dopune zahteva",
-      "summary": "U poruci od 30.12.2026. škola traži pojašnjenje dopune od 18.12. i navodi da je na prethodne zahteve već odgovorila; za tačku 5 navodi da je odredila produženje roka. U ovoj poruci nije priložena nova dokumentacija niti naveden novi konkretan rok. Potpunost prethodnih odgovora po svim traženim kategorijama nije potvrđena.",
+      "summary": "U poruci od 30.12.2026. škola traži pojašnjenje dopune od 18.12. i navodi da je na prethodne zahteve već odgovorila; za tačku 5 navodi da je odredila produženje roka. U ovoj poruci nije priložena nova dokumentacija niti naveden novi konkretan rok. Potpunost prethodnih odgovora po svim traženim kategorijama nije potvrđena. Istog dana poslata su dva pojašnjenja: za zakup su izdvojeni ugovori, termini, računi i uplate; za automate troškovi i odlučivanje Saveta roditelja; za ekskurzije izbor i cena, a za donacije namena i utrošak. Precizirano je da se 152 strane iz dopune od 5.12. odnose na tačke 3 i 4 zajedno; već primljeni dokumenti se ne traže ponovo. Prijem oba pojašnjenja i dostava preostalih dokumenata nisu potvrđeni.",
       "received_on": "2026-12-30",
       "status": "primljeno",
-      "reviewed_at": "2026-12-30T15:26:56.419Z",
+      "reviewed_at": "2026-12-30T15:40:08.380Z",
       "published_at": "2026-12-30T15:26:56.419Z",
       "documents": []
     },
@@ -288,10 +306,10 @@
       },
       "topic": "Zaštita od požara",
       "title": "MUP — potvrda nadzora i određenih mera",
-      "summary": "U odgovoru od 30.12.2026. Sektor za vanredne situacije MUP-a navodi nadzor 4.11.2026, utvrđene nedostatke i mere u zapisniku 07.8 217.1-747/2026 od 10.11.2026. Ovaj odgovor ne potvrđuje da su mere izvršene niti trenutno bezbednosno stanje. Priloženo je prethodno saopštenje, a ne nova kopija zapisnika. Naknadno je 30.12. upućena urgencija Ministarstvu prosvete za broj predmeta, postupanje po odluci školskog odbora, dokaze o izvršenju mera i obrazloženje statusa. Zatraženo izjašnjenje do 31.12. u 12 časova; to nije potvrđen zakonski rok. Prijem urgencije i odgovor nisu potvrđeni.",
+      "summary": "U odgovoru od 30.12.2026. Sektor za vanredne situacije MUP-a navodi nadzor 4.11.2026, utvrđene nedostatke i mere u zapisniku 07.8 217.1-747/2026 od 10.11.2026. Ovaj odgovor ne potvrđuje da su mere izvršene niti trenutno bezbednosno stanje. Priloženo je prethodno saopštenje, a ne nova kopija zapisnika. Naknadno je 30.12. upućena urgencija Ministarstvu prosvete za broj predmeta, postupanje po odluci školskog odbora, dokaze o izvršenju mera i obrazloženje statusa. Zatraženo izjašnjenje do 31.12. u 12 časova; to nije potvrđen zakonski rok. Prijem urgencije i odgovor nisu potvrđeni. Odvojeno, Sektoru za vanredne situacije MUP-a je poslata dopuna sa zahtevom za kopiju obaveštenja, datum uručenja školi, kontrolni nalaz, izvršenje devet mera i podatak o važećim ograničenjima korišćenja. Prijem i odgovor nisu potvrđeni.",
       "received_on": "2026-12-30",
       "status": "delimicno",
-      "reviewed_at": "2026-12-30T15:26:56.419Z",
+      "reviewed_at": "2026-12-30T15:40:08.380Z",
       "published_at": "2026-12-30T15:10:30.933Z",
       "documents": []
     },
