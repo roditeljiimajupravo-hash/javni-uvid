@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-29T08:35:00Z",
+  "updated_at": "2026-12-30T08:25:11Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -54,7 +54,7 @@
           "received_on": "2026-12-16"
         }
       ],
-      "note": "Odgovor 16.12.2026. obuhvata svih deset tačaka; opština potvrđuje da poslednje tri godine nije održana nijedna sednica, nema zapisnika, planova, poslovnika, programa, izveštaja ni predloga mera. Nema posebno iskazanih budžetskih sredstava. Tri rešenja o imenovanju doneta 20.12.2024, 18.12.2025. i 15.12.2026; novi mandat počinje 26.12.2026. ZIP sa 26 PDF dokumenata sačuvan privatno; pojedinačni predlozi još nisu u celini pregledani. Tačan datum prijema zahteva nije utvrđen; potpunost se još proverava.",
+      "note": "Odgovor 16.12.2026. obuhvata svih deset tačaka; opština potvrđuje da poslednje tri godine nije održana nijedna sednica, nema zapisnika, planova, poslovnika, programa, izveštaja ni predloga mera. Nema posebno iskazanih budžetskih sredstava. Tri rešenja o imenovanju doneta 20.12.2024, 18.12.2025. i 15.12.2026; novi mandat počinje 26.12.2026. ZIP sa 26 PDF dokumenata sačuvan privatno; pojedinačni predlozi još nisu u celini pregledani. Tačan datum prijema zahteva nije utvrđen; potpunost se još proverava. | Zaseban budžetski predmet: odgovor 29.12.2026, akt 005405405 2026, navodi da je budžet usvojen 15.12. i predlog od 24.12. razmatran; nije identifikovan izvor troškova, iznos, odluka o rebalansu ili termin prve sednice.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-16"
     },
@@ -121,7 +121,7 @@
       "id": "jls:80144",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "Prijem potvrđen 11.12.2026; iz prosleđene poruke Skupštine vidi se da je zahtev bio kod organa najkasnije 09.12.2026. u 18:31. Najavljena dostava i zatraženo produženje zbog obima posla, bez konkretnog naknadnog roka; produženje nije potvrđeno. Dokumenata nema. | 25.12.2026. organ dostavlja hronološke odluke, izričito navodi da je odgovor delimičan; potpunost otvorena.",
+      "note": "Prijem potvrđen 11.12.2026; iz prosleđene poruke Skupštine vidi se da je zahtev bio kod organa najkasnije 09.12.2026. u 18:31. Najavljena dostava i zatraženo produženje zbog obima posla, bez konkretnog naknadnog roka; produženje nije potvrđeno. Dokumenata nema. | 25.12.2026. organ dostavlja hronološke odluke, izričito navodi da je odgovor delimičan; potpunost otvorena. | Zaseban budžetski predmet: odgovor I-041-15/2026 od 29.12. navodi da imenovanje za 2026/2027. nije završeno jer nisu sve ustanove dostavile predloge; obezbeđeni prostor i administrativna podrška, budžet usvojen, predlog prosleđen finansijama bez navedenog iznosa.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-25"
     },
@@ -1674,7 +1674,7 @@
       "id": "jls:71030",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Zaseban zahtev primljen 24.12: akt 005595176 od 29.12. navodi da organ ne poseduje dokumente ni podatak o namenski odobrenim sredstvima za 2027. Ne dokazuje status formiranja saveta niti odluku o budžetskom predlogu."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71048",
@@ -1932,12 +1932,14 @@
       "sent_at": "2026-12-09T17:34:01.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70041.html",
       "id": "jls:70041",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Odgovor 29.12.2026: dostavljena tri rešenja o imenovanju za 2024/2025, 2025/2026. i 2026/2027, objavljena u službenim glasnicima od 16.12.2024, 17.12.2025. i 30.11.2026. Poslednje rešenje obuhvata šest članova i šest zamenika iz šest ustanova. Polugodišnji izveštaji propisani, nisu dostavljeni. Potpunost otvorena. Zaseban budžetski predlog prosleđen službi za finansije prema navodu sekretarijata, bez dokaza odobrenja.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-29"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70068",
@@ -2336,7 +2338,7 @@
       "id": "jls:70378",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": ""
+      "note": "Zaseban budžetski predmet: odgovor od 28.12.2026, dostavljen 29.12, izričito navodi da u budžetu usvojenom 17.12. nisu planirana sredstva za savet. Imenovanje 16.10. (sedam članova i sedam zamenika), obezbeđeni prostor i kancelarijski materijal. Predlog prosleđen finansijama; nema dokaza odluke o rebalansu ili sednice i izveštaja."
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70670",
@@ -3148,12 +3150,14 @@
       "sent_at": "2026-12-26T09:08:27.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90328.html",
       "id": "jls:90328",
       "source_url": "https://www.kim.gov.rs/",
       "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. | Odgovor Privremenog organa 29.12.2026, akt 070-590 od 28.12: organ navodi da ne poseduje tražene kategorije dokumenata, ne može potvrditi da li je konkretna građa oduzeta 2022. i najavljuje postupanje prema članu 19. Zakona. Potvrda Poverenika o prijemu mejla nije dokaz formalnog prosleđivanja zahteva ili odluke. Ne može se zaključiti da savet nikada nije formiran.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-29"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90069",
@@ -3281,12 +3285,14 @@
       "sent_at": "2026-12-26T09:08:41.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90255.html",
       "id": "jls:90255",
       "source_url": "https://www.kim.gov.rs/",
       "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. | Odgovor 29.12.2026: organ navodi da nema obrazovnih ustanova; obuhvat sistema i nadležnosti nije potvrđen. Ovo nije nezavisan dokaz da na geografskom području nema škola. Dokumentacija po ostalim tačkama nije dostavljena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-29"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90280",
@@ -3543,7 +3549,7 @@
       "id": "go:70092",
       "source_url": "https://barajevo.bg.ls.gov.rs/kontakt/",
       "documents": [],
-      "note": ""
+      "note": "Zaseban budžetski predmet: akt VII-03 07-74/2026 od 29.12. navodi imenovanje saveta i pokriće troškova iz opštih usluga (program 0602, aktivnost 06020001, funkcija 130); ne navodi poseban iznos niti dokazuje stvarnu potrošnju ili održanu sednicu."
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70106",
