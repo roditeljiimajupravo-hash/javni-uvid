@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:41:25.779Z",
+  "updated_at": "2026-12-30T16:00:15Z",
   "campaigns": [
+    {
+      "id": "RIP-MPRO-20261223-ZBIRNO",
+      "title": "Dva zbirna zahteva Ministarstvu prosvete — status 30. decembra 2026.",
+      "topic": "Dva odvojena zbirna zahteva od 23. decembra, dve urgencije i građanska inicijativa od 30. decembra",
+      "prepared_on": "2026-12-30",
+      "sending_status": "poslato",
+      "confirmed_sent": 5,
+      "confirmed_responses": 0,
+      "request_documents": [
+        {
+          "id": "RIP-MPRO-20261223-ZBIRNO-PREGLED-20261230",
+          "title": "Anonimizovani pregled zahteva, urgencija i građanske inicijative",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-30/ministarstvo-dva-zbirna-zahteva-20261230.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod"
+        }
+      ]
+    },
     {
       "id": "RIP-DRAG-20261230",
       "title": "OŠ „14. oktobar“, Draginac — dopuna zahteva i inicijativa za nadzor",
@@ -179,8 +197,8 @@
         "maticni_broj": "07004460"
       },
       "topic": "Postupanje Sektora osnovnog obrazovanja",
-      "title": "Ministarstvo — zatraženi izveštaji škole i školske uprave",
-      "summary": "U odgovoru 30.12.2026. nadležni sektor Ministarstva prosvete navodi da su zatraženi izveštaji škole i školske uprave i određeni rokovi za dostavljanje. Konkretni datumi rokova nisu navedeni. Pomenuto ranije inspekcijsko postupanje ne predstavlja nalaz po svim naknadnim podnescima. Naknadno je zatraženo preciziranje statusa, broja predmeta i rokova; ishod i prijem dopune nisu potvrđeni.",
+      "title": "Ministarstvo zatražilo dokumentovane izveštaje škole i Školske uprave",
+      "summary": "Sektor osnovnog obrazovanja Ministarstva prosvete je 30. decembra 2026. potvrdio da je od OŠ „Zaga Malivuk“ i Školske uprave zatražio dokumentovane izveštaje o sprovedenim nadzorima i eventualnim merama. U odgovoru nije saopšten datum do kojeg izveštaji treba da budu dostavljeni. Izveštaji i broj novog predmeta nisu dostavljeni.",
       "received_on": "2026-12-30",
       "status": "delimicno",
       "reviewed_at": "2026-12-30T15:10:30.933Z",
@@ -305,8 +323,8 @@
         "maticni_broj": "07047177"
       },
       "topic": "Zaštita od požara",
-      "title": "MUP — potvrda nadzora i određenih mera",
-      "summary": "U odgovoru od 30.12.2026. Sektor za vanredne situacije MUP-a navodi nadzor 4.11.2026, utvrđene nedostatke i mere u zapisniku 07.8 217.1-747/2026 od 10.11.2026. Ovaj odgovor ne potvrđuje da su mere izvršene niti trenutno bezbednosno stanje. Priloženo je prethodno saopštenje, a ne nova kopija zapisnika. Naknadno je 30.12. upućena urgencija Ministarstvu prosvete za broj predmeta, postupanje po odluci školskog odbora, dokaze o izvršenju mera i obrazloženje statusa. Zatraženo izjašnjenje do 31.12. u 12 časova; to nije potvrđen zakonski rok. Prijem urgencije i odgovor nisu potvrđeni. Odvojeno, Sektoru za vanredne situacije MUP-a je poslata dopuna sa zahtevom za kopiju obaveštenja, datum uručenja školi, kontrolni nalaz, izvršenje devet mera i podatak o važećim ograničenjima korišćenja. Prijem i odgovor nisu potvrđeni.",
+      "title": "MUP potvrdio vanredni nadzor i predložene mere zaštite od požara",
+      "summary": "Sektor za vanredne situacije MUP-a je 30. decembra 2026. potvrdio da je 4. novembra 2026. izvršen vanredni inspekcijski nadzor objekta Desete gimnazije „Mihajlo Pupin“. U odgovoru se navode uočeni nedostaci i predložene mere iz zapisnika 07.8 broj 217.1-747/2026 od 10. novembra 2026. Odgovor ne sadrži potvrdu kontrole izvršenja mera, datum uručenja zapisnika niti ocenu trenutnog stanja zaštite od požara.",
       "received_on": "2026-12-30",
       "status": "delimicno",
       "reviewed_at": "2026-12-30T15:40:08.380Z",
