@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:32:02.128Z",
+  "updated_at": "2026-12-30T15:10:30.933Z",
   "campaigns": [
     {
       "id": "RIP-DRAG-20261230",
@@ -134,6 +134,150 @@
   ],
   "responses": [
     {
+      "id": "ODG-fdd818adec78361426a4",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004460",
+        "name": "OŠ „Zaga Malivuk“",
+        "place": "Beograd (Palilula)",
+        "maticni_broj": "07004460"
+      },
+      "topic": "Postupanje Sektora osnovnog obrazovanja",
+      "title": "Ministarstvo — zatraženi izveštaji škole i školske uprave",
+      "summary": "U odgovoru 30.12.2026. nadležni sektor Ministarstva prosvete navodi da su zatraženi izveštaji škole i školske uprave i određeni rokovi za dostavljanje. Konkretni datumi rokova nisu navedeni. Pomenuto ranije inspekcijsko postupanje ne predstavlja nalaz po svim naknadnim podnescima. Naknadno je zatraženo preciziranje statusa, broja predmeta i rokova; ishod i prijem dopune nisu potvrđeni.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-ac060b9022667c11c4e1",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07131542",
+        "name": "Tehnička škola",
+        "place": "Pirot",
+        "maticni_broj": "07131542"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Dopuna dokumentacije i zadržan zahtev za depozit",
+      "summary": "Škola je 30.12.2026. dostavila tri dodatna PDF dokumenta i zasebnu vezu ka dokumentu koji prema poruci ima 132 strane. Potpunost i stvarna dostupnost zasebne kopije nisu nezavisno potvrđene u ovom pregledu. Škola zadržava zahtev za depozit od 1.980 dinara od ukupnih 3.960 i obrazlaže kopiranje, prekrivanje podataka i skeniranje. Poslato izjašnjenje kojim se ne prihvata uslovljavanje depozitom; zahtev ostaje na snazi. Prijem izjašnjenja nije potvrđen. Dokumentacija zaposlenih nije javno objavljena.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8958d27fc679f193c7eb",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07175663",
+        "name": "OŠ „Sveti Sava“",
+        "place": "Bačina, Varvarin",
+        "maticni_broj": "07175663"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Potvrda zavođenja 1102",
+      "summary": "Škola je 30.12.2026. poslala potvrdu zavođenja zahteva pod brojem 1102. U potvrdi je naveden datum 30.12.2016, koji je neusaglašen sa datumom slanja zahteva. Stvarni datum prijema treba potvrditi; sadržinski odgovor nije dostavljen.",
+      "received_on": "2026-12-30",
+      "status": "potvrda_prijema",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-b5e9510863b404881f8f",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07004346",
+        "name": "OŠ „Rade Drainac“",
+        "place": "Borča, Beograd",
+        "maticni_broj": "07004346"
+      },
+      "topic": "Dokumentacija o poslovnoj saradnji",
+      "title": "Akt 1794 — izjava škole o neposedovanju traženih dokumenata",
+      "summary": "U aktu 1794 od 30.12.2026. za zahtev 1731 primljen 23.12, škola navodi da nije poslovno sarađivala sa iiStudio i da ne poseduje tražene dokumente u vezi s tom saradnjom. Ovo je dokumentovana izjava ustanove, ne nezavisno utvrđenje o svim poslovnim odnosima.",
+      "received_on": "2026-12-30",
+      "status": "ne_poseduje",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-650295bb5bc943630fd0",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-07002947",
+        "name": "OŠ „Drinka Pavlović“",
+        "place": "Beograd (Stari Grad)",
+        "maticni_broj": "07002947"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 1736 — obaveštenje o produženju",
+      "summary": "Škola je 30.12.2026. dostavila akt 1736 za zahtev 1717 od 28.12. i najavila produženje zbog obima dokumentacije. Datum naveden u aktu je 8.2.2026, što prethodi slanju zahteva; precizan datum dostave treba potvrditi. Ovo nije sadržinska dostava traženih dokumenata.",
+      "received_on": "2026-12-30",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-7a9beb3ca2cbe48db804",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-18378744",
+        "name": "Obrazovno-vaspitni centar Ljubivoje Ršumović – Sopot Hill",
+        "place": "Sopot",
+        "maticni_broj": "18378744"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Zahtev 279 — najavljena dostava 5. februara",
+      "summary": "Škola je 30.12.2026. navela zavođenje zahteva pod brojem 279 od 28.12. i najavila dostavu do 5.2.2027, zbog obima, poteškoća sa informacionim sistemima i praznika. Tražene kopije nisu dostavljene ovom porukom. Datum urednog prijema i opravdanost produženja ostaju za proveru.",
+      "received_on": "2026-12-30",
+      "status": "primljeno",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-8fc948a3ccbeb0da54b0",
+      "campaign_id": "RIP-SO-ZAP-20261209",
+      "school": {
+        "id": "MB-17916475",
+        "name": "Medicinsko-farmaceutska škola „Sv. Petka“",
+        "place": "Smederevo",
+        "maticni_broj": "17916475"
+      },
+      "topic": "Školski odbori i zaposleni",
+      "title": "Akt 516 — škola osporava obavezu dostavljanja",
+      "summary": "Škola je 30.12.2026. odgovorila aktom 516 na zahtev 510 od 28.12. Poziva se na status privatne ustanove i ograničena poverena javna ovlašćenja i ne dostavlja tražene kopije o školskom odboru i kvalifikacijama zaposlenih. Akt pominje raniji inspekcijski nadzor, ali nije dostavljen zapisnik tog nadzora niti pouka o pravnom leku. Navodi predstavljaju stav škole, ne nezavisnu odluku o obuhvatu zakonske obaveze.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
+      "id": "ODG-c9290fa2e07fa2a06b5e",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-07047177",
+        "name": "Deseta gimnazija „Mihajlo Pupin“",
+        "place": "Beograd (Novi Beograd)",
+        "maticni_broj": "07047177"
+      },
+      "topic": "Zaštita od požara",
+      "title": "MUP — potvrda nadzora i određenih mera",
+      "summary": "U odgovoru od 30.12.2026. Sektor za vanredne situacije MUP-a navodi nadzor 4.11.2026, utvrđene nedostatke i mere u zapisniku 07.8 217.1-747/2026 od 10.11.2026. Ovaj odgovor ne potvrđuje da su mere izvršene niti trenutno bezbednosno stanje. Priloženo je prethodno saopštenje, a ne nova kopija zapisnika.",
+      "received_on": "2026-12-30",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
+      "documents": []
+    },
+    {
       "id": "ODG-20814d9c2fce36fe30be",
       "campaign_id": "RIP-SO-ZAP-20261209",
       "school": {
@@ -144,11 +288,11 @@
       },
       "topic": "Školski odbori i zaposleni",
       "title": "Dodatna dokumentacija o obrazovanju i licencama zaposlenih",
-      "summary": "Škola je 30. decembra u devet zasebnih poruka dostavila dodatne dokumente o diplomama i licencama. Primljene poruke evidentirane su odvojeno; pregled svih dokumenata i ocena potpunosti još nisu završeni. Dokumenti sa ličnim podacima nisu javno objavljeni.",
+      "summary": "Škola je 30. decembra u devet zasebnih poruka dostavila dodatne dokumente o diplomama i licencama. Primljene poruke evidentirane su odvojeno; pregled svih dokumenata i ocena potpunosti još nisu završeni. Dokumenti sa ličnim podacima nisu javno objavljeni. Naknadno istog dana škola je zatražila da se prethodno dostavljena neobrađena dokumentacija zanemari. Ranije dostave ostaju evidentirane kao istorija; čekaju se ispravljene kopije, a potpunost se ne potvrđuje. Izvorni dokumenti ostaju privatni.",
       "received_on": "2026-12-30",
       "status": "delimicno",
-      "reviewed_at": "2026-12-30T14:32:02.128Z",
-      "published_at": "2026-12-30T14:32:02.128Z",
+      "reviewed_at": "2026-12-30T15:10:30.933Z",
+      "published_at": "2026-12-30T15:10:30.933Z",
       "documents": []
     },
     {
