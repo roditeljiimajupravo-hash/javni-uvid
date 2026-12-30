@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T23:09:42.874Z",
+  "updated_at": "2026-12-30T00:09:37.590Z",
   "campaigns": [
     {
       "id": "RIP-DR-20261229-07029764",
@@ -15,6 +15,13 @@
           "id": "RIP-DR-20261229-07029764-SAZETAK",
           "title": "Javni sažetak tri podneska, 29.12.2026.",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-29/07029764-podnesci-20261229-sazetak.txt",
+          "mime_type": "text/plain",
+          "content_kind": "izvod"
+        },
+        {
+          "id": "RIP-DR-20261229-07029764-FTO-IZVOD",
+          "title": "FTO — provereni javni izvod ranije dokumentacije (12 strana pregledano 30.12.2026.)",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-30/07029764-FTO-20261230-javni-izvod.txt",
           "mime_type": "text/plain",
           "content_kind": "izvod"
         }
