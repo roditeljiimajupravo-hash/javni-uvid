@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-30T08:25:11Z",
+  "updated_at": "2026-12-30T08:56:49.235Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -2403,7 +2403,7 @@
       "id": "jls:71196",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
       "documents": [],
-      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena.",
+      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena. 30.12.2026. zatražena tehnička zamena arhive u ZIP ili pojedinačnim PDF/XLSX datotekama; nije novi zahtev i ne menja prvobitni rok. Čeka se dostupna dokumentacija.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-22"
     },
@@ -3155,7 +3155,7 @@
       "id": "jls:90328",
       "source_url": "https://www.kim.gov.rs/",
       "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. | Odgovor Privremenog organa 29.12.2026, akt 070-590 od 28.12: organ navodi da ne poseduje tražene kategorije dokumenata, ne može potvrditi da li je konkretna građa oduzeta 2022. i najavljuje postupanje prema članu 19. Zakona. Potvrda Poverenika o prijemu mejla nije dokaz formalnog prosleđivanja zahteva ili odluke. Ne može se zaključiti da savet nikada nije formiran.",
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem naknadno potvrđen odgovorom; tačan datum prijema nije utvrđen. | Odgovor Privremenog organa 29.12.2026, akt 070-590 od 28.12: organ navodi da ne poseduje tražene kategorije dokumenata, ne može potvrditi da li je konkretna građa oduzeta 2022. i najavljuje postupanje prema članu 19. Zakona. Potvrda Poverenika o prijemu mejla nije dokaz formalnog prosleđivanja zahteva ili odluke. Ne može se zaključiti da savet nikada nije formiran.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-29"
     },
@@ -3290,7 +3290,7 @@
       "id": "jls:90255",
       "source_url": "https://www.kim.gov.rs/",
       "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. | Odgovor 29.12.2026: organ navodi da nema obrazovnih ustanova; obuhvat sistema i nadležnosti nije potvrđen. Ovo nije nezavisan dokaz da na geografskom području nema škola. Dokumentacija po ostalim tačkama nije dostavljena.",
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem naknadno potvrđen odgovorom; tačan datum prijema nije utvrđen. | Odgovor 29.12.2026: organ navodi da nema obrazovnih ustanova; obuhvat sistema i nadležnosti nije potvrđen. Ovo nije nezavisan dokaz da na geografskom području nema škola. Dokumentacija po ostalim tačkama nije dostavljena.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-29"
     },
