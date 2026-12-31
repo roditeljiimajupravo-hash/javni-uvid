@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T09:16:02.706Z",
+  "updated_at": "2026-12-31T09:29:23.739Z",
   "campaigns": [
     {
       "id": "RIP-MPRO-20261223-ZBIRNO",
@@ -84,7 +84,7 @@
     {
       "id": "APV-DRI-KOMISIJE-20261229",
       "title": "Ispitne komisije AP Vojvodine: šta je DRI proverila i šta još čekamo",
-      "topic": "Dva institucionalna odgovora od 29.12.2026. i javni revizorski nalaz za 2022.",
+      "topic": "Odgovori od 29. decembra i dopune poslate DRI i Upravi za trezor 31. decembra 2026.",
       "prepared_on": "2026-12-29",
       "sending_status": "poslato",
       "confirmed_sent": 2,
@@ -92,7 +92,7 @@
       "request_documents": [
         {
           "id": "APV-DRI-KOMISIJE-20261229-SAZETAK",
-          "title": "Ceo pregled — transparentnost ispitnih komisija",
+          "title": "Ceo pregled sa dopunama od 31. decembra 2026.",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/odgovori-skola/2026-12-29/apv-dri-ispitne-komisije-20261229.txt",
           "mime_type": "text/plain",
           "content_kind": "izvod"
