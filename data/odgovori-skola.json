@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T09:29:23.739Z",
+  "updated_at": "2026-12-31T16:09:43Z",
   "campaigns": [
     {
       "id": "RIP-MPRO-20261223-ZBIRNO",
@@ -151,6 +151,42 @@
     }
   ],
   "responses": [
+    {
+      "campaign_id": null,
+      "received_on": "2026-12-31",
+      "reviewed_at": "2026-12-31",
+      "published_at": "2026-12-31",
+      "documents": [],
+      "id": "ODG-8577e68676c613398699",
+      "school": {
+        "id": "MB-07017286",
+        "name": "OŠ „Vuk Karadžić“",
+        "place": "Ripanj",
+        "maticni_broj": "07017286"
+      },
+      "topic": "Vanredni prosvetni nadzor",
+      "title": "Prosvetna inspekcija potvrdila prijem inicijative za nadzor u Ripnju",
+      "summary": "Sektor za inspekcijske poslove Ministarstva prosvete 31. decembra 2026. automatski je potvrdio prijem poruke sa inicijativom za vanredni nadzor OŠ „Vuk Karadžić“ u Ripnju. Obaveštenje navodi da će podnesak biti evidentiran po redosledu prijema i da će inspekcija postupati ako je predmet u njenoj nadležnosti. Broj predmeta, odluka o pokretanju nadzora i nalaz još nisu saopšteni.",
+      "status": "potvrda_prijema"
+    },
+    {
+      "campaign_id": null,
+      "received_on": "2026-12-31",
+      "reviewed_at": "2026-12-31",
+      "published_at": "2026-12-31",
+      "documents": [],
+      "id": "ODG-b4fd3c739434204a85a9",
+      "school": {
+        "id": "MB-07353596",
+        "name": "Osnovna muzička škola Bujanovac",
+        "place": "Bujanovac",
+        "maticni_broj": "07353596"
+      },
+      "topic": "Školski odbor i zaposleni",
+      "title": "Muzička škola u Bujanovcu dostavila deo dokumenata i zatražila depozit za skeniranje",
+      "summary": "U aktu 499 od 30. decembra 2026, primljenom 31. decembra, škola je po zahtevu zavedenom pod brojem 474 dostavila elektronske spiskove zaposlenih i članova školskog odbora, kao i pravilnik o organizaciji i sistematizaciji. Škola navodi da preostalu dokumentaciju ima na papiru i obračunava 47 strana po 30 dinara, ukupno 1.410 dinara. Zatražila je depozit od 705 dinara u roku od osam dana od prijema obaveštenja. Inicijativa je 31. decembra poslala izjašnjenje kojim osporava uslovljavanje depozitom, zadržava zahtev i traži proveru i dostavu postojećih elektronskih kopija. Prijem izjašnjenja i naknadna dostava još nisu potvrđeni.",
+      "status": "delimicno"
+    },
     {
       "id": "ODG-8c381762b4c6a471b071",
       "campaign_id": null,
