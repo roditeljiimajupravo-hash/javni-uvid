@@ -1,8 +1,14 @@
 Ispitne komisije AP Vojvodine: šta je DRI proverila i šta još čekamo
 
-29. decembar 2026.
+Objavljeno 29. decembra 2026. • Ažurirano 31. decembra 2026.
 
-Dva institucionalna odgovora od 29. decembra 2026. odnose se na transparentnost ispitnih komisija i kontrolu javnih rashoda.
+Ko kontroliše obračun naknade i ko odobrava isplatu članu ispitne komisije? U javnom izveštaju za 2022. godinu DRI navodi iznos koji je obuhvatila revizijom. Iz tog podatka se ne vidi da li je proveravala i razdvajanje ovih uloga.
+
+Šta smo tražili 31. decembra
+
+Državnoj revizorskoj instituciji poslali smo dopunu zahteva. Tražimo postojeće dokumente iz kojih se vidi da li je DRI proveravala može li primalac naknade da kontroliše sopstveni obračun ili odobri sopstvenu isplatu.
+
+Upravi za trezor poslali smo dopunu zahteva za evidenciju isplata. Čekamo odgovore oba organa. Iz dosadašnje dokumentacije ne može se zaključiti da je neko sam sebi odobrio naknadu.
 
 Pokrajinski sekretarijat
 
@@ -18,6 +24,7 @@ Izveštaj 400-948/2023-04/20 od 21. decembra 2023. prikazuje 7.134.906 dinara na
 
 Zvanični javni izveštaj DRI
 https://www.dri.rs/izvestaj/12546
+https://www.dri.rs/storage/newaudits/2023-2-APV%20pravilnost.pdf#page=65
 
 Izvorna javna objava
 https://javnaodgovornost.rs/istrazivanja/apv-ispitne-komisije-2026-12-29
