@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T16:00:15Z",
+  "updated_at": "2026-12-31T09:16:02.706Z",
   "campaigns": [
     {
       "id": "RIP-MPRO-20261223-ZBIRNO",
@@ -151,6 +151,34 @@
     }
   ],
   "responses": [
+    {
+      "id": "ODG-8c381762b4c6a471b071",
+      "campaign_id": null,
+      "school": {
+        "id": "MB-08970343",
+        "name": "Gimnazija i stručna škola „Dositej Obradović“",
+        "place": "Novi Kneževac",
+        "maticni_broj": "08970343"
+      },
+      "title": "Novi Kneževac – da li nedolazak na uvid znači odustanak od zahteva za kopije?",
+      "topic": "Sportski prostori, obezbeđenje, higijena, ekskurzije i donacije",
+      "summary": "Gimnazija i stručna škola „Dositej Obradović“ obustavila je 23. decembra 2026. postupak po zahtevu za elektronske kopije. U rešenju br. 36/12-2026 škola navodi da je iz izostanka potvrde prijema mejla, odgovora na obaveštenje i dolaska na uvid zaključila da je podnositeljka odustala. Škola je poziv poslala mejlom 30. oktobra za uvid 5. novembra. Prema rešenju, pismeno je javno objavila 6. novembra, a javnu dostavu smatra izvršenom 23. novembra. U obaveštenju je navela 30 dinara po strani za skeniranje, bez ukupnog broja strana i iznosa. Navela je i da od 28. oktobra 2021. do 28. oktobra 2026. nije organizovala odlaske na ekskurzije i izlete. Podnositeljka je 31. decembra Povereniku poslala žalbu. Ostaje pri zahtevu, traži poništavanje rešenja, elektronsku dostavu dostupnih dokumenata i proveru troškova. Služba Poverenika potvrdila je prijem mejla. Odluka po žalbi se čeka.",
+      "received_on": "2026-12-23",
+      "status": "delimicno",
+      "reviewed_at": "2026-12-31T09:14:46.090Z",
+      "published_at": "2026-12-31T09:16:02.706Z",
+      "documents": [
+        {
+          "id": "DOC-8c381762b4c6a471b071-JAVNO-1",
+          "title": "Rešenje br. 36/12-2026, obaveštenje br. 36/5-2026 i žalba Povereniku (8 strana)",
+          "url": "https://javniuvid.rs/teme/novi-knezevac-obustava-36-12-2026.pdf",
+          "mime_type": "application/pdf",
+          "content_kind": "javna_kopija",
+          "sha256": "5ddc3173b0255797fd70963e5e3b444c02b63808418ac004412a9c309845f885",
+          "size_bytes": 1715738
+        }
+      ]
+    },
     {
       "id": "ODG-8fd30e5b18f296ccbac5",
       "campaign_id": null,
