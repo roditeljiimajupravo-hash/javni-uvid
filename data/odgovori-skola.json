@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:09:43Z",
+  "updated_at": "2026-12-31T16:13:13.000Z",
   "campaigns": [
     {
       "id": "RIP-MPRO-20261223-ZBIRNO",
@@ -154,8 +154,8 @@
     {
       "campaign_id": null,
       "received_on": "2026-12-31",
-      "reviewed_at": "2026-12-31",
-      "published_at": "2026-12-31",
+      "reviewed_at": "2026-12-31T16:13:13.000Z",
+      "published_at": "2026-12-31T16:13:13.000Z",
       "documents": [],
       "id": "ODG-8577e68676c613398699",
       "school": {
@@ -172,8 +172,8 @@
     {
       "campaign_id": null,
       "received_on": "2026-12-31",
-      "reviewed_at": "2026-12-31",
-      "published_at": "2026-12-31",
+      "reviewed_at": "2026-12-31T16:13:13.000Z",
+      "published_at": "2026-12-31T16:13:13.000Z",
       "documents": [],
       "id": "ODG-b4fd3c739434204a85a9",
       "school": {
