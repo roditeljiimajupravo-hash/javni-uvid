@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2026-12-30T10:23:20.441Z",
+  "updated_at": "2027-01-01T08:28:19Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -751,14 +751,22 @@
       "contact_status": "verified",
       "sending_status": "sent",
       "sent_at": "2026-12-09T17:29:31.000Z",
-      "received_at": null,
+      "received_at": "2026-12-10",
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-80446.html",
       "id": "jls:80446",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Temerin",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#temerin",
+          "received_on": "2026-12-31"
+        }
+      ],
+      "note": "Ažuriranje 01.01.2027: Akt 037-74/2026 od 31.12.2026. izričito potvrđuje prijem zahteva 10.12. Organ upućuje na Službeni list 18/2018 str. 87 (osnivanje) i 24/2026 str. 80 (imenovanje), a za ostale informacije navodi da ih ne poseduje. Navedeni akti još nisu nezavisno provereni. Odgovor navodi osmodnevni rok za žalbu; pravna pouka zahteva proveru u odnosu na član 22 Zakona o slobodnom pristupu informacijama od javnog značaja. Potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-31"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-80454",
@@ -1394,9 +1402,14 @@
           "title": "Tri rešenja o obrazovanju saveta — javna tekstualna kopija",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/zagubica-resenja-2024-2027.html",
           "received_on": "2026-12-15"
+        },
+        {
+          "title": "Pregled proverenih nalaza — Žagubica",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#zagubica",
+          "received_on": "2026-12-31"
         }
       ],
-      "note": "Opština je dostavila 17 PDF priloga, uključujući rešenja za 2024/25, 2025/26. i 2026/27. Skupštinska služba izričito navodi da do 14.12.2026. nije održana nijedna sednica i da ne poseduje drugu traženu dokumentaciju. U rešenju 24.09.2026. član 3 navodi prestanak važenja rešenja za istu školsku godinu; potrebna provera ispravke. Tačan datum prijema zahteva nije potvrđen.",
+      "note": "Opština je dostavila 17 PDF priloga, uključujući rešenja za 2024/25, 2025/26. i 2026/27. Skupštinska služba izričito navodi da do 14.12.2026. nije održana nijedna sednica i da ne poseduje drugu traženu dokumentaciju. U rešenju 24.09.2026. član 3 navodi prestanak važenja rešenja za istu školsku godinu; potrebna provera ispravke. Tačan datum prijema zahteva nije potvrđen. Ažuriranje 01.01.2027: Zaseban budžetski predmet: akt 005647546 2026 08192 004 000 041 001 od 31.12. i izjašnjenje finansija 005653671 2026 08192 004 002 400 042 od 30.12. navode da u usvojenom budžetu 2027. nisu posebno planirana niti opredeljena sredstva za rad saveta. Eventualni rebalans tek će biti razmotren, bez potvrđenog iznosa, aproprijacije ili termina. Odgovor se ne odnosi na kasniju dopunu predloga od 30.12. i ne menja status prvobitnog LSR zahteva.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-15"
     },
@@ -1412,12 +1425,20 @@
       "sent_at": "2026-12-26T09:00:08.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70696.html",
       "id": "jls:70696",
       "source_url": "https://kucevo.rs/lokalna-samouprava/radno-vreme-adresa-kontakt/",
-      "documents": [],
-      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa Skupštine opštine; . 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Kučevo",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#kucevo",
+          "received_on": "2026-12-30"
+        }
+      ],
+      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa Skupštine opštine; . 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen. Ažuriranje 01.01.2027: Odgovor od 30.12.2026, akt 005671292 2026 05581 000 000 041 001. Dostavljeno šest akata o imenovanju/razrešenju, šest predloga ustanova za 2026/27. i propratni odgovor. Imenovanja 14.10.2024, 28.11.2025. i 24.11.2026; poslednje obuhvata šest članova i šest zamenika iz šest ustanova. Organ navodi da ne poseduje ranije predloge i zapisnike i da Skupštini nisu dostavljeni polugodišnji izveštaji. Nije dokaz da sednica nije bilo; upućivanje školama nije potvrda formalnog prosleđivanja. Potpunost otvorena; datum prijema zahteva neutvrđen, interno prosleđivanje 29.12.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-30"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-70807",
@@ -2058,8 +2079,16 @@
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-70980.html",
       "id": "jls:70980",
       "source_url": "https://prijepolje.ls.gov.rs/servisi/pristup-informacijama-od-javnog-znacaja",
-      "documents": [],
-      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa za pristup informacijama; . 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen."
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Prijepolje",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#prijepolje",
+          "received_on": "2026-12-31"
+        }
+      ],
+      "note": "Prvobitno slanje 09.12.2026. na pogrešan kontakt nije dokaz prijema kod organa. Dana 10.12.2026. potvrđena je službena adresa za pristup informacijama; . 26.12.2026. ponovljeno slanje na proverenu službenu adresu, uz istu oznaku zahteva. Slanje potvrđeno; prijem kod organa još nije potvrđen. Ažuriranje 01.01.2027: Akt 005604494 2026 06809 001 000 041 001 od 30.12, dostavljen 31.12.2026, obaveštava o produženju na 40 dana od prijema zahteva od 26.12. prema navodu organa. Datum prijema i konačan rok nisu utvrđeni; nije sadržinski odgovor.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-31"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-71072",
@@ -2408,8 +2437,14 @@
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-71196.html",
       "id": "jls:71196",
       "source_url": "https://data.gov.rs/s/resources/kontakt-podaci-jedinica-lokalne-samouprave-jls/20260423-143205/kontakt-podaci-jls.csv",
-      "documents": [],
-      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena. 30.12.2026. zatražena tehnička zamena arhive u ZIP ili pojedinačnim PDF/XLSX datotekama; nije novi zahtev i ne menja prvobitni rok. Čeka se dostupna dokumentacija. Provera obe povezane pošte 30.12: bez zamenskog priloga; sadržinski pregled i dalje otvoren.",
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Ćićevac",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#cicevac",
+          "received_on": "2026-12-31"
+        }
+      ],
+      "note": "22.12.2026. primljeno obaveštenje o spoljnoj dostavi; veza istekla 25.12; ponovna dostava zatražena 25.12. RAR dostavljen 29.12.2026, ali nije dostupan za sadržinski pregled. Potpunost nije potvrđena. 30.12.2026. zatražena tehnička zamena arhive u ZIP ili pojedinačnim PDF/XLSX datotekama; nije novi zahtev i ne menja prvobitni rok. Čeka se dostupna dokumentacija. Provera obe povezane pošte 30.12: bez zamenskog priloga; sadržinski pregled i dalje otvoren. Ažuriranje 01.01.2027: 31.12.2026. stiglo 26 pojedinačnih PDF umesto nedostupnog RAR priloga; tehnička prepreka otklonjena. Tri opštinska rešenja 023-34/24-02 od 15.11.2024, 023-34/25-02 od 23.10.2025. i 020-1/26-37 od 30.11.2026. potvrđuju po tri člana i tri zamenika iz tri ustanove. Predlozi i odluke ustanova, kao i zapisnici saveta predškolske ustanove, nisu dokaz održanih sednica opštinskog saveta. Najavljeno 27 datoteka, dostavljeno 26; potpunost i dokumentacija o radu opštinskog saveta ostaju otvoreni.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-22"
     },
@@ -3097,12 +3132,20 @@
       "sent_at": "2026-12-26T09:08:21.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90263.html",
       "id": "jls:90263",
       "source_url": "https://www.kim.gov.rs/",
-      "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Priština",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#pristina",
+          "received_on": "2026-12-30"
+        }
+      ],
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. Ažuriranje 01.01.2027: Akt Privremenog organa od 29.12.2026, dostavljen 30.12. uz 16 strana. Organ navodi da nema sopstvene prihode, da je indirektni budžetski korisnik finansiran preko Kancelarije za KiM i opisuje otežane uslove rada. Priložena starija građa 2020/21: predlog imenovanja predstavnika 12 ustanova, spisak pozvanih/prisutnih, zapisnik prve sednice 21.10.2020. (18 od 24 pozvanih; prema zapisniku izabrano rukovodstvo i usvojeni poslovnik i godišnji plan), poziv, predlog plana i tekst poslovnika. To nije dokaz imenovanja ili rada u 2024/25–2026/27, niti namenski opredeljenih sredstava za 2027. Datum prijema zahteva neutvrđen; potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-30"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90301",
@@ -3234,12 +3277,20 @@
       "sent_at": "2026-12-26T09:08:34.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90123.html",
       "id": "jls:90123",
       "source_url": "https://www.kim.gov.rs/",
-      "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Klina",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#klina",
+          "received_on": "2026-12-30"
+        }
+      ],
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. Ažuriranje 01.01.2027: Akt 03 broj 290/026 od 29.12.2026, dostavljen 30.12. Privremeni organ navodi da lokalni savet nije obrazovan i da nema dokumente iz deset tačaka; navodi izdvojeno odeljenje u Vidanju koje pripada matičnoj školi u Osojanu, Istok, i upućuje na matičnu školu. To ne dokazuje da na geografskom području nema škola niti formalno prosleđivanje zahteva. Tačan datum prijema neutvrđen; potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-30"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90239",
@@ -3253,12 +3304,20 @@
       "sent_at": "2026-12-26T09:08:37.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-JLS-90239.html",
       "id": "jls:90239",
       "source_url": "https://www.kim.gov.rs/",
-      "documents": [],
-      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen."
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Peć",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#pec",
+          "received_on": "2026-12-31"
+        }
+      ],
+      "note": "Kontakt potvrđen u službenom imeniku privremenih organa Kancelarije za Kosovo i Metohiju (odgovor od 21.12.2026). Originalni pojedinačni zahtev poslat 26.12.2026; prijem još nije potvrđen. Ažuriranje 01.01.2027: Odgovor Privremenog organa od 31.12.2026. izričito se odnosi na zahtev kampanje. Organ navodi da ne poseduje dokumente ni informacije iz deset tačaka i da prema njegovim evidencijama savet nije obrazovan 2024/25–2026/27. Navodi gubitak pristupa prostorijama i arhivi; ne zna za drugog držaoca dokumenata. Navodi organa nisu nezavisno potvrđeni. Nema priloga; datum prijema zahteva i potpunost otvoreni.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-31"
     },
     {
       "request_id": "RIP-LSR-20261209-JLS-90212",
@@ -3638,8 +3697,14 @@
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70149.html",
       "id": "go:70149",
       "source_url": "https://zvezdara.rs/javnost-rada/informator-o-radu/",
-      "documents": [],
-      "note": "Zahtev zaveden 09.12.2026; 22.12.2026. dostavljen odgovor za predmet 041-122/26 i prilozi u više poruka, uključujući rešenja o imenovanju, poslovnik, predloge ustanova i zapisnike. Pregled i ocena potpunosti u toku; odgovor za drugi evidentirani predmet proverava se odvojeno.",
+      "documents": [
+        {
+          "title": "Pregled proverenih nalaza — Zvezdara",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#zvezdara",
+          "received_on": "2026-12-31"
+        }
+      ],
+      "note": "Zahtev zaveden 09.12.2026; 22.12.2026. dostavljen odgovor za predmet 041-122/26 i prilozi u više poruka, uključujući rešenja o imenovanju, poslovnik, predloge ustanova i zapisnike. Pregled i ocena potpunosti u toku; odgovor za drugi evidentirani predmet proverava se odvojeno. Ažuriranje 01.01.2027: Rešenje XI 060-2-47 od 16.12.2026 (Sl. list Beograda 112/26, str. 30–31) potvrđuje imenovanje za 2026/27, 24 predstavnika. Dopis od 18.12. traži termin prve sednice; ne dokazuje konstituisanje ili održavanje sednice. Odvojeni budžetski predmet: finansije 29.12. navode da sredstva za rad saveta u 2027. nisu planirana; odgovor Skupštine 31.12. upućuje na usvojeni budžet i imenovanje, ne potvrđuje rebalans. Potpunost osnovnog odgovora ostaje otvorena.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-09"
     },
@@ -3856,8 +3921,14 @@
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70246.html",
       "id": "go:70246",
       "source_url": "https://www.starigrad.org.rs/wp-content/uploads/2025/03/Informator-o-radu-1.-mart-2025.-godine.pdf",
-      "documents": [],
-      "note": ""
+      "documents": [
+        {
+          "title": "Povezani odgovor — veza sa prvobitnim zahtevom u proveri — Stari grad",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#stari-grad",
+          "received_on": "2026-12-25"
+        }
+      ],
+      "note": "Ažuriranje 01.01.2027: U povezanom predmetu I-02-037-57/26 organ je 25.12. dostavio odgovor na zahtev označen datumom podnošenja 10.12. i obiman materijal (146 strana i osam veza). U popisu su imenovanja i predlozi ustanova za tri godine; pregled potpunosti nije završen. Tri rešenja I-01 020-933/934/935/2026 od 27.11.2026. (Sl. list Beograda 98/26, str. 51–53) potvrđuju imenovanje za 2026/27. Ne dokazuju održavanje sednica, izveštavanje ili finansiranje. Povezivanje sa konkretnim zahtevom od 9.12. još nije nedvosmisleno potvrđeno."
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70254",
