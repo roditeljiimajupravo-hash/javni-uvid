@@ -3869,12 +3869,18 @@
       "sent_at": "2026-12-09T17:38:53.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70220.html",
       "id": "go:70220",
       "source_url": "https://www.savskivenac.rs/kontakt",
-      "documents": [],
-      "note": "Gradska opština je 10.12.2026. u 09:17 potvrdila prijem, evidentiranje zahteva i prosleđivanje nadležnoj službi. Tačno vreme prvobitnog prijema nije navedeno; rok se dodatno proverava. Dokumentacija još nije dostavljena.",
+      "documents": [
+        {
+          "title": "Savski venac — anonimizovani pregled odgovora 30.12.2026",
+          "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/savski-venac-odgovor-2026-12-30.html",
+          "received_on": "2026-12-30"
+        }
+      ],
+      "note": "Gradska opština je 10.12.2026. u 09:17 potvrdila prijem, evidentiranje zahteva i prosleđivanje nadležnoj službi. Tačno vreme prvobitnog prijema nije navedeno; rok se dodatno proverava. Dokumentacija još nije dostavljena. | Provera 02.01.2027: odgovor ovlašćenog lica dostavljen 30.12.2026, akt Odeljenja za skupštinske poslove 031-1-15/2026 od 25.12, po internom zahtevu od 14.12. Isti podnosilac i predmet, jedan odgovarajući SENT 09.12. u oba naloga u pregledanom periodu 08–15.12, prijem potvrđen 10.12. Organ na prvoj strani navodi da savet nije imenovan 2025/26. i 2026/27. zbog male zainteresovanosti ustanova; raniji pokušaji sastanaka 2018/19–2019/20 i imenovanja 2020/21–2022/23. Navod o razlozima nije nezavisno potvrđen. Druga strana nije ponovo vizuelno proverena; potpunost otvorena. Odvojeni budžetski predlog 24.12. nije predmet odgovora.",
       "receipt_confirmed": true,
       "receipt_confirmed_on": "2026-12-10"
     },
