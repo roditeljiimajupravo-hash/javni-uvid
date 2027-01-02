@@ -8,7 +8,7 @@
     "scope_central": 3,
     "request_url": "/obrasci/lsr/zahtev_lokalnim_samoupravama.html"
   },
-  "updated_at": "2027-01-01T08:28:19Z",
+  "updated_at": "2027-01-02T08:25:23Z",
   "institutions": [
     {
       "request_id": "RIP-LSR-20261209-JLS-79014",
@@ -3917,18 +3917,20 @@
       "sent_at": "2026-12-09T17:38:57.000Z",
       "received_at": null,
       "deadline": null,
-      "response_status": "not_received",
+      "response_status": "partial",
       "request_url": "/obrasci/lsr/pojedinacni/RIP-LSR-20261209-GO-70246.html",
       "id": "go:70246",
       "source_url": "https://www.starigrad.org.rs/wp-content/uploads/2025/03/Informator-o-radu-1.-mart-2025.-godine.pdf",
       "documents": [
         {
-          "title": "Povezani odgovor — veza sa prvobitnim zahtevom u proveri — Stari grad",
+          "title": "Pregled proverenih nalaza — Stari grad",
           "url": "https://raw.githubusercontent.com/roditeljiimajupravo-hash/javni-uvid/main/public/dokumenti/lsr/lsr-pregled-2027-01-01.html#stari-grad",
           "received_on": "2026-12-25"
         }
       ],
-      "note": "Ažuriranje 01.01.2027: U povezanom predmetu I-02-037-57/26 organ je 25.12. dostavio odgovor na zahtev označen datumom podnošenja 10.12. i obiman materijal (146 strana i osam veza). U popisu su imenovanja i predlozi ustanova za tri godine; pregled potpunosti nije završen. Tri rešenja I-01 020-933/934/935/2026 od 27.11.2026. (Sl. list Beograda 98/26, str. 51–53) potvrđuju imenovanje za 2026/27. Ne dokazuju održavanje sednica, izveštavanje ili finansiranje. Povezivanje sa konkretnim zahtevom od 9.12. još nije nedvosmisleno potvrđeno."
+      "note": "Ažuriranje 01.01.2027: U povezanom predmetu I-02-037-57/26 organ je 25.12. dostavio odgovor na zahtev označen datumom podnošenja 10.12. i obiman materijal (146 strana i osam veza). U popisu su imenovanja i predlozi ustanova za tri godine; pregled potpunosti nije završen. Tri rešenja I-01 020-933/934/935/2026 od 27.11.2026. (Sl. list Beograda 98/26, str. 51–53) potvrđuju imenovanje za 2026/27. Ne dokazuju održavanje sednica, izveštavanje ili finansiranje. Prethodno je veza sa zahtevom od 9.12. bila u proveri. Provera 02.01.2027: akt I-04 031-757/2026 od 22.12. i odgovor I 031-764/2026 od 17.12. potvrđuju istog podnosioca, grupu, predmet i obuhvat tri školske godine. Na oba naloga pregledana otprema 08–12.12. sadrži samo odgovarajući zahtev od 09.12. Veza je utvrđena po predmetu i sadržaju; identifikator kampanje nije naveden u aktu. Organ navodi 10.12. kao datum podnošenja, tačan trenutak prijema nije nezavisno utvrđen. Potpunost otvorena.",
+      "receipt_confirmed": true,
+      "receipt_confirmed_on": "2026-12-25"
     },
     {
       "request_id": "RIP-LSR-20261209-GO-70254",
